@@ -7,12 +7,12 @@
     <meta name="text-scale" content="scale">
     <meta name="theme-color" content="#14120f">
     <title>Muse Atlas · L’almanach de la chanson</title>
-    <meta name="description" content="Écris et retravaille tes paroles et tes poèmes. Essaie différents phrasés et garde dans Muse Atlas les vers que tu veux retrouver.">
+    <meta name="description" content="Muse Atlas est un traitement de texte procédural pour les auteurs de chansons et les poètes. Échange deux fins de vers, essaie des rimes croisées ou fais varier un refrain à chaque reprise.">
     <link rel="canonical" href="https://signalspan.app/muse-atlas/fr/">
     <meta property="og:site_name" content="Muse Atlas">
     <meta property="og:type" content="website">
     <meta property="og:title" content="Muse Atlas · L’almanach de la chanson">
-    <meta property="og:description" content="Écris et retravaille tes paroles et tes poèmes. Essaie différents phrasés et garde dans Muse Atlas les vers que tu veux retrouver.">
+    <meta property="og:description" content="Muse Atlas est un traitement de texte procédural pour les auteurs de chansons et les poètes. Échange deux fins de vers, essaie des rimes croisées ou fais varier un refrain à chaque reprise.">
     <meta property="og:url" content="https://signalspan.app/muse-atlas/fr/">
     <meta property="og:image" content="https://signalspan.app/assets/recording-desk.webp">
     <meta property="og:image:alt" content="A cassette and loose magnetic tape on a dark recording desk">
@@ -23,6 +23,7 @@
     <link rel="icon" type="image/png" href="/assets/favicon.png">
     <link rel="stylesheet" href="/styles.css">
     <link rel="stylesheet" href="/identity.css">
+    <script src="/writing-examples.js" defer></script>
 </head>
 <body class="identity-muse">
     <a class="skip-link" href="#page-title">Aller au contenu</a>
@@ -40,23 +41,105 @@
                 <div>
                     <h1 id="page-title" tabindex="-1">Muse Atlas</h1>
                     <p class="identity-almanac">L’almanach de la chanson</p>
-                    <p class="deck">Muse Atlas s’adresse aux auteurs de chansons, aux poètes et à tous ceux qui aiment trouver le mot juste.</p>
-                    <p class="identity-detail">Écris et retravaille tes textes. Place les mots sur le rythme et mets les sections de ta chanson dans l’ordre. Exporte tes paroles et tes indications écrites pour les partager. Muse Atlas ne génère pas de musique.</p>
+                    <p class="deck">Un traitement de texte procédural pour les auteurs de chansons et les poètes.</p>
+                    <p class="identity-detail">Donne à tes mots une règle à suivre. Échange les fins de deux vers. Cette fois, la pluie tombe sur la personne qui est restée. Est-ce encore une chanson d’amour ?</p>
                     <div class="actions">
                         <a class="button primary" href="/manual/fr/">Consulter le mode d’emploi</a>
                         <a class="button secondary" href="/blog/" hreflang="en">Lire le blog en anglais</a>
                         <a class="section-link" href="/muse-atlas/fr/compare/">Comparer les outils d’écriture</a>
                     </div>
                 </div>
+                <div>
+                    <p class="demo-provenance">Essaie un exemple de la version préliminaire pour Mac</p>
+                    <section class="writing-demo" data-demo="endings" aria-labelledby="endings-title">
+        <h2 id="endings-title">Pour qui est la lumière ?</h2>
+        <fieldset hidden>
+            <legend>Associe les débuts et les fins de vers</legend>
+            <div class="demo-choices"><label><input type="radio" name="endings" value="0" checked><span>Première lecture</span></label><label><input type="radio" name="endings" value="1"><span>Échanger les fins</span></label></div>
+        </fieldset>
+        <div class="demo-readings"><div data-result>
+            <p class="demo-variant">Première lecture</p>
+            <blockquote lang="en"><p>I came for <em>the rain</em></p><p>You stayed for <em>the light</em></p></blockquote>
+            <p class="demo-note">Je suis venu pour la pluie. Tu es resté pour la lumière. Lis ces deux vers comme une chanson d’amour.</p>
+        </div><div data-result>
+            <p class="demo-variant">Échanger les fins</p>
+            <blockquote lang="en"><p>I came for <em>the light</em></p><p>You stayed for <em>the rain</em></p></blockquote>
+            <p class="demo-note">Échange les fins. Cette fois, la lumière est pour moi et la pluie pour toi qui es resté. Relis ces dix mêmes mots. Y entends-tu de la rancune ?</p>
+        </div></div>
+    </section>
+                </div>
+            </div>
+        </section>
+
+        <section class="shell feature story-workshop" aria-labelledby="workshop-title">
+            <h2 id="workshop-title">Que peut changer une règle dans une chanson ?</h2>
+            <p class="story-lead">Dans la version préliminaire pour Mac, un algorithme peut déplacer un son, changer l’ordre des vers ou faire varier un refrain à une reprise précise. Tu fournis les mots et tu choisis ce qui peut bouger. Lis le résultat à voix haute avant de décider si tu le gardes.</p>
+            <div class="story-lab">
+                <div><section class="writing-demo" data-demo="rhyme" aria-labelledby="rhyme-title">
+        <h3 id="rhyme-title">Où la rime t’emmène-t-elle ?</h3>
+        <fieldset hidden>
+            <legend>Choisis un schéma de rimes</legend>
+            <div class="demo-choices"><label><input type="radio" name="rhyme" value="0" checked><span>AABB · rimes suivies</span></label><label><input type="radio" name="rhyme" value="1"><span>ABAB · rimes croisées</span></label></div>
+        </fieldset>
+        <div class="demo-readings"><div data-result>
+            <p class="demo-variant">AABB · rimes suivies</p>
+            <blockquote lang="en"><p>we wait by <em>light</em></p><p>we walk at <em>night</em></p><p>we sail toward <em>shore</em></p><p>we ask for <em>more</em></p></blockquote>
+            <p class="demo-note">La nuit vient avant le voyage vers le rivage. Chaque paire de rimes referme sa propre scène.</p>
+        </div><div data-result>
+            <p class="demo-variant">ABAB · rimes croisées</p>
+            <blockquote lang="en"><p>we wait by <em>light</em></p><p>we sail toward <em>shore</em></p><p>we walk at <em>night</em></p><p>we ask for <em>more</em></p></blockquote>
+            <p class="demo-note">Le rivage apparaît avant la tombée de la nuit. La règle a déplacé deux vers entiers. Que devient le voyage ?</p>
+        </div></div>
+    </section>
+                    <p class="story-context">Tu peux fixer la place du premier ou du dernier vers et laisser les autres bouger. Demande une seule rime pour ces quatre vers. Le moteur t’explique pourquoi leurs terminaisons ne le permettent pas. À toi de changer la règle ou d’écrire un autre vers.</p>
+                </div>
+                <div><section class="writing-demo" data-demo="meter" aria-labelledby="meter-title">
+        <h3 id="meter-title">Que change une syllabe de plus ?</h3>
+        <fieldset hidden>
+            <legend>Choisis le nombre de syllabes</legend>
+            <div class="demo-choices"><label><input type="radio" name="meter" value="0" checked><span>4 syllabes</span></label><label><input type="radio" name="meter" value="1"><span>5 syllabes</span></label></div>
+        </fieldset>
+        <div class="demo-readings"><div data-result>
+            <p class="demo-variant">4 syllabes</p>
+            <blockquote lang="en"><p>we see <em>bright</em> light</p></blockquote>
+            <p class="demo-note">« Bright » donne à la lumière son éclat. Le vers anglais tient en quatre syllabes.</p>
+        </div><div data-result>
+            <p class="demo-variant">5 syllabes</p>
+            <blockquote lang="en"><p>we see <em>golden</em> light</p></blockquote>
+            <p class="demo-note">Avec « golden », la lumière devient dorée et tu as une syllabe de plus à chanter. Quelle lumière veux-tu dans ce couplet ?</p>
+        </div></div>
+    </section>
+                    <p class="story-context">Dans Muse Atlas, pars du vers anglais « we see beautiful light ». Pour remplacer « beautiful », propose « bright » et « golden », deux mots que tu pourrais chanter. L’algorithme vérifie lequel donne au vers le nombre de syllabes que tu as choisi.</p>
+                </div>
+            </div>
+
+        <div class="story-chapter">
+            <h3>Que reste-t-il du premier refrain ?</h3>
+            <div><p>Pars de « Carry the fire through rain », porter le feu sous la pluie. Protège « Carry the fire » et propose « bright morning bloom » comme seconde source. Fais varier le refrain du milieu en lui prêtant deux mots de cette source, « bright morning ». Pour le dernier refrain, retrouve les mots du début. La traversée sous la pluie a-t-elle le même sens une fois que le jour s’est levé ?</p><p>Si tu veux retrouver le même refrain à chaque reprise, relie toutes ses reprises à une seule source. Une retouche de cette source se répercute alors dans toute la chanson.</p></div>
+        </div>
+        <div class="story-chapter">
+            <h3>Change le temps qu’il fait dans ton poème</h3>
+            <div><p>Prononce lentement « a nice dawn », une belle aube, puis « an ice dawn », une aube de glace. Le n quitte le début de « nice » pour rejoindre la fin du mot précédent. Entre deux mots, la température a chuté.</p><p>Dans cet exercice en anglais, tu peux déplacer la consonne et voir où elle se retrouve. À toi de choisir l’orthographe. Essaie les deux aubes dans la même strophe et va jusqu’au dernier vers. Laquelle donne à la fin le sens que tu cherches ?</p></div>
+        </div>
+        <div class="story-chapter">
+            <h3>Emprunte le rythme d’un autre vers</h3>
+            <div><p>Dans « Ferry lamps cross mist », les feux d’un ferry traversent la brume. L’image te plaît, mais les quatre mots tombent à intervalles trop réguliers. Emprunte le rythme plus heurté d’une seconde phrase. Applique-le à moitié, puis en entier. Les quatre mots restent les mêmes, mais entrent à des moments différents.</p><p>Tape le rythme de chaque version ou chante le vers. L’exercice te donne un phrasé sur la page. C’est à toi de le faire entendre.</p></div>
+        </div>
+        </section>
+        <section class="shell feature story-method" aria-labelledby="method-title">
+            <h2 id="method-title">D’une chanson à l’autre, garde ta méthode</h2>
+            <p>Parfois, c’est une façon d’écrire que tu veux garder. Dans la version préliminaire pour Mac, tu peux enregistrer une recette pour faire dialoguer deux voix. Ouvre-la dans une autre chanson, puis choisis, parmi ses vers, lesquels lancent l’appel et lesquels y répondent. Cette fois, ce sont les mots du nouveau brouillon qui entrent dans le jeu.</p>
+            <p>Tu peux aussi comparer deux couplets en prenant l’un comme référence. Dans une chanson d’exercice, l’écart se voit dès le deuxième vers. L’un finit sur « red », rouge. L’autre finit sur « cold ash », de la cendre froide. Un mot de plus, et une tout autre chute. C’est peut-être ce qu’il fallait au deuxième couplet. Une fois l’écart repéré, libre à toi de garder la cendre. Dans un autre exercice, tu écris le pont d’une chanson en deux langues. Tu choisis les phrases et indiques d’où elles viennent, puis tu essaies de faire répondre une langue à l’autre.</p>
+        </section>
+        <section class="shell feature identity-examples" aria-labelledby="examples-title">
+            <div class="story-manual-head">
+                <h2 id="examples-title">À essayer sur un brouillon</h2>
                 <figure class="identity-preview">
                     <img src="/assets/manual/almanac-verb-study.png" width="670" height="272"
                          alt="L’éditeur de Muse Atlas montre trois versions en anglais d’un vers sur la pluie.">
                     <figcaption>Éditeur de Muse Atlas (interface en anglais)</figcaption>
                 </figure>
             </div>
-        </section>
-        <section class="shell feature identity-examples" aria-labelledby="examples-title">
-            <h2 id="examples-title">Ce que tu peux faire</h2>
             <ul class="identity-example-list" role="list">
                 <li class="identity-example">
                     <p class="eyebrow">Paroles de chansons</p>
@@ -78,8 +161,11 @@
                     <blockquote><p>L’eau s’accumule sur la rampe.</p><p>L’eau perle sur la rampe.</p><p>L’eau ruisselle le long de la rampe.</p></blockquote>
                     <p class="identity-detail">Lis trois versions de la même image. Garde le vers que tu préfères et note pourquoi tu l’as choisi.</p>
                     <a class="section-link" href="/manual/fr/collect-words/" aria-label="Suivre le guide · Choisis le verbe qui te convient">Suivre le guide</a>
-                </li>
-            </ul>
+                </li></ul>
+            <div class="story-handoff">
+                <p>Tu veux partager une version ? Relis les paroles en entier, reprises comprises. Copie le texte et tes indications écrites pour la personne qui écrit avec toi ou pour la prochaine répétition.</p>
+                <a class="section-link" href="/manual/fr/export-a-song/">Voir comment exporter une chanson</a>
+            </div>
         </section>
     </main>
     <footer class="site-footer">

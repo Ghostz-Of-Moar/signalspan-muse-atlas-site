@@ -7,12 +7,12 @@
     <meta name="text-scale" content="scale">
     <meta name="theme-color" content="#14120f">
     <title>Muse Atlas · Songwriter’s Almanac</title>
-    <meta name="description" content="Write and revise lyrics and poems, plan phrasing, and keep lines worth returning to in Muse Atlas.">
+    <meta name="description" content="Explore Muse Atlas, a procedural word processor for songwriters and poets. Trade line endings, reshape a rhyme scheme, and let a hook change with each return.">
     <link rel="canonical" href="https://signalspan.app/muse-atlas/">
     <meta property="og:site_name" content="Muse Atlas">
     <meta property="og:type" content="website">
     <meta property="og:title" content="Muse Atlas · Songwriter’s Almanac">
-    <meta property="og:description" content="Write and revise lyrics and poems, plan phrasing, and keep lines worth returning to in Muse Atlas.">
+    <meta property="og:description" content="Explore Muse Atlas, a procedural word processor for songwriters and poets. Trade line endings, reshape a rhyme scheme, and let a hook change with each return.">
     <meta property="og:url" content="https://signalspan.app/muse-atlas/">
     <meta property="og:image" content="https://signalspan.app/assets/recording-desk.webp">
     <meta property="og:image:alt" content="A cassette and loose magnetic tape on a dark recording desk">
@@ -23,6 +23,7 @@
     <link rel="icon" type="image/png" href="/assets/favicon.png">
     <link rel="stylesheet" href="/styles.css">
     <link rel="stylesheet" href="/identity.css">
+    <script src="/writing-examples.js" defer></script>
 </head>
 <body class="identity-muse">
     <a class="skip-link" href="#page-title">Skip to content</a>
@@ -40,23 +41,105 @@
                 <div>
                     <h1 id="page-title" tabindex="-1">Muse Atlas</h1>
                     <p class="identity-almanac">Songwriter’s Almanac</p>
-                    <p class="deck">Muse Atlas is a writing and revision app for songwriters, poets, and anyone who cares about words.</p>
-                    <p class="identity-detail">Draft and revise lyrics and poems. Plan where words land, arrange song sections, and export your text and written directions. Muse Atlas does not make music.</p>
+                    <p class="deck">A procedural word processor for songwriters and poets.</p>
+                    <p class="identity-detail">Give your own words a rule to follow. Trade the endings of two lines. Now the person who stayed gets the rain. Is this still a love song?</p>
                     <div class="actions">
                         <a class="button primary" href="/manual/">Read the manual</a>
                         <a class="button secondary" href="/blog/">Read the blog</a>
                         <a class="section-link" href="/muse-atlas/compare/">Compare writing tools</a>
                     </div>
                 </div>
+                <div>
+                    <p class="demo-provenance">Try a result from the Mac preview</p>
+                    <section class="writing-demo" data-demo="endings" aria-labelledby="endings-title">
+        <h2 id="endings-title">Who gets the light?</h2>
+        <fieldset hidden>
+            <legend>Pair the endings</legend>
+            <div class="demo-choices"><label><input type="radio" name="endings" value="0" checked><span>First reading</span></label><label><input type="radio" name="endings" value="1"><span>Swap endings</span></label></div>
+        </fieldset>
+        <div class="demo-readings"><div data-result>
+            <p class="demo-variant">First reading</p>
+            <blockquote lang="en"><p>I came for <em>the rain</em></p><p>You stayed for <em>the light</em></p></blockquote>
+            <p class="demo-note">One person comes for the rain. The other stays for the light. Read it as a love song.</p>
+        </div><div data-result>
+            <p class="demo-variant">Swap endings</p>
+            <blockquote lang="en"><p>I came for <em>the light</em></p><p>You stayed for <em>the rain</em></p></blockquote>
+            <p class="demo-note">Trade the endings and the person who stays gets the rain. Read it again. Could the same ten words carry a grudge?</p>
+        </div></div>
+    </section>
+                </div>
+            </div>
+        </section>
+
+        <section class="shell feature story-workshop" aria-labelledby="workshop-title">
+            <h2 id="workshop-title">What can a rule do to a song?</h2>
+            <p class="story-lead">In the Mac preview, an algorithm can move a sound, reorder whole lines, or vary a chorus on a particular return. You supply the words and choose what can move. A preview gives you something concrete to read aloud before you keep it.</p>
+            <div class="story-lab">
+                <div><section class="writing-demo" data-demo="rhyme" aria-labelledby="rhyme-title">
+        <h3 id="rhyme-title">Where does the rhyme take you?</h3>
+        <fieldset hidden>
+            <legend>Choose a rhyme scheme</legend>
+            <div class="demo-choices"><label><input type="radio" name="rhyme" value="0" checked><span>AABB · pairs</span></label><label><input type="radio" name="rhyme" value="1"><span>ABAB · alternating</span></label></div>
+        </fieldset>
+        <div class="demo-readings"><div data-result>
+            <p class="demo-variant">AABB · pairs</p>
+            <blockquote lang="en"><p>we wait by <em>light</em></p><p>we walk at <em>night</em></p><p>we sail toward <em>shore</em></p><p>we ask for <em>more</em></p></blockquote>
+            <p class="demo-note">Night arrives before the journey to shore. The couplets give each scene its own ending.</p>
+        </div><div data-result>
+            <p class="demo-variant">ABAB · alternating</p>
+            <blockquote lang="en"><p>we wait by <em>light</em></p><p>we sail toward <em>shore</em></p><p>we walk at <em>night</em></p><p>we ask for <em>more</em></p></blockquote>
+            <p class="demo-note">The shore comes into view before night falls. The rule moved two whole lines. What happened to the journey?</p>
+        </div></div>
+    </section>
+                    <p class="story-context">You can pin the first or last line while you try another order. Ask those same four lines to share a single rhyme and the engine explains why they cannot. You decide whether to loosen the pattern or write another line.</p>
+                </div>
+                <div><section class="writing-demo" data-demo="meter" aria-labelledby="meter-title">
+        <h3 id="meter-title">What will one more syllable buy you?</h3>
+        <fieldset hidden>
+            <legend>Set the syllable count</legend>
+            <div class="demo-choices"><label><input type="radio" name="meter" value="0" checked><span>4 syllables</span></label><label><input type="radio" name="meter" value="1"><span>5 syllables</span></label></div>
+        </fieldset>
+        <div class="demo-readings"><div data-result>
+            <p class="demo-variant">4 syllables</p>
+            <blockquote lang="en"><p>we see <em>bright</em> light</p></blockquote>
+            <p class="demo-note">“Bright” gives the line intensity. It fits the four-syllable target.</p>
+        </div><div data-result>
+            <p class="demo-variant">5 syllables</p>
+            <blockquote lang="en"><p>we see <em>golden</em> light</p></blockquote>
+            <p class="demo-note">“Golden” gives it colour and one more syllable to sing. Which light belongs in this verse?</p>
+        </div></div>
+    </section>
+                    <p class="story-context">In Muse Atlas, start with “we see beautiful light.” Offer two replacements for “beautiful” that you would actually sing, “bright” and “golden.” The algorithm checks which choice fits your syllable count.</p>
+                </div>
+            </div>
+
+        <div class="story-chapter">
+            <h3>Make a chorus remember</h3>
+            <div><p>Take “Carry the fire through rain.” Protect “Carry the fire” and supply “bright morning bloom” as a second source. The middle chorus can now read “Carry the fire bright morning.” Set the final return back to the original. Now read the ending again. Does carrying the fire through rain mean more once you’ve seen morning?</p><p>When you want the same chorus every time, link its returns to one source. A change to the source then follows it through the song.</p></div>
+        </div>
+        <div class="story-chapter">
+            <h3>Change the weather in a poem</h3>
+            <div><p>Say “a nice dawn” slowly. Now say “an ice dawn.” The n crosses from the start of “nice” to the end of the word before it. A pleasant morning turns cold in the space between two words.</p><p>The English sound exercise lets you move that consonant and see where it lands. You choose the spelling. Put each dawn in the same stanza and read through to the last line. Which dawn makes that ending yours?</p></div>
+        </div>
+        <div class="story-chapter">
+            <h3>Borrow the rhythm of another line</h3>
+            <div><p>Suppose you like the words “Ferry lamps cross mist,” but the line walks too evenly. Give it the uneven timing of a second phrase. Try the transfer at half strength, then in full. The four words stay yours. Their entrances shift.</p><p>Tap the two versions or sing them. This is a written timing experiment. Muse Atlas does not make music.</p></div>
+        </div>
+        </section>
+        <section class="shell feature story-method" aria-labelledby="method-title">
+            <h2 id="method-title">Keep a way of writing</h2>
+            <p>Sometimes the discovery is a method you want to use again. In the Mac preview, you can save a call-and-answer recipe, open it in a second song, and choose which of that song’s lines will call and which will answer. The new draft supplies its own words.</p>
+            <p>You can also compare two verses against a reference. In one practice song the comparison points straight to line two. One verse ends on “red.” The other ends on “cold ash,” an extra word and a different landing. That difference might be exactly what the second verse needs. The tool can count the extra word. You get to keep the ash. A second practice exercise lets you build a bridge from two languages. You mark the phrases and their sources, then try which language should answer the other.</p>
+        </section>
+        <section class="shell feature identity-examples" aria-labelledby="examples-title">
+            <div class="story-manual-head">
+                <h2 id="examples-title">Try it on a draft</h2>
                 <figure class="identity-preview">
                     <img src="/assets/manual/almanac-verb-study.png" width="670" height="272"
                          alt="The Muse Atlas editor shows three versions of a line about rain.">
                     <figcaption>Muse Atlas writing workspace</figcaption>
                 </figure>
             </div>
-        </section>
-        <section class="shell feature identity-examples" aria-labelledby="examples-title">
-            <h2 id="examples-title">See what you can do</h2>
             <ul class="identity-example-list" role="list">
                 <li class="identity-example">
                     <p class="eyebrow">For songwriters</p>
@@ -78,8 +161,11 @@
                     <blockquote><p>Rain gathers on the handrail.</p><p>Rain beads on the handrail.</p><p>Rain runs down the handrail.</p></blockquote>
                     <p class="identity-detail">Read three versions of the same image. Save the line you want to keep with a note about why you chose it.</p>
                     <a class="section-link" href="/manual/collect-words/" aria-label="Open the guide · Choose the verb that fits">Open the guide</a>
-                </li>
-            </ul>
+                </li></ul>
+            <div class="story-handoff">
+                <p>Ready to share a version? Preview the whole lyric, including its returning sections. Copy the words and written directions for a co-writer or the next rehearsal.</p>
+                <a class="section-link" href="/manual/export-a-song/">See how to export a song</a>
+            </div>
         </section>
     </main>
     <footer class="site-footer">

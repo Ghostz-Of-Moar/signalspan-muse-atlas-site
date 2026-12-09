@@ -23,6 +23,7 @@
     <link rel="icon" type="image/png" href="/assets/favicon.png">
     <link rel="stylesheet" href="/styles.css">
     <link rel="stylesheet" href="/identity.css">
+    <script src="/writing-examples.js" defer></script>
 </head>
 <body class="identity-compare">
     <a class="skip-link" href="#page-title">Aller au contenu</a>
@@ -37,7 +38,7 @@
         <section class="shell index-head identity-head" aria-labelledby="page-title">
             <nav class="language-nav" aria-label="Langue de la page"><ul><li><a href="/muse-atlas/compare/" lang="en" hreflang="en">English</a></li><li><a href="/muse-atlas/es/compare/" lang="es" hreflang="es">Español</a></li><li><a href="/muse-atlas/fr/compare/" lang="fr" hreflang="fr" aria-current="page">Français</a></li></ul></nav>
             <h1 id="page-title" tabindex="-1">Comparer les outils d’écriture</h1>
-            <p class="deck">Dans Muse Atlas, tu peux écrire des paroles ou un poème, puis reprendre le texte ligne par ligne. Tu peux aussi travailler le phrasé et modifier l’ordre des sections d’une chanson.</p>
+            <p class="deck">Que veux-tu changer dans ton brouillon ? Avec Muse Atlas, tu choisis une règle, tu vois l’effet qu’elle produit sur tes mots et tu décides ce que tu gardes. Trois autres outils abordent la création sous des angles différents.</p>
             <div class="actions">
                 <a class="button primary" href="/muse-atlas/fr/">Découvrir Muse Atlas</a>
                 <a class="button secondary" href="/manual/fr/">Consulter le mode d’emploi</a>
@@ -47,20 +48,38 @@
                 <li class="identity-tool">
                     <h2>MasterWriter</h2>
                     <p class="identity-almanac">Trouver un mot ou une rime</p>
-                    <p class="identity-detail">MasterWriter propose des outils pour chercher des rimes, des expressions et des mots apparentés. Dans Muse Atlas, tu peux comparer une proposition de révision à ta ligne d’origine. Tu peux aussi garder un vers avec une note.</p>
+                    <p class="identity-detail">MasterWriter permet de chercher des rimes, des expressions et des mots apparentés. Dans Muse Atlas, prends quatre vers qui te plaisent et demande des rimes croisées. Tu verras quels vers entiers doivent changer de place. Compare les deux versions. Quelle image apparaît en premier ? Le rivage prend-il un autre sens quand tu l’aperçois avant la tombée de la nuit ?</p>
                     <a class="section-link" href="https://masterwriter.com/songwriters/" hreflang="en">Site officiel · MasterWriter</a>
+                    <div class="comparison-example"><p class="story-context">Dans Muse Atlas, pars du vers anglais « we see beautiful light ». Pour remplacer « beautiful », propose « bright » et « golden », deux mots que tu pourrais chanter. L’algorithme vérifie lequel donne au vers le nombre de syllabes que tu as choisi.</p><section class="writing-demo" data-demo="meter" aria-labelledby="meter-title">
+        <h3 id="meter-title">Que change une syllabe de plus ?</h3>
+        <fieldset hidden>
+            <legend>Choisis le nombre de syllabes</legend>
+            <div class="demo-choices"><label><input type="radio" name="meter" value="0" checked><span>4 syllabes</span></label><label><input type="radio" name="meter" value="1"><span>5 syllabes</span></label></div>
+        </fieldset>
+        <div class="demo-readings"><div data-result>
+            <p class="demo-variant">4 syllabes</p>
+            <blockquote lang="en"><p>we see <em>bright</em> light</p></blockquote>
+            <p class="demo-note">« Bright » donne à la lumière son éclat. Le vers anglais tient en quatre syllabes.</p>
+        </div><div data-result>
+            <p class="demo-variant">5 syllabes</p>
+            <blockquote lang="en"><p>we see <em>golden</em> light</p></blockquote>
+            <p class="demo-note">Avec « golden », la lumière devient dorée et tu as une syllabe de plus à chanter. Quelle lumière veux-tu dans ce couplet ?</p>
+        </div></div>
+    </section></div>
                 </li>
                 <li class="identity-tool">
                     <h2>Scrivener</h2>
                     <p class="identity-almanac">Organiser un long manuscrit</p>
-                    <p class="identity-detail">Scrivener rassemble tes notes, tes documents de recherche et les sections d’un manuscrit. Dans Muse Atlas, tu peux travailler le phrasé d’une ligne ou essayer de commencer ta chanson par le refrain.</p>
+                    <p class="identity-detail">Scrivener rassemble les sections d’un manuscrit, les notes et les documents de recherche dans un même projet. Dans Muse Atlas, tu peux relier les reprises d’un refrain à sa version d’origine. Tu peux aussi protéger les mots qui restent en tête et choisir jusqu’où le reste du refrain varie à chaque reprise. Le deuxième refrain peut ainsi s’éloigner du premier, et le dernier, y revenir.</p>
                     <a class="section-link" href="https://www.literatureandlatte.com/scrivener/overview" hreflang="en">Site officiel · Scrivener</a>
+
                 </li>
                 <li class="identity-tool">
                     <h2>Suno</h2>
                     <p class="identity-almanac">Créer de la musique à partir d’une description</p>
-                    <p class="identity-detail">Suno peut générer un morceau chanté ou une piste instrumentale. Muse Atlas te permet d’exporter tes paroles et tes indications écrites pour les partager.</p>
+                    <p class="identity-detail">À partir de paroles ou d’une description, Suno peut produire un morceau chanté ou une piste instrumentale. Dans Muse Atlas, tu travailles l’écriture. Choisis le temps sur lequel tombe un mot, relis les paroles dans l’ordre prévu pour la chanson, puis copie le texte et tes indications écrites pour la prochaine séance. Muse Atlas ne génère pas de musique.</p>
                     <a class="section-link" href="https://suno.com/tools/ai-music-generator" hreflang="en">Site officiel · Suno</a>
+
                 </li>
         </ul>
     </main>

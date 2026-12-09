@@ -23,6 +23,7 @@
     <link rel="icon" type="image/png" href="/assets/favicon.png">
     <link rel="stylesheet" href="/styles.css">
     <link rel="stylesheet" href="/identity.css">
+    <script src="/writing-examples.js" defer></script>
 </head>
 <body class="identity-compare">
     <a class="skip-link" href="#page-title">Skip to content</a>
@@ -37,7 +38,7 @@
         <section class="shell index-head identity-head" aria-labelledby="page-title">
             <nav class="language-nav" aria-label="Page language"><ul><li><a href="/muse-atlas/compare/" lang="en" hreflang="en" aria-current="page">English</a></li><li><a href="/muse-atlas/es/compare/" lang="es" hreflang="es">Español</a></li><li><a href="/muse-atlas/fr/compare/" lang="fr" hreflang="fr">Français</a></li></ul></nav>
             <h1 id="page-title" tabindex="-1">Compare writing tools</h1>
-            <p class="deck">Muse Atlas gives you a place to draft a lyric or poem and work through choices about the line, its phrasing, and the order of the sections.</p>
+            <p class="deck">Which part of the draft are you trying to change? Muse Atlas lets you make a rule for the words you’ve written, preview its effect, and decide what to keep. Here’s how that fits alongside three other tools.</p>
             <div class="actions">
                 <a class="button primary" href="/muse-atlas/">Explore Muse Atlas</a>
                 <a class="button secondary" href="/manual/">Read the manual</a>
@@ -47,20 +48,38 @@
                 <li class="identity-tool">
                     <h2>MasterWriter</h2>
                     <p class="identity-almanac">Find a word or rhyme</p>
-                    <p class="identity-detail">MasterWriter offers search tools for rhymes, phrases, and related words. In Muse Atlas, you can compare complete lines in your draft and save a line with a note about your choice.</p>
+                    <p class="identity-detail">MasterWriter lets you search for rhymes, phrases, and related words. In Muse Atlas you can take four lines you already like, ask for an alternating rhyme, and see which whole lines would have to trade places. Compare the two orders. Which image arrives first? Does the shore mean something different when you see it before nightfall?</p>
                     <a class="section-link" href="https://masterwriter.com/songwriters/" hreflang="en">From the maker · MasterWriter</a>
+                    <div class="comparison-example"><p class="story-context">In Muse Atlas, start with “we see beautiful light.” Offer two replacements for “beautiful” that you would actually sing, “bright” and “golden.” The algorithm checks which choice fits your syllable count.</p><section class="writing-demo" data-demo="meter" aria-labelledby="meter-title">
+        <h3 id="meter-title">What will one more syllable buy you?</h3>
+        <fieldset hidden>
+            <legend>Set the syllable count</legend>
+            <div class="demo-choices"><label><input type="radio" name="meter" value="0" checked><span>4 syllables</span></label><label><input type="radio" name="meter" value="1"><span>5 syllables</span></label></div>
+        </fieldset>
+        <div class="demo-readings"><div data-result>
+            <p class="demo-variant">4 syllables</p>
+            <blockquote lang="en"><p>we see <em>bright</em> light</p></blockquote>
+            <p class="demo-note">“Bright” gives the line intensity. It fits the four-syllable target.</p>
+        </div><div data-result>
+            <p class="demo-variant">5 syllables</p>
+            <blockquote lang="en"><p>we see <em>golden</em> light</p></blockquote>
+            <p class="demo-note">“Golden” gives it colour and one more syllable to sing. Which light belongs in this verse?</p>
+        </div></div>
+    </section></div>
                 </li>
                 <li class="identity-tool">
                     <h2>Scrivener</h2>
                     <p class="identity-almanac">Organize a long draft</p>
-                    <p class="identity-detail">Scrivener brings research, notes, and sections of a manuscript together. Muse Atlas focuses on work such as placing a lyric against the beat or trying a chorus earlier in the song.</p>
+                    <p class="identity-detail">Scrivener brings manuscript sections, notes, and research into one writing project. In Muse Atlas a returning chorus can refer back to its source. You can also protect the hook and set a different degree of variation for each return. The second chorus can pull away and the last one can come home.</p>
                     <a class="section-link" href="https://www.literatureandlatte.com/scrivener/overview" hreflang="en">From the maker · Scrivener</a>
+
                 </li>
                 <li class="identity-tool">
                     <h2>Suno</h2>
                     <p class="identity-almanac">Create music from a prompt</p>
-                    <p class="identity-detail">Suno can generate a song with sung vocals or make an instrumental track. Muse Atlas can export lyrics and written directions for you to take into the next step.</p>
+                    <p class="identity-detail">Suno can turn lyrics or a description into a song with vocals or an instrumental track. Muse Atlas works on the writing. You can plan when a word lands, review the full lyric and its section order, and copy your words and written directions into your next session. Muse Atlas does not generate music.</p>
                     <a class="section-link" href="https://suno.com/tools/ai-music-generator" hreflang="en">From the maker · Suno</a>
+
                 </li>
         </ul>
     </main>
