@@ -4,17 +4,22 @@
     <meta charset="utf-8">
     <meta name="color-scheme" content="dark">
     <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="text-scale" content="scale">
     <meta name="theme-color" content="#14120f">
     <title>Set the order of your song · Muse Atlas</title>
-    <meta name="description" content="Preview section order and link a chorus to its later returns.">
+    <meta name="description" content="Preview the section order. Try bringing back a chorus after a verse.">
     <link rel="canonical" href="https://signalspan.app/manual/arrange-a-song/">
     <meta property="og:site_name" content="Muse Atlas">
     <meta property="og:type" content="article">
     <meta property="og:title" content="Set the order of your song · Muse Atlas">
-    <meta property="og:description" content="Preview section order and link a chorus to its later returns.">
+    <meta property="og:description" content="Preview the section order. Try bringing back a chorus after a verse.">
     <meta property="og:url" content="https://signalspan.app/manual/arrange-a-song/">
     <meta property="og:image" content="https://signalspan.app/assets/recording-desk.webp">
     <meta property="og:image:alt" content="A cassette and loose magnetic tape on a dark recording desk">
+    <link rel="alternate" hreflang="en" href="https://signalspan.app/manual/arrange-a-song/">
+    <link rel="alternate" hreflang="es" href="https://signalspan.app/manual/es/arrange-a-song/">
+    <link rel="alternate" hreflang="fr" href="https://signalspan.app/manual/fr/arrange-a-song/">
+    <link rel="alternate" hreflang="x-default" href="https://signalspan.app/manual/arrange-a-song/">
     <link rel="icon" type="image/png" href="/assets/favicon.png">
     <link rel="stylesheet" href="/styles.css">
 </head>
@@ -28,31 +33,58 @@
     </header>
     <main>
 
-        <div class="shell article-shell">
-            <a class="back-link" href="/manual/"><span aria-hidden="true">←</span> Manual</a>
+        <div class="shell article-shell manual-article">
+            <div class="manual-toolbar">
+                <a class="back-link" href="/manual/"><span aria-hidden="true">←</span> User manual</a>
+                <nav class="language-nav" aria-label="Manual language"><ul><li><a href="/manual/arrange-a-song/" lang="en" hreflang="en" aria-current="page">English</a></li><li><a href="/manual/es/arrange-a-song/" lang="es" hreflang="es">Español</a></li><li><a href="/manual/fr/arrange-a-song/" lang="fr" hreflang="fr">Français</a></li></ul></nav>
+            </div>
             <article aria-labelledby="page-title">
                 <header class="article-head">
-                    <p class="eyebrow">User manual</p>
                     <h1 id="page-title" tabindex="-1">Set the order of your song</h1>
-                    <p class="deck">Once you have sections to work with, compare where the chorus first appears and how often it returns. Start with a simple sequence you can sing through.</p>
+                    <p class="deck">Use a draft with two verses and a chorus. A verse can move the story forward. A chorus can bring the listener back to the main idea.</p>
+
+                    <p class="manual-scope">The screenshots show the English interface in the December 3, 2026 preview build.</p>
+
                 </header>
                 <div class="article-layout">
                     <nav class="toc" aria-label="On this page">
-        <p class="eyebrow">On this page</p><ul><li><a href="#order">Preview a full sequence</a></li><li><a href="#repeat">Bring back a chorus</a></li><li><a href="#save">Keep the current preview</a></li></ul>
+        <p class="eyebrow">On this page</p><ul><li><a href="#plan">Choose a starting order</a></li><li><a href="#compare">Compare the order and try a repeat</a></li><li><a href="#apply">Keep the order</a></li></ul>
     </nav>
                     <div class="prose">
-                        <section aria-labelledby="order"><h2 id="order" tabindex="-1">Preview a full sequence</h2>
-<ol>
-<li>Open <strong>Arrange → Song Order</strong>. Check the suggested role for each source section. Correct roles such as verse, chorus, or outro as needed.</li>
-<li>Choose <strong>Verse–chorus</strong>, <strong>Chorus first</strong>, or another preset.</li>
-<li>Choose <strong>Preview order</strong>. Read <strong>Original</strong> and <strong>Proposed</strong> from start to finish.</li>
-</ol>
-<p>The preset arranges the sections you already have. If it reports a missing section or a constraint conflict, review the source list and the active rules before previewing again.</p></section><section aria-labelledby="repeat"><h2 id="repeat" tabindex="-1">Bring back a chorus</h2>
-<p>Open <strong>Linked repeats</strong> and choose an existing chorus. Set the role after which it can return and the maximum number of returns. Preview again. A linked return uses the lyrics and directions from its source chorus. Edit that source when you want all linked returns to change together.</p>
-<p>For a first test with Verse 1, Chorus, Verse 2, and Outro, try returning the chorus after a verse. Read which occurrences count as returns. Use <strong>Keep outros at the end</strong> if the song needs the outro to remain last.</p></section><section aria-labelledby="save"><h2 id="save" tabindex="-1">Keep the current preview</h2>
-<p>Resolve any open drafts. Choose <strong>Keep order</strong> after you check the whole sequence, then <strong>Save</strong>. A whole-song export uses the kept order. A selected-part export uses the source part once.</p>
-<p>If an active order blocks a section move or split, choose <strong>Use section order</strong> first. This clears linked repeats and keeps the unique sections in their current order. Undo restores the preceding order.</p></section>
-                        <p class="related"><a href="/manual/export-a-song/">Next guide · Export a song <span aria-hidden="true">↗</span></a></p>
+                        <section aria-labelledby="plan">
+            <span id="order" class="anchor-alias" aria-hidden="true"></span>
+            <h2 id="plan" tabindex="-1">Choose a starting order</h2>
+            <ol><li>Open <strong>Arrange</strong>. Expand the <strong>Song order</strong> bar in Song Map. Choose <strong>Preview another order</strong>.</li><li>Open <strong>Section roles and locked places</strong>. Check that the two verses have the Verse role and the chorus has the Chorus role.</li><li>Choose the <strong>Chorus first</strong> preset, then <strong>Preview order</strong>.</li><li>Read <strong>Current song order</strong> and <strong>Suggested order</strong>. Check where the chorus begins in each.</li></ol>
+            <figure class="manual-shot" style="--shot-width: 1440px">
+        <img src="/assets/manual/arrange-a-song.png" width="1440" height="900"
+             alt="The Song order dialog compares the current sequence with a suggested order that starts with the chorus." loading="lazy" decoding="async">
+        <figcaption>
+            Chorus first moves the chorus before the first verse in the suggested order.
+            <a href="/assets/manual/arrange-a-song.png">Open full-size screenshot <span aria-hidden="true">↗</span></a>
+        </figcaption>
+    </figure>
+
+        </section><section aria-labelledby="compare">
+            <span id="repeat" class="anchor-alias" aria-hidden="true"></span>
+            <h2 id="compare" tabindex="-1">Compare the order and try a repeat</h2>
+            <ol><li>Choose the <strong>Verse–chorus</strong> preset.</li><li>Open <strong>Linked chorus or refrain repeats</strong>. Choose <strong>Add linked repeat</strong>.</li><li>Set <strong>Repeat source</strong> to Chorus and <strong>After each</strong> to Verse. Set <strong>Every</strong> and <strong>Maximum repeats</strong> to 1.</li><li>Choose <strong>Preview order</strong> again. Look for the linked chorus after the second verse.</li></ol>
+            <figure class="manual-shot" style="--shot-width: 1440px">
+        <img src="/assets/manual/arrange-a-song-repeat.png" width="1440" height="900"
+             alt="The suggested order shows a linked chorus after the second verse alongside the linked repeat settings." loading="lazy" decoding="async">
+        <figcaption>
+            One linked chorus returns after the second verse. The first chorus already follows the first verse.
+            <a href="/assets/manual/arrange-a-song-repeat.png">Open full-size screenshot <span aria-hidden="true">↗</span></a>
+        </figcaption>
+    </figure>
+            <p class="step-result">A linked return uses the words and directions of its source chorus. Edit the source to update its linked returns.</p>
+        </section><section aria-labelledby="apply">
+            <span id="save" class="anchor-alias" aria-hidden="true"></span>
+            <h2 id="apply" tabindex="-1">Keep the order</h2>
+            <ol><li>Read the suggested order again. Choose <strong>Keep order</strong>.</li><li>Check for <strong>Kept new order</strong>.</li><li>Choose <strong>Close Song order</strong>, then <strong>Save</strong>.</li></ol>
+
+            <p class="step-result">In a whole-song export, check that the preview includes the linked chorus.</p>
+        </section>
+                        <ul class="guide-adjacent"><li><a href="/manual/phrase-a-line/"><span>Previous guide</span>Place words against the beat <span aria-hidden="true">↗</span></a></li><li><a href="/manual/export-a-song/"><span>Next guide</span>Export a song <span aria-hidden="true">↗</span></a></li></ul>
                     </div>
                 </div>
             </article>

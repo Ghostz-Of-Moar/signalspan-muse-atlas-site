@@ -4,17 +4,22 @@
     <meta charset="utf-8">
     <meta name="color-scheme" content="dark">
     <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="text-scale" content="scale">
     <meta name="theme-color" content="#14120f">
     <title>Write and save your first draft · Muse Atlas</title>
-    <meta name="description" content="Start with two lines and learn when your work is saved.">
+    <meta name="description" content="Put two lines on the page. Name the draft and save it.">
     <link rel="canonical" href="https://signalspan.app/manual/first-draft/">
     <meta property="og:site_name" content="Muse Atlas">
     <meta property="og:type" content="article">
     <meta property="og:title" content="Write and save your first draft · Muse Atlas">
-    <meta property="og:description" content="Start with two lines and learn when your work is saved.">
+    <meta property="og:description" content="Put two lines on the page. Name the draft and save it.">
     <meta property="og:url" content="https://signalspan.app/manual/first-draft/">
     <meta property="og:image" content="https://signalspan.app/assets/recording-desk.webp">
     <meta property="og:image:alt" content="A cassette and loose magnetic tape on a dark recording desk">
+    <link rel="alternate" hreflang="en" href="https://signalspan.app/manual/first-draft/">
+    <link rel="alternate" hreflang="es" href="https://signalspan.app/manual/es/first-draft/">
+    <link rel="alternate" hreflang="fr" href="https://signalspan.app/manual/fr/first-draft/">
+    <link rel="alternate" hreflang="x-default" href="https://signalspan.app/manual/first-draft/">
     <link rel="icon" type="image/png" href="/assets/favicon.png">
     <link rel="stylesheet" href="/styles.css">
 </head>
@@ -28,33 +33,58 @@
     </header>
     <main>
 
-        <div class="shell article-shell">
-            <a class="back-link" href="/manual/"><span aria-hidden="true">←</span> Manual</a>
+        <div class="shell article-shell manual-article">
+            <div class="manual-toolbar">
+                <a class="back-link" href="/manual/"><span aria-hidden="true">←</span> User manual</a>
+                <nav class="language-nav" aria-label="Manual language"><ul><li><a href="/manual/first-draft/" lang="en" hreflang="en" aria-current="page">English</a></li><li><a href="/manual/es/first-draft/" lang="es" hreflang="es">Español</a></li><li><a href="/manual/fr/first-draft/" lang="fr" hreflang="fr">Français</a></li></ul></nav>
+            </div>
             <article aria-labelledby="page-title">
                 <header class="article-head">
-                    <p class="eyebrow">User manual</p>
                     <h1 id="page-title" tabindex="-1">Write and save your first draft</h1>
-                    <p class="deck">Start with one section and two lines. When you finish, you’ll have a named draft and a way to check that you saved it.</p>
+                    <p class="deck">Start with a concrete image. You can use the same steps for a verse, a short poem, or two lines you want to keep.</p>
+
+                    <p class="manual-scope">The screenshots show the English interface in the December 3, 2026 preview build.</p>
+
                 </header>
                 <div class="article-layout">
                     <nav class="toc" aria-label="On this page">
-        <p class="eyebrow">On this page</p><ul><li><a href="#write">Put two lines on the page</a></li><li><a href="#accept">Check the draft</a></li><li><a href="#save">Name and save the song</a></li></ul>
+        <p class="eyebrow">On this page</p><ul><li><a href="#write">Put two lines on the page</a></li><li><a href="#accept">Check the words</a></li><li><a href="#save">Name and save the draft</a></li></ul>
     </nav>
                     <div class="prose">
-                        <section aria-labelledby="write"><h2 id="write" tabindex="-1">Put two lines on the page</h2>
-<p>Open <strong>Write</strong>. If the song is empty, choose <strong>Add section</strong>. The Sheet is where you write lyrics. A section is a group of lines, such as a verse or a chorus.</p>
-<p>Choose an empty section. Type these lines, or write two of your own. Press <kbd>Enter</kbd> after the first line.</p>
-<blockquote class="lyric"><p>The laundromat is blue at dawn<br>One wet sock spins with the light on</p></blockquote>
-<p>On a small screen, <strong>Done editing</strong> closes the keyboard. For an in-app guide, open <strong>Help</strong>, or <strong>More → Help</strong> on a small screen. Choose <strong>Start here: write and save two lines</strong>.</p></section><section aria-labelledby="accept"><h2 id="accept" tabindex="-1">Check the draft</h2>
-<p>Pause or move away from the writing field. Eligible words you type enter the song after a short pause. Read both lines and check the status near the writing area.</p>
-<p>If you see <strong>Apply draft</strong> or <strong>Keep</strong>, review the pending words first. Apply them only if you want those words in the song. The draft may come from a template, a suggestion, or a recovered edit.</p></section><section aria-labelledby="save"><h2 id="save" tabindex="-1">Name and save the song</h2>
-<ol>
-<li>Choose the title or its pencil control. Give the song a name and choose <strong>Apply</strong>.</li>
-<li>Choose <strong>Save</strong> near the title.</li>
-<li>Wait for the save confirmation. If a draft needs attention, return to it. Apply or discard it, then save again.</li>
-</ol>
-<p><strong>Undo</strong> reverses one accepted edit. <strong>Redo</strong> restores it. If you fix a mistake directly in the writing field, check the status before you use the song’s Undo control.</p></section>
-                        <p class="related"><a href="/manual/rework-a-line/">Next guide · Rework one line <span aria-hidden="true">↗</span></a></p>
+                        <section aria-labelledby="write">
+
+            <h2 id="write" tabindex="-1">Put two lines on the page</h2>
+            <ol><li>If you see the setup screen, choose <strong>Skip</strong>.</li><li>Open <strong>Write</strong>. If the Sheet has no section, choose <strong>Add section</strong>. Enter “Verse” in <strong>Section name</strong> and press <strong>Tab</strong>.</li><li>Select the empty verse in the Sheet.</li><li>Choose <strong>Add lyric line</strong>. Type “The laundromat is blue at dawn”.</li><li>Press <strong>Enter</strong> to start the next line. Type “One wet sock spins with the light on”.</li></ol>
+            <figure class="manual-shot" style="--shot-width: 1440px">
+        <img src="/assets/manual/first-draft.png" width="1440" height="900"
+             alt="The Write workspace shows two original lines in the selected section." loading="lazy" decoding="async">
+        <figcaption>
+            The Sheet in Write holds the words for the selected section.
+            <a href="/assets/manual/first-draft.png">Open full-size screenshot <span aria-hidden="true">↗</span></a>
+        </figcaption>
+    </figure>
+            <p class="step-result">Check that the words appear on two lines. If you want to make your own image, name one object you can see and give it something to do.</p>
+        </section><section aria-labelledby="accept">
+
+            <h2 id="accept" tabindex="-1">Check the words</h2>
+            <ol><li>Pause, then press <strong>Tab</strong> to leave the writing field.</li><li>Read both lines in the selected verse.</li></ol>
+
+            <p class="step-result">The writing is ready to save when you can see both lines.</p>
+        </section><section aria-labelledby="save">
+
+            <h2 id="save" tabindex="-1">Name and save the draft</h2>
+            <ol><li>Select the title at the top. Choose <strong>Rename…</strong> from the song menu.</li><li>Enter “Laundromat at Dawn” in <strong>Song title</strong>.</li><li>Choose <strong>Apply</strong>, then choose <strong>Save</strong> near the title.</li><li>Reopen the draft. Check the title and both lines.</li></ol>
+            <figure class="manual-shot" style="--shot-width: 1440px">
+        <img src="/assets/manual/first-draft-saved.png" width="1440" height="900"
+             alt="The Write workspace shows the renamed draft, Laundromat at Dawn, after Save." loading="lazy" decoding="async">
+        <figcaption>
+            Check the title after you save. Reopen the draft to check the words.
+            <a href="/assets/manual/first-draft-saved.png">Open full-size screenshot <span aria-hidden="true">↗</span></a>
+        </figcaption>
+    </figure>
+
+        </section>
+                        <ul class="guide-adjacent"><li><a href="/manual/rework-a-line/"><span>Next guide</span>Rework one line <span aria-hidden="true">↗</span></a></li></ul>
                     </div>
                 </div>
             </article>

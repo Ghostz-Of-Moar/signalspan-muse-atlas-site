@@ -1,14 +1,32 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <url><loc>https://signalspan.app/</loc></url>
+    <url><loc>https://signalspan.app/blog/</loc></url>
+    <url><loc>https://signalspan.app/blog/the-chorus-test/</loc></url>
+    <url><loc>https://signalspan.app/blog/give-a-line-room/</loc></url>
+    <url><loc>https://signalspan.app/blog/objects-before-feelings/</loc></url>
     <url><loc>https://signalspan.app/manual/</loc></url>
     <url><loc>https://signalspan.app/manual/first-draft/</loc></url>
     <url><loc>https://signalspan.app/manual/rework-a-line/</loc></url>
     <url><loc>https://signalspan.app/manual/phrase-a-line/</loc></url>
     <url><loc>https://signalspan.app/manual/arrange-a-song/</loc></url>
     <url><loc>https://signalspan.app/manual/export-a-song/</loc></url>
-    <url><loc>https://signalspan.app/blog/</loc></url>
-    <url><loc>https://signalspan.app/blog/the-chorus-test/</loc></url>
-    <url><loc>https://signalspan.app/blog/give-a-line-room/</loc></url>
-    <url><loc>https://signalspan.app/blog/objects-before-feelings/</loc></url>
+    <url><loc>https://signalspan.app/manual/poem-refrain/</loc></url>
+    <url><loc>https://signalspan.app/manual/collect-words/</loc></url>
+    <url><loc>https://signalspan.app/manual/es/</loc></url>
+    <url><loc>https://signalspan.app/manual/es/first-draft/</loc></url>
+    <url><loc>https://signalspan.app/manual/es/rework-a-line/</loc></url>
+    <url><loc>https://signalspan.app/manual/es/phrase-a-line/</loc></url>
+    <url><loc>https://signalspan.app/manual/es/arrange-a-song/</loc></url>
+    <url><loc>https://signalspan.app/manual/es/export-a-song/</loc></url>
+    <url><loc>https://signalspan.app/manual/es/poem-refrain/</loc></url>
+    <url><loc>https://signalspan.app/manual/es/collect-words/</loc></url>
+    <url><loc>https://signalspan.app/manual/fr/</loc></url>
+    <url><loc>https://signalspan.app/manual/fr/first-draft/</loc></url>
+    <url><loc>https://signalspan.app/manual/fr/rework-a-line/</loc></url>
+    <url><loc>https://signalspan.app/manual/fr/phrase-a-line/</loc></url>
+    <url><loc>https://signalspan.app/manual/fr/arrange-a-song/</loc></url>
+    <url><loc>https://signalspan.app/manual/fr/export-a-song/</loc></url>
+    <url><loc>https://signalspan.app/manual/fr/poem-refrain/</loc></url>
+    <url><loc>https://signalspan.app/manual/fr/collect-words/</loc></url>
 </urlset>

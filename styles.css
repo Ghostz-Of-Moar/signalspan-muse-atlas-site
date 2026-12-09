@@ -23,7 +23,7 @@ html {
     line-height: 1.55;
 }
 
-body { margin: 0; }
+body { margin: 0; overflow-wrap: anywhere; }
 a { color: var(--accent); text-underline-offset: 0.24em; }
 a:hover { color: var(--accent-hover); }
 
@@ -322,4 +322,89 @@ h3 { font-size: 1.16rem; line-height: 1.25; }
     .brand-mark i { forced-color-adjust: none; background-color: CanvasText; }
     .guide-card, .button { border-color: ButtonText; }
     .button.primary, .button.secondary { color: LinkText; }
+}
+
+/* Tutorial navigation and screenshots */
+.language-nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 0.5rem;
+    list-style: none;
+    padding: 0;
+}
+
+.language-nav a {
+    display: inline-flex;
+    align-items: center;
+    min-block-size: 2.75rem;
+    padding-inline: 0.45rem;
+    color: var(--muted);
+    font-size: 0.94rem;
+}
+
+.language-nav a:hover, .language-nav a[aria-current="page"] {
+    color: var(--accent-hover);
+}
+
+.language-nav a[aria-current="page"] { font-weight: 700; }
+.manual-index .language-nav { margin-block-end: 1.35rem; }
+.manual-index { padding-block-start: clamp(1.5rem, 5vw, 3rem); }
+.manual-index h1 { max-inline-size: 18ch; overflow-wrap: anywhere; }
+.manual-scope, .translation-note {
+    color: var(--muted);
+    max-inline-size: 58ch;
+    margin-block-start: 0.7rem;
+}
+.translation-note { font-size: 0.9rem; }
+
+.manual-paths h2 { margin-block-end: 1.25rem; }
+.manual-toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0 1rem;
+}
+.manual-article .prose { max-inline-size: 58rem; overflow-wrap: anywhere; }
+.manual-article .prose li, .manual-article .step-result { max-inline-size: 65ch; }
+.manual-article .article-head { padding-block-start: 0.7rem; }
+
+.anchor-alias { display: block; }
+.manual-shot {
+    max-inline-size: var(--shot-width);
+    margin: 1.2rem 0;
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 0.3rem;
+}
+.manual-shot img {
+    background-color: var(--background);
+    border-radius: 0.3rem 0.3rem 0 0;
+}
+.manual-shot figcaption {
+    padding: 0.8rem 0.95rem 0.45rem;
+    color: var(--muted);
+    font-size: 0.94rem;
+}
+.manual-shot a {
+    display: block;
+    width: fit-content;
+    min-block-size: 2.75rem;
+    align-content: center;
+}
+.guide-adjacent {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+    list-style: none;
+    gap: 0.75rem;
+    padding: 1.25rem 0 0;
+    margin-block-start: 2.45rem;
+    border-block-start: 1px solid var(--line);
+}
+.guide-adjacent li + li { margin-block-start: 0; }
+.guide-adjacent a { display: block; min-block-size: 2.75rem; }
+.guide-adjacent a span:first-child {
+    display: block;
+    color: var(--muted);
+    font-size: 0.88rem;
 }
