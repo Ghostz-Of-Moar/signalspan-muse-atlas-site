@@ -1,0 +1,211 @@
+.identity-home {
+    --background: #10131a;
+    --panel: #1a1f29;
+    --text: #f0f3f8;
+    --muted: #c0cbdb;
+    --accent: #adccff;
+    --accent-hover: #d8e8ff;
+    --line: #3b495e;
+    background: var(--background);
+    color: var(--text);
+    display: flex;
+    flex-direction: column;
+    min-block-size: 100vh;
+}
+
+.identity-home .brand,
+.identity-home h1 {
+    font-family: var(--sans);
+    font-weight: 650;
+}
+
+.identity-home main {
+    flex: 1;
+}
+
+.identity-head h1 {
+    font-size: clamp(1.9rem, 1.4rem + 3.8vw, 5.25rem);
+}
+
+.identity-home .identity-head h1 {
+    font-size: clamp(1.65rem, 1.12rem + 5.4vw, 5.25rem);
+}
+
+.identity-head h1,
+.identity-example h3,
+.identity-products h2 {
+    text-wrap: balance;
+}
+
+.identity-head .identity-almanac,
+.identity-product .identity-almanac,
+.identity-tool .identity-almanac {
+    color: var(--accent);
+    font-size: 1.125rem;
+    margin-block-start: 0.55rem;
+}
+
+.identity-intro {
+    display: grid;
+    align-items: center;
+    gap: clamp(1.5rem, 4vw, 3.8rem);
+}
+
+.identity-preview {
+    margin: 0;
+    min-inline-size: 0;
+}
+
+.identity-preview img {
+    max-inline-size: 100%;
+    border: 1px solid var(--line);
+    border-radius: 0.35rem;
+}
+
+.identity-preview figcaption {
+    color: var(--muted);
+    font-size: 0.875rem;
+    margin-block-start: 0.65rem;
+}
+
+@media (min-width: 64em) {
+    .identity-intro {
+        grid-template-columns: minmax(0, 1.18fr) minmax(0, 1fr);
+    }
+}
+
+.identity-detail {
+    color: var(--muted);
+    margin-block-start: 0.8rem;
+    max-inline-size: 61ch;
+    overflow-wrap: break-word;
+}
+
+.identity-product {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem 2rem;
+    margin-block-start: 1.5rem;
+    padding: clamp(1rem, 3vw, 2rem);
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 0.35rem;
+}
+
+.identity-product h3 {
+    font: 400 clamp(1.8rem, 1.6rem + 1vw, 2.45rem)/1.15 var(--serif);
+}
+
+.identity-example-list,
+.identity-tool-list {
+    list-style: none;
+    padding: 0;
+}
+
+.identity-example-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
+    gap: 1rem;
+    margin-block-start: 1.5rem;
+}
+
+.identity-example {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    padding: clamp(1rem, 2.5vw, 1.5rem);
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 0.35rem;
+}
+
+.identity-example h3 {
+    margin-block-start: 0.55rem;
+}
+
+.identity-example blockquote {
+    margin: 1.1rem 0 0;
+    padding-inline-start: 0.8rem;
+    border-inline-start: 2px solid var(--accent);
+    font: 1.15rem/1.45 var(--serif);
+}
+
+.identity-example blockquote p + p {
+    margin-block-start: 0.3rem;
+}
+
+.identity-example .identity-intro {
+    display: grid;
+    align-items: center;
+    gap: clamp(1.5rem, 4vw, 3.8rem);
+}
+
+.identity-preview {
+    margin: 0;
+    min-inline-size: 0;
+}
+
+.identity-preview img {
+    max-inline-size: 100%;
+    border: 1px solid var(--line);
+    border-radius: 0.35rem;
+}
+
+.identity-preview figcaption {
+    color: var(--muted);
+    font-size: 0.875rem;
+    margin-block-start: 0.65rem;
+}
+
+@media (min-width: 64em) {
+    .identity-intro {
+        grid-template-columns: minmax(0, 1.18fr) minmax(0, 1fr);
+    }
+}
+
+.identity-detail {
+    margin-block-end: 0.55rem;
+}
+
+.identity-example .section-link {
+    margin-block-start: auto;
+}
+
+.identity-tool {
+    border-block-start: 1px solid var(--line);
+    padding-block: clamp(1.5rem, 4vw, 2.75rem);
+}
+
+.identity-tool .section-link {
+    margin-block-start: 0.35rem;
+}
+
+.identity-head .language-nav a,
+.identity-product .button,
+.identity-example .section-link,
+.identity-tool .section-link {
+    min-block-size: 2.75rem;
+}
+
+.identity-head .language-nav a[aria-current="page"] {
+    text-decoration: underline;
+    text-underline-offset: 0.24em;
+}
+
+.identity-home .button.secondary {
+    border-color: #7284a0;
+}
+
+.identity-home .button.secondary:hover {
+    border-color: var(--accent);
+}
+
+@media (forced-colors: active) {
+    .identity-product .button,
+    .identity-home .button.secondary,
+    .identity-example blockquote {
+        border-color: LinkText;
+    }
+}
