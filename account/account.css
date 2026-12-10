@@ -1,0 +1,77 @@
+.account-page {
+    background: #10131a;
+    color: #f1eee8;
+    display: flex;
+    flex-direction: column;
+    min-block-size: 100vh;
+}
+
+.account-page .site-header { position: static; }
+
+.account-main {
+    max-inline-size: 44rem;
+    flex: 1;
+    padding-block: clamp(2rem, 6vw, 5rem);
+}
+
+.account-main h1 {
+    font-size: clamp(2.3rem, 1.7rem + 2vw, 3.8rem);
+    margin-block-end: 1rem;
+}
+
+.account-card {
+    border: 1px solid #555f75;
+    border-radius: 0.4rem;
+    margin-block: 1.25rem;
+    padding: clamp(1rem, 3vw, 1.65rem);
+}
+
+.account-card h2 {
+    font-size: clamp(1.6rem, 1.4rem + 1vw, 2.4rem);
+    margin-block-end: 0.6rem;
+}
+
+.account-card p { max-inline-size: 55ch; }
+
+.account-status {
+    color: #cbd5ed;
+    margin-block: 0.8rem;
+    overflow-wrap: anywhere;
+}
+
+.account-status:empty { margin: 0; }
+
+.account-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.75rem;
+    margin-block-start: 1rem;
+}
+
+.account-actions > a:not(.button) {
+    display: inline-flex;
+    align-items: center;
+    min-block-size: 2.75rem;
+}
+
+.account-main .button {
+    background: #212a3c;
+    border: 1px solid #828fac;
+    color: #f7f5ef;
+    cursor: pointer;
+    font: inherit;
+    min-block-size: 2.75rem;
+    padding-inline: 0.9rem;
+    text-align: start;
+}
+
+.account-main .button:hover { background: #364661; }
+.account-main [aria-disabled="true"] { cursor: progress; }
+.account-page :focus-visible { outline: 3px solid #b7d3ff; outline-offset: 0.25rem; }
+.account-page [hidden] { display: none !important; }
+
+@media (forced-colors: active) {
+    .account-page :focus-visible { outline-color: Highlight; }
+    .account-main .button { border-color: ButtonText; }
+}

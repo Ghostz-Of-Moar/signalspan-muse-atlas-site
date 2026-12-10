@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="color-scheme" content="dark">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="text-scale" content="scale">
+    <meta name="referrer" content="no-referrer">
+    <meta name="robots" content="noindex">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; object-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src https://kcwshpiihwgrhckzfezw.supabase.co; form-action 'none'">
+    <title>Account · Signalspan</title>
+    <link rel="icon" type="image/png" href="/assets/favicon.png">
+    <link rel="stylesheet" href="/styles.css">
+    <link rel="stylesheet" href="/identity.css">
+    <link rel="stylesheet" href="/account/account.css">
+    <script type="module" src="/account/account.js"></script>
+</head>
+<body class="account-page">
+    <a class="skip-link" href="#page-title">Skip to content</a>
+    <header class="site-header">
+        <div class="shell header-inner">
+            <a class="brand" href="/">Signalspan</a>
+            <nav aria-label="Main navigation">
+                <a class="nav-link" href="/muse-atlas/">Muse Atlas</a>
+                <a class="nav-link is-active" href="/account/" aria-current="page">Account</a>
+            </nav>
+        </div>
+    </header>
+    <main class="shell account-main">
+        <h1 id="page-title" tabindex="-1">Your account</h1>
+        <p id="account-status" class="account-status" role="status"></p>
+        <noscript><p>Enable JavaScript to sign in.</p></noscript>
+        <section id="sign-in" class="account-card" aria-labelledby="sign-in-title" hidden>
+            <h2 id="sign-in-title">Sign in</h2>
+            <p>Use the same sign-in provider when you return.</p>
+            <div class="account-actions">
+                <button type="button" class="button secondary" data-provider="google" hidden>Continue with Google</button>
+                <button type="button" class="button secondary" data-provider="apple" hidden>Continue with Apple</button>
+            </div>
+        </section>
+        <section id="signed-in" class="account-card" aria-labelledby="signed-in-title" hidden>
+            <h2 id="signed-in-title" tabindex="-1">Signed in</h2>
+            <button type="button" class="button secondary" id="sign-out">Sign out</button>
+        </section>
+        <section class="account-card" aria-labelledby="email-updates-title">
+            <h2 id="email-updates-title">Email updates</h2>
+            <p>Sign up for Signalspan product news. If you have signed up, you can request to stop future messages.</p>
+            <div class="account-actions">
+                <a class="button secondary" href="https://form.typeform.com/to/bLMXRDpU" rel="noreferrer">Sign up for email updates</a>
+                <a href="https://form.typeform.com/to/NXa4Ld4q" rel="noreferrer">Request to unsubscribe</a>
+            </div>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div class="shell footer-inner">
+            <a class="brand" href="/">Signalspan</a>
+        </div>
+    </footer>
+</body>
+</html>
