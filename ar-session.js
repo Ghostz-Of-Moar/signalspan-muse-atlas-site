@@ -13,7 +13,11 @@
     const status = find("[data-ar-status]");
     let previousA, previousB;
     let generation = 0;
-    let loadedExample = false;
+    let loadedExample = null;
+    function stillMatchesExample() {
+        return loadedExample && Object.entries(fields).every(([key, field]) =>
+            field.value === (loadedExample[key] ?? ""));
+    }
 
     // A bounded longest common subsequence keeps matching words in reading order.
     // Use original text tokens for display so the songwriter's spacing survives.
@@ -91,7 +95,7 @@
             const nodes = [field];
             if (key === "a" || key === "b") nodes.push(find('[data-ar-reading="' + key + '"]'));
             for (const node of nodes) {
-                if (loadedExample && field.value === sample[key]) node.lang = "en";
+                if (loadedExample && field.value === loadedExample[key]) node.lang = "en";
                 else node.removeAttribute("lang");
             }
         }
@@ -115,26 +119,38 @@
         duplicate.disabled = !a.trim() || b !== "";
         find("#ar-duplicate-help").textContent = b !== "" ? labels.occupied : a.trim() ? labels.dupHelp : labels.needOriginal;
         const empty = Object.values(fields).every(field => field.value === "");
-        const pristineExample = loadedExample && Object.entries(sample).every(([key, value]) => fields[key].value === value);
+        const pristineExample = stillMatchesExample();
         find("[data-ar-sample]").hidden = !empty;
+        find("[data-ar-start-one]").hidden = !empty;
         find("[data-ar-own]").hidden = !pristineExample;
         status.textContent = "";
         feedback.textContent = "";
+        studio.dispatchEvent(new Event("ar-session-updated"));
     }
 
-    studio.addEventListener("input", update);
+    studio.addEventListener("input", event => {
+        if (Object.values(fields).includes(event.target) || radios.includes(event.target)) update();
+    });
+    find("[data-ar-start-one]").addEventListener("click", () => {
+        if (Object.values(fields).some(field => field.value !== "")) return;
+        fields.a.value = sample.a;
+        loadedExample = {a: sample.a};
+        update();
+        feedback.textContent = labels.startFeedback;
+        fields.a.focus();
+    });
     find("[data-ar-sample]").addEventListener("click", () => {
         if (Object.values(fields).some(field => field.value !== "")) return;
         for (const [key, value] of Object.entries(sample)) fields[key].value = value;
-        loadedExample = true;
+        loadedExample = sample;
         update();
         feedback.textContent = labels.loaded;
         fields.a.focus();
     });
     find("[data-ar-own]").addEventListener("click", () => {
-        if (!loadedExample || Object.entries(sample).some(([key, value]) => fields[key].value !== value)) return;
+        if (!stillMatchesExample()) return;
         for (const field of Object.values(fields)) field.value = "";
-        loadedExample = false;
+        loadedExample = null;
         update();
         feedback.textContent = labels.cleared;
         fields.a.focus();
