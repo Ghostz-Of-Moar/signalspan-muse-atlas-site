@@ -1097,3 +1097,100 @@ main .chapter-cards li:first-child { grid-column: 1 / -1; container: first-chapt
 @media (forced-colors: active), print {
     .identity-genres .genre-tools::before { display: none; }
 }
+
+/* ---------- Blog pass (10 December 2026): essays under /blog/ only ----------
+   Scope: an essay is the .article-shell whose back link goes to /blog/. Manual chapters are not touched.
+   1. The cover beside the title is sized against the essay's own width (container query in em), so large
+      text gets the full width and the cover never lies on the title. Older browsers: no cover beside the title.
+   2. The link at the end of an essay is a card: the next step in Muse Atlas.
+   3. A lyric reads as words to sing: no panel, a thin rule with a short accent cue at its start.
+   4. On narrow screens a short essay hides its contents list, so the text starts sooner.
+   Motion: one item, the arrow of the end card (spec in BLOG-LOOK-NOTES.md in the site source root). */
+
+.article-shell:has(> .back-link[href="/blog/"]) > article { container: blog-essay / inline-size; }
+
+/* 1. Cover beside the title. Replaces the 72em rule for essays. */
+.article-shell:has(> .back-link[href="/blog/"]) .article-head { background: none; }
+@container blog-essay (min-width: 64em) {
+    .article-shell:has(> .back-link[href="/blog/"]) .article-head {
+        padding-inline-end: 27rem;
+        background: var(--cover, none) right center / 25rem auto no-repeat;
+    }
+}
+
+/* 2. End of the essay: one card. */
+.article-shell:has(> .back-link[href="/blog/"]) .prose .related {
+    margin-block-start: clamp(2.75rem, 2.2rem + 2vw, 3.75rem);
+    padding-block-start: 0;
+    border-block-start: 0;
+}
+.article-shell:has(> .back-link[href="/blog/"]) .related a {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    inline-size: 100%;
+    min-block-size: 4.5rem;
+    padding: 1.05rem 1.25rem 1.05rem 1.35rem;
+    border: 1px solid var(--line-strong);
+    border-inline-start: 2px solid var(--accent);
+    border-radius: var(--radius);
+    background: var(--panel);
+    color: var(--text);
+    font: 400 clamp(1.12rem, 1.02rem + 0.45vw, 1.4rem)/1.35 var(--serif);
+    text-decoration: none;
+    text-wrap: pretty;
+}
+.article-shell:has(> .back-link[href="/blog/"]) .related a span {
+    flex: none;
+    color: var(--accent);
+    font-family: var(--sans);
+    font-size: 1.15em;
+}
+.article-shell:has(> .back-link[href="/blog/"]) .related a:is(:hover, :focus-visible) {
+    border-color: var(--accent);
+    background: var(--panel-hover);
+    color: var(--accent-hover);
+}
+
+/* 3. Lyric: words to sing, set apart from the notes about them. */
+.article-shell:has(> .back-link[href="/blog/"]) .lyric {
+    position: relative;
+    margin-block: 1.9rem;
+    padding: 0.3rem 0 0.3rem 1.4rem;
+    border: 0;
+    border-inline-start: 1px solid var(--line-strong);
+    border-radius: 0;
+    background: none;
+    font: 400 clamp(1.25rem, 1.08rem + 0.7vw, 1.7rem)/1.45 var(--serif);
+    letter-spacing: -0.005em;
+    text-wrap: pretty;
+}
+.article-shell:has(> .back-link[href="/blog/"]) .lyric::before {
+    content: "";
+    position: absolute;
+    inset-block-start: 0;
+    inset-inline-start: -2px;
+    inline-size: 3px;
+    block-size: 1.8em;
+    border-radius: 2px;
+    background: var(--accent);
+}
+
+/* 4. Narrow screens: a short essay (three sections or fewer) starts with its text, not with a list of
+   its sections. The headings stay in the page outline. Wide screens keep the list beside the text. */
+@media (width < 56rem) {
+    .article-shell:has(> .back-link[href="/blog/"]) .toc:not(:has(li:nth-child(4))) { display: none; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    /* The arrow of the end card moves toward its target on hover or keyboard focus. */
+    .article-shell:has(> .back-link[href="/blog/"]) .related a span { transition: translate var(--dur-base) var(--ease-enter); }
+    .article-shell:has(> .back-link[href="/blog/"]) .related a:is(:hover, :focus-visible) span { translate: 0.18em -0.18em; }
+}
+@media (forced-colors: active), print {
+    .article-shell:has(> .back-link[href="/blog/"]) .article-head { padding-inline-end: 0; background: none; }
+    .article-shell:has(> .back-link[href="/blog/"]) .lyric::before { display: none; }
+    .article-shell:has(> .back-link[href="/blog/"]) .lyric { border-inline-start-width: 3px; }
+}
+/* ---------- End of blog pass ---------- */
