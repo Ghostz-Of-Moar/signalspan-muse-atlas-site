@@ -46,7 +46,9 @@
         const items = Array.from(library.querySelectorAll("[data-rhyme-method]"), element => ({
             element,
             kind: element.dataset.rhymeKind,
-            text: searchText(element.textContent + " " + element.dataset.rhymeMethod),
+            text: searchText([element.dataset.rhymeMethod, ...Array.from(
+                element.querySelectorAll(":scope > h4, :scope > p"), node => node.textContent
+            )].join(" ")),
         }));
         let countTimer;
 

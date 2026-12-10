@@ -47,10 +47,11 @@
 @supports (grid-template-rows: subgrid) {
   @media (min-width: 48.01rem) {
     .verse-panes { row-gap: 0; align-items: stretch; }
-    .verse-pane { display: grid; grid-row: span 3; grid-template-rows: subgrid; }
+    .verse-pane { display: grid; grid-row: span 4; grid-template-rows: subgrid; }
     .verse-reading-head { grid-row: 1; }
     .verse-pane [data-poem] { grid-row: 2; }
     .verse-pane [data-evidence] { grid-row: 3; }
+    .verse-pane .verse-app-steps { grid-row: 4; }
   }
 }
 .verse-depth { margin: .7rem 0; padding: 0; border: none; }

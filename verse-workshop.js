@@ -31,7 +31,7 @@
         for (const item of category.querySelectorAll("[data-rhyme-method]")) {
             const id = "guide/" + item.dataset.rhymeMethod;
             const name = item.querySelector("h4").textContent.trim();
-            guided.set(id, item.querySelector("p:last-of-type").textContent.trim());
+            guided.set(id, item.querySelector("[data-method-instruction]").textContent.trim());
             group.append(new Option(name, id));
             const use = element("button", labels.fromDirectory, "verse-use-method");
             use.type = "button";
@@ -235,6 +235,22 @@
         function render() {
             const id = select.value;
             const isGuided = guided.has(id);
+            const steps = section.querySelector("[data-reading-steps]");
+            if (steps.dataset.reading !== id) {
+                const source = isGuided
+                    ? document.getElementById("method-" + id.slice(6)).querySelector(".app-walk")
+                    : workshop.querySelector('template[data-app-reading="' + id + '"]').content.firstElementChild;
+                const copy = source.cloneNode(true);
+                if (isGuided) {
+                    const inner = element("div", undefined, "app-walk");
+                    inner.dataset.walk = copy.dataset.walk;
+                    inner.append(copy.querySelector("ol"), copy.querySelector("figure"));
+                    steps.replaceChildren(inner);
+                } else {
+                    steps.replaceChildren(copy);
+                }
+                steps.dataset.reading = id;
+            }
             depthControl.hidden = id !== "multi" && id !== "phrase";
             section.querySelector("[data-near-control]").hidden = id !== "phrase";
             const method = methods[id];
