@@ -244,7 +244,7 @@
                 if (isGuided) {
                     const inner = element("div", undefined, "app-walk");
                     inner.dataset.walk = copy.dataset.walk;
-                    inner.append(copy.querySelector("ol"), copy.querySelector("figure"));
+                    inner.append(copy.querySelector(".craft-purpose"), copy.querySelector("ol"), copy.querySelector("figure"));
                     steps.replaceChildren(inner);
                 } else {
                     steps.replaceChildren(copy);

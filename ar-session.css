@@ -1,0 +1,65 @@
+.ar-session {
+    --take-b: #acd3bc;
+    margin-block: 1rem 4rem;
+}
+.ar-heading {
+    border-top: 1px solid var(--accent);
+    padding-block: clamp(1.5rem, 4vw, 3rem) 1rem;
+}
+.ar-heading h2 { font: 500 clamp(2rem, 1.35rem + 3vw, 3.6rem)/1.08 var(--serif); margin: 0; }
+.ar-heading > p { max-width: 64ch; }
+.ar-hint, .ar-feedback { color: var(--muted); font-size: .95rem; }
+.ar-hint { margin: .4rem 0 .85rem; }
+.ar-feedback { margin: .5rem 0; }
+.ar-handoff .ar-feedback { min-height: 1.55em; }
+.ar-feedback:empty { margin: 0; }
+.ar-example-actions, .ar-options { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem .9rem; }
+.ar-step { border-top: 1px solid var(--line); padding-block: clamp(1.65rem, 4vw, 3rem); display: grid; align-items: start; gap: 1.5rem 2.5rem; }
+.ar-step-work, .ar-reading { min-inline-size: 0; }
+.ar-step h3 { font: 500 clamp(1.6rem, 1.2rem + 1.4vw, 2.3rem)/1.12 var(--serif); margin: 0; }
+.ar-direction { margin: .7rem 0 1.3rem; line-height: 1.55; }
+.ar-field, .ar-handoff { margin: 1rem 0 0; }
+.ar-session label, .ar-session legend, .ar-reading h4 { color: var(--text); font-weight: 650; }
+.ar-session textarea {
+    box-sizing: border-box; display: block; inline-size: 100%; min-inline-size: 0; resize: vertical;
+    min-block-size: 3.5rem; margin-top: .35rem; border: 1px solid #8b8073; border-radius: .35rem;
+    padding: .75rem .9rem; font: inherit; line-height: 1.55; color: var(--text); background: var(--background);
+}
+.ar-session textarea::selection { color: var(--ink); background: var(--accent); }
+.ar-session textarea::placeholder { color: var(--muted); opacity: .84; }
+.ar-session textarea:focus-visible, .ar-session button:focus-visible, .ar-option input:focus-visible {
+    outline: 3px solid var(--accent-hover); outline-offset: 3px;
+}
+.ar-action, .ar-option { min-block-size: 2.75rem; padding: .55rem .9rem; border-radius: .3rem; }
+.ar-action {
+    font: inherit; font-weight: 600; color: var(--accent); background: var(--panel); border: 1px solid currentColor; cursor: pointer;
+}
+.ar-action:hover:enabled, .ar-option:focus-within { color: var(--accent-hover); }
+.ar-session button:disabled { color: var(--muted); border-color: var(--line); background: var(--panel); cursor: default; }
+.ar-duplicate { margin-block-start: .8rem; }
+.ar-duplicate .ar-hint { display: block; }
+.ar-comparison { grid-column: 1 / -1; }
+.ar-comparison h4, .ar-reading h4 { margin: 0; }
+.ar-readings { display: grid; gap: .8rem; }
+.ar-reading { padding: 1rem; border-inline-start: 3px solid var(--accent); background: var(--panel); }
+.ar-reading + .ar-reading { border-color: var(--take-b); }
+.ar-verse { padding-block-start: .5rem; white-space: pre-wrap; overflow-wrap: anywhere; }
+.ar-verse mark { color: var(--accent); background: transparent; text-decoration: underline .1em; text-underline-offset: .18em; }
+.ar-reading + .ar-reading mark { color: var(--take-b); }
+.ar-session fieldset { min-inline-size: 0; border: 0; margin: 0; padding: 0; }
+.ar-session legend { padding: 0 0 .6rem; }
+.ar-option { display: inline-flex; align-items: center; gap: .45rem; box-sizing: border-box; border: 1px solid var(--line); cursor: pointer; }
+.ar-option:has(input:checked) { border-color: var(--accent); background: var(--panel); }
+.ar-option input { accent-color: var(--accent); }
+.ar-session .ar-copy { white-space: normal; }
+.ar-session [hidden] { display: none; }
+@media (max-width: 53.99em) {
+    .ar-step-work { order: 0; }
+    .ar-comparison { order: 1; }
+    .ar-step > .app-walk { order: 2; }
+}
+@media (min-width: 36em) { .ar-readings { grid-template-columns: repeat(2, minmax(0,1fr)); } }
+@media (min-width: 54em) { .ar-step { grid-template-columns: minmax(0, .9fr) minmax(0,1.1fr); } }
+@media (prefers-reduced-motion: no-preference) {
+    .ar-action, .ar-option, .ar-session textarea { transition: border-color .14s, background-color .14s, color .14s; }
+}

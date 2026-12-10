@@ -23,6 +23,8 @@
     <link rel="icon" type="image/png" href="/assets/favicon.png">
     <link rel="stylesheet" href="/styles.css">
     <link rel="stylesheet" href="/identity.css">
+    <link rel="stylesheet" href="/ar-session.css">
+    <script src="/ar-session.js" defer></script>
 </head>
 <body class="identity-labels">
     <a class="skip-link" href="#page-title">Skip to content</a>
@@ -38,8 +40,71 @@
         <h1 id="page-title" tabindex="-1">For labels &amp; A&amp;R</h1>
         <p class="deck">Which chorus are we taking into rehearsal?</p>
         <p class="identity-detail">Muse Atlas is the Songwriter’s Almanac. You and an artist can read these examples aloud from the same phone.</p>
-        <div class="actions"><a class="button primary" href="/muse-atlas/revision-desk/#chorus">Try the chorus with your artist</a></div>
-    </section><section class="shell room-exercise" id="chorus" aria-labelledby="chorus-title">
+        <div class="actions"><a class="button primary" href="#session">Start an A&amp;R session</a></div>
+    </section><section class="shell ar-session" id="session" aria-labelledby="ar-heading">
+        <div data-ar-studio><header class="ar-heading"><h2 id="ar-heading" tabindex="-1">Take your chorus into rehearsal</h2>
+            <p>Bring a chorus you’re working on, or try the porch-light example. One person sings the line. The other says what they heard in it. If you’re writing alone, try both versions aloud.</p><p class="ar-hint">Your words stay in this tab. Copy your rehearsal sheet before you leave.</p>
+            <div class="ar-example-actions" data-ar-enhanced hidden>
+                <button class="ar-action" type="button" data-ar-sample>Try the worked chorus</button>
+                <button class="ar-action" type="button" data-ar-own hidden>Start with my own chorus</button>
+                <span class="ar-feedback" role="status" aria-atomic="true" data-ar-feedback></span></div>
+            <nav class="room-jumps" aria-label="Session steps"><a href="#ar-original">Bring the original</a><a href="#ar-compare">Read two versions</a><a href="#ar-handoff">Choose the rehearsal take</a></nav></header>
+            <noscript><p>You can write and read both choruses here. Turn on JavaScript for word comparison and the combined rehearsal sheet.</p></noscript>
+            <section class="ar-step" id="ar-original" aria-labelledby="ar-original-heading">
+            <div class="ar-step-work"><h3 id="ar-original-heading">Bring the original</h3>
+                <p class="ar-direction">Artist, put the chorus down as you sing it. Label owner, ask one question about a word the listener will remember.</p><div class="ar-field"><label for="ar-a">Chorus A</label>
+            <textarea id="ar-a" rows="4" dir="auto" autocomplete="off" spellcheck="false"
+                placeholder="Leave the porch light on
+I’ll bring you home"></textarea></div><div class="ar-field"><label for="ar-note">A&amp;R question (optional)</label>
+            <textarea id="ar-note" rows="2" dir="auto" autocomplete="off" spellcheck="false"
+                placeholder="Who is doing the work of getting home?"></textarea></div></div>
+            <div class="app-walk" data-walk="session-original">
+        <strong class="app-walk-title">In Muse Atlas</strong>
+        <p class="craft-purpose">Point to “bring” and ask the artist what, exactly, the singer is promising to do.</p><ol><li>Open Write. In the Sheet, set Section name to Chorus.</li><li>In New lyric line, type “Leave the porch light on” and press Enter. Add “I’ll bring you home” the same way, then choose Save.</li><li>In Export, open Lyrics. Set Destination to Suno Custom mode to see the separate Style field.</li><li>Open Edit Style and Exclude. In Style, enter ‘Take a breath after “on.”’ and choose Apply Style and Exclude.</li></ol><div class="app-walk-figures"><figure class="manual-shot" style="--shot-width:1064px">
+        <img src="/assets/identity/porch-light-original.png" width="1064" height="404" alt="The Chorus section shows “Leave the porch light on” on line one and “I’ll bring you home” on line two." loading="lazy" decoding="async">
+        <figcaption>Mac preview · In this first take, the singer promises to bring someone home.
+        <a href="/assets/identity/porch-light-original.png">Open full-size screenshot</a></figcaption></figure></div></div></section><section class="ar-step" id="ar-compare" aria-labelledby="ar-compare-heading">
+            <div class="ar-step-work"><h3 id="ar-compare-heading">Read two versions</h3>
+                <p class="ar-direction">Rewrite the chorus in B. Read A and B aloud over the same beat. Which words do you still believe the second time through?</p><div class="ar-field"><label for="ar-b">Chorus B</label>
+            <textarea id="ar-b" rows="4" dir="auto" autocomplete="off" spellcheck="false"
+                placeholder="Write or paste your other version."></textarea></div><div class="ar-duplicate" data-ar-enhanced hidden>
+        <button type="button" class="ar-action" data-ar-duplicate aria-describedby="ar-duplicate-help" disabled>Start B with the words from A</button>
+        <span class="ar-hint" id="ar-duplicate-help">You can copy A here when B is empty.</span></div></div>
+            <div class="app-walk" data-walk="session-compare">
+        <strong class="app-walk-title">In Muse Atlas</strong>
+        <p class="craft-purpose">Read both choruses on the same beat and let the artist choose between a rescue and an invitation.</p><ol><li>Before changing the words, open Export, then Project. Expand Result references and listening notes.</li><li>Name the take, add an observation and enter its vocal cue in Your preference. Choose Keep listening note with this revision, then Save.</li><li>In Write, change line two to “You can find your way home”. Save it. In Export, update Style with the new cue and apply it.</li><li>Keep a second note with the cue ‘Hold “way,” then sing “home” softly.’ Under Compare two listening experiments, select the original note first and the revised note second.</li><li>Enter your question and finding, then choose Keep comparison. Open Captured source notes and words to read both choruses with their cues.</li></ol><div class="app-walk-figures"><figure class="manual-shot" style="--shot-width:1288px">
+        <img src="/assets/identity/porch-light-comparison-controls.png" width="1288" height="1208" alt="In Compare two listening experiments, First note is Original chorus and Second note is Revised chorus. A question and finding appear above Keep comparison." loading="lazy" decoding="async">
+        <figcaption>Mac preview · Choose the two listening notes in order and use Keep comparison to save what you heard.
+        <a href="/assets/identity/porch-light-comparison-controls.png">Open full-size screenshot</a></figcaption></figure><figure class="manual-shot" style="--shot-width:840px">
+        <img src="/assets/identity/porch-light-comparison.png" width="840" height="526" alt="The first note pairs “I’ll bring you home” with a breath after “on”. The second pairs “You can find your way home” with a held “way” and a soft “home”." loading="lazy" decoding="async">
+        <figcaption>Mac preview · When you reopen the project, each saved chorus still has its own vocal cue.
+        <a href="/assets/identity/porch-light-comparison.png">Open full-size screenshot</a></figcaption></figure></div></div><div class="ar-comparison" data-ar-enhanced hidden><h4>Read the takes side by side</h4>
+                       <p class="ar-hint" data-ar-compare-hint>Enter both versions to see what changes.</p>
+                       <div class="ar-readings" data-ar-readings hidden><div class="ar-reading"><h4>Chorus A</h4><div class="ar-verse" dir="auto"
+        data-ar-reading="a"></div></div><div class="ar-reading"><h4>Chorus B</h4><div class="ar-verse" dir="auto"
+        data-ar-reading="b"></div></div></div></div></section><section class="ar-step" id="ar-handoff" aria-labelledby="ar-handoff-heading">
+            <div class="ar-step-work"><h3 id="ar-handoff-heading">Choose the rehearsal take</h3>
+                <p class="ar-direction">Artist, choose the take you want to sing. Give the vocalist one thing to try on the next pass.</p><fieldset data-ar-choices data-ar-enhanced hidden disabled aria-describedby="ar-choice-help">
+        <legend>Which take goes to rehearsal?</legend><div class="ar-options"><label class="ar-option"><input type="radio" name="ar-take" value="a">
+        Chorus A</label><label class="ar-option"><input type="radio" name="ar-take" value="b">
+        Chorus B</label></div>
+        <p class="ar-hint" id="ar-choice-help" data-ar-choice-help>Enter both choruses to choose a take.</p></fieldset><div data-ar-cue-for="a"><div class="ar-field"><label for="ar-cue-a">Vocal cue for A</label>
+            <textarea id="ar-cue-a" rows="2" dir="auto" autocomplete="off" spellcheck="false"
+                placeholder="Name a word, then give the singer a breath, a pause or an emphasis."></textarea></div></div><div data-ar-cue-for="b"><div class="ar-field"><label for="ar-cue-b">Vocal cue for B</label>
+            <textarea id="ar-cue-b" rows="2" dir="auto" autocomplete="off" spellcheck="false"
+                placeholder="Name a word, then give the singer a breath, a pause or an emphasis."></textarea></div></div>
+        <div class="ar-handoff" data-ar-enhanced hidden><label for="ar-ticket">Rehearsal sheet</label>
+            <textarea id="ar-ticket" data-ar-ticket readonly rows="6" dir="auto" aria-describedby="ar-ticket-help"></textarea>
+            <p class="ar-hint" id="ar-ticket-help" data-ar-help>Enter both choruses to choose a take.</p>
+            <button type="button" class="button primary ar-copy" data-ar-copy aria-describedby="ar-ticket-help" disabled>Copy lyrics and vocal cue</button>
+            <p class="ar-feedback" data-ar-status role="status" aria-atomic="true"></p></div></div>
+            <div class="app-walk" data-walk="session-handoff">
+        <strong class="app-walk-title">In Muse Atlas</strong>
+        <p class="craft-purpose">Give the singer the chosen line and its cue so they know exactly which word to hold.</p><ol><li>In Write, check that the saved chorus is the one you chose. This take ends with “You can find your way home”.</li><li>In Export, open Lyrics and choose Suno Custom mode under Destination. Open Text to copy for your music service.</li><li>Read the chorus in Lyrics and the vocal cue in Style. Choose Copy Lyrics box for the words. Choose Copy Style box for the cue.</li></ol><div class="app-walk-figures"><figure class="manual-shot" style="--shot-width:1242px">
+        <img src="/assets/identity/porch-light-handoff.png" width="1242" height="918" alt="The Lyrics box shows the chorus ending “You can find your way home”. The Style box asks the singer to hold “way” and sing “home” softly. Each box has a copy button." loading="lazy" decoding="async">
+        <figcaption>Mac preview · Muse Atlas copies the two fields separately. On this page, “Copy lyrics and vocal cue” copies both together.
+        <a href="/assets/identity/porch-light-handoff.png">Open full-size screenshot</a></figcaption></figure></div></div></section>
+            <script type="application/json" data-ar-config>{"labels": {"original": "Chorus A", "revision": "Chorus B", "ticketCue": "Vocal cue", "marks": "Underlines mark words or punctuation that differ.", "same": "The words match. Try a different breath or emphasis for each take.", "long": "Read the full versions side by side. Word marks are off for long passages.", "needCompare": "Enter both versions to see what changes.", "needBoth": "Enter both choruses to choose a take.", "needTake": "Choose the take you want to rehearse.", "needCue": "Add a vocal cue for the chosen take to finish the sheet.", "occupied": "B already has text. Edit it above.", "dupHelp": "You can copy A here when B is empty.", "needOriginal": "Enter chorus A first to use its words in B.", "ready": "The sheet contains the chosen chorus and its vocal cue.", "copied": "Lyrics and vocal cue copied.", "manual": "The rehearsal sheet is selected. Use your device’s Copy command.", "loaded": "Worked chorus loaded.", "cleared": "The fields are ready for your chorus.", "duplicated": "The words from A are in B. Edit B to try another reading."}, "sample": {"a": "Leave the porch light on\nI’ll bring you home", "b": "Leave the porch light on\nYou can find your way home", "cue-a": "Take a breath after “on.”", "cue-b": "Hold “way,” then sing “home” softly.", "note": "Is the singer promising a rescue or leaving a way home?"}}</script></div></section><section class="shell room-exercise" id="chorus" aria-labelledby="chorus-title">
             <div class="room-prompt">
                 <h2 id="chorus-title">What does the chorus promise?</h2>
                 <p>A test bell rings at dawn. Ask the artist, “Will the singer go and get someone, or ring a bell they can follow?”</p><p class="room-question">In the source chorus, change “bring you home” to “guide you home.” Read its linked return after the train passes. Can the singer still keep that promise?</p>
@@ -47,7 +112,7 @@
             </div>
             <div class="app-walk" data-walk="desk-chorus">
         <strong class="app-walk-title">In Muse Atlas</strong>
-        <ol><li>Start with two verses and one chorus. In <span lang="en">Arrange</span>, open <span lang="en">Song order</span>, choose <span lang="en">Preview another order</span>, then select <span lang="en">Verse–chorus</span>.</li><li>Open <span lang="en">Linked chorus or refrain repeats</span>. Choose <span lang="en">Add linked repeat</span>. Set <span lang="en">Repeat source</span> to your chorus and <span lang="en">After each</span> to Verse. Set <span lang="en">Every</span> and <span lang="en">Maximum repeats</span> to 1.</li><li>Choose <span lang="en">Preview order</span>. Check that the linked chorus follows the second verse. Choose <span lang="en">Keep order</span>, then save.</li><li>Edit one word in the original chorus. Open <span lang="en">Export</span>, choose <span lang="en">Lyrics</span>, then <span lang="en">Plain lyrics</span> and <span lang="en">All sections</span>. Check that the change appears in both choruses.</li></ol><div class="app-walk-figures"><figure class="manual-shot" style="--shot-width:880px">
+        <p class="craft-purpose">After the train passes, could the singer still bring someone home, or could they only guide them?</p><ol><li>Start with two verses and one chorus. In <span lang="en">Arrange</span>, open <span lang="en">Song order</span>, choose <span lang="en">Preview another order</span>, then select <span lang="en">Verse–chorus</span>.</li><li>Open <span lang="en">Linked chorus or refrain repeats</span>. Choose <span lang="en">Add linked repeat</span>. Set <span lang="en">Repeat source</span> to your chorus and <span lang="en">After each</span> to Verse. Set <span lang="en">Every</span> and <span lang="en">Maximum repeats</span> to 1.</li><li>Choose <span lang="en">Preview order</span>. Check that the linked chorus follows the second verse. Choose <span lang="en">Keep order</span>, then save.</li><li>Edit one word in the original chorus. Open <span lang="en">Export</span>, choose <span lang="en">Lyrics</span>, then <span lang="en">Plain lyrics</span> and <span lang="en">All sections</span>. Check that the change appears in both choruses.</li></ol><div class="app-walk-figures"><figure class="manual-shot" style="--shot-width:880px">
         <img src="/assets/identity/bell-linked-order.png" width="880" height="436" alt="Suggested order marks the fourth section as a linked repeat of the first chorus." loading="lazy" decoding="async">
         <figcaption>Mac preview · Suggested order marks the fourth section as a linked repeat of the first chorus.
         <a href="/assets/identity/bell-linked-order.png">Open full-size screenshot</a></figcaption></figure><figure class="manual-shot" style="--shot-width:910px">
@@ -65,7 +130,7 @@
             </div>
             <div class="app-walk" data-walk="session-crowd">
         <strong class="app-walk-title">In Muse Atlas</strong>
-        <ol><li>In the <span lang="en">Call and response (chant)</span> workshop, start with the <span lang="en">Work song</span> template. Put the call in the call section and the fixed answer in the response section.</li><li>In the <span lang="en">Sheet</span>, select the English answer line. Open <span lang="en">More line actions</span> and choose <span lang="en">Make a chant from this</span>.</li><li>Set <span lang="en">Words kept whole</span> to 2. Read <span lang="en">Sung spelling</span> aloud, then add <span lang="en">Echo</span> and read again.</li><li>Use the Keep button for your section to add the written cue. The screenshot shows <span lang="en">Keep in Chorus</span>, two whole words and the echo of “June.”</li></ol><div class="app-walk-figures"><figure class="manual-shot" style="--shot-width:1152px">
+        <p class="craft-purpose">Leave one beat before “June” and see if the mayor still hears a thank-you.</p><ol><li>In the <span lang="en">Call and response (chant)</span> workshop, start with the <span lang="en">Work song</span> template. Put the call in the call section and the fixed answer in the response section.</li><li>In the <span lang="en">Sheet</span>, select the English answer line. Open <span lang="en">More line actions</span> and choose <span lang="en">Make a chant from this</span>.</li><li>Set <span lang="en">Words kept whole</span> to 2. Read <span lang="en">Sung spelling</span> aloud, then add <span lang="en">Echo</span> and read again.</li><li>Use the Keep button for your section to add the written cue. The screenshot shows <span lang="en">Keep in Chorus</span>, two whole words and the echo of “June.”</li></ol><div class="app-walk-figures"><figure class="manual-shot" style="--shot-width:1152px">
         <img src="/assets/identity/june-chant.png" width="1152" height="1592" alt="With two whole words and Echo, “June” comes back on a line of its own. Keep in Chorus saves the cue." loading="lazy" decoding="async">
         <figcaption>Mac preview · With two whole words and Echo, “June” comes back on a line of its own. Keep in Chorus saves the cue.
         <a href="/assets/identity/june-chant.png">Open full-size screenshot</a></figcaption></figure></div></div>
@@ -77,7 +142,7 @@
             </div>
             <div class="app-walk" data-walk="desk-rehearsal">
         <strong class="app-walk-title">In Muse Atlas</strong>
-        <ol><li>Write the earlier lyric in <span lang="en">Write</span>. Add its direction under <span lang="en">Style</span> in <span lang="en">Export</span> and apply it.</li><li>In <span lang="en">Export</span>, open <span lang="en">Muse project</span>, then <span lang="en">Result references and listening notes</span>. Choose <span lang="en">Keep listening note with this revision</span>, then save.</li><li>Edit the lyric and its direction. Keep a second note with the new revision.</li><li>Open <span lang="en">Compare two listening experiments</span>. Select the first and second notes and choose <span lang="en">Keep comparison</span>. Read <span lang="en">Captured source notes and words</span> to compare the two recorded pairs.</li></ol><div class="app-walk-figures"><figure class="manual-shot" style="--shot-width:840px">
+        <p class="craft-purpose">Does “letter burns” sound more urgent in one breath than with the pause you gave “The letter waits”?</p><ol><li>Write the earlier lyric in <span lang="en">Write</span>. Add its direction under <span lang="en">Style</span> in <span lang="en">Export</span> and apply it.</li><li>In <span lang="en">Export</span>, open <span lang="en">Muse project</span>, then <span lang="en">Result references and listening notes</span>. Choose <span lang="en">Keep listening note with this revision</span>, then save.</li><li>Edit the lyric and its direction. Keep a second note with the new revision.</li><li>Open <span lang="en">Compare two listening experiments</span>. Select the first and second notes and choose <span lang="en">Keep comparison</span>. Read <span lang="en">Captured source notes and words</span> to compare the two recorded pairs.</li></ol><div class="app-walk-figures"><figure class="manual-shot" style="--shot-width:840px">
         <img src="/assets/identity/rehearsal-note-comparison.png" width="840" height="472" alt="The two saved listening notes keep their own lyric and the singer’s direction." loading="lazy" decoding="async">
         <figcaption>Mac preview · The two saved listening notes keep their own lyric and the singer’s direction.
         <a href="/assets/identity/rehearsal-note-comparison.png">Open full-size screenshot</a></figcaption></figure></div></div>

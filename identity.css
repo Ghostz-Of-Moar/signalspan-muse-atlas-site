@@ -466,7 +466,7 @@
 .comparison-maker h3 { font: 450 clamp(1.5rem, 3vw, 2.2rem)/1.2 var(--serif); }
 .comparison-maker .comparison-purpose { margin-block-start: .45rem; color: var(--accent); }
 .comparison-maker .actions { margin-block-start: .65rem; }
-.compare-footer { padding-block-start: 1.5rem; }
+.compare-footer { align-items: start; padding-block-start: 1.5rem; }
 @media (min-width: 52em) {
     .compare-proof { grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); }
     .comparison-maker { grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); }
@@ -501,3 +501,11 @@
 .app-walk-compact summary:focus-visible, .verse-app-steps summary:focus-visible { outline: 2px solid var(--accent-hover); outline-offset: 2px; }
 .verse-app-steps { margin-block-start: 1rem; }
 .app-walk-compact, .app-walk-compact[open] { margin-block: .5rem; }
+
+.app-walk .craft-purpose {
+    max-inline-size: 65ch;
+    margin: .5rem 0 1rem;
+    color: var(--text);
+    font: 400 1.08rem/1.5 var(--serif);
+}
+.ar-step .app-walk { margin-block: 0; }
