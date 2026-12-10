@@ -24,6 +24,8 @@
     <link rel="stylesheet" href="/styles.css">
     <link rel="stylesheet" href="/identity.css">
     <script src="/writing-examples.js" defer></script>
+    <link rel="stylesheet" href="/own-words.css">
+    <script type="module" src="/own-words.js"></script>
 </head>
 <body class="identity-creative-tools">
     <a class="skip-link" href="#page-title">Aller au contenu</a>
@@ -41,6 +43,22 @@
         </section>
         <section class="shell creative-study" id="flowchart" aria-labelledby="flowchart-heading">
             <h2 id="flowchart-heading">Combien de temps feras-tu attendre la réponse ?</h2>
+            <section class="own-studio" id="try-flowchart" data-studio="flowchart" aria-labelledby="try-flowchart-title">
+        <h3 id="try-flowchart-title">Donne deux voix au schéma</h3>
+        <div data-editor hidden><p class="own-intro">Écris un appel et sa réponse. Choisis à quel moment la deuxième voix intervient.</p>
+            <div class="own-layout"><div><p id="flow-instruction">Écris une réplique par ligne dans chaque case.</p>
+            <div class="flow-branches"><div class="flow-node node-call"><label for="word-call">Appel</label>
+            <textarea id="word-call" rows="3" spellcheck="false" autocomplete="off"
+                aria-describedby="flow-instruction">Tu as laissé la lumière du couloir allumée ?
+Tu m’avais gardé une place ?</textarea></div><div class="flow-node node-answer"><label for="word-answer">Réponse</label>
+            <textarea id="word-answer" rows="3" spellcheck="false" autocomplete="off"
+                aria-describedby="flow-instruction">Jusqu’à ce que l’ampoule s’éteigne.
+Jusqu’à ce que la soupe refroidisse.</textarea></div></div><div class="flow-join"><fieldset class="word-choices"><legend>Ordre des répliques</legend><label><input type="radio" name="join" value="alternate" checked><span>Alterner les voix</span></label><label><input type="radio" name="join" value="grouped"><span>Les appels, puis les réponses</span></label></fieldset></div>
+            <div class="own-presets"><button type="button" data-action="example">Essayer le duo de la cuisine</button><button type="button" data-action="draft" hidden>Mon dialogue</button></div></div>
+        <div class="own-result" role="region" aria-labelledby="flow-output"><h4 id="flow-output">Lis la scène</h4>
+            <ol data-flow-lines></ol><p data-empty>Écris une réplique dans l’une des deux cases pour commencer.</p></div></div><p class="own-question">Qui fait attendre l’autre ? À quel moment arrive enfin la réponse ?</p><p class="own-private">Ton texte reste sur cette page. Copie le résultat avant de la quitter.</p></div>
+        <p data-fallback>Active JavaScript pour essayer avec tes propres mots. <a href="#dialogue-order-title">Lire l’exemple.</a></p>
+        </section>
             <div class="tool-spread">
                 <div class="tool-copy"><p>Une voix pose deux questions. L’autre donne deux réponses. Dans <span lang="en">Arrange</span>, ouvre <span lang="en">Writing steps</span> et lance un schéma de type <span lang="en">Call and answer</span>. Choisis les questions dans <span lang="en">Call</span> et les réponses dans <span lang="en">Answer</span>. Chaque source passe par sa propre étape <span lang="en">Split lines</span>, qui sépare les vers. Les deux chemins se rejoignent à l’étape <span lang="en">Join</span> et mènent à <span lang="en">Lyric output</span>. Tu peux alors changer l’ordre des répliques sans ressaisir un mot.</p><p>Essaie les deux ordres. Quand les voix alternent, l’ampoule éteinte répond à la lumière du couloir et la soupe froide à la place vide. Si tu poses les deux questions d’abord, le silence paraît voulu. Quel ordre convient à ces deux personnes ?</p><p>Dans la version préliminaire pour Mac, <span lang="en">Cook output</span> te permet de comparer l’ordre obtenu au brouillon. Change le réglage de <span lang="en">Join</span> et compare de nouveau avant de garder le résultat. Le schéma retient la consigne. À toi de juger si le nouvel ordre sert la scène.</p><figure class="manual-shot" style="--shot-width: 1056px">
         <img src="/assets/identity/call-and-answer-flow.png" alt="Schéma d’écriture simplifié. Les questions de Call et les réponses d’Answer passent chacune par Split lines. Les deux chemins se rejoignent à Join, puis mènent à Lyric output."
@@ -70,6 +88,21 @@
         </section>
         <section class="shell creative-study" id="chant" aria-labelledby="chant-heading">
             <h2 id="chant-heading">Que reprend la foule dans ton vers ?</h2>
+            <section class="own-studio" id="try-chant" data-studio="chant" aria-labelledby="try-chant-title">
+        <h3 id="try-chant-title">Fais de ton vers un chant à scander</h3>
+        <div data-editor hidden><p class="own-intro">Donne à la foule quelques mots à reprendre. Essaie les deux derniers, puis le dernier seul. Avec un vers en anglais, tu peux aussi partir d’un son accentué.</p>
+            <div class="own-layout"><div><label class="own-label" for="word-chant">Ton vers</label>
+            <input type="text" id="word-chant" spellcheck="false" autocomplete="off" value="Qui a laissé la lumière allumée ?">
+            <div class="own-presets"><button type="button" data-action="words-example">Essayer un vers à scander</button><button type="button" data-action="sound-example">Essayer un son en anglais</button><button type="button" data-action="own-line" hidden>Mon vers</button></div>
+            <fieldset class="word-choices"><legend>Créer avec</legend><label><input type="radio" name="chant-mode" value="words" checked><span>Mots entiers</span></label><label><input type="radio" name="chant-mode" value="sounds"><span>Sons de l’anglais</span></label></fieldset><div data-keep hidden><fieldset class="word-choices"><legend>Mots à garder entiers</legend><label><input type="radio" name="chant-keep" value="0"><span>0</span></label><label><input type="radio" name="chant-keep" value="1"><span>1</span></label><label><input type="radio" name="chant-keep" value="2" checked><span>2</span></label></fieldset></div><fieldset class="word-choices"><legend>Écho final</legend><label><input type="radio" name="chant-echo" value="0"><span>Sans répétition</span></label><label><input type="radio" name="chant-echo" value="1" checked><span>Un écho</span></label><label><input type="radio" name="chant-echo" value="2"><span>Deux échos</span></label></fieldset></div>
+        <div class="own-result" role="region" aria-labelledby="chant-output">
+            <h4 id="chant-output">Ton chant</h4>
+            <pre data-cue dir="auto"></pre><p role="status" data-message data-labels="{&quot;empty&quot;: &quot;Écris une phrase pour commencer.&quot;, &quot;unknown&quot;: &quot;Aucune prononciation anglaise pour « {word} ». Choisis « Mots entiers » pour garder ton vers.&quot;, &quot;unstressed&quot;: &quot;Ajoute un mot au son accentué net, ou essaie les mots entiers.&quot;, &quot;limit&quot;: &quot;Utilise 64 mots au maximum par vers.&quot;, &quot;bounds&quot;: &quot;Essaie un vers anglais plus court ou garde moins de mots entiers.&quot;, &quot;tooFew&quot;: &quot;Garde moins de mots entiers ou ajoute un mot à ton vers.&quot;, &quot;loading&quot;: &quot;Chargement du dictionnaire de sons anglais…&quot;, &quot;unavailable&quot;: &quot;Le dictionnaire de sons anglais ne s&#x27;est pas chargé. Réessaie ou utilise les mots entiers.&quot;}"></p>
+            <button type="button" data-action="retry" hidden>Recharger les sons de l’anglais</button>
+            <a class="section-link own-credit" href="/assets/identity/cmudict-license.txt" data-credit hidden>Dictionnaire de prononciation CMU et licence</a>
+        </div></div><p class="own-question">Dis-le à quelqu’un à l’autre bout de la pièce. Que peut-on reprendre après une seule écoute ?</p><p class="own-private">Ton texte reste sur cette page. Copie le résultat avant de la quitter.</p></div>
+        <p data-fallback>Active JavaScript pour essayer avec tes propres mots. <a href="#chant-sounds-title">Lire l’exemple.</a></p>
+        </section>
             <div class="tool-spread">
                 <div class="tool-copy"><p>Dans <span lang="en">Sheet</span>, sélectionne un vers. Ouvre <span lang="en">More line actions</span> et choisis <span lang="en">Make a chant from this</span>. L’outil se sert des sons du vers. <span lang="en">Sung spelling</span> te propose une façon de prononcer le résultat. Dans <span lang="en">Details</span>, tu peux voir quels sons l’outil a utilisés.</p><p>Pars du vers de l’exercice « <span lang="en">Morning keeps the river bright</span> » (au matin, la rivière garde son éclat). Lis les trois résultats à voix haute. L’application écrit le son répété « <span lang="en">rr IH</span> ». Ce son occupe d’abord tout le chant. Puis deux mots entiers se font entendre, « <span lang="en">the river</span> » (la rivière). Ajoute <span lang="en">Echo</span> et l’un d’eux se prolonge au-delà du vers.</p><p><span lang="en">Shuffle</span> te propose un autre agencement. Utilise <span lang="en">Words kept whole</span> pour régler la part des mots d’origine qui restent entiers. <span lang="en">Keep</span> ajoute une indication d’interprétation écrite à la section. La voix principale peut toujours chanter les paroles d’origine.</p><figure class="manual-shot" style="--shot-width: 576px">
         <img src="/assets/identity/chant-for-the-chorus.png" alt="Capture de Muse Atlas. Le vers Morning keeps the river bright et la rubrique Sung spelling sont affichés dans l’outil de chant."
@@ -103,6 +136,7 @@
         </section>
         <section class="shell creative-study" id="libraries" aria-labelledby="libraries-heading">
             <h2 id="libraries-heading">Que peux-tu reprendre d’un livre, à part ses mots ?</h2>
+
             <div class="tool-spread">
                 <div class="tool-copy"><p>Ouvre <span lang="en">Books</span>, choisis Shakespeare et cherche « <span lang="en">darling buds</span> » (tendres bourgeons) dans les courts extraits. La version préliminaire pour Mac trouve « <span lang="en">Rough winds do shake the darling buds of May,</span> » et indique l’auteur, le recueil et le passage : William Shakespeare, Sonnets, sonnet 18, vers 3.</p><p>Dans le lecteur, <span lang="en">Read around this line</span> ouvre le reste du sonnet. Avec <span lang="en">Review for my draft</span>, tu peux adapter le vers en gardant sa référence. Tu peux aussi prendre ce passage comme point de départ d’un chant écrit.</p><p>Regarde le verbe. Chez Shakespeare, le vent secoue les tendres bourgeons. Reprends le procédé pour un autre effet. Dans le vers écrit pour cet exercice, une porte de bus coince un pétale collé à un ticket. Le vent a fait place à un adieu. Quel objet pourrait porter cet adieu dans ta propre scène ?</p><figure class="manual-shot" style="--shot-width: 1118px">
         <img src="/assets/identity/sonnet-to-lyric.png" alt="Le vers proposé est « A pink petal sticks to your bus ticket. ». La référence figure juste en dessous : Sonnets, sonnet 18, vers 3."

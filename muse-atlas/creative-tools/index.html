@@ -24,6 +24,8 @@
     <link rel="stylesheet" href="/styles.css">
     <link rel="stylesheet" href="/identity.css">
     <script src="/writing-examples.js" defer></script>
+    <link rel="stylesheet" href="/own-words.css">
+    <script type="module" src="/own-words.js"></script>
 </head>
 <body class="identity-creative-tools">
     <a class="skip-link" href="#page-title">Skip to content</a>
@@ -41,6 +43,22 @@
         </section>
         <section class="shell creative-study" id="flowchart" aria-labelledby="flowchart-heading">
             <h2 id="flowchart-heading">How long will you make someone wait for an answer?</h2>
+            <section class="own-studio" id="try-flowchart" data-studio="flowchart" aria-labelledby="try-flowchart-title">
+        <h3 id="try-flowchart-title">Give the flowchart two voices</h3>
+        <div data-editor hidden><p class="own-intro">Write a call and its answer, then choose how the two voices meet.</p>
+            <div class="own-layout"><div><p id="flow-instruction">Write one speech per line in each box.</p>
+            <div class="flow-branches"><div class="flow-node node-call"><label for="word-call">Call</label>
+            <textarea id="word-call" rows="3" spellcheck="false" autocomplete="off"
+                aria-describedby="flow-instruction">Did you keep the hall light on?
+Did you leave a place for me?</textarea></div><div class="flow-node node-answer"><label for="word-answer">Answer</label>
+            <textarea id="word-answer" rows="3" spellcheck="false" autocomplete="off"
+                aria-describedby="flow-instruction">Until the bulb went dark.
+Until the soup went cold.</textarea></div></div><div class="flow-join"><fieldset class="word-choices"><legend>Join the lines</legend><label><input type="radio" name="join" value="alternate" checked><span>Alternate voices</span></label><label><input type="radio" name="join" value="grouped"><span>All calls, then all answers</span></label></fieldset></div>
+            <div class="own-presets"><button type="button" data-action="example">Try the kitchen duet</button><button type="button" data-action="draft" hidden>My dialogue</button></div></div>
+        <div class="own-result" role="region" aria-labelledby="flow-output"><h4 id="flow-output">Read the scene</h4>
+            <ol data-flow-lines></ol><p data-empty>Add a line to either voice to begin.</p></div></div><p class="own-question">Which voice keeps someone waiting, and which one finally answers?</p><p class="own-private">Your words stay in this page. Copy the result before you leave.</p></div>
+        <p data-fallback>Turn on JavaScript to try your own words. <a href="#dialogue-order-title">Read the worked example.</a></p>
+        </section>
             <div class="tool-spread">
                 <div class="tool-copy"><p>One voice has two questions. The other has two answers. In Arrange, open Writing steps and start a Call and answer flow. Pick the questions for Call and the replies for Answer. Each side feeds its own Split lines step. The two paths meet at Join and lead to Lyric output. Now you can change who speaks when without retyping a word.</p><p>Try the two orders. With alternating voices, the dark bulb answers the hall light and the cold soup answers the empty place. Put both questions first and the silence starts to sound deliberate. Which order belongs to these two people?</p><p>In the Mac preview, Cook output lets you read the proposed order against the draft. Change the Join setting and compare again before you keep it. The chart holds the instruction. You decide whether the scene earns its new order.</p><figure class="manual-shot" style="--shot-width: 1056px">
         <img src="/assets/identity/call-and-answer-flow.png" alt="In the Call and answer teaching diagram, Call and Answer each feed a Split lines step. Both paths meet at Join before reaching Lyric output."
@@ -70,6 +88,21 @@
         </section>
         <section class="shell creative-study" id="chant" aria-labelledby="chant-heading">
             <h2 id="chant-heading">Which part of the line comes back from the crowd?</h2>
+            <section class="own-studio" id="try-chant" data-studio="chant" aria-labelledby="try-chant-title">
+        <h3 id="try-chant-title">Make a chant from your line</h3>
+        <div data-editor hidden><p class="own-intro">Give the crowd words to throw back. Try the last two, then just the last one. For an English line, you can also build the chant from a stressed sound.</p>
+            <div class="own-layout"><div><label class="own-label" for="word-chant">Your line</label>
+            <input type="text" id="word-chant" spellcheck="false" autocomplete="off" value="Who kept the light on?">
+            <div class="own-presets"><button type="button" data-action="words-example">Try a crowd line</button><button type="button" data-action="sound-example">Try an English sound</button><button type="button" data-action="own-line" hidden>My line</button></div>
+            <fieldset class="word-choices"><legend>Build with</legend><label><input type="radio" name="chant-mode" value="words" checked><span>Whole words</span></label><label><input type="radio" name="chant-mode" value="sounds"><span>English sounds</span></label></fieldset><div data-keep hidden><fieldset class="word-choices"><legend>Words to keep whole</legend><label><input type="radio" name="chant-keep" value="0"><span>0</span></label><label><input type="radio" name="chant-keep" value="1"><span>1</span></label><label><input type="radio" name="chant-keep" value="2" checked><span>2</span></label></fieldset></div><fieldset class="word-choices"><legend>Echo at the end</legend><label><input type="radio" name="chant-echo" value="0"><span>No echo</span></label><label><input type="radio" name="chant-echo" value="1" checked><span>One echo</span></label><label><input type="radio" name="chant-echo" value="2"><span>Two echoes</span></label></fieldset></div>
+        <div class="own-result" role="region" aria-labelledby="chant-output">
+            <h4 id="chant-output">Your chant</h4>
+            <pre data-cue dir="auto"></pre><p role="status" data-message data-labels="{&quot;empty&quot;: &quot;Enter a line to begin.&quot;, &quot;unknown&quot;: &quot;No English pronunciation for “{word}”. Choose Whole words to keep working with your line.&quot;, &quot;unstressed&quot;: &quot;Add a word with a clear stressed sound, or try whole words.&quot;, &quot;limit&quot;: &quot;Use up to 64 words in one line.&quot;, &quot;bounds&quot;: &quot;Try a shorter English line or keep fewer whole words.&quot;, &quot;tooFew&quot;: &quot;Choose fewer whole words, or add another word to your line.&quot;, &quot;loading&quot;: &quot;Loading the English sound dictionary…&quot;, &quot;unavailable&quot;: &quot;The English sound dictionary didn&#x27;t load. Retry or use whole words.&quot;}"></p>
+            <button type="button" data-action="retry" hidden>Retry English sounds</button>
+            <a class="section-link own-credit" href="/assets/identity/cmudict-license.txt" data-credit hidden>CMU pronunciation dictionary and license</a>
+        </div></div><p class="own-question">Read it across the room. What could someone shout back after hearing it once?</p><p class="own-private">Your words stay in this page. Copy the result before you leave.</p></div>
+        <p data-fallback>Turn on JavaScript to try your own words. <a href="#chant-sounds-title">Read the worked example.</a></p>
+        </section>
             <div class="tool-spread">
                 <div class="tool-copy"><p>In the Sheet, select a line, open More line actions, and choose Make a chant from this. The tool reads the sounds of the line. Sung spelling gives you a way to say the result aloud. Under Details you can inspect the sounds it used.</p><p>Start with the teaching line “Morning keeps the river bright.” Read the three results aloud. The app spells the repeated sound “rr IH.” First it fills the chant. Then two whole words come through. Add Echo, and one of them outlasts the line.</p><p>Shuffle gives you another arrangement. Words kept whole governs how much of the original wording survives among the sounds. Keep adds a written performance direction to the section. Your lyric stays available for the lead to sing.</p><figure class="manual-shot" style="--shot-width: 576px">
         <img src="/assets/identity/chant-for-the-chorus.png" alt="The line “Morning keeps the river bright” appears above the sung spelling “rr IH the river” and a second line, “river.” The button says “Keep in Chorus.”"
@@ -103,6 +136,7 @@
         </section>
         <section class="shell creative-study" id="libraries" aria-labelledby="libraries-heading">
             <h2 id="libraries-heading">What can you take from a book besides its words?</h2>
+
             <div class="tool-spread">
                 <div class="tool-copy"><p>Open Books, choose Shakespeare and search for “darling buds” in short fragments. The Mac preview finds “Rough winds do shake the darling buds of May,” and gives you the author, the book and the place: William Shakespeare, Sonnets, Sonnet 18, line 3.</p><p>In the reader, Read around this line opens the rest of the sonnet. Review for my draft lets you adapt the line with its source attached. A passage can also be the starting point for a written chant.</p><p>Look at the verb. Shakespeare lets the wind act on something tender. Borrow that move and give it a different job. In the original sketch below, a bus door catches a petal on a ticket. The weather has become a goodbye. Which object in your own scene could carry that much weight?</p><figure class="manual-shot" style="--shot-width: 1118px">
         <img src="/assets/identity/sonnet-to-lyric.png" alt="The proposed lyric reads “A pink petal sticks to your bus ticket.” Its source still reads Sonnets, Sonnet 18.3."
