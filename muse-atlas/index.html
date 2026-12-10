@@ -14,8 +14,8 @@
     <meta property="og:title" content="Muse Atlas · Songwriter’s Almanac">
     <meta property="og:description" content="Explore Muse Atlas, a procedural word processor for songwriters and poets. Trade line endings, reshape a rhyme scheme, and let a hook change with each return.">
     <meta property="og:url" content="https://signalspan.app/muse-atlas/">
-    <meta property="og:image" content="https://signalspan.app/assets/recording-desk.webp">
-    <meta property="og:image:alt" content="A cassette and loose magnetic tape on a dark recording desk">
+    <meta property="og:image" content="https://signalspan.app/assets/identity/clustered-internal-rhyme.png">
+    <meta property="og:image:alt" content="Rhyme Practice marks “slip,” “trip,” and “grip” within a single line and offers to load the example into Words.">
     <link rel="alternate" hreflang="en" href="https://signalspan.app/muse-atlas/">
     <link rel="alternate" hreflang="es" href="https://signalspan.app/muse-atlas/es/">
     <link rel="alternate" hreflang="fr" href="https://signalspan.app/muse-atlas/fr/">
@@ -24,6 +24,8 @@
     <link rel="stylesheet" href="/styles.css">
     <link rel="stylesheet" href="/identity.css">
     <script src="/writing-examples.js" defer></script>
+    <link rel="stylesheet" href="/rhyme-explorer.css">
+    <script src="/rhyme-explorer.js" defer></script>
 </head>
 <body class="identity-muse">
     <a class="skip-link" href="#page-title">Skip to content</a>
@@ -42,11 +44,11 @@
                     <h1 id="page-title" tabindex="-1">Muse Atlas</h1>
                     <p class="identity-almanac">Songwriter’s Almanac</p>
                     <p class="deck">A procedural word processor for songwriters and poets.</p>
-                    <p class="identity-detail">Give your own words a rule to follow. Trade the endings of two lines. Now the person who stayed gets the rain. Is this still a love song?</p>
+                    <p class="identity-detail">A rhyme can turn a line long before the last word. A chorus can keep a promise the first time and break it the next. In Muse Atlas, you write the words and decide what a rule is allowed to change. Try trading two endings and see who gets the rain.</p>
                     <div class="actions">
-                        <a class="button primary" href="/manual/">Read the manual</a>
-                        <a class="button secondary" href="/blog/">Read the blog</a>
-                        <a class="section-link" href="/muse-atlas/compare/">Compare writing tools</a>
+                        <a class="button primary" href="/muse-atlas/tour/">Take the product tour</a>
+                        <a class="button secondary" href="/muse-atlas/writing-room/">Enter the Writing Room</a>
+                        <a class="section-link" href="/muse-atlas/rhyme-library/">Explore 108 rhyme methods</a>
                     </div>
                 </div>
                 <div>
@@ -73,27 +75,101 @@
 
         <section class="shell feature story-workshop" aria-labelledby="workshop-title">
             <h2 id="workshop-title">What can a rule do to a song?</h2>
-            <p class="story-lead">In the Mac preview, an algorithm can move a sound, reorder whole lines, or vary a chorus on a particular return. You supply the words and choose what can move. A preview gives you something concrete to read aloud before you keep it.</p>
-            <div class="story-lab">
-                <div><section class="writing-demo" data-demo="rhyme" aria-labelledby="rhyme-title">
-        <h3 id="rhyme-title">Where does the rhyme take you?</h3>
-        <fieldset hidden>
-            <legend>Choose a rhyme scheme</legend>
-            <div class="demo-choices"><label><input type="radio" name="rhyme" value="0" checked><span>AABB · pairs</span></label><label><input type="radio" name="rhyme" value="1"><span>ABAB · alternating</span></label></div>
+            <p class="story-lead">Start inside a line. A single word can change the rhyme between four endings while the echoes inside each line stay put. After that, try changing the syllable count, the shape of a chorus, or the timing of a phrase.</p>
+            <div class="rhyme-landing" id="rhyme-title" tabindex="-1" data-rhyme-landing>
+        <section class="rhyme-proof" data-rhyme-proof aria-labelledby="rhyme-proof-title">
+        <h3 id="rhyme-proof-title">What does one word do to a verse?</h3>
+        <p class="rhyme-intro">Read these four lines aloud. Then change the last word. Muse Atlas checked the rhyme and syllables in both versions using US English. Matching letters mark matching endings.</p>
+        <fieldset class="rhyme-switch" data-rhyme-switch hidden>
+            <legend>Choose the last word</legend><div><label><input type="radio" name="rhyme-last-word" value="door" checked>
+            <span lang="en">door</span></label><label><input type="radio" name="rhyme-last-word" value="wall">
+            <span lang="en">wall</span></label></div>
         </fieldset>
-        <div class="demo-readings"><div data-result>
-            <p class="demo-variant">AABB · pairs</p>
-            <blockquote lang="en"><p>we wait by <em>light</em></p><p>we walk at <em>night</em></p><p>we sail toward <em>shore</em></p><p>we ask for <em>more</em></p></blockquote>
-            <p class="demo-note">Night arrives before the journey to shore. The couplets give each scene its own ending.</p>
-        </div><div data-result>
-            <p class="demo-variant">ABAB · alternating</p>
-            <blockquote lang="en"><p>we wait by <em>light</em></p><p>we sail toward <em>shore</em></p><p>we walk at <em>night</em></p><p>we ask for <em>more</em></p></blockquote>
-            <p class="demo-note">The shore comes into view before night falls. The rule moved two whole lines. What happened to the journey?</p>
-        </div></div>
+        <div class="rhyme-readings"><article class="rhyme-reading" data-rhyme-reading="door">
+            <h4 class="rhyme-version">Last word · <span lang="en">door</span></h4>
+            <blockquote class="rhyme-verse rhyme-verified" lang="en"><p>The <mark class="rhyme-echo">brass</mark> key taps the <mark class="rhyme-echo">glass</mark> once <mark class="rhyme-return">more</mark></p><p>Your coat still drinks the hallway <mark class="rhyme-return">light</mark></p><p>I hang mine next to yours at <mark class="rhyme-return">night</mark></p><p>Two shadows lean against the <mark class="rhyme-return">door</mark></p></blockquote>
+            <div class="rhyme-analysis"><dl class="rhyme-observations">
+                <div><dt>End rhymes</dt><dd data-rhyme-pattern>A B B A</dd></div>
+                <div><dt>Inside line 1</dt><dd lang="en">brass / glass</dd></div>
+                <div><dt>Syllables per line</dt><dd data-rhyme-syllables>8 / 8 / 8 / 8</dd></div>
+            </dl>
+            <p class="rhyme-note">Door calls back to more in the first line. The shadows lean against something that can open. Light and night hold the two middle lines together.</p></div>
+        </article><article class="rhyme-reading" data-rhyme-reading="wall">
+            <h4 class="rhyme-version">Last word · <span lang="en">wall</span></h4>
+            <blockquote class="rhyme-verse rhyme-verified" lang="en"><p>The <mark class="rhyme-echo">brass</mark> key taps the <mark class="rhyme-echo">glass</mark> once <mark class="rhyme-return">more</mark></p><p>Your coat still drinks the hallway <mark class="rhyme-return">light</mark></p><p>I hang mine next to yours at <mark class="rhyme-return">night</mark></p><p>Two shadows lean against the <mark class="rhyme-return">wall</mark></p></blockquote>
+            <div class="rhyme-analysis"><dl class="rhyme-observations">
+                <div><dt>End rhymes</dt><dd data-rhyme-pattern>A B B C</dd></div>
+                <div><dt>Inside line 1</dt><dd lang="en">brass / glass</dd></div>
+                <div><dt>Syllables per line</dt><dd data-rhyme-syllables>8 / 8 / 8 / 8</dd></div>
+            </dl>
+            <p class="rhyme-note">Wall leaves more without an answer. The shadows now lean against a wall. Light still meets night, and brass still meets glass.</p></div>
+        </article></div>
     </section>
-                    <p class="story-context">You can pin the first or last line while you try another order. Ask those same four lines to share a single rhyme and the engine explains why they cannot. You decide whether to loosen the pattern or write another line.</p>
-                </div>
-                <div><section class="writing-demo" data-demo="meter" aria-labelledby="meter-title">
+        <section class="rhyme-showcase" aria-labelledby="rhyme-examples" data-rhyme-showcase>
+        <h3 id="rhyme-examples">Six ways to revise a line</h3>
+        <p class="rhyme-intro">These short lyrics were written for this page. Read the draft, then the revision. The underlines mark the sounds or phrases to listen for.</p>
+        <div class="rhyme-example-list"><details class="rhyme-example" id="example-internal-rhyme" data-rhyme-example="internal-rhyme" open>
+            <summary>Move the rhyme inside the line</summary>
+            <div class="rhyme-example-body">
+                <p class="rhyme-label">First draft</p>
+                <p class="rhyme-draft">I close the café. Your apron is still here.</p>
+                <p class="rhyme-label">Try it this way</p>
+                <blockquote class="rhyme-verse" lang="en"><p>I <mark class="rhyme-echo">stack</mark> the chairs, ease <mark class="rhyme-echo">back</mark> the latch.</p><p>A <mark class="rhyme-echo">thin</mark> brass <mark class="rhyme-echo">pin</mark> still holds your apron.</p></blockquote>
+                <p class="rhyme-note">Stack meets back before the latch shuts. Thin meets pin before we see the apron. The ear gets there before the eye.</p>
+                <a class="rhyme-method-link" href="/muse-atlas/rhyme-library/#method-internal-rhyme">See the method in the directory</a>
+            </div></details><details class="rhyme-example" id="example-slant-rhyme-drift" data-rhyme-example="slant-rhyme-drift">
+            <summary>Let a near rhyme drift</summary>
+            <div class="rhyme-example-body">
+                <p class="rhyme-label">First draft</p>
+                <p class="rhyme-draft">The flour on your cuff followed us outside.</p>
+                <p class="rhyme-label">Try it this way</p>
+                <blockquote class="rhyme-verse" lang="en"><p>Flour on the cuff of your black <mark class="rhyme-echo">sleeve</mark>.</p><p>Your thumbprint pale as frost on a <mark class="rhyme-echo">leaf</mark>.</p><p>Two quiet hands divide the last <mark class="rhyme-echo">loaf</mark>.</p><p>We shake the crumbs onto the <mark class="rhyme-echo">loam</mark>.</p></blockquote>
+                <p class="rhyme-note">Sleeve and leaf share a vowel. Leaf and loaf share the final f. Loaf and loam share a vowel again. Each step is small, but sleeve is far from loam.</p>
+                <a class="rhyme-method-link" href="/muse-atlas/rhyme-library/#method-slant-rhyme-drift">See the method in the directory</a>
+            </div></details><details class="rhyme-example" id="example-multisyllabic-clustering" data-rhyme-example="multisyllabic-clustering">
+            <summary>Give the rhyme a second syllable</summary>
+            <div class="rhyme-example-body">
+                <p class="rhyme-label">First draft</p>
+                <p class="rhyme-draft">I climbed the stairs to look at the photograph.</p>
+                <p class="rhyme-label">Try it this way</p>
+                <blockquote class="rhyme-verse" lang="en"><p>Your ticket stub fell from my <mark class="rhyme-echo">pocket</mark>.</p><p>A stranger looked out from your <mark class="rhyme-echo">locket</mark>.</p><p>I tightened the bulb in its <mark class="rhyme-echo">socket</mark>.</p></blockquote>
+                <p class="rhyme-note">Say pocket, locket, socket. Hear the stressed first vowel and the softer second syllable repeat. The extra beat carries the eye from the ticket to the face to the light.</p>
+                <a class="rhyme-method-link" href="/muse-atlas/rhyme-library/#method-multisyllabic-clustering">See the method in the directory</a>
+            </div></details><details class="rhyme-example" id="example-hook-laddering" data-rhyme-example="hook-laddering">
+            <summary>Let the hook grow on each return</summary>
+            <div class="rhyme-example-body">
+                <p class="rhyme-label">First draft</p>
+                <p class="rhyme-draft">I wish we still spoke about her at dinner.</p>
+                <p class="rhyme-label">Try it this way</p>
+                <blockquote class="rhyme-verse" lang="en"><p><mark class="rhyme-echo">Make room</mark>.</p><p><mark class="rhyme-echo">Make room</mark> <mark class="rhyme-return">at the table</mark>.</p><p><mark class="rhyme-echo">Make room</mark> at the table <mark class="rhyme-return">for the name we never say</mark>.</p></blockquote>
+                <p class="rhyme-note">The first return tells us where. The last makes a place for a name no one says. Keep the opening words in exactly the same place and let the listener catch up.</p>
+                <a class="rhyme-method-link" href="/muse-atlas/rhyme-library/#method-hook-laddering">See the method in the directory</a>
+            </div></details><details class="rhyme-example" id="example-radif-qafiya-logic" data-rhyme-example="radif-qafiya-logic">
+            <summary>Place the rhyme just before the refrain</summary>
+            <div class="rhyme-example-body">
+                <p class="rhyme-label">First draft</p>
+                <p class="rhyme-draft">I still stop what I’m doing when you call.</p>
+                <p class="rhyme-label">Try it this way</p>
+                <blockquote class="rhyme-verse" lang="en"><p>Flour in my <mark class="rhyme-echo">hair</mark> <mark class="rhyme-return">when you call</mark>.</p><p>Your book on the <mark class="rhyme-echo">chair</mark> <mark class="rhyme-return">when you call</mark>.</p><p>I sit on the <mark class="rhyme-echo">stair</mark> <mark class="rhyme-return">when you call</mark>.</p></blockquote>
+                <p class="rhyme-note">Hair, chair and stair carry the rhyme. When you call comes back word for word. The listener can join the refrain while the scene keeps changing.</p>
+                <a class="rhyme-method-link" href="/muse-atlas/rhyme-library/#method-radif-qafiya-logic">See the method in the directory</a>
+            </div></details><details class="rhyme-example" id="example-abab-internal-rhyme" data-rhyme-example="abab-internal-rhyme">
+            <summary>Keep two kinds of rhyme in play</summary>
+            <div class="rhyme-example-body">
+                <p class="rhyme-label">First draft</p>
+                <p class="rhyme-draft">I found your coat by the door and fixed its hem.</p>
+                <p class="rhyme-label">Try it this way</p>
+                <blockquote class="rhyme-verse" lang="en"><p>A <mark class="rhyme-echo">slow</mark> <mark class="rhyme-echo">glow</mark> slips beneath the <mark class="rhyme-return">door</mark>.</p><p>One <mark class="rhyme-echo">thin</mark> brass <mark class="rhyme-echo">pin</mark> picks up the <mark class="rhyme-return">light</mark>.</p><p>Your coat still sweeps the kitchen <mark class="rhyme-return">floor</mark>.</p><p>I take the worn hem up <mark class="rhyme-return">tonight</mark>.</p></blockquote>
+                <p class="rhyme-note">Read only the endings. Door answers floor, light answers tonight. Now read the insides. Slow and glow, then thin and pin, put two small movements inside that larger frame.</p>
+                <a class="rhyme-method-link" href="/muse-atlas/rhyme-library/#method-abab-internal-rhyme">See the method in the directory</a>
+            </div></details></div>
+    </section>
+        <div class="rhyme-invite"><p>Practice in Muse Atlas includes 108 entries and 570 worked examples. Start with a sound, a verse form or a question you want the next line to answer.</p>
+            <a class="section-link" href="/muse-atlas/rhyme-library/">Explore all 108 rhyme entries</a></div>
+    </div>
+            <div class="story-meter">
+                <p class="story-context">In Muse Atlas, start with “we see beautiful light.” Offer two replacements for “beautiful” that you would actually sing, “bright” and “golden.” The algorithm checks which choice fits your syllable count.</p>
+                <section class="writing-demo" data-demo="meter" aria-labelledby="meter-title">
         <h3 id="meter-title">What will one more syllable buy you?</h3>
         <fieldset hidden>
             <legend>Set the syllable count</legend>
@@ -109,8 +185,6 @@
             <p class="demo-note">“Golden” gives it colour and one more syllable to sing. Which light belongs in this verse?</p>
         </div></div>
     </section>
-                    <p class="story-context">In Muse Atlas, start with “we see beautiful light.” Offer two replacements for “beautiful” that you would actually sing, “bright” and “golden.” The algorithm checks which choice fits your syllable count.</p>
-                </div>
             </div>
 
         <div class="story-chapter">
@@ -164,7 +238,10 @@
                 </li></ul>
             <div class="story-handoff">
                 <p>Ready to share a version? Preview the whole lyric, including its returning sections. Copy the words and written directions for a co-writer or the next rehearsal.</p>
-                <a class="section-link" href="/manual/export-a-song/">See how to export a song</a>
+                <div class="actions">
+                    <a class="section-link" href="/manual/export-a-song/">See how to export a song</a>
+                    <a class="section-link" href="/muse-atlas/compare/">Compare writing tools</a>
+                </div>
             </div>
         </section>
     </main>

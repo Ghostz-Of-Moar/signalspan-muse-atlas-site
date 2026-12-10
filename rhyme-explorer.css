@@ -1,0 +1,199 @@
+/* Muse Atlas rhyme examples and directory. Use the shared page palette and type. */
+.rhyme-landing, .rhyme-library {
+    --rhyme-second: #aed8c8;
+    min-inline-size: 0;
+    color: var(--text);
+}
+.rhyme-landing [hidden], .rhyme-library [hidden] { display: none !important; }
+.rhyme-proof, .rhyme-showcase, .rhyme-reading, .rhyme-example-body { min-inline-size: 0; }
+.rhyme-landing { display: grid; gap: 1.35rem; }
+.rhyme-proof {
+    padding: clamp(1rem, 2.6vw, 2rem);
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-block-start: 2px solid var(--accent);
+    border-radius: 0.35rem;
+}
+.rhyme-landing h3, .rhyme-category h3 {
+    margin: 0;
+    color: var(--text);
+    font: 400 clamp(1.45rem, 1.1rem + 1.15vw, 2.15rem)/1.14 var(--serif);
+    letter-spacing: -0.025em;
+    text-wrap: balance;
+}
+.rhyme-intro, .rhyme-note, .rhyme-invite p, .rhyme-combine p, .rhyme-finder-list dd p {
+    max-inline-size: 65ch;
+    color: var(--muted);
+    line-height: 1.55;
+}
+.rhyme-intro, .rhyme-combine p + p { margin-block-start: 0.7rem; }
+.rhyme-switch { padding: 0; margin: 1.25rem 0 0; border: 0; }
+.rhyme-switch legend, .rhyme-filters label {
+    color: var(--text);
+    font-size: 0.95rem;
+    font-weight: 600;
+}
+.rhyme-switch div { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-block-start: 0.4rem; }
+.rhyme-switch label {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.55rem;
+    min-block-size: 2.75rem;
+    padding: 0.35rem 0.85rem;
+    border: 1px solid var(--muted);
+    border-radius: 0.3rem;
+    cursor: pointer;
+}
+.rhyme-switch label:has(input:checked) { border-color: var(--accent); font-weight: 700; }
+.rhyme-switch input { margin: 0; accent-color: var(--accent); }
+.rhyme-switch label:focus-within { outline: 2px solid var(--accent-hover); outline-offset: 0.2rem; }
+.rhyme-reading {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 21rem), 1fr));
+    align-items: start;
+    gap: 0.2rem clamp(1rem, 3vw, 2.5rem);
+    margin-block-start: 1.2rem;
+}
+.rhyme-version { grid-column: 1 / -1; }
+.rhyme-analysis { min-inline-size: 0; }
+.rhyme-reading + .rhyme-reading:not([hidden]) { padding-block-start: 1rem; border-block-start: 1px solid var(--line); }
+.rhyme-proof.rhyme-ready .rhyme-reading { padding-block-start: 0; border-block-start: none; }
+.rhyme-version, .rhyme-label, .rhyme-original, .rhyme-count {
+    margin: 0;
+    color: var(--muted);
+    font: 600 0.9rem/1.4 var(--sans);
+}
+.rhyme-ready .rhyme-version { display: none; }
+.rhyme-verse {
+    margin: 0.35rem 0 0.8rem;
+    padding: 0 0 0 0.9rem;
+    border-inline-start: 2px solid var(--line);
+    color: var(--text);
+    font: 400 clamp(1.12rem, 1.02rem + 0.65vw, 1.48rem)/1.48 var(--serif);
+}
+.rhyme-verse p { margin: 0; }
+.rhyme-verse p + p { margin-block-start: 0.14rem; }
+.rhyme-verse mark {
+    padding: 0;
+    color: var(--accent);
+    background: transparent;
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.15em;
+}
+.rhyme-verse .rhyme-return {
+    color: var(--rhyme-second);
+    text-decoration-style: double;
+}
+.rhyme-observations {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.65rem 1.6rem;
+    margin: 0.35rem 0 0.65rem;
+}
+.rhyme-observations dt { color: var(--muted); font-size: 0.85rem; }
+.rhyme-observations dd { margin: 0.18rem 0 0; color: var(--text); font-weight: 650; }
+.rhyme-showcase { margin-block-start: 0.3rem; }
+.rhyme-example-list { margin-block-start: 1rem; border-block-start: 1px solid var(--line); }
+.rhyme-example { border-block-end: 1px solid var(--line); }
+.rhyme-example summary {
+    min-block-size: 2.75rem;
+    padding: 0.75rem 0.3rem;
+    color: var(--text);
+    font-weight: 650;
+    cursor: pointer;
+}
+.rhyme-example summary::marker { color: var(--accent); }
+.rhyme-example summary:hover, .rhyme-example[open] summary { color: var(--accent); }
+.rhyme-example-body { max-inline-size: 68ch; padding: 0 0.25rem 0.85rem; }
+.rhyme-draft { margin: 0.25rem 0 0.8rem; font-family: var(--serif); font-size: 1.05rem; }
+.rhyme-method-link, .rhyme-invite a, .rhyme-page-nav a, .rhyme-kind-index a {
+    display: inline-flex;
+    align-items: center;
+    min-block-size: 2.75rem;
+}
+.rhyme-invite {
+    border-inline-start: 2px solid var(--accent);
+    padding-inline-start: 1rem;
+}
+.rhyme-page-nav, .rhyme-kind-index {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.2rem 1.25rem;
+    margin-block-start: 1rem;
+}
+.rhyme-kind-index { column-gap: 1rem; }
+.rhyme-kind-index a { gap: 0.25em; }
+.rhyme-library-examples .rhyme-showcase { margin: 0; }
+.rhyme-library .rhyme-example-list { max-inline-size: 60rem; }
+.rhyme-finder-list {
+    margin: 1.45rem 0 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
+    gap: 1.15rem 2rem;
+}
+.rhyme-finder-list > div { min-inline-size: 0; border-block-start: 1px solid var(--line); padding-block-start: 0.7rem; }
+.rhyme-finder-list dt { color: var(--text); font-weight: 650; }
+.rhyme-finder-list dd { margin: 0.3rem 0 0; }
+.rhyme-finder-list dd strong { color: var(--accent); font: 400 1.25rem/1.35 var(--serif); }
+.rhyme-finder-list dd p { margin-block-start: 0.25rem; }
+.rhyme-filters {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0.8rem 1.1rem;
+    align-items: end;
+    margin-block: 1.15rem 0.65rem;
+}
+.rhyme-filters label { display: grid; gap: 0.35rem; min-inline-size: 0; }
+.rhyme-filters input, .rhyme-filters select, .rhyme-filters button {
+    min-inline-size: 0;
+    max-inline-size: 100%;
+    min-block-size: 2.75rem;
+    padding: 0.5rem 0.7rem;
+    border: 1px solid var(--muted);
+    border-radius: 0.3rem;
+    color: var(--text);
+    background: var(--panel);
+    font: inherit;
+    font-size: 1rem;
+}
+.rhyme-filters input::placeholder { color: var(--muted); opacity: 1; }
+.rhyme-filters button { justify-self: start; font-weight: 600; cursor: pointer; }
+.rhyme-filters button:hover { color: var(--accent); border-color: var(--accent); }
+.rhyme-count { margin-block-start: 0.75rem; }
+.rhyme-empty { margin-block-start: 1rem; }
+.rhyme-category { margin-block-start: 2.2rem; }
+.rhyme-category h3 { margin-block-end: 1rem; }
+.rhyme-methods {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr));
+    gap: 0 1.8rem;
+    list-style: none;
+    padding: 0;
+}
+.rhyme-methods li { min-inline-size: 0; border-block-start: 1px solid var(--line); padding-block: 0.9rem; }
+.rhyme-methods h4 { margin: 0; font: 600 1.03rem/1.35 var(--sans); }
+.rhyme-methods h4 a { text-underline-offset: 0.18em; }
+.rhyme-methods li > p { margin-block-start: 0.36rem; color: var(--muted); }
+.rhyme-methods li:target { border-block-start-color: var(--accent); background: var(--panel); }
+.rhyme-original { font-weight: 400; font-style: italic; }
+.rhyme-sr-only {
+    position: absolute;
+    inline-size: 1px;
+    block-size: 1px;
+    padding: 0;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+    border: 0;
+}
+@media (min-width: 48em) {
+    .rhyme-filters { grid-template-columns: minmax(10rem, 1.3fr) minmax(11rem, 1fr) auto; }
+}
+@media (forced-colors: active) {
+    .rhyme-verse mark { color: CanvasText; }
+    .rhyme-switch label:has(input:checked), .rhyme-methods li:target { border-color: Highlight; }
+    .rhyme-switch label:focus-within { outline-color: Highlight; }
+}

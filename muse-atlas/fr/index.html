@@ -14,8 +14,8 @@
     <meta property="og:title" content="Muse Atlas · L’almanach de la chanson">
     <meta property="og:description" content="Muse Atlas est un traitement de texte procédural pour les auteurs de chansons et les poètes. Échange deux fins de vers, essaie des rimes croisées ou fais varier un refrain à chaque reprise.">
     <meta property="og:url" content="https://signalspan.app/muse-atlas/fr/">
-    <meta property="og:image" content="https://signalspan.app/assets/recording-desk.webp">
-    <meta property="og:image:alt" content="A cassette and loose magnetic tape on a dark recording desk">
+    <meta property="og:image" content="https://signalspan.app/assets/identity/clustered-internal-rhyme.png">
+    <meta property="og:image:alt" content="Le panneau de pratique des rimes souligne « slip », « trip » et « grip » dans le même vers et propose de charger l’exemple dans l’éditeur.">
     <link rel="alternate" hreflang="en" href="https://signalspan.app/muse-atlas/">
     <link rel="alternate" hreflang="es" href="https://signalspan.app/muse-atlas/es/">
     <link rel="alternate" hreflang="fr" href="https://signalspan.app/muse-atlas/fr/">
@@ -24,6 +24,8 @@
     <link rel="stylesheet" href="/styles.css">
     <link rel="stylesheet" href="/identity.css">
     <script src="/writing-examples.js" defer></script>
+    <link rel="stylesheet" href="/rhyme-explorer.css">
+    <script src="/rhyme-explorer.js" defer></script>
 </head>
 <body class="identity-muse">
     <a class="skip-link" href="#page-title">Aller au contenu</a>
@@ -42,11 +44,11 @@
                     <h1 id="page-title" tabindex="-1">Muse Atlas</h1>
                     <p class="identity-almanac">L’almanach de la chanson</p>
                     <p class="deck">Un traitement de texte procédural pour les auteurs de chansons et les poètes.</p>
-                    <p class="identity-detail">Donne à tes mots une règle à suivre. Échange les fins de deux vers. Cette fois, la pluie tombe sur la personne qui est restée. Est-ce encore une chanson d’amour ?</p>
+                    <p class="identity-detail">Une rime peut faire bifurquer un vers bien avant le dernier mot. Un refrain peut tenir une promesse la première fois et la trahir la suivante. Dans Muse Atlas, c’est toi qui écris et qui décides ce qu’une règle peut changer. Échange les fins de deux vers. Qui se retrouve sous la pluie ?</p>
                     <div class="actions">
-                        <a class="button primary" href="/manual/fr/">Consulter le mode d’emploi</a>
-                        <a class="button secondary" href="/blog/" hreflang="en">Lire le blog en anglais</a>
-                        <a class="section-link" href="/muse-atlas/fr/compare/">Comparer les outils d’écriture</a>
+                        <a class="button primary" href="/muse-atlas/fr/tour/">Faire le tour de Muse Atlas</a>
+                        <a class="button secondary" href="/muse-atlas/fr/writing-room/">Entrer dans l’atelier d’écriture</a>
+                        <a class="section-link" href="/muse-atlas/fr/rhyme-library/">Explorer les 108 méthodes de rime</a>
                     </div>
                 </div>
                 <div>
@@ -73,27 +75,101 @@
 
         <section class="shell feature story-workshop" aria-labelledby="workshop-title">
             <h2 id="workshop-title">Que peut changer une règle dans une chanson ?</h2>
-            <p class="story-lead">Dans la version préliminaire pour Mac, un algorithme peut déplacer un son, changer l’ordre des vers ou faire varier un refrain à une reprise précise. Tu fournis les mots et tu choisis ce qui peut bouger. Lis le résultat à voix haute avant de décider si tu le gardes.</p>
-            <div class="story-lab">
-                <div><section class="writing-demo" data-demo="rhyme" aria-labelledby="rhyme-title">
-        <h3 id="rhyme-title">Où la rime t’emmène-t-elle ?</h3>
-        <fieldset hidden>
-            <legend>Choisis un schéma de rimes</legend>
-            <div class="demo-choices"><label><input type="radio" name="rhyme" value="0" checked><span>AABB · rimes suivies</span></label><label><input type="radio" name="rhyme" value="1"><span>ABAB · rimes croisées</span></label></div>
+            <p class="story-lead">Commence au cœur d’un vers. Change un seul mot : les rimes à la fin de quatre vers dessinent un autre motif, tandis que les échos à l’intérieur de chaque vers restent en place. Essaie ensuite de changer le nombre de syllabes, la forme d’un refrain ou le moment où un mot tombe sur le temps.</p>
+            <div class="rhyme-landing" id="rhyme-title" tabindex="-1" data-rhyme-landing>
+        <section class="rhyme-proof" data-rhyme-proof aria-labelledby="rhyme-proof-title">
+        <h3 id="rhyme-proof-title">Que change un seul mot dans une strophe ?</h3>
+        <p class="rhyme-intro">Lis ces quatre vers à voix haute. Change ensuite le dernier mot. Muse Atlas a vérifié les rimes et les syllabes des deux versions avec une prononciation américaine de l’anglais. Une même lettre indique des fins de vers qui riment.</p>
+        <fieldset class="rhyme-switch" data-rhyme-switch hidden>
+            <legend>Choisis le dernier mot</legend><div><label><input type="radio" name="rhyme-last-word" value="door" checked>
+            <span lang="en">door</span></label><label><input type="radio" name="rhyme-last-word" value="wall">
+            <span lang="en">wall</span></label></div>
         </fieldset>
-        <div class="demo-readings"><div data-result>
-            <p class="demo-variant">AABB · rimes suivies</p>
-            <blockquote lang="en"><p>we wait by <em>light</em></p><p>we walk at <em>night</em></p><p>we sail toward <em>shore</em></p><p>we ask for <em>more</em></p></blockquote>
-            <p class="demo-note">La nuit vient avant le voyage vers le rivage. Chaque paire de rimes referme sa propre scène.</p>
-        </div><div data-result>
-            <p class="demo-variant">ABAB · rimes croisées</p>
-            <blockquote lang="en"><p>we wait by <em>light</em></p><p>we sail toward <em>shore</em></p><p>we walk at <em>night</em></p><p>we ask for <em>more</em></p></blockquote>
-            <p class="demo-note">Le rivage apparaît avant la tombée de la nuit. La règle a déplacé deux vers entiers. Que devient le voyage ?</p>
-        </div></div>
+        <div class="rhyme-readings"><article class="rhyme-reading" data-rhyme-reading="door">
+            <h4 class="rhyme-version">Dernier mot · <span lang="en">door</span></h4>
+            <blockquote class="rhyme-verse rhyme-verified" lang="en"><p>The <mark class="rhyme-echo">brass</mark> key taps the <mark class="rhyme-echo">glass</mark> once <mark class="rhyme-return">more</mark></p><p>Your coat still drinks the hallway <mark class="rhyme-return">light</mark></p><p>I hang mine next to yours at <mark class="rhyme-return">night</mark></p><p>Two shadows lean against the <mark class="rhyme-return">door</mark></p></blockquote>
+            <div class="rhyme-analysis"><dl class="rhyme-observations">
+                <div><dt>Rimes finales</dt><dd data-rhyme-pattern>A B B A</dd></div>
+                <div><dt>Dans le premier vers</dt><dd lang="en">brass / glass</dd></div>
+                <div><dt>Syllabes par vers</dt><dd data-rhyme-syllables>8 / 8 / 8 / 8</dd></div>
+            </dl>
+            <p class="rhyme-note">À la fin du dernier vers, « door » (porte) répond à « more » dans le premier. Les deux ombres prennent appui contre la porte. Dans les vers du milieu, « light » et « night » forment une autre paire.</p></div>
+        </article><article class="rhyme-reading" data-rhyme-reading="wall">
+            <h4 class="rhyme-version">Dernier mot · <span lang="en">wall</span></h4>
+            <blockquote class="rhyme-verse rhyme-verified" lang="en"><p>The <mark class="rhyme-echo">brass</mark> key taps the <mark class="rhyme-echo">glass</mark> once <mark class="rhyme-return">more</mark></p><p>Your coat still drinks the hallway <mark class="rhyme-return">light</mark></p><p>I hang mine next to yours at <mark class="rhyme-return">night</mark></p><p>Two shadows lean against the <mark class="rhyme-return">wall</mark></p></blockquote>
+            <div class="rhyme-analysis"><dl class="rhyme-observations">
+                <div><dt>Rimes finales</dt><dd data-rhyme-pattern>A B B C</dd></div>
+                <div><dt>Dans le premier vers</dt><dd lang="en">brass / glass</dd></div>
+                <div><dt>Syllabes par vers</dt><dd data-rhyme-syllables>8 / 8 / 8 / 8</dd></div>
+            </dl>
+            <p class="rhyme-note">Avec « wall » (mur), « more » reste sans réponse. Les deux ombres s’appuient maintenant contre un mur. « Light » rime toujours avec « night », et « brass » avec « glass ».</p></div>
+        </article></div>
     </section>
-                    <p class="story-context">Tu peux fixer la place du premier ou du dernier vers et laisser les autres bouger. Demande une seule rime pour ces quatre vers. Le moteur t’explique pourquoi leurs terminaisons ne le permettent pas. À toi de changer la règle ou d’écrire un autre vers.</p>
-                </div>
-                <div><section class="writing-demo" data-demo="meter" aria-labelledby="meter-title">
+        <section class="rhyme-showcase" aria-labelledby="rhyme-examples" data-rhyme-showcase>
+        <h3 id="rhyme-examples">Six façons de reprendre un vers</h3>
+        <p class="rhyme-intro">Ces courts textes ont été écrits pour cette page. Lis le brouillon, puis la nouvelle version. Les mots soulignés te montrent quels sons ou quelles phrases écouter.</p>
+        <div class="rhyme-example-list"><details class="rhyme-example" id="example-internal-rhyme" data-rhyme-example="internal-rhyme" open>
+            <summary>Glisse la rime à l’intérieur du vers</summary>
+            <div class="rhyme-example-body">
+                <p class="rhyme-label">Premier jet</p>
+                <p class="rhyme-draft">Je ferme le café. Ton tablier est encore là.</p>
+                <p class="rhyme-label">Essaie cette version</p>
+                <blockquote class="rhyme-verse" lang="fr"><p>Le <mark class="rhyme-echo">fer</mark> cogne le <mark class="rhyme-echo">verre</mark> au fond du bac.</p><p>Au <mark class="rhyme-echo">mur</mark>, la <mark class="rhyme-echo">couture</mark> de ton tablier commence à lâcher.</p></blockquote>
+                <p class="rhyme-note">Fer répond à verre avant la fin du premier vers. Mur répond à couture avant même qu’on aperçoive le tablier.</p>
+                <a class="rhyme-method-link" href="/muse-atlas/fr/rhyme-library/#method-internal-rhyme">Voir la méthode dans le répertoire</a>
+            </div></details><details class="rhyme-example" id="example-slant-rhyme-drift" data-rhyme-example="slant-rhyme-drift">
+            <summary>Fais glisser une rime approximative</summary>
+            <div class="rhyme-example-body">
+                <p class="rhyme-label">Premier jet</p>
+                <p class="rhyme-draft">Je défais ton sac et retrouve la recette.</p>
+                <p class="rhyme-label">Essaie cette version</p>
+                <blockquote class="rhyme-verse" lang="fr"><p>Je sors ton tablier du <mark class="rhyme-echo">sac</mark>.</p><p>Une gousse d’ail roule sur la <mark class="rhyme-echo">nappe</mark>.</p><p>Ton écriture au bord de la recette de <mark class="rhyme-echo">soupe</mark>.</p><p>Sous le nom du plat, deux traits <mark class="rhyme-echo">rouges</mark>.</p></blockquote>
+                <p class="rhyme-note">Sac et nappe partagent le son a. Nappe et soupe finissent sur p. Soupe et rouges ont le même ou. Du sac aux traits rouges, les sons ont changé un à un.</p>
+                <a class="rhyme-method-link" href="/muse-atlas/fr/rhyme-library/#method-slant-rhyme-drift">Voir la méthode dans le répertoire</a>
+            </div></details><details class="rhyme-example" id="example-multisyllabic-clustering" data-rhyme-example="multisyllabic-clustering">
+            <summary>Fais durer la rime sur deux syllabes</summary>
+            <div class="rhyme-example-body">
+                <p class="rhyme-label">Premier jet</p>
+                <p class="rhyme-draft">Un coup de torchon a réveillé la cuisine.</p>
+                <p class="rhyme-label">Essaie cette version</p>
+                <blockquote class="rhyme-verse" lang="fr"><p>La farine poudre un <mark class="rhyme-echo">papillon</mark>.</p><p>Mon torchon lève un <mark class="rhyme-echo">tourbillon</mark>.</p><p>Sous l’évier se tait le <mark class="rhyme-echo">grillon</mark>.</p></blockquote>
+                <p class="rhyme-note">Dis papillon, tourbillon, grillon. Écoute le i puis le son yon. Le mouvement se prolonge sur deux syllabes, de l’aile au torchon puis au silence.</p>
+                <a class="rhyme-method-link" href="/muse-atlas/fr/rhyme-library/#method-multisyllabic-clustering">Voir la méthode dans le répertoire</a>
+            </div></details><details class="rhyme-example" id="example-hook-laddering" data-rhyme-example="hook-laddering">
+            <summary>Allonge l’accroche à chaque retour</summary>
+            <div class="rhyme-example-body">
+                <p class="rhyme-label">Premier jet</p>
+                <p class="rhyme-draft">J’aimerais qu’on reparle d’elle au dîner.</p>
+                <p class="rhyme-label">Essaie cette version</p>
+                <blockquote class="rhyme-verse" lang="fr"><p><mark class="rhyme-echo">Fais une place</mark>.</p><p><mark class="rhyme-echo">Fais une place</mark> <mark class="rhyme-return">à table</mark>.</p><p><mark class="rhyme-echo">Fais une place</mark> à table <mark class="rhyme-return">au prénom qu’on ne dit plus</mark>.</p></blockquote>
+                <p class="rhyme-note">Le premier retour précise le lieu. Le suivant révèle l’absence. Garde les premiers mots à la même place et laisse le sens venir peu à peu.</p>
+                <a class="rhyme-method-link" href="/muse-atlas/fr/rhyme-library/#method-hook-laddering">Voir la méthode dans le répertoire</a>
+            </div></details><details class="rhyme-example" id="example-radif-qafiya-logic" data-rhyme-example="radif-qafiya-logic">
+            <summary>Place la rime juste avant le refrain</summary>
+            <div class="rhyme-example-body">
+                <p class="rhyme-label">Premier jet</p>
+                <p class="rhyme-draft">Je m’arrête encore au milieu d’un geste quand tu appelles.</p>
+                <p class="rhyme-label">Essaie cette version</p>
+                <blockquote class="rhyme-verse" lang="fr"><p>Je recule ma <mark class="rhyme-echo">chaise</mark> <mark class="rhyme-return">quand tu appelles</mark>.</p><p>Le poêle garde une <mark class="rhyme-echo">braise</mark> <mark class="rhyme-return">quand tu appelles</mark>.</p><p>Même le chien s’<mark class="rhyme-echo">apaise</mark> <mark class="rhyme-return">quand tu appelles</mark>.</p></blockquote>
+                <p class="rhyme-note">Chaise, braise et apaise portent la rime. Quand tu appelles revient mot pour mot. On peut rejoindre le refrain tandis que la scène continue de changer.</p>
+                <a class="rhyme-method-link" href="/muse-atlas/fr/rhyme-library/#method-radif-qafiya-logic">Voir la méthode dans le répertoire</a>
+            </div></details><details class="rhyme-example" id="example-abab-internal-rhyme" data-rhyme-example="abab-internal-rhyme">
+            <summary>Garde deux jeux de rimes à la fois</summary>
+            <div class="rhyme-example-body">
+                <p class="rhyme-label">Premier jet</p>
+                <p class="rhyme-draft">Ta clé me rappelle que j’ai gardé le billet.</p>
+                <p class="rhyme-label">Essaie cette version</p>
+                <blockquote class="rhyme-verse" lang="fr"><p>Le <mark class="rhyme-echo">fer</mark> frôle le <mark class="rhyme-echo">verre</mark> de la <mark class="rhyme-return">porte</mark>.</p><p>La <mark class="rhyme-echo">craie</mark> y laisse un <mark class="rhyme-echo">trait</mark> couleur de <mark class="rhyme-return">jour</mark>.</p><p>Ta clé réveille une sonnette <mark class="rhyme-return">morte</mark>.</p><p>J’ai gardé ton billet de <mark class="rhyme-return">retour</mark>.</p></blockquote>
+                <p class="rhyme-note">Lis les fins. Porte répond à morte, jour à retour. Reviens à l’intérieur des vers. Fer et verre, puis craie et trait, donnent un second rythme à la scène.</p>
+                <a class="rhyme-method-link" href="/muse-atlas/fr/rhyme-library/#method-abab-internal-rhyme">Voir la méthode dans le répertoire</a>
+            </div></details></div>
+    </section>
+        <div class="rhyme-invite"><p>L’espace de pratique de Muse Atlas comprend 108 entrées et 570 exemples commentés. Pars d’un son, d’une forme ou d’une question à laquelle le vers suivant pourrait répondre.</p>
+            <a class="section-link" href="/muse-atlas/fr/rhyme-library/">Explorer les 108 entrées sur la rime</a></div>
+    </div>
+            <div class="story-meter">
+                <p class="story-context">Dans Muse Atlas, pars du vers anglais « we see beautiful light ». Pour remplacer « beautiful », propose « bright » et « golden », deux mots que tu pourrais chanter. L’algorithme vérifie lequel donne au vers le nombre de syllabes que tu as choisi.</p>
+                <section class="writing-demo" data-demo="meter" aria-labelledby="meter-title">
         <h3 id="meter-title">Que change une syllabe de plus ?</h3>
         <fieldset hidden>
             <legend>Choisis le nombre de syllabes</legend>
@@ -109,8 +185,6 @@
             <p class="demo-note">Avec « golden », la lumière devient dorée et tu as une syllabe de plus à chanter. Quelle lumière veux-tu dans ce couplet ?</p>
         </div></div>
     </section>
-                    <p class="story-context">Dans Muse Atlas, pars du vers anglais « we see beautiful light ». Pour remplacer « beautiful », propose « bright » et « golden », deux mots que tu pourrais chanter. L’algorithme vérifie lequel donne au vers le nombre de syllabes que tu as choisi.</p>
-                </div>
             </div>
 
         <div class="story-chapter">
@@ -164,7 +238,10 @@
                 </li></ul>
             <div class="story-handoff">
                 <p>Tu veux partager une version ? Relis les paroles en entier, reprises comprises. Copie le texte et tes indications écrites pour la personne qui écrit avec toi ou pour la prochaine répétition.</p>
-                <a class="section-link" href="/manual/fr/export-a-song/">Voir comment exporter une chanson</a>
+                <div class="actions">
+                    <a class="section-link" href="/manual/fr/export-a-song/">Voir comment exporter une chanson</a>
+                    <a class="section-link" href="/muse-atlas/fr/compare/">Comparer les outils d’écriture</a>
+                </div>
             </div>
         </section>
     </main>
