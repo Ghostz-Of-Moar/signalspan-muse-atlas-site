@@ -25,6 +25,9 @@
     <link rel="stylesheet" href="/identity.css">
     <link rel="stylesheet" href="/rhyme-explorer.css">
     <script src="/rhyme-explorer.js" defer></script>
+    <link rel="stylesheet" href="/verse-workshop.css">
+    <script src="/verse-engine.js" defer></script>
+    <script src="/verse-workshop.js" defer></script>
 </head>
 <body class="identity-rhyme-library">
     <a class="skip-link" href="#page-title">Aller au contenu</a>
@@ -39,8 +42,45 @@
         <header class="shell index-head identity-head rhyme-library-head">
             <h1 id="page-title" tabindex="-1">La bibliothèque de rimes</h1>
             <p class="deck">Une rime peut se glisser au milieu d’un vers, passer d’une voix à l’autre ou changer de place à chaque refrain. Parcours les 108 entrées de l’espace de pratique de Muse Atlas. L’application propose 570 exemples commentés.</p>
-            <nav class="rhyme-page-nav" aria-label="Dans la bibliothèque de rimes"><a href="#rhyme-directory">Parcourir le répertoire</a><a href="#rhyme-examples">Six façons de reprendre un vers</a><a href="#rhyme-combine">Combiner des méthodes</a><a href="#rhyme-finder">Chercher un son pour « letter »</a></nav>
+            <nav class="rhyme-page-nav" aria-label="Dans la bibliothèque de rimes"><a href="#verse-workshop">Compare deux méthodes sur tes vers</a><a href="#rhyme-directory">Parcourir le répertoire</a><a href="#rhyme-examples">Six façons de reprendre un vers</a><a href="#rhyme-combine">Combiner des méthodes</a><a href="#rhyme-finder">Chercher un son pour « letter »</a></nav>
         </header>
+        <section class="shell feature verse-workshop" aria-labelledby="verse-workshop" data-workshop>
+        <h2 id="verse-workshop" tabindex="-1">Écoute tes vers de deux façons</h2>
+        <p class="rhyme-intro">Lis le premier vers à voix haute. Brass et glass marquent un temps avant même d’arriver à more. Remplace door par wall dans le dernier vers. Une rime disparaît. Le rythme du premier vers reste intact. Essaie avec tes propres mots.</p>
+        <div class="verse-static" data-static><h3>Deux lectures de l’exemple anglais</h3>
+            <blockquote lang="en">The brass key taps the glass once more<br>Your coat still drinks the hallway light<br>I hang mine next to yours at night<br>Two shadows lean against the door</blockquote>
+            <p>En fin de vers, more rime avec door et light avec night. À l’intérieur du premier vers, brass rime avec glass. Relis les mêmes vers en écoutant chaque fois un autre son.</p></div>
+        <div data-editor hidden>
+            <label class="verse-label" for="verse-input">Tes vers</label>
+            <textarea id="verse-input" rows="4" autocomplete="off" spellcheck="false"
+                aria-describedby="verse-help" dir="auto">The brass key taps the glass once more
+Your coat still drinks the hallway light
+I hang mine next to yours at night
+Two shadows lean against the door</textarea>
+            <p id="verse-help">Écris ou colle jusqu’à 240 mots sur 40 lignes au maximum. Ton texte reste dans cette page.</p>
+            <div class="verse-actions"><button type="button" data-sample>Reprendre l’exemple anglais</button>
+                <button type="button" data-restore hidden>Retrouver mes vers</button></div>
+            <p class="verse-invite">Choisis une méthode pour chaque lecture. Cherche un rythme, un écho discret ou un mot que tu voudrais faire revenir.</p>
+            <p class="verse-scope">Les cinq recherches de sons utilisent une prononciation par mot, en anglais américain. Tu peux aussi explorer les débuts de vers répétés et les 108 exercices guidés en français ou en espagnol. Jusqu’à dix paires différentes par lecture.</p>
+            <div class="verse-panes"><section class="verse-pane" data-pane="one" aria-labelledby="verse-one-label">
+            <h3><label id="verse-one-label" for="verse-one">Première lecture</label></h3>
+            <select id="verse-one"><optgroup label="Repérer des liens"><option value="internal" selected>Rime intérieure exacte</option><option value="end">Rime exacte en fin de vers</option><option value="near">Rime approchée</option><option value="vowel">Assonance · dernière voyelle</option><option value="onset">Allitération · son initial</option><option value="opening">Reprise en début de vers</option></optgroup></select>
+            <p class="verse-rule" data-rule></p>
+            <p class="verse-task" data-task></p>
+            <p class="verse-message" data-message role="status" aria-atomic="true"></p>
+            <div class="verse-text" data-poem></div>
+            <div data-evidence></div>
+        </section><section class="verse-pane" data-pane="two" aria-labelledby="verse-two-label">
+            <h3><label id="verse-two-label" for="verse-two">Deuxième lecture</label></h3>
+            <select id="verse-two"><optgroup label="Repérer des liens"><option value="internal">Rime intérieure exacte</option><option value="end" selected>Rime exacte en fin de vers</option><option value="near">Rime approchée</option><option value="vowel">Assonance · dernière voyelle</option><option value="onset">Allitération · son initial</option><option value="opening">Reprise en début de vers</option></optgroup></select>
+            <p class="verse-rule" data-rule></p>
+            <p class="verse-task" data-task></p>
+            <p class="verse-message" data-message role="status" aria-atomic="true"></p>
+            <div class="verse-text" data-poem></div>
+            <div data-evidence></div>
+        </section></div>
+            <p class="verse-credit"><a href="/assets/identity/cmudict-license.txt">Crédit du dictionnaire de prononciation</a></p>
+        </div><script type="application/json" data-workshop-config>{"labels": {"title": "Écoute tes vers de deux façons", "link": "Compare deux méthodes sur tes vers", "intro": "Lis le premier vers à voix haute. Brass et glass marquent un temps avant même d’arriver à more. Remplace door par wall dans le dernier vers. Une rime disparaît. Le rythme du premier vers reste intact. Essaie avec tes propres mots.", "input": "Tes vers", "help": "Écris ou colle jusqu’à 240 mots sur 40 lignes au maximum. Ton texte reste dans cette page.", "sample": "Reprendre l’exemple anglais", "restore": "Retrouver mes vers", "scope": "Les cinq recherches de sons utilisent une prononciation par mot, en anglais américain. Tu peux aussi explorer les débuts de vers répétés et les 108 exercices guidés en français ou en espagnol.", "one": "Première lecture", "two": "Deuxième lecture", "auto": "Repérer des liens", "guided": "Marquer à l’oreille", "line": "Vers", "connections": "Paires de mots", "pairHelp": "Choisis une paire pour l’isoler dans le texte. Sélectionne-la à nouveau pour retrouver toutes les marques.", "compare": "Choisis une méthode pour chaque lecture. Cherche un rythme, un écho discret ou un mot que tu voudrais faire revenir.", "guidedHelp": "Marque les mots qui font vivre cet exercice. Avec le clavier, passe d’un mot à l’autre avec les flèches et marque-le avec la barre d’espace. Modifier les vers efface tes marques.", "marked": "Mots marqués", "none": "Aucune paire trouvée pour cette lecture.", "empty": "Écris un vers pour commencer la comparaison.", "limit": "Cet exercice accepte jusqu’à 240 mots, 40 lignes et 16 000 caractères. Ton texte entier reste dans le champ.", "loading": "Chargement du dictionnaire de prononciation…", "failed": "Le dictionnaire de prononciation n’a pas pu se charger. Tu peux toujours marquer des mots ou comparer les débuts de vers répétés.", "retry": "Recharger le dictionnaire", "unknown": "Mots sans prononciation dans le dictionnaire", "sampleCaption": "Deux lectures de l’exemple anglais", "fallback": "En fin de vers, more rime avec door et light avec night. À l’intérieur du premier vers, brass rime avec glass. Relis les mêmes vers en écoutant chaque fois un autre son.", "preview": "Jusqu’à dix paires différentes par lecture.", "exercise": "Exercice", "dictionary": "Crédit du dictionnaire de prononciation", "fromDirectory": "Essayer en deuxième lecture"}, "methods": {"end": {"name": "Rime exacte en fin de vers", "rule": "Compare le dernier mot de chaque vers, de sa dernière voyelle accentuée jusqu’à la fin du mot.", "try": "Garde cold en fin de vers. Quel secret faudrait-il raconter pour que told trouve sa place à la fin du vers suivant ?"}, "internal": {"name": "Rime intérieure exacte", "rule": "Repère, dans un même vers, deux mots qui sonnent pareil à partir de leur dernière voyelle accentuée.", "try": "Place glow avant le verbe le plus fort et slow après. Lis le vers à voix haute. Coupe les mots que tu as ajoutés juste pour atteindre la rime."}, "near": {"name": "Rime approchée", "rule": "Repère deux mots qui ont la même voyelle accentuée. Après cette voyelle, un seul son change, s’ajoute ou disparaît.", "try": "Essaie late et lake. Jusqu’où peux-tu les éloigner l’un de l’autre avant que l’écho se perde ?"}, "vowel": {"name": "Assonance · dernière voyelle", "rule": "Repère les mots dont la dernière voyelle se prononce de la même façon, même si elle ne porte pas l’accent.", "try": "Place city et ready dans deux vers différents. Rapproche-les jusqu’à ce que tu entendes l’écho."}, "onset": {"name": "Allitération · son initial", "rule": "Repère les mots qui commencent par la même consonne à l’oreille. Phone et fog commencent tous deux par le son f.", "try": "Choisis le nom qui porte l’émotion. Trois mots plus tôt, place un verbe qui commence par le même son. Lis le vers à voix haute et écoute ce que cette attaque change."}, "opening": {"name": "Reprise en début de vers", "rule": "Repère les vers qui commencent par le même mot, avec ou sans majuscule.", "try": "Commence trois vers par le même ordre en un mot. D’un vers à l’autre, fais monter le prix à payer pour obéir."}}}</script></section>
         <div class="shell feature rhyme-library-examples"><section class="rhyme-showcase" aria-labelledby="rhyme-examples" data-rhyme-showcase>
         <h2 id="rhyme-examples">Six façons de reprendre un vers</h2>
         <p class="rhyme-intro">Ces courts textes ont été écrits pour cette page. Lis le brouillon, puis la nouvelle version. Les mots soulignés te montrent quels sons ou quelles phrases écouter.</p>
