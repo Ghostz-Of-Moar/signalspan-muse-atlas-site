@@ -1,17 +1,54 @@
+/* Fonts: Literata and Public Sans, the faces the Muse Atlas app ships. SIL OFL 1.1, see /assets/fonts/. */
+@font-face {
+    font-family: "Literata";
+    src: url("/assets/fonts/literata-latin.woff2") format("woff2");
+    font-weight: 300 700;
+    font-style: normal;
+    font-display: swap;
+}
+@font-face {
+    font-family: "Public Sans";
+    src: url("/assets/fonts/publicsans-latin.woff2") format("woff2");
+    font-weight: 100 900;
+    font-style: normal;
+    font-display: swap;
+}
+/* Georgia, sized to Literata, holds the layout while the web font loads. */
+@font-face {
+    font-family: "Literata Fallback";
+    src: local("Georgia");
+    size-adjust: 104%;
+    ascent-override: 113%;
+    descent-override: 30%;
+    line-gap-override: 0%;
+}
+
 :root {
     color-scheme: dark;
     --background: #14120f;
     --panel: #1e1b16;
     --panel-hover: #272119;
+    --matte: #0d0c0a;
     --text: #f3eee4;
     --muted: #c0b6a6;
     --accent: #f0b674;
     --accent-hover: #ffd29e;
     --ink: #23160b;
     --line: #443b30;
-    --serif: Georgia, Cambria, "Times New Roman", serif;
-    --sans: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+    --line-strong: #7b6650;
+    --serif: "Literata", "Literata Fallback", Georgia, Cambria, "Times New Roman", serif;
+    --sans: "Public Sans", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
     --mono: ui-monospace, SFMono-Regular, Consolas, monospace;
+    --radius: 0.4rem;
+    --radius-small: 0.28rem;
+    --header-height: 4.1rem;
+    --shadow-plate: 0 1.4rem 2.6rem -1.6rem rgb(0 0 0 / 0.75);
+    /* Motion: three durations and two curves. Press feedback uses the fast step. */
+    --dur-fast: 100ms;
+    --dur-base: 200ms;
+    --dur-slow: 300ms;
+    --ease-enter: cubic-bezier(0.2, 0.7, 0.2, 1);
+    --ease-exit: cubic-bezier(0.4, 0, 1, 1);
 }
 
 *, *::before, *::after { box-sizing: border-box; }
@@ -20,12 +57,41 @@ html {
     background: var(--background);
     color: var(--text);
     font-family: var(--sans);
-    line-height: 1.55;
+    font-optical-sizing: auto;
+    line-height: 1.6;
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+    scroll-padding-block-start: 1rem;
 }
 
-body { margin: 0; overflow-wrap: anywhere; }
-a { color: var(--accent); text-underline-offset: 0.24em; }
-a:hover { color: var(--accent-hover); }
+body {
+    margin: 0;
+    overflow-wrap: anywhere;
+    /* Lamp light on the desk: one warm pool behind the top of each page. */
+    background:
+        radial-gradient(58rem 30rem at 8% -9rem, color-mix(in oklab, var(--accent) 11%, transparent), transparent 72%)
+        no-repeat;
+}
+
+::selection { background: color-mix(in oklab, var(--accent) 38%, transparent); color: var(--text); }
+
+a {
+    color: var(--accent);
+    text-decoration-thickness: 0.06em;
+    text-decoration-color: color-mix(in oklab, currentColor 55%, transparent);
+    text-underline-offset: 0.24em;
+    transition: color var(--dur-base) ease-out, text-decoration-color var(--dur-base) ease-out;
+}
+a:hover { color: var(--accent-hover); text-decoration-color: currentColor; }
+a:active { color: var(--accent); }
+
+/* The ↗ and ← marks lean the way the link goes. */
+a span[aria-hidden="true"]:not(.brand-mark) { display: inline-block; }
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+    a span[aria-hidden="true"]:not(.brand-mark) { transition: translate var(--dur-base) var(--ease-enter); }
+    a:hover span[aria-hidden="true"]:not(.brand-mark) { translate: 0.14em -0.14em; }
+    a.back-link:hover span[aria-hidden="true"] { translate: -0.22em 0; }
+}
 
 :focus-visible {
     outline: 2px solid var(--accent-hover);
@@ -37,16 +103,19 @@ img { display: block; width: 100%; height: auto; }
 p { margin: 0; }
 h1, h2, h3 { color: var(--text); margin: 0; }
 ul { margin: 0; }
+p, li, dd, figcaption { text-wrap: pretty; }
 
 h1, h2 {
     font-family: var(--serif);
     font-weight: 400;
-    letter-spacing: -0.045em;
-    line-height: 1.04;
+    font-synthesis: none;
+    letter-spacing: -0.022em;
+    line-height: 1.06;
+    text-wrap: balance;
 }
 
 h1 { font-size: clamp(2.6rem, 1.85rem + 3.5vw, 5.25rem); }
-h2 { font-size: clamp(2rem, 1.55rem + 1.6vw, 3.1rem); }
+h2 { font-size: clamp(2rem, 1.55rem + 1.6vw, 3.1rem); line-height: 1.1; letter-spacing: -0.018em; }
 h3 { font-size: 1.16rem; line-height: 1.25; }
 
 .shell {
@@ -56,20 +125,42 @@ h3 { font-size: 1.16rem; line-height: 1.25; }
 
 .skip-link {
     position: absolute;
-    z-index: 1;
+    z-index: 30;
     inset-block-start: 0.6rem;
     inset-inline-start: 0.75rem;
     padding: 0.65rem 1rem;
+    border-radius: var(--radius-small);
     background: var(--accent);
     color: var(--ink);
+    font-weight: 650;
     transform: translateY(calc(-100% - 1rem));
 }
 
 .skip-link:focus { transform: none; color: var(--ink); }
 
 .site-header, .site-footer { border-color: var(--line); border-style: solid; border-width: 0; }
-.site-header { border-bottom-width: 1px; }
+.site-header { position: relative; border-bottom-width: 1px; }
 .site-footer { border-top-width: 1px; }
+
+/* The header stays in reach on screens tall enough to spare the room. */
+@media (min-height: 30rem) {
+    html { scroll-padding-block-start: calc(var(--header-height) + 0.5rem); }
+    .site-header {
+        position: sticky;
+        inset-block-start: 0;
+        z-index: 20;
+        background: color-mix(in oklab, var(--background) 84%, transparent);
+        -webkit-backdrop-filter: blur(14px) saturate(1.25);
+        backdrop-filter: blur(14px) saturate(1.25);
+    }
+}
+/* On a narrow screen the header can wrap to two rows. Leave room for both. */
+@media (min-height: 30rem) and (max-width: 40rem) {
+    html { scroll-padding-block-start: 7.5rem; }
+}
+@media (forced-colors: active) {
+    .site-header { background: Canvas; }
+}
 
 .header-inner, .footer-inner {
     display: flex;
@@ -80,13 +171,13 @@ h3 { font-size: 1.16rem; line-height: 1.25; }
     padding-block: 0.65rem;
 }
 
-.footer-inner { padding-block: 1.25rem; }
+.footer-inner { padding-block: 1.6rem 2.2rem; }
 
 .site-header nav, .site-footer nav {
     display: flex;
     flex-wrap: wrap;
     align-items: center;
-    gap: 0 1.35rem;
+    gap: 0 1.5rem;
 }
 
 .brand, .nav-link, .site-footer nav a {
@@ -97,12 +188,14 @@ h3 { font-size: 1.16rem; line-height: 1.25; }
 }
 
 .brand {
-    gap: 0.55rem;
+    gap: 0.6rem;
     color: var(--text);
     font-family: var(--serif);
-    font-size: 1.35rem;
-    letter-spacing: -0.045em;
+    font-size: 1.32rem;
+    font-weight: 500;
+    letter-spacing: -0.015em;
 }
+.brand:hover { color: var(--text); }
 
 .brand-mark {
     display: inline-flex;
@@ -123,14 +216,47 @@ h3 { font-size: 1.16rem; line-height: 1.25; }
 .brand-mark i:nth-child(3) { block-size: 0.93rem; }
 .brand-mark i:nth-child(4) { block-size: 0.46rem; }
 
+/* The four bars play one short phrase when the pointer or the keyboard reaches the name. */
+@media (prefers-reduced-motion: no-preference) {
+    .brand:is(:hover, :focus-visible) .brand-mark i { animation: bar-play 520ms var(--ease-enter); }
+    .brand:is(:hover, :focus-visible) .brand-mark i:nth-child(2) { animation-delay: 60ms; }
+    .brand:is(:hover, :focus-visible) .brand-mark i:nth-child(3) { animation-delay: 120ms; }
+    .brand:is(:hover, :focus-visible) .brand-mark i:nth-child(4) { animation-delay: 180ms; }
+}
+@keyframes bar-play {
+    0% { scale: 1 1; }
+    35% { scale: 1 0.45; }
+    70% { scale: 1 1.22; }
+    100% { scale: 1 1; }
+}
+
 .nav-link, .site-footer nav a {
+    position: relative;
     color: var(--muted);
     font-size: 0.95rem;
     font-weight: 600;
 }
 
 .nav-link:hover, .nav-link.is-active, .site-footer nav a:hover { color: var(--accent); }
-.nav-link.is-active { text-decoration: underline; }
+
+/* One rule under the current section. It also draws in under the link the pointer is on. */
+.nav-link::after {
+    content: "";
+    position: absolute;
+    inset-inline: 0;
+    inset-block-end: 0.5rem;
+    block-size: 2px;
+    border-radius: 1px;
+    background: currentColor;
+    scale: 0 1;
+    transform-origin: 0 50%;
+    transition: scale var(--dur-base) var(--ease-enter);
+}
+.nav-link:hover::after, .nav-link.is-active::after { scale: 1 1; }
+@media (forced-colors: active) {
+    .nav-link.is-active { text-decoration: underline; }
+    .nav-link::after { display: none; }
+}
 
 .hero {
     display: grid;
@@ -140,19 +266,22 @@ h3 { font-size: 1.16rem; line-height: 1.25; }
 }
 
 .hero-copy { min-width: 0; }
+
+/* Section labels are set in true small capitals, the way an almanac sets them. */
 .eyebrow {
     color: var(--accent);
-    font: 600 0.78rem/1.4 var(--mono);
-    letter-spacing: 0.115em;
-    text-transform: uppercase;
+    font: 600 1.14rem/1.3 var(--serif);
+    font-variant-caps: all-small-caps;
+    font-variant-numeric: oldstyle-nums;
+    letter-spacing: 0.075em;
     overflow-wrap: anywhere;
 }
 
 .hero h1 { margin-top: 0.85rem; }
-.hero h1 em { color: var(--accent); display: block; font-weight: inherit; }
+.hero h1 em { color: var(--accent); display: block; font-style: normal; font-weight: inherit; }
 .deck {
     color: var(--muted);
-    font-size: clamp(1.05rem, 0.95rem + 0.4vw, 1.24rem);
+    font-size: clamp(1.08rem, 0.98rem + 0.42vw, 1.28rem);
     line-height: 1.55;
     max-width: 44ch;
     margin-top: 1.15rem;
@@ -163,7 +292,8 @@ h3 { font-size: 1.16rem; line-height: 1.25; }
     overflow: hidden;
     background: var(--panel);
     border: 1px solid #6a4c31;
-    border-radius: 0.28rem;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow-plate);
 }
 
 .hero-art img { aspect-ratio: 3 / 2; object-fit: cover; }
@@ -182,25 +312,52 @@ h3 { font-size: 1.16rem; line-height: 1.25; }
     justify-content: space-between;
     gap: 0.6rem;
     min-height: 2.75rem;
-    font-size: 0.91rem;
+    font-size: 0.95rem;
     font-weight: 650;
 }
 
 .button {
-    padding: 0.58rem 0.9rem;
+    padding: 0.6rem 1.05rem;
     border: 1px solid transparent;
-    border-radius: 0.22rem;
+    border-radius: var(--radius);
     text-decoration: none;
+    transition:
+        background-color var(--dur-base) ease-out,
+        border-color var(--dur-base) ease-out,
+        color var(--dur-base) ease-out,
+        box-shadow var(--dur-base) ease-out;
 }
 
-.button.primary { background: var(--accent); color: var(--ink); }
-.button.primary:hover { background: var(--accent-hover); }
-.button.secondary { border-color: #7b6650; color: var(--text); }
-.button.secondary:hover { border-color: var(--accent); color: var(--accent-hover); }
+.button.primary {
+    background: var(--accent);
+    color: var(--ink);
+    box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.28), 0 0.7rem 1.4rem -0.9rem color-mix(in oklab, var(--accent) 70%, transparent);
+}
+.button.primary:hover { background: var(--accent-hover); color: var(--ink); }
+.button.secondary { border-color: var(--line-strong); color: var(--text); background: color-mix(in oklab, var(--panel) 55%, transparent); }
+.button.secondary:hover { border-color: var(--accent); color: var(--accent-hover); background: var(--panel-hover); }
+
+/* Press feedback: the button rises a hair under the pointer and settles when pressed. */
+@media (prefers-reduced-motion: no-preference) {
+    .button {
+        transition:
+            background-color var(--dur-base) ease-out,
+            border-color var(--dur-base) ease-out,
+            color var(--dur-base) ease-out,
+            box-shadow var(--dur-base) ease-out,
+            translate var(--dur-base) var(--ease-enter),
+            scale var(--dur-fast) ease-out;
+    }
+    .button:active { scale: 0.975; }
+    @media (hover: hover) {
+        .button:hover { translate: 0 -1px; }
+        .button:active { translate: 0 0; }
+    }
+}
 
 .feature {
     border-top: 1px solid var(--line);
-    padding-block: clamp(2.25rem, 4.5vw, 4.25rem);
+    padding-block: clamp(2.5rem, 5vw, 4.75rem);
 }
 
 .section-head {
@@ -220,21 +377,23 @@ h3 { font-size: 1.16rem; line-height: 1.25; }
     padding: 0;
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
-    gap: 0.65rem;
+    gap: 0.75rem;
 }
 
 .guide-card {
     background-color: var(--panel);
     border: 1px solid var(--line);
-    border-radius: 0.25rem;
+    border-radius: var(--radius);
+    transition: background-color var(--dur-base) ease-out, border-color var(--dur-base) ease-out;
 }
 
-.guide-card:hover, .guide-card:focus-within { background-color: var(--panel-hover); }
+.guide-card:hover, .guide-card:focus-within { background-color: var(--panel-hover); border-color: var(--line-strong); }
 .guide-card a {
     display: block;
     height: 100%;
     min-height: 7rem;
-    padding: 1.15rem;
+    padding: 1.2rem 1.25rem 1.3rem;
+    border-radius: inherit;
     color: inherit;
     text-decoration: none;
 }
@@ -245,6 +404,8 @@ h3 { font-size: 1.16rem; line-height: 1.25; }
     gap: 0.65rem;
     font: 640 1.08rem/1.3 var(--sans);
     letter-spacing: normal;
+    text-wrap: wrap;
+    transition: color var(--dur-base) ease-out;
 }
 
 .guide-card h2 span, .guide-card h3 span, .post-list a span { color: var(--accent); font-weight: 400; }
@@ -254,8 +415,8 @@ h3 { font-size: 1.16rem; line-height: 1.25; }
 .post-list { gap: clamp(0.75rem, 2.2vw, 1.6rem); }
 .post-list li { border-top: 1px solid var(--line); padding-block: 1.05rem; }
 .post-list :is(h2, h3) {
-    font: 400 clamp(1.35rem, 1.15rem + 0.8vw, 1.9rem)/1.18 var(--serif);
-    letter-spacing: -0.03em;
+    font: 400 clamp(1.4rem, 1.18rem + 0.85vw, 1.95rem)/1.2 var(--serif);
+    letter-spacing: -0.015em;
 }
 .post-list a {
     display: inline-block;
@@ -280,29 +441,49 @@ h3 { font-size: 1.16rem; line-height: 1.25; }
 .article-head h1 { max-width: 17ch; margin-top: 0.65rem; overflow-wrap: anywhere; }
 .article-head .deck { max-width: 53ch; }
 
-.article-layout { display: grid; gap: 1.3rem 3.1rem; padding-top: 1.35rem; }
+.article-layout { display: grid; gap: 1.3rem 3.1rem; padding-top: 1.6rem; }
 .toc { border-bottom: 1px solid var(--line); padding: 0.25rem 0 1rem; }
 .toc ul { list-style: none; padding: 0; margin-top: 0.45rem; }
-.toc a { display: flex; align-items: center; min-height: 2.75rem; font-size: 0.93rem; }
+.toc a {
+    display: flex;
+    align-items: center;
+    min-height: 2.75rem;
+    color: var(--muted);
+    font-size: 0.95rem;
+    text-decoration: none;
+}
+.toc a:hover { color: var(--accent-hover); }
 
 .prose { min-width: 0; max-width: 65ch; }
 .prose h2 { font-size: clamp(1.65rem, 1.4rem + 1.2vw, 2.4rem); }
-.prose section + section { margin-top: 2.45rem; }
-.prose p, .prose ol { margin-block: 0.85rem 0; }
+.prose section + section { margin-top: 2.75rem; }
+.prose p, .prose ol { margin-block: 0.95rem 0; }
 .prose ol { padding-inline-start: 1.6rem; }
 .prose li + li { margin-top: 0.5rem; }
+.prose ol > li::marker { color: var(--accent); font-weight: 650; font-variant-numeric: tabular-nums; }
 .prose kbd { font-family: var(--mono); }
+.prose strong { color: var(--text); font-weight: 650; }
+
+/* Essays read in the serif. Step-by-step guides keep the sans (see .manual-article). */
+.article-shell:not(.manual-article) .prose {
+    max-width: 62ch;
+    font: 400 1.14rem/1.7 var(--serif);
+    font-variant-numeric: oldstyle-nums;
+    font-synthesis: none;
+}
+.article-shell:not(.manual-article) .prose em { font-style: normal; color: var(--accent); }
 
 .lyric {
     border-inline-start: 2px solid var(--accent);
-    margin: 1.1rem 0;
-    padding: 0.9rem 1.15rem;
+    border-radius: 0 var(--radius) var(--radius) 0;
+    margin: 1.3rem 0;
+    padding: 1rem 1.3rem;
     background: var(--panel);
-    font: 400 clamp(1.15rem, 1rem + 0.6vw, 1.55rem)/1.35 var(--serif);
+    font: 400 clamp(1.18rem, 1.02rem + 0.62vw, 1.58rem)/1.4 var(--serif);
 }
 
 .lyric p { margin: 0; }
-.prose .related { border-top: 1px solid var(--line); margin-top: 2.45rem; padding-top: 1.1rem; }
+.prose .related { border-top: 1px solid var(--line); margin-top: 2.75rem; padding-top: 1.1rem; font-family: var(--sans); font-size: 1rem; }
 .related a { display: inline-block; padding-block: 0.45rem; }
 .missing { min-height: 65vh; }
 .missing .button { margin-top: 1.4rem; }
@@ -316,6 +497,17 @@ h3 { font-size: 1.16rem; line-height: 1.25; }
         padding-inline-end: 1.35rem;
         align-self: start;
     }
+}
+
+/* On a wide, tall screen the list of sections follows the reader down the page. */
+@media (min-width: 56rem) and (min-height: 38rem) {
+    .toc { position: sticky; inset-block-start: calc(var(--header-height) + 1.5rem); }
+}
+
+/* Where the browser can tell which section is in view, mark it in the list. */
+@supports (scroll-target-group: auto) {
+    .toc ul { scroll-target-group: auto; }
+    .toc a:target-current { color: var(--accent); font-weight: 650; }
 }
 
 @media (forced-colors: active) {
@@ -347,6 +539,7 @@ h3 { font-size: 1.16rem; line-height: 1.25; }
 }
 
 .language-nav a[aria-current="page"] { font-weight: 700; }
+.language-nav li:first-child a { padding-inline-start: 0; }
 .manual-index .language-nav { margin-block-end: 1.35rem; }
 .manual-index { padding-block-start: clamp(1.5rem, 5vw, 3rem); }
 .manual-index h1 { max-inline-size: 18ch; overflow-wrap: anywhere; }
@@ -368,23 +561,29 @@ h3 { font-size: 1.16rem; line-height: 1.25; }
 .manual-article .prose { max-inline-size: 58rem; overflow-wrap: anywhere; }
 .manual-article .prose li, .manual-article .step-result { max-inline-size: 65ch; }
 .manual-article .article-head { padding-block-start: 0.7rem; }
+.manual-article .step-result { color: var(--muted); }
 
 .anchor-alias { display: block; }
+
+/* App screenshots sit on the page as plates: a dark matte, a hairline, a caption strip. */
 .manual-shot {
     max-inline-size: var(--shot-width);
-    margin: 1.2rem 0;
+    margin: 1.4rem 0;
+    overflow: hidden;
     background: var(--panel);
     border: 1px solid var(--line);
-    border-radius: 0.3rem;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow-plate);
 }
 .manual-shot img {
-    background-color: var(--background);
-    border-radius: 0.3rem 0.3rem 0 0;
+    background-color: var(--matte);
 }
 .manual-shot figcaption {
-    padding: 0.8rem 0.95rem 0.45rem;
+    padding: 0.8rem 1rem 0.45rem;
+    border-block-start: 1px solid var(--line);
     color: var(--muted);
     font-size: 0.94rem;
+    line-height: 1.5;
 }
 .manual-shot a {
     display: block;
@@ -398,13 +597,121 @@ h3 { font-size: 1.16rem; line-height: 1.25; }
     list-style: none;
     gap: 0.75rem;
     padding: 1.25rem 0 0;
-    margin-block-start: 2.45rem;
+    margin-block-start: 2.75rem;
     border-block-start: 1px solid var(--line);
 }
 .guide-adjacent li + li { margin-block-start: 0; }
-.guide-adjacent a { display: block; min-block-size: 2.75rem; }
+.guide-adjacent a {
+    display: block;
+    min-block-size: 2.75rem;
+    padding: 0.85rem 1rem;
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    background: var(--panel);
+    text-decoration: none;
+    transition: background-color var(--dur-base) ease-out, border-color var(--dur-base) ease-out;
+}
+.guide-adjacent a:hover { background: var(--panel-hover); border-color: var(--line-strong); }
 .guide-adjacent a span:first-child {
     display: block;
     color: var(--muted);
     font-size: 0.88rem;
+    font-weight: 400;
+}
+
+/*
+Working controls. The demos on the product pages style their own buttons and fields.
+These low-weight rules give all of them one answer to the hand: the edge warms, the press gives.
+*/
+main :where(button, label:has(> input:is([type="radio"], [type="checkbox"])), input, textarea, select) {
+    transition:
+        border-color var(--dur-base) ease-out,
+        background-color var(--dur-base) ease-out,
+        color var(--dur-base) ease-out,
+        box-shadow var(--dur-base) ease-out;
+}
+main :where(input, textarea, select):focus-visible { outline-offset: 0.1rem; }
+@media (prefers-reduced-motion: no-preference) {
+    main :where(button) {
+        transition:
+            border-color var(--dur-base) ease-out,
+            background-color var(--dur-base) ease-out,
+            color var(--dur-base) ease-out,
+            box-shadow var(--dur-base) ease-out,
+            scale var(--dur-fast) ease-out;
+    }
+    main :where(button:not(:disabled)):active { scale: 0.97; }
+}
+
+/* Disclosures: one chevron for every "show more" on the site. It turns as the panel opens. */
+summary { list-style: none; }
+summary::-webkit-details-marker { display: none; }
+summary::before {
+    content: "";
+    display: inline-block;
+    inline-size: 0.5em;
+    block-size: 0.5em;
+    margin-inline: 0.15em 0.75em;
+    border-inline-end: 0.11em solid var(--accent);
+    border-block-end: 0.11em solid var(--accent);
+    rotate: -45deg;
+    translate: 0 -0.12em;
+}
+details[open] > summary::before { rotate: 45deg; translate: 0 -0.22em; }
+@media (forced-colors: active) {
+    summary::before { border-color: CanvasText; }
+}
+
+/*
+Motion. Each rule below is a reaction to the reader or a reward for scrolling.
+Everything that moves sits inside "no-preference". Without it the same end state appears at once.
+*/
+@media (prefers-reduced-motion: no-preference) {
+    /* A link to a section glides there. Keyboard travel stays instant, so focus is never chased. */
+    html:not(:has(:focus-visible)) { scroll-behavior: smooth; }
+    .skip-link { transition: transform var(--dur-base) var(--ease-enter); }
+    summary::before { transition: rotate var(--dur-base) var(--ease-enter), translate var(--dur-base) var(--ease-enter); }
+    /* A panel that opens: its contents settle in from just under the summary. */
+    details[open] > :not(summary) { animation: panel-open var(--dur-slow) var(--ease-enter); }
+
+    /* Moving between pages: the old page lets go, the new one rises into place. The header holds still. */
+    @view-transition { navigation: auto; }
+    .site-header { view-transition-name: site-header; }
+    ::view-transition-old(root) { animation: page-leave 120ms var(--ease-exit) both; }
+    ::view-transition-new(root) { animation: page-arrive 280ms var(--ease-enter) both; }
+
+    @supports (animation-timeline: view()) {
+        /* A plate comes up to full strength as it enters the window. */
+        .manual-shot, .hero-art, .identity-preview {
+            animation: plate-develop linear both;
+            animation-timeline: view();
+            animation-range: entry 0% cover 18%;
+        }
+        /* Reading progress: a lamp-coloured line grows along the header's lower edge. */
+        .site-header::after {
+            content: "";
+            position: absolute;
+            inset-inline: 0;
+            inset-block-end: -1px;
+            block-size: 2px;
+            background: var(--accent);
+            transform-origin: 0 50%;
+            scale: 0 1;
+            animation: page-progress linear both;
+            animation-timeline: scroll(root block);
+        }
+    }
+}
+@media print {
+    .site-header { position: static; }
+    .site-header::after { display: none; }
+    .manual-shot, .hero-art, .identity-preview { animation: none; }
+}
+@keyframes panel-open { from { opacity: 0; translate: 0 -0.35rem; } }
+@keyframes page-leave { to { opacity: 0; } }
+@keyframes page-arrive { from { opacity: 0; translate: 0 0.6rem; } }
+@keyframes plate-develop { from { opacity: 0.5; translate: 0 1.25rem; } }
+@keyframes page-progress { to { scale: 1 1; } }
+@media (forced-colors: active) {
+    .site-header::after { background: Highlight; }
 }

@@ -6,7 +6,13 @@
     --accent: #adccff;
     --accent-hover: #d8e8ff;
     --line: #3b495e;
-    background: var(--background);
+    --line-strong: #7284a0;
+    --panel-hover: #222938;
+    --matte: #0b0e13;
+    --ink: #0d1626;
+    background:
+        radial-gradient(58rem 30rem at 8% -9rem, color-mix(in oklab, var(--accent) 13%, transparent), transparent 72%)
+        no-repeat var(--background);
     color: var(--text);
     display: flex;
     flex-direction: column;
@@ -17,10 +23,116 @@
 .identity-home h1 {
     font-family: var(--sans);
     font-weight: 650;
+    letter-spacing: -0.035em;
 }
 
 .identity-home main {
     flex: 1;
+}
+
+/*
+Presentation layer, 10 December 2026.
+Columns line up at the top, app captures show at one scale, and controls answer the hand.
+These rules sit near the top of the file. Later page rules stay as they were.
+*/
+
+/* The short column of a two-column passage stays beside the long one while it scrolls. */
+@media (min-width: 64em) and (min-height: 44rem) {
+    .identity-intro > :first-child,
+    .room-prompt,
+    .tour-chapter.illustrated > .tour-text,
+    .compare-proof > :first-child,
+    .desk-study > .desk-copy,
+    .story-meter > .writing-demo {
+        position: sticky;
+        inset-block-start: calc(var(--header-height) + 2rem);
+    }
+}
+
+/* The syllable passage: the question and its demo on the left, the app steps on the right. */
+@media (min-width: 55em) {
+    .story-meter { grid-template-rows: auto 1fr; }
+    .story-meter > .story-context { grid-column: 1; margin: 0; }
+    .story-meter > .writing-demo { grid-column: 1; }
+    .story-meter > .app-walk { grid-column: 2; grid-row: 1 / span 2; margin-block: 0; }
+}
+
+/* Mac captures are stored at twice their size. Each one shows at true size, centred on a dark matte. */
+.manual-shot:has(> img[src^="/assets/identity/"]) {
+    --matte-gap: clamp(0.5rem, 2vw, 1rem);
+    max-inline-size: max(calc(var(--shot-width) / 2 + 2 * var(--matte-gap)), min(100%, 26rem));
+    background: var(--matte);
+}
+.manual-shot > img[src^="/assets/identity/"][width] {
+    /* A set width keeps the space before a lazy image loads. */
+    inline-size: min(100% - 2 * var(--matte-gap), calc(var(--shot-width) / 2));
+    margin: var(--matte-gap) auto;
+    border-radius: var(--radius-small);
+    background: none;
+}
+.manual-shot:has(> img[src^="/assets/identity/"]) figcaption { background: var(--panel); }
+
+/* Panels share one corner and one shadow. */
+.identity-product, .identity-example, .writing-demo { border-radius: var(--radius); }
+.writing-demo { box-shadow: var(--shadow-plate); }
+.identity-product { transition: border-color var(--dur-base) ease-out, background-color var(--dur-base) ease-out; }
+.identity-product:hover, .identity-product:focus-within { border-color: var(--line-strong); background: var(--panel-hover); }
+
+/* Choices in a writing demo: the chosen reading holds a warm fill. */
+.demo-choices label {
+    position: relative;
+    border-radius: var(--radius-small);
+    transition: border-color var(--dur-base) ease-out, background-color var(--dur-base) ease-out, color var(--dur-base) ease-out;
+}
+.demo-choices label:has(input:checked) { background: color-mix(in oklab, var(--accent) 13%, transparent); }
+
+/* The first demo on a page invites one try: the reading not yet chosen gives two quiet rings, then rests. */
+@media (prefers-reduced-motion: no-preference) {
+    .identity-head .demo-ready:not(.demo-used) .demo-choices label:not(:has(input:checked))::after {
+        content: "";
+        position: absolute;
+        inset: -1px;
+        border: 1px solid var(--accent);
+        border-radius: inherit;
+        opacity: 0;
+        pointer-events: none;
+        animation: demo-invite 1300ms var(--ease-enter) 1500ms 2;
+    }
+}
+@keyframes demo-invite {
+    0% { opacity: 0; scale: 1; }
+    25% { opacity: 0.9; scale: 1; }
+    100% { opacity: 0; scale: 1.09 1.28; }
+}
+
+/* Links that sit side by side keep a clear gap. The sentence between them keeps a full row. */
+.rhyme-invite { display: flex; flex-wrap: wrap; column-gap: 1.5rem; }
+:is(.rhyme-landing, .rhyme-library) .rhyme-invite > p {
+    flex: 0 0 100%;
+    max-inline-size: none;
+    padding-inline-end: max(0px, 100% - 65ch);
+}
+
+/* Room to breathe between a lead paragraph, the worked example and the next sub-heading. */
+.story-lead + .rhyme-landing { margin-block-start: 1.6rem; }
+.rhyme-landing > .rhyme-showcase { margin-block-start: 1.4rem; }
+
+/* Cards of unequal length: spare room goes to the foot of the card, not into the middle of it. */
+.identity-example .section-link:not(:last-child) { margin-block-start: 0.9rem; }
+
+/* The heading of the last section stands on the same line as the foot of its picture. */
+.identity-examples .story-manual-head { align-items: end; }
+
+/* A short text beside a long set of steps: two columns on a wide screen. */
+@media (min-width: 64em) {
+    .story-method {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr);
+        column-gap: clamp(2rem, 4vw, 3.8rem);
+        align-items: start;
+    }
+    .story-method > :not(.app-walk) { grid-column: 1; }
+    .story-method > .app-walk { grid-column: 2; grid-row: 1 / span 6; margin-block: 0; }
 }
 
 .identity-head h1 {
@@ -47,7 +159,7 @@
 
 .identity-intro {
     display: grid;
-    align-items: center;
+    align-items: start;
     gap: clamp(1.5rem, 4vw, 3.8rem);
 }
 
@@ -254,7 +366,7 @@
 .writing-demo h2, .writing-demo h3 {
     font: 400 clamp(1.5rem, 1.2rem + 1vw, 2.1rem)/1.12 var(--serif);
     text-wrap: balance;
-    letter-spacing: -0.025em;
+    letter-spacing: -0.015em;
 }
 .writing-demo fieldset { border: 0; padding: 0; margin: 1.3rem 0 0; min-inline-size: 0; }
 .writing-demo legend, .demo-variant { color: var(--muted); font-size: 0.9rem; }
@@ -286,15 +398,15 @@
     font: 400 clamp(1.3rem, 1rem + 1.25vw, 2rem)/1.28 var(--serif);
     color: var(--text);
 }
-.demo-readings em { color: var(--accent); font-style: italic; }
+.demo-readings em { color: var(--accent); font-style: normal; }
 .demo-note { color: var(--muted); max-inline-size: 52ch; }
 .demo-variant { margin-block-start: 1rem; font-weight: 650; }
 .demo-ready .demo-variant { display: none; }
 @media (prefers-reduced-motion: no-preference) {
-    .demo-used [data-result]:not([hidden]) blockquote { animation: reading-in 160ms ease-out; }
+    .demo-used [data-result]:not([hidden]) blockquote { animation: reading-in var(--dur-slow) var(--ease-enter); }
     .demo-choices label:active { transform: translateY(1px); }
     @keyframes reading-in {
-        from { opacity: 0.75; transform: translateY(0.12rem); }
+        from { opacity: 0; transform: translateY(0.45rem); }
         to { opacity: 1; transform: translateY(0); }
     }
 }
@@ -366,10 +478,10 @@
 }
 .tour-text { min-inline-size: 0; }
 .tour-text p { max-inline-size: 65ch; line-height: 1.6; margin-block: 1rem; color: var(--muted); }
-.tour-chapter.illustrated { display: grid; align-items: center; gap: clamp(1.4rem, 3.6vw, 3.6rem); }
+.tour-chapter.illustrated { display: grid; align-items: start; gap: clamp(1.4rem, 3.6vw, 3.6rem); }
 .tour-chapter .manual-shot { margin: 0; min-inline-size: 0; }
 .tour-chapter .manual-shot img { max-inline-size: 100%; block-size: auto; }
-.story-meter { margin-block: 2.5rem; display: grid; align-items: center; gap: clamp(1rem, 3vw, 2.5rem); }
+.story-meter { margin-block: 2.5rem; display: grid; align-items: start; gap: clamp(1rem, 3vw, 2.5rem); }
 @media (min-width: 55em) {
     .tour-chapter.illustrated, .story-meter { grid-template-columns: minmax(0,1fr) minmax(0,1fr); }
     .tour-chapter:not(.illustrated) .tour-text {
@@ -436,7 +548,7 @@
 /* Comparison pages */
 .compare-proof {
     display: grid;
-    align-items: center;
+    align-items: start;
     gap: 1.35rem clamp(1.5rem, 5vw, 4rem);
     padding-block-end: clamp(2rem, 5vw, 4rem);
 }
