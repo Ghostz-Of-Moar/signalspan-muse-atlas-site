@@ -1028,3 +1028,56 @@ main .method-choice { font-size: 0.86rem; letter-spacing: 0.01em; }
         .identity-creative-tools, .identity-revision-desk) .identity-head::after,
     .manual-index::after { display: none; }
 }
+
+/* ---------- Fifth pass: chapter plates, phone plates, draft head ---------- */
+/* Manual index. Each chapter card shows a plate in place of a small screenshot.
+   The screenshots have an empty alt text, so no information leaves the page. */
+main .chapter-card[href$="/interface/"] { --chapter-plate: url("/assets/plates/chapter-interface.svg"); }
+main .chapter-card[href$="/genre-selection/"] { --chapter-plate: url("/assets/plates/chapter-genre.svg"); }
+main .chapter-card[href$="/rhyme/"] { --chapter-plate: url("/assets/plates/chapter-rhyme.svg"); }
+main .chapter-card[href$="/flowcharts/"] { --chapter-plate: url("/assets/plates/chapter-flowcharts.svg"); }
+main .chapter-card[href$="/chants/"] { --chapter-plate: url("/assets/plates/chapter-chants.svg"); }
+main .chapter-card[href$="/libraries/"] { --chapter-plate: url("/assets/plates/chapter-libraries.svg"); }
+main .chapter-card[href$="/ar/"] { --chapter-plate: url("/assets/plates/chapter-ar.svg"); }
+@media screen and (forced-colors: none) {
+    main .chapter-card:is([href$="/interface/"], [href$="/genre-selection/"], [href$="/rhyme/"], [href$="/flowcharts/"],
+        [href$="/chants/"], [href$="/libraries/"], [href$="/ar/"]) .chapter-card-preview {
+        background: var(--matte) var(--chapter-plate) center / contain no-repeat;
+    }
+    main .chapter-card:is([href$="/interface/"], [href$="/genre-selection/"], [href$="/rhyme/"], [href$="/flowcharts/"],
+        [href$="/chants/"], [href$="/libraries/"], [href$="/ar/"]) .chapter-card-preview img { display: none; }
+}
+/* The first chapter takes the full row, so seven cards leave no empty cell.
+   The card measures its own width: it goes side by side only when it has the room. */
+main .chapter-cards li:first-child { grid-column: 1 / -1; container: first-chapter / inline-size; }
+@container first-chapter (min-width: 36rem) {
+    main .chapter-card { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); }
+    main .chapter-card-preview { aspect-ratio: auto; min-block-size: 11.5rem; border-block-end: 0; border-inline-end: 1px solid var(--line); }
+    main .chapter-card-copy { align-self: center; padding: 1.5rem 1.6rem; }
+    main .chapter-card h3 { font-size: 1.5rem; }
+}
+
+/* Phones and tablets. The room plate sits between the introduction and the jump links. */
+@media (max-width: 63.99em) {
+    :is(.identity-tour, .identity-compare, .identity-labels, .identity-writing-room, .identity-rhyme-library,
+        .identity-creative-tools, .identity-revision-desk) .identity-head,
+    .manual-index { display: grid; grid-template-columns: minmax(0, 1fr); justify-items: start; }
+    :is(.identity-tour, .identity-compare, .identity-labels, .identity-writing-room, .identity-rhyme-library,
+        .identity-creative-tools, .identity-revision-desk) .identity-head::after,
+    .manual-index::after {
+        content: "";
+        order: 1;
+        inline-size: min(100%, 21rem);
+        aspect-ratio: 7 / 3;
+        margin-block: 0.35rem 0.6rem;
+        background: var(--head-plate) left center / contain no-repeat;
+    }
+    :is(.identity-tour, .identity-compare, .identity-labels, .identity-writing-room, .identity-rhyme-library,
+        .identity-creative-tools, .identity-revision-desk) .identity-head > :is(.room-jumps, .actions, .rhyme-page-nav),
+    .manual-index > .manual-jumps { order: 2; }
+}
+
+/* Home page, "Try it on a draft": the workspace picture hangs on the right edge, in line with the cards below it. */
+@media (min-width: 52em) {
+    main .identity-examples .story-manual-head figure { justify-self: end; }
+}
