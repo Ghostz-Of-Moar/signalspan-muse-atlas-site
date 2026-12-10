@@ -2,6 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <url><loc>https://signalspan.app/</loc></url>
     <url><loc>https://signalspan.app/muse-atlas/</loc></url>
+    <url><loc>https://signalspan.app/muse-atlas/genres/</loc></url>
     <url><loc>https://signalspan.app/muse-atlas/labels/</loc></url>
     <url><loc>https://signalspan.app/muse-atlas/revision-desk/</loc></url>
     <url><loc>https://signalspan.app/muse-atlas/compare/</loc></url>
@@ -11,6 +12,7 @@
     <url><loc>https://signalspan.app/muse-atlas/rhyme-library/</loc></url>
     <url><loc>https://signalspan.app/es/</loc></url>
     <url><loc>https://signalspan.app/muse-atlas/es/</loc></url>
+    <url><loc>https://signalspan.app/muse-atlas/es/genres/</loc></url>
     <url><loc>https://signalspan.app/muse-atlas/es/labels/</loc></url>
     <url><loc>https://signalspan.app/muse-atlas/es/revision-desk/</loc></url>
     <url><loc>https://signalspan.app/muse-atlas/es/compare/</loc></url>
@@ -20,6 +22,7 @@
     <url><loc>https://signalspan.app/muse-atlas/es/rhyme-library/</loc></url>
     <url><loc>https://signalspan.app/fr/</loc></url>
     <url><loc>https://signalspan.app/muse-atlas/fr/</loc></url>
+    <url><loc>https://signalspan.app/muse-atlas/fr/genres/</loc></url>
     <url><loc>https://signalspan.app/muse-atlas/fr/labels/</loc></url>
     <url><loc>https://signalspan.app/muse-atlas/fr/revision-desk/</loc></url>
     <url><loc>https://signalspan.app/muse-atlas/fr/compare/</loc></url>

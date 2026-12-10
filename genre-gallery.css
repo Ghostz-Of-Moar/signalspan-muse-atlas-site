@@ -1,0 +1,79 @@
+/* The editorial gallery uses the typography, ink and border colors of the Muse Atlas pages. */
+.genre-gallery {
+    padding-block: clamp(1.5rem, 4vw, 3.75rem) 4rem;
+}
+.genre-head {
+    display: grid;
+    gap: 1.25rem clamp(2rem, 5vw, 5rem);
+    align-items: end;
+    margin: 1.3rem 0 clamp(1.7rem, 3.5vw, 3.25rem);
+}
+.genre-head h1 { margin: 0; max-inline-size: 14ch; }
+.genre-head .deck { max-inline-size: 54ch; margin: .9rem 0 0; }
+.genre-tools { min-inline-size: 0; }
+.genre-filter label { display: block; font-weight: 650; margin-block-end: .4rem; }
+.genre-input { display: flex; gap: .45rem; }
+.genre-input input, .genre-input button {
+    border: 1px solid var(--line-strong); border-radius: var(--radius-small);
+    background: var(--panel); color: var(--text); font: inherit;
+    min-height: 2.75rem; padding: .45rem .75rem;
+}
+.genre-input input { flex: 1; min-inline-size: 0; width: 100%; }
+.genre-input input::placeholder { color: var(--muted); }
+.genre-input button { cursor: pointer; }
+.genre-filter small, .genre-copy figcaption { color: var(--muted); font-size: .9rem; }
+.genre-filter small { display: block; margin-block: .4rem; }
+.genre-gallery summary { cursor: pointer; min-height: 2.75rem; padding-block: .6rem; color: var(--accent); }
+.genre-gallery summary::marker { font-size: .78em; }
+.genre-jump nav ul { padding-inline-start: 1.1rem; columns: 2 11rem; }
+.genre-jump li { break-inside: avoid; margin-block: .3rem; }
+.genre-gallery :is(summary, a, button, input):focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+#genre-status { margin: 0 0 1rem; }
+#genre-status:empty { margin: 0; }
+#genre-cards { display: grid; grid-template-columns: minmax(0, 1fr); align-items: start; gap: 2rem 1.25rem; }
+.genre-gallery [hidden] { display: none !important; }
+.genre-gallery article { min-width: 0; overflow-wrap: anywhere; scroll-margin-block-start: 1rem; }
+.genre-photo {
+    display: block; width: 100%; height: auto; aspect-ratio: 3/2; object-fit: cover;
+    border-radius: var(--radius-small); border: 1px solid var(--line); background: var(--panel);
+}
+.genre-copy { padding: 1rem .12rem 0; }
+.genre-copy h2 { margin: 0; font-size: clamp(1.5rem, 2.5vw, 2.25rem); }
+.genre-example { margin: .48rem 0 0; color: var(--accent); font-weight: 650; }
+.genre-prompt { margin: .55rem 0 1.15rem; max-inline-size: 56ch; color: var(--text); }
+.genre-copy details { border-block-start: 1px solid var(--line); }
+.genre-copy details[open] { padding-block-end: 1rem; }
+.genre-copy figure { margin: .8rem 0; }
+.genre-shot { display: block; max-width: 100%; height: auto; border: 1px solid var(--line); }
+.genre-copy figcaption { padding-block: .5rem; }
+.genre-options ul { padding-inline-start: 1.25rem; }
+.genre-options li { margin-block: .25rem; }
+.genre-footer { margin-block-start: 3rem; }
+@media (min-width: 47em) {
+    .genre-head { grid-template-columns: minmax(0, 1.25fr) minmax(16rem, .75fr); }
+    #genre-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (min-width: 70em) {
+    #genre-cards { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2.75rem 1.65rem; }
+}
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+    .genre-input button, .genre-gallery summary { transition: color .15s, border-color .15s; }
+    .genre-input button:hover { border-color: var(--accent); }
+    .genre-gallery summary:hover { color: var(--accent-hover); }
+}
+@media (max-width: 40em) {
+    .site-header { position: static; }
+    html { scroll-padding-block-start: .5rem; }
+}
+
+/* Keep family headings visible as cards reflow during a search. */
+.genre-gallery .genre-copy h2 { animation: none; }
+.genre-options ul { list-style: none; padding: 0; }
+.genre-copy .genre-hint { border: 0; }
+.genre-hint summary { color: var(--text); }
+.genre-copy .genre-hint p { color: var(--muted); margin: .1rem 0 .4rem; }
+
+@media (max-width: 25em) {
+    .shell.genre-gallery { width: calc(100% - 24px); }
+    .genre-copy h2 { font-size: 1.25rem; }
+}
