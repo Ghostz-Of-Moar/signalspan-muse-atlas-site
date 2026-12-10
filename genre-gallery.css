@@ -44,7 +44,7 @@
 .genre-copy details { border-block-start: 1px solid var(--line); }
 .genre-copy details[open] { padding-block-end: 1rem; }
 .genre-copy figure { margin: .8rem 0; }
-.genre-shot { display: block; max-width: 100%; height: auto; border: 1px solid var(--line); }
+.genre-shot, .genre-option-shot { display: block; max-width: 100%; height: auto; border: 1px solid var(--line); }
 .genre-copy figcaption { padding-block: .5rem; }
 .genre-options ul { padding-inline-start: 1.25rem; }
 .genre-options li { margin-block: .25rem; }
