@@ -2,7 +2,7 @@
     "use strict";
     const workshop = document.querySelector("[data-workshop]");
     if (!workshop || !globalThis.VerseEngine) return;
-    const {labels, methods} = JSON.parse(workshop.querySelector("[data-workshop-config]").textContent);
+    const {labels, methods, chainSample} = JSON.parse(workshop.querySelector("[data-workshop-config]").textContent);
     const {tokenize, parseDictionary, compare} = globalThis.VerseEngine;
     const input = workshop.querySelector("#verse-input");
     const sample = input.defaultValue;
@@ -43,12 +43,20 @@
                 second.select.focus();
             });
             item.append(use);
+            if (["multi-syllabic-rhyme","multisyllabic-clustering","chain-internal-rhyme","cross-line-internal-rhyme"].includes(item.dataset.rhymeMethod)) {
+                const compareLink = element("a", labels.runAdvanced, "verse-use-method");
+                compareLink.href = "#rhyme-chains";
+                compareLink.addEventListener("click", () => {
+                    if (location.hash === "#rhyme-chains") openAdvancedLink();
+                });
+                item.append(compareLink);
+            }
         }
         for (const select of workshop.querySelectorAll("select")) select.append(group.cloneNode(true));
     }
 
     function parseInput() {
-        input.lang = input.value === sample ? "en" : document.documentElement.lang;
+        input.lang = (input.value === sample || input.value === chainSample) ? "en" : document.documentElement.lang;
         for (const node of workshop.querySelectorAll("[data-poem]")) node.lang = input.lang;
         raw = input.value.split("\n");
         lines = [];
@@ -92,6 +100,10 @@
         const marksByMethod = new Map();
         let selectedPair = -1;
         let pairs = [];
+        let advancedResults = [];
+        const depthControl = section.querySelector("[data-depth]");
+        const depth = () => Number(depthControl.querySelector(":checked").value);
+        depthControl.addEventListener("change", () => render());
 
         function paintWords(marked, interactive) {
             const list = element("ol");
@@ -123,9 +135,67 @@
             poem.replaceChildren(list);
         }
 
+        function advancedEvidence(id, results) {
+            if (!results.length) return;
+            const isChain = id === "chain";
+            evidence.append(element("p", isChain ? labels.selectPath : labels.selectMulti, "verse-hint"));
+            const actions = element("div", undefined, "verse-pairs");
+            results.forEach((entry, index) => {
+                let title;
+                if (isChain) {
+                    const first = entry.links[0].a.line + 1;
+                    const last = entry.links[entry.links.length - 1].b.line + 1;
+                    const kind = entry.links.length > 1 ? labels.chain : labels.bridge;
+                    title = kind + " " + (index + 1) + " · " + labels.lines + " " + first + "–" + last;
+                } else {
+                    const match = [labels.exact, labels.nearOne, labels.nearTwo][entry.distance];
+                    title = entry.a.text + " ↔ " + entry.b.text + " · " + match;
+                }
+                const button = element("button", title);
+                button.type = "button";
+                button.dataset.pair = String(index);
+                actions.append(button);
+            });
+            evidence.append(actions, element("div", undefined, "verse-trace"));
+        }
+
+        function showAdvancedDetail() {
+            const box = evidence.querySelector(".verse-trace");
+            if (!box || selectedPair < 0) return;
+            const entry = advancedResults[selectedPair];
+            const content = document.createDocumentFragment();
+            if (entry.links) {
+                const list = element("ol", undefined, "verse-links");
+                entry.links.forEach(({a, b}, index) => {
+                    const row = element("li");
+                    const button = element("button");
+                    button.type = "button";
+                    button.dataset.hop = String(index);
+                    button.setAttribute("aria-pressed", "false");
+                    button.append(element("span", labels.lines + " " + (a.line + 1) + " → " + (b.line + 1)),
+                        element("strong", a.text + " → " + b.text));
+                    row.append(button);
+                    list.append(row);
+                });
+                content.append(list);
+            } else {
+                content.append(element("p", labels.sounds.replace("{n}", String(depth())), "verse-hint"));
+                const sounds = element("dl", undefined, "verse-sounds");
+                for (const [token, tail] of [[entry.a, entry.leftTail], [entry.b, entry.rightTail]]) {
+                    const row = element("div");
+                    row.append(element("dt", token.text + " · " + labels.line + " " + (token.line + 1)),
+                        element("dd", tail.join(" ")));
+                    sounds.append(row);
+                }
+                content.append(sounds);
+            }
+            box.replaceChildren(content);
+        }
+
         function paintPairs() {
             const visible = selectedPair < 0 ? pairs : [pairs[selectedPair]];
             paintWords(new Set(visible.flat().map(token => token.id)), false);
+            showAdvancedDetail();
             for (const button of evidence.querySelectorAll("[data-pair]")) {
                 button.setAttribute("aria-pressed", String(Number(button.dataset.pair) === selectedPair));
             }
@@ -134,11 +204,13 @@
         function render() {
             const id = select.value;
             const isGuided = guided.has(id);
+            depthControl.hidden = id !== "multi";
             const method = methods[id];
             rule.textContent = isGuided ? select.selectedOptions[0].textContent + " · " + guided.get(id) : method.rule;
             task.textContent = isGuided ? labels.guidedHelp : method.try;
             selectedPair = -1;
             pairs = [];
+            advancedResults = [];
             evidence.replaceChildren();
             poem.replaceChildren();
             let status = problem;
@@ -148,10 +220,18 @@
                 paintWords(marked, true);
                 status = labels.marked + " · " + marked.size;
             } else if (!problem && (id === "opening" || dictionary)) {
-                const result = compare(lines, id, dictionary);
+                const result = compare(lines, id, dictionary, depth());
                 pairs = result.pairs;
                 status = pairs.length ? labels.connections + " · " + pairs.length : labels.none;
-                if (pairs.length) {
+                if (id === "multi" || id === "chain") {
+                    const chain = id === "chain";
+                    advancedResults = chain ? result.chains : result.matches;
+                    pairs = advancedResults.map(entry => chain ? entry.links.flatMap(link => [link.a, link.b]) : [entry.a, entry.b]);
+                    selectedPair = pairs.length ? 0 : -1;
+                    status = pairs.length ? (chain ? labels.routes : labels.connections) + " · " + pairs.length
+                        : (chain ? labels.chainEmpty : labels.multiEmpty.replace("{n}", String(depth())));
+                    advancedEvidence(id, advancedResults);
+                } else if (pairs.length) {
                     evidence.append(element("p", labels.pairHelp, "verse-hint"));
                     const actions = element("div", undefined, "verse-pairs");
                     pairs.forEach(([a,b], index) => {
@@ -186,10 +266,21 @@
         }
 
         evidence.addEventListener("click", event => {
+            const hop = event.target.closest("[data-hop]");
+            if (hop) {
+                const isolate = hop.getAttribute("aria-pressed") === "false";
+                for (const button of evidence.querySelectorAll("[data-hop]")) {
+                    button.setAttribute("aria-pressed", String(isolate && button === hop));
+                }
+                const link = advancedResults[selectedPair].links[Number(hop.dataset.hop)];
+                const tokens = isolate ? [link.a, link.b] : pairs[selectedPair];
+                paintWords(new Set(tokens.map(token => token.id)), false);
+                return;
+            }
             const button = event.target.closest("[data-pair]");
             if (!button) return;
             const index = Number(button.dataset.pair);
-            selectedPair = index === selectedPair ? -1 : index;
+            selectedPair = index === selectedPair && !advancedResults.length ? -1 : index;
             paintPairs();
         });
         poem.addEventListener("click", event => {
@@ -239,15 +330,46 @@
         active = true;
         changeVerse();
     });
-    workshop.querySelector("[data-sample]").addEventListener("click", () => {
-        if (input.value !== sample) {
-            if (draft === null) draft = input.value;
+    function chooseAdvanced() {
+        panes[0].select.value = "multi";
+        panes[1].select.value = "chain";
+        active = true;
+    }
+
+    function useExample(text) {
+        if (input.value === text) return;
+        if (draft === null && input.value !== sample && input.value !== chainSample) {
+            draft = input.value;
             restore.hidden = false;
-            input.value = sample;
-            changeVerse();
         }
+        input.value = text;
+        for (const pane of panes) pane.marksByMethod.clear();
+    }
+
+    workshop.querySelector("[data-compare-advanced]").addEventListener("click", () => {
+        chooseAdvanced();
+        update();
+        panes[0].select.focus();
+    });
+    workshop.querySelector("[data-chain-example]").addEventListener("click", () => {
+        chooseAdvanced();
+        panes[0].select.closest("[data-pane]").querySelector('[data-depth] input[value="2"]').checked = true;
+        useExample(chainSample);
+        update();
         input.focus();
     });
+    workshop.querySelector("[data-sample]").addEventListener("click", () => {
+        useExample(sample);
+        update();
+        input.focus();
+    });
+    function openAdvancedLink() {
+        if (location.hash !== "#rhyme-chains") return;
+        chooseAdvanced();
+        if (input.value === sample && draft === null) useExample(chainSample);
+        update();
+    }
+    window.addEventListener("hashchange", openAdvancedLink);
     restore.addEventListener("click", () => {
         if (draft !== null) input.value = draft;
         draft = null;
@@ -257,7 +379,9 @@
     });
     workshop.querySelector("[data-editor]").hidden = false;
     workshop.querySelector("[data-static]").hidden = true;
-    update();
+    workshop.querySelector("[data-chain-static]").hidden = true;
+    if (location.hash === "#rhyme-chains") openAdvancedLink();
+    else update();
     if ("IntersectionObserver" in window) {
         const observer = new IntersectionObserver(entries => {
             if (entries.some(entry => entry.isIntersecting)) {

@@ -90,7 +90,124 @@
     return chosen;
   }
 
-  function compare(lines, method, dict) {
+  // The two-syllable window follows Muse's sound search. Longer windows use the same distance.
+  function multiReading(lines, dict, depth) {
+    const eligible = [];
+    const seen = new Set();
+    for (const token of lines.flat()) {
+      if (seen.has(token.key)) continue;
+      seen.add(token.key);
+      const phones = dict.get(token.key);
+      if (!phones) continue;
+      let vowels = 0;
+      for (let i = phones.length - 1; i >= 0; i--) {
+        if (!VOWEL.test(phones[i])) continue;
+        if (++vowels === depth) {
+          eligible.push({token, tail: phones.slice(i).map(phone => phone.replace(/\d$/, ""))});
+          break;
+        }
+      }
+    }
+    /** Capped phoneme-level Levenshtein distance; 3 means "not a match". */
+    const distance = (left, right) => {
+      if (Math.abs(left.length - right.length) > 2) return 3;
+      let previous = Array.from({ length: right.length + 1 }, (_, index) => index);
+      for (let i = 0; i < left.length; i += 1) {
+        const current = [i + 1];
+        let rowMinimum = current[0];
+        for (let j = 0; j < right.length; j += 1) {
+          current[j + 1] = Math.min(
+            previous[j] + Number(left[i] !== right[j]),
+            previous[j + 1] + 1,
+            current[j] + 1,
+          );
+          rowMinimum = Math.min(rowMinimum, current[j + 1]);
+        }
+        if (rowMinimum > 2) return 3;
+        previous = current;
+      }
+      return previous[right.length];
+    };
+
+    // Input order breaks ties. Each distinct word pair gets one place in a reading.
+    const buckets = [[], [], []];
+    for (let i = 0; i < eligible.length; i++) {
+      for (let j = i + 1; j < eligible.length; j++) {
+        const left = eligible[i], right = eligible[j];
+        const edit = distance(left.tail, right.tail);
+        if (edit <= 2 && buckets[edit].length < 10) {
+          buckets[edit].push({a: left.token, b: right.token, distance: edit,
+            leftTail: left.tail, rightTail: right.tail});
+        }
+      }
+    }
+    return buckets.flat().slice(0, 10);
+  }
+
+  // A bridge runs from a non-final word to a non-final word on the very next line.
+  function chainReading(lines, dict) {
+    const tails = new Map();
+    function tailFor(token) {
+      if (!tails.has(token.key)) {
+        const phones = dict.get(token.key);
+        const tail = phones && stressedEnding(phones);
+        tails.set(token.key, tail ? tail.join(" ") : null);
+      }
+      return tails.get(token.key);
+    }
+
+    const routes = [];
+    let continuations = [];
+    // For each arrival position, retain the longest route that can continue
+    // from there or later. This avoids expanding every combination of bridges.
+    for (let i = lines.length - 2; i >= 0; i--) {
+      const from = lines[i].slice(0, -1);
+      const to = lines[i + 1].slice(0, -1);
+      const arrivalsByTail = new Map();
+      to.forEach((token, index) => {
+        const tail = tailFor(token);
+        if (!tail) return;
+        if (!arrivalsByTail.has(tail)) arrivalsByTail.set(tail, []);
+        arrivalsByTail.get(tail).push(index);
+      });
+      const starts = new Array(from.length);
+      for (let j = from.length - 1; j >= 0; j--) {
+        let best = null;
+        const a = from[j];
+        for (const k of arrivalsByTail.get(tailFor(a)) || []) {
+          const b = to[k];
+          if (a.key === b.key) continue;
+          const next = continuations[k];
+          const route = {a, b, next, length: 1 + (next ? next.length : 0)};
+          routes.push(route);
+          if (!best || route.length > best.length) best = route;
+        }
+        const later = starts[j + 1];
+        starts[j] = later && (!best || later.length > best.length) ? later : best;
+      }
+      continuations = starts;
+    }
+
+    routes.sort((x, y) => y.length - x.length || x.a.line - y.a.line ||
+      x.a.start - y.a.start || x.b.start - y.b.start);
+    const selected = [];
+    const covered = new Set();
+    for (const route of routes) {
+      const links = [];
+      const keys = [];
+      for (let step = route; step; step = step.next) {
+        links.push({a: step.a, b: step.b});
+        keys.push(step.a.id + ">" + step.b.id);
+      }
+      if (keys.every(key => covered.has(key))) continue;
+      keys.forEach(key => covered.add(key));
+      selected.push({links});
+      if (selected.length === 6) break;
+    }
+    return selected;
+  }
+
+  function compare(lines, method, dict, depth = 2) {
     const all = lines.flat();
     const unknown = [];
     const unknownKeys = new Set();
@@ -104,6 +221,9 @@
         }
       }
     }
+
+    if (method === "multi") return {pairs: [], matches: multiReading(lines, dict, depth), unknown};
+    if (method === "chain") return {pairs: [], chains: chainReading(lines, dict), unknown};
 
     let pool = all;
     if (method === "end") pool = lines.filter(line => line.length).map(line => line[line.length - 1]);
