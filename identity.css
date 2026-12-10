@@ -416,3 +416,19 @@
         hyphens: auto;
     }
 }
+
+.session-set { padding-block: clamp(2rem, 4vw, 4rem); }
+.session-set h2, .writer-session h3 { text-wrap: balance; }
+.writer-session { display: grid; gap: 1.15rem 3rem; border-block-start: 1px solid var(--line); padding-block: clamp(1.5rem, 4vw, 3rem); scroll-margin-block-start: 1.25rem; }
+.session-set > h2 { margin-block-end: 1rem; }
+.writer-session h3 { font: 400 clamp(1.55rem, 1.3rem + 1vw, 2.5rem)/1.12 var(--serif); }
+.writer-session p { margin-block: 0.65rem; line-height: 1.6; }
+.session-scene, .session-move { min-inline-size: 0; }
+.session-scene > p, .session-move > p { color: var(--muted); }
+.writer-session blockquote { margin: 1rem 0 0; border-inline-start: 2px solid var(--accent); padding-inline-start: 1rem; }
+.writer-session blockquote p { font: 400 clamp(1.15rem, 1rem + 0.8vw, 1.65rem)/1.35 var(--serif); margin-block: 0.2rem; }
+.writer-session summary { cursor: pointer; padding: 0.65rem 0; min-block-size: 2.75rem; color: var(--accent); font-weight: 650; }
+.writer-session summary:focus-visible { outline: 2px solid var(--accent-hover); outline-offset: 2px; }
+.writer-session details { margin-block: 0.7rem; }
+.session-shortcut { display: inline-block; padding-block: 0.6rem; }
+@media (min-width: 56em) { .writer-session { grid-template-columns: minmax(0,1fr) minmax(0,1fr); } }
