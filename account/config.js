@@ -2,6 +2,6 @@
 export const accountConfig = Object.freeze({
     siteOrigin: 'https://signalspan.app',
     projectUrl: 'https://kcwshpiihwgrhckzfezw.supabase.co',
-    publishableKey: null,
-    verifiedProviders: Object.freeze([]),
+    publishableKey: 'sb_publishable_L8_MAlz6TLrf6SNICkeghg_EZjRi1S6',
+    verifiedProviders: Object.freeze(['google']),
 });
