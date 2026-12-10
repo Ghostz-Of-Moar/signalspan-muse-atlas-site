@@ -927,3 +927,104 @@ nothing for a screen reader to read, and no page markup to keep in step.
     .post-list article::before { display: none; }
     .article-head { background: none; }
 }
+
+/* ---------- Fourth pass: room plates, jump chips, lesson rhythm ---------- */
+
+/* Each room of the site has one plate beside its title on a wide screen. A phone gets the text first. */
+.identity-tour { --head-plate: url("/assets/plates/head-tour.svg"); }
+.identity-compare { --head-plate: url("/assets/plates/head-compare.svg"); }
+.identity-labels { --head-plate: url("/assets/plates/head-labels.svg"); }
+.identity-writing-room { --head-plate: url("/assets/plates/head-writing.svg"); }
+.identity-rhyme-library { --head-plate: url("/assets/plates/head-rhyme.svg"); }
+.identity-creative-tools { --head-plate: url("/assets/plates/head-tools.svg"); }
+.identity-revision-desk { --head-plate: url("/assets/plates/head-revision.svg"); }
+.manual-index { --head-plate: url("/assets/plates/head-manual.svg"); }
+@media (min-width: 64em) {
+    :is(.identity-tour, .identity-compare, .identity-labels, .identity-writing-room, .identity-rhyme-library,
+        .identity-creative-tools, .identity-revision-desk) .identity-head,
+    .manual-index {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) minmax(0, 27rem);
+        column-gap: clamp(2rem, 5vw, 4.5rem);
+        align-content: start;
+        justify-items: start;
+    }
+    :is(.identity-tour, .identity-compare, .identity-labels, .identity-writing-room, .identity-rhyme-library,
+        .identity-creative-tools, .identity-revision-desk) .identity-head > *,
+    .manual-index > * { grid-column: 1; }
+    :is(.identity-tour, .identity-compare, .identity-labels, .identity-writing-room, .identity-rhyme-library,
+        .identity-creative-tools, .identity-revision-desk) .identity-head::after,
+    .manual-index::after {
+        content: "";
+        grid-column: 2;
+        grid-row: 1 / span 6;
+        align-self: center;
+        justify-self: end;
+        inline-size: 100%;
+        aspect-ratio: 7 / 3;
+        background: var(--head-plate) center / contain no-repeat;
+    }
+}
+
+/* A manual chapter carries the manual plate beside its title; a rhyme page carries the rhyme plate. */
+.manual-article { --cover: url("/assets/plates/head-manual.svg"); }
+.manual-article:is(.rhyme-field-guide, :has([data-manual-chapter="rhyme"])) { --cover: url("/assets/plates/head-rhyme.svg"); }
+
+/* Jump links at the top of a room: one row of quiet chips, not a paragraph of underlined links. */
+main :is(.room-jumps, .manual-jumps, .rhyme-page-nav, .method-menu ul) {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+main :is(.room-jumps, .manual-jumps, .rhyme-page-nav, .method-menu) a {
+    min-block-size: 2.75rem;
+    padding: 0.3rem 0.85rem;
+    border: 1px solid var(--line-strong);
+    border-radius: var(--radius-small);
+    background: color-mix(in oklab, var(--panel) 55%, transparent);
+    color: var(--text);
+    font-size: 0.95rem;
+    line-height: 1.25;
+    text-decoration: none;
+}
+main :is(.room-jumps, .manual-jumps, .rhyme-page-nav, .method-menu) a:is(:hover, :focus-visible) {
+    border-color: var(--accent);
+    background: color-mix(in oklab, var(--accent) 10%, transparent);
+    color: var(--accent-hover);
+    text-decoration: none;
+}
+@media (pointer: fine) {
+    main :is(.room-jumps, .manual-jumps, .rhyme-page-nav, .method-menu) a { min-block-size: 2.25rem; }
+}
+main .method-menu li { margin: 0; }
+
+/* The A&R session title uses the section scale and keeps clear of the text under it. */
+main .ar-heading h2 {
+    font-size: clamp(1.9rem, 1.4rem + 2.2vw, 3rem);
+    line-height: 1.1;
+    margin-block-end: 0.75rem;
+    text-wrap: balance;
+}
+
+/* Rhyme lessons: the two notes at the top read as notes, and each method gets room to start. */
+main .method-intro { display: grid; gap: 0.55rem; padding-block: 1.1rem 0.5rem; color: var(--muted); }
+main .method-intro p { margin: 0; }
+main .method-lesson { padding-block: clamp(2rem, 4vw, 3.25rem) clamp(2.25rem, 4.5vw, 3.5rem); }
+main .method-lesson h2 { text-wrap: balance; }
+main .method-choice { font-size: 0.86rem; letter-spacing: 0.01em; }
+
+@media (prefers-reduced-motion: no-preference) {
+    :is(.identity-tour, .identity-compare, .identity-labels, .identity-writing-room, .identity-rhyme-library,
+        .identity-creative-tools, .identity-revision-desk) .identity-head::after,
+    .manual-index::after { animation: rise-in var(--dur-entrance) var(--ease-enter) 320ms backwards; }
+    main :is(.room-jumps, .manual-jumps, .rhyme-page-nav, .method-menu) a {
+        transition: border-color var(--dur-fast) ease-out, background-color var(--dur-fast) ease-out,
+            color var(--dur-fast) ease-out, scale var(--dur-fast) ease-out;
+    }
+    main :is(.room-jumps, .manual-jumps, .rhyme-page-nav, .method-menu) a:active { scale: 0.97; }
+}
+@media (forced-colors: active), print {
+    :is(.identity-tour, .identity-compare, .identity-labels, .identity-writing-room, .identity-rhyme-library,
+        .identity-creative-tools, .identity-revision-desk) .identity-head::after,
+    .manual-index::after { display: none; }
+}
