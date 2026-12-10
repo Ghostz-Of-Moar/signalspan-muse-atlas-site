@@ -645,3 +645,53 @@ These rules sit near the top of the file. Later page rules stay as they were.
     font: 400 1.08rem/1.5 var(--serif);
 }
 .ar-step .app-walk { margin-block: 0; }
+
+/* Keep the lyric next to the action that changes it. */
+.intro-paths { margin-block: 1rem .4rem; }
+.intro-directory {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: .2rem 1.15rem;
+}
+.intro-directory a { min-block-size: 2.75rem; align-content: center; }
+.scene-feature {
+    display: grid;
+    gap: clamp(1.3rem, 4vw, 3.5rem);
+    align-items: center;
+}
+.scene-feature-art img {
+    display: block;
+    inline-size: 100%;
+    block-size: auto;
+    border-radius: var(--radius-small);
+}
+.scene-feature-text h2 { max-inline-size: 17ch; }
+.scene-feature-text > p:not(.eyebrow) { max-inline-size: 44ch; margin-block: 1rem; }
+.scene-capture { margin-block-start: .8rem; border-block-start: 1px solid var(--line); }
+.scene-capture summary { cursor: pointer; color: var(--accent); align-content: center; min-block-size: 2.75rem; }
+.scene-capture img { display: block; max-inline-size: 100%; block-size: auto; margin-block: .8rem; }
+@media (min-width: 55em) {
+    .scene-feature { grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); }
+}
+@media (max-width: 55.99em) {
+    .identity-home .identity-head { padding-block: 1.4rem; }
+    .identity-home .identity-head::after { max-inline-size: 15rem; margin-block-start: .6rem; }
+    .identity-home .identity-products { padding-block-start: 1.1rem; }
+    .identity-home .identity-product { display: grid; justify-content: stretch; }
+    .identity-home .identity-product .button { justify-self: start; }
+    .identity-home .identity-product::before { order: 1; max-inline-size: 18rem; inline-size: 100%; }
+    .identity-muse .identity-head { padding-block-start: 1rem; }
+    .identity-muse .identity-intro { gap: 1rem; }
+    .identity-muse .identity-intro .deck { margin-block-start: .6rem; }
+    .identity-muse .intro-trial { min-inline-size: 0; }
+}
+@media (max-width: 26em) {
+    .identity-home .identity-head h1 { font-size: clamp(1.5rem, calc(.85rem + 7vw), 2.3rem); }
+    .identity-home .site-header { position: static; }
+    .identity-home .identity-head::after { max-inline-size: 12rem; }
+}
+
+@media (min-width: 56em) {
+    .identity-home .identity-head { padding-block: clamp(2.5rem, 5vw, 4rem); }
+}

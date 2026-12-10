@@ -15,7 +15,7 @@
     <meta property="og:description" content="La versión preliminar para Mac ofrece 218 opciones en 13 familias de géneros. Cada escena ilustrada explora una de esas opciones. Busca un detalle, una voz o un verso que puedas llevar a tu borrador.">
     <meta property="og:url" content="https://signalspan.app/muse-atlas/es/genres/">
     <meta property="og:image" content="https://signalspan.app/assets/genres/pop-1280.webp">
-    <meta property="og:image:alt" content="Una cantante sostiene una hoja con la letra y extiende la mano. Dos bailarines le responden cantando mientras dan un paso.">
+    <meta property="og:image:alt" content="La cantante de traje color ciruela sostiene la letra con una mano y da la entrada con la otra. Dos bailarines le responden cantando en pleno paso.">
     <link rel="alternate" hreflang="en" href="https://signalspan.app/muse-atlas/genres/">
     <link rel="alternate" hreflang="es" href="https://signalspan.app/muse-atlas/es/genres/">
     <link rel="alternate" hreflang="fr" href="https://signalspan.app/muse-atlas/fr/genres/">
@@ -44,17 +44,21 @@
                 <div class="genre-filter" hidden>
                     <label for="genre-search">Busca un género</label>
                     <div class="genre-input"><input id="genre-search" type="search" aria-describedby="genre-help"
-                        aria-controls="genre-cards" placeholder="Shoegaze, rock…">
+                        aria-controls="genre-exact genre-cards" placeholder="Shoegaze, rock…">
                         <button type="button" id="genre-clear" hidden>Borra la búsqueda</button></div>
-                    <small id="genre-help">Busca por el nombre que aparece en la aplicación, como «Shoegaze», o por el nombre de la familia en tu idioma.</small>
+                    <small id="genre-help">Busca por el nombre del género o de su familia. Prueba «Shoegaze», «rock independiente» o «Jazz y blues».</small>
                 </div>
                 <details class="genre-jump"><summary>Busca una familia de géneros</summary>
                     <nav aria-label="Busca una familia de géneros"><ul><li><a href="#pop">Pop y pop global</a></li><li><a href="#rock">Rock y música alternativa</a></li><li><a href="#metal">Metal y música pesada</a></li><li><a href="#rap">Rap y ritmo hablado</a></li><li><a href="#soul">R&amp;B, soul y funk</a></li><li><a href="#electronic">Música electrónica y de baile</a></li><li><a href="#jazz">Jazz y blues</a></li><li><a href="#folk">Folk, country y música acústica</a></li><li><a href="#latin">Música de América Latina y el Caribe</a></li><li><a href="#africa">Escenas y tradiciones musicales africanas</a></li><li><a href="#regional">Enfoques de Asia, Oriente Medio y otras regiones</a></li><li><a href="#stage">Música clásica, de cine y escénica</a></li><li><a href="#ambient">Ambient y música experimental</a></li></ul></nav></details>
             </div>
         </header>
         <p id="genre-status" role="status" data-matches="Opciones encontradas" data-none="No hay géneros que coincidan. Borra la búsqueda para ver todas las opciones."></p>
+        <section id="genre-exact" class="genre-exact" aria-labelledby="genre-exact-name" hidden>
+            <div><h2 id="genre-exact-name" lang="en"></h2><p class="genre-exact-hint"></p></div>
+            <div class="genre-exact-proof"></div>
+        </section>
         <div id="genre-cards"><article id="pop" data-genre-card="pop" aria-labelledby="family-pop">
-        <img class="genre-photo" src="/assets/genres/pop-800.webp" srcset="/assets/genres/pop-448.webp 448w, /assets/genres/pop-800.webp 800w, /assets/genres/pop-1280.webp 1280w" sizes="(min-width: 70em) min(30vw, 25rem), (min-width: 47em) 45vw, 92vw" width="800" height="533" decoding="async" fetchpriority="high" alt="Una cantante sostiene una hoja con la letra y extiende la mano. Dos bailarines le responden cantando mientras dan un paso.">
+        <img class="genre-photo" src="/assets/genres/pop-800.webp" srcset="/assets/genres/pop-448.webp 448w, /assets/genres/pop-800.webp 800w, /assets/genres/pop-1280.webp 1280w" sizes="(min-width: 70em) min(30vw, 25rem), (min-width: 47em) 45vw, 92vw" width="800" height="533" decoding="async" fetchpriority="high" alt="La cantante de traje color ciruela sostiene la letra con una mano y da la entrada con la otra. Dos bailarines le responden cantando en pleno paso.">
         <div class="genre-copy">
             <h2 id="family-pop">Pop y pop global</h2>
             <p class="genre-example">En la fotografía · <span lang="en">K-pop · dance focus</span></p>
@@ -132,7 +136,7 @@
         <figure><img class="genre-option-shot" src="/assets/genres/picker/p-pop.png" width="1054" height="670"
             loading="lazy" decoding="async" alt="El selector Genre &amp; mood muestra P-pop y la sugerencia de escritura correspondiente.">
             <figcaption>Versión preliminar para Mac · Interfaz en inglés · <a class="genre-option-capture" href="/assets/genres/picker/p-pop.png">Abrir la captura a tamaño completo</a></figcaption>
-        </figure></details></li><li data-option="indie-pop"><details class="genre-hint">
+        </figure></details></li><li data-option="indie-pop" data-aliases="pop independiente"><details class="genre-hint">
         <summary lang="en">Indie pop</summary><p>Conserva un detalle íntimo en la letra. Dale a la frase gancho un lugar claro al que volver.</p>
         <figure><img class="genre-option-shot" src="/assets/genres/picker/indie-pop.png" width="1054" height="670"
             loading="lazy" decoding="async" alt="El selector Genre &amp; mood muestra Indie pop y la sugerencia de escritura correspondiente.">
@@ -182,7 +186,7 @@
         <figure><img class="genre-option-shot" src="/assets/genres/picker/baroque-pop.png" width="1054" height="670"
             loading="lazy" decoding="async" alt="El selector Genre &amp; mood muestra Baroque pop y la sugerencia de escritura correspondiente.">
             <figcaption>Versión preliminar para Mac · Interfaz en inglés · <a class="genre-option-capture" href="/assets/genres/picker/baroque-pop.png">Abrir la captura a tamaño completo</a></figcaption>
-        </figure></details></li><li data-option="latin-pop"><details class="genre-hint">
+        </figure></details></li><li data-option="latin-pop" data-aliases="pop latino"><details class="genre-hint">
         <summary lang="en">Latin pop</summary><p>Parte de una referencia rítmica concreta y decide cómo quieres frasear en el idioma de la letra. Hay varios grooves posibles.</p>
         <figure><img class="genre-option-shot" src="/assets/genres/picker/latin-pop.png" width="1054" height="670"
             loading="lazy" decoding="async" alt="El selector Genre &amp; mood muestra Latin pop y la sugerencia de escritura correspondiente.">
@@ -190,7 +194,7 @@
         </figure></details></li></ul>
             </details>
         </div></article><article id="rock" data-genre-card="rock" aria-labelledby="family-rock">
-        <img class="genre-photo" src="/assets/genres/rock-800.webp" srcset="/assets/genres/rock-448.webp 448w, /assets/genres/rock-800.webp 800w, /assets/genres/rock-1280.webp 1280w" sizes="(min-width: 70em) min(30vw, 25rem), (min-width: 47em) 45vw, 92vw" width="800" height="533" decoding="async" loading="lazy" alt="En un garaje, un guitarrista escucha a su compañera probar un verso, con el lápiz sobre el cuaderno. Una rueda de bicicleta proyecta su sombra en la pared.">
+        <img class="genre-photo" src="/assets/genres/rock-800.webp" srcset="/assets/genres/rock-448.webp 448w, /assets/genres/rock-800.webp 800w, /assets/genres/rock-1280.webp 1280w" sizes="(min-width: 70em) min(30vw, 25rem), (min-width: 47em) 45vw, 92vw" width="800" height="533" decoding="async" loading="lazy" alt="En un garaje, una letrista de rojo prueba un verso, con el lápiz sobre el cuaderno. Un guitarrista la escucha bajo la sombra de una rueda de bicicleta.">
         <div class="genre-copy">
             <h2 id="family-rock">Rock y música alternativa</h2>
             <p class="genre-example">En la fotografía · <span lang="en">Indie rock</span></p>
@@ -208,22 +212,22 @@
         <figure><img class="genre-option-shot" src="/assets/genres/picker/rock.png" width="1054" height="670"
             loading="lazy" decoding="async" alt="El selector Genre &amp; mood muestra Rock y la sugerencia de escritura correspondiente.">
             <figcaption>Versión preliminar para Mac · Interfaz en inglés · <a class="genre-option-capture" href="/assets/genres/picker/rock.png">Abrir la captura a tamaño completo</a></figcaption>
-        </figure></details></li><li data-option="alternative-rock"><details class="genre-hint">
+        </figure></details></li><li data-option="alternative-rock" data-aliases="rock alternativo"><details class="genre-hint">
         <summary lang="en">Alternative rock</summary><p>Prueba una estrofa contenida y un estribillo más desnudo. Decide dónde cambia el punto de vista de la letra.</p>
         <figure><img class="genre-option-shot" src="/assets/genres/picker/alternative-rock.png" width="1054" height="670"
             loading="lazy" decoding="async" alt="El selector Genre &amp; mood muestra Alternative rock y la sugerencia de escritura correspondiente.">
             <figcaption>Versión preliminar para Mac · Interfaz en inglés · <a class="genre-option-capture" href="/assets/genres/picker/alternative-rock.png">Abrir la captura a tamaño completo</a></figcaption>
-        </figure></details></li><li data-option="indie-rock"><details class="genre-hint">
+        </figure></details></li><li data-option="indie-rock" data-aliases="rock independiente"><details class="genre-hint">
         <summary lang="en">Indie rock</summary><p>Parte de un gesto de guitarra o de ritmo que destaque y de una imagen que solo usarías en esta canción.</p>
         <figure><img class="genre-option-shot" src="/assets/genres/rock-picker.png" width="1054" height="670"
             loading="lazy" decoding="async" alt="El selector Genre &amp; mood muestra Indie rock y la sugerencia de escritura correspondiente.">
             <figcaption>Versión preliminar para Mac · Interfaz en inglés · <a class="genre-option-capture" href="/assets/genres/rock-picker.png">Abrir la captura a tamaño completo</a></figcaption>
-        </figure></details></li><li data-option="classic-rock"><details class="genre-hint">
+        </figure></details></li><li data-option="classic-rock" data-aliases="rock clásico"><details class="genre-hint">
         <summary lang="en">Classic rock</summary><p>Dale una función a las respuestas instrumentales entre frases vocales. Haz que conduzcan a un regreso reconocible.</p>
         <figure><img class="genre-option-shot" src="/assets/genres/picker/classic-rock.png" width="1054" height="670"
             loading="lazy" decoding="async" alt="El selector Genre &amp; mood muestra Classic rock y la sugerencia de escritura correspondiente.">
             <figcaption>Versión preliminar para Mac · Interfaz en inglés · <a class="genre-option-capture" href="/assets/genres/picker/classic-rock.png">Abrir la captura a tamaño completo</a></figcaption>
-        </figure></details></li><li data-option="hard-rock"><details class="genre-hint">
+        </figure></details></li><li data-option="hard-rock" data-aliases="rock duro"><details class="genre-hint">
         <summary lang="en">Hard rock</summary><p>Prueba un riff contundente y entradas vocales breves. Deja espacio para que cada sonido tenga peso.</p>
         <figure><img class="genre-option-shot" src="/assets/genres/picker/hard-rock.png" width="1054" height="670"
             loading="lazy" decoding="async" alt="El selector Genre &amp; mood muestra Hard rock y la sugerencia de escritura correspondiente.">
@@ -268,12 +272,12 @@
         <figure><img class="genre-option-shot" src="/assets/genres/picker/grunge.png" width="1054" height="670"
             loading="lazy" decoding="async" alt="El selector Genre &amp; mood muestra Grunge y la sugerencia de escritura correspondiente.">
             <figcaption>Versión preliminar para Mac · Interfaz en inglés · <a class="genre-option-capture" href="/assets/genres/picker/grunge.png">Abrir la captura a tamaño completo</a></figcaption>
-        </figure></details></li><li data-option="psychedelic-rock"><details class="genre-hint">
+        </figure></details></li><li data-option="psychedelic-rock" data-aliases="rock psicodélico"><details class="genre-hint">
         <summary lang="en">Psychedelic rock</summary><p>Después de explorar otras texturas, vuelve a un motivo reconocible para que el pasaje conserve un centro.</p>
         <figure><img class="genre-option-shot" src="/assets/genres/picker/psychedelic-rock.png" width="1054" height="670"
             loading="lazy" decoding="async" alt="El selector Genre &amp; mood muestra Psychedelic rock y la sugerencia de escritura correspondiente.">
             <figcaption>Versión preliminar para Mac · Interfaz en inglés · <a class="genre-option-capture" href="/assets/genres/picker/psychedelic-rock.png">Abrir la captura a tamaño completo</a></figcaption>
-        </figure></details></li><li data-option="progressive-rock"><details class="genre-hint">
+        </figure></details></li><li data-option="progressive-rock" data-aliases="rock progresivo"><details class="genre-hint">
         <summary lang="en">Progressive rock</summary><p>Traza movimientos de distinto carácter y las ideas que vuelven de uno a otro. Añade después los cambios de compás o de armonía que necesites.</p>
         <figure><img class="genre-option-shot" src="/assets/genres/picker/progressive-rock.png" width="1054" height="670"
             loading="lazy" decoding="async" alt="El selector Genre &amp; mood muestra Progressive rock y la sugerencia de escritura correspondiente.">
@@ -306,7 +310,7 @@
         </figure></details></li></ul>
             </details>
         </div></article><article id="metal" data-genre-card="metal" aria-labelledby="family-metal">
-        <img class="genre-photo" src="/assets/genres/metal-800.webp" srcset="/assets/genres/metal-448.webp 448w, /assets/genres/metal-800.webp 800w, /assets/genres/metal-1280.webp 1280w" sizes="(min-width: 70em) min(30vw, 25rem), (min-width: 47em) 45vw, 92vw" width="800" height="533" decoding="async" loading="lazy" alt="Una cantante levanta una mano y sostiene la letra con la otra. El baterista la mira con las baquetas suspendidas sobre la caja.">
+        <img class="genre-photo" src="/assets/genres/metal-800.webp" srcset="/assets/genres/metal-448.webp 448w, /assets/genres/metal-800.webp 800w, /assets/genres/metal-1280.webp 1280w" sizes="(min-width: 70em) min(30vw, 25rem), (min-width: 47em) 45vw, 92vw" width="800" height="533" decoding="async" loading="lazy" alt="En blanco y negro, una cantante sostiene la letra de una canción y alza una mano. El baterista la mira con las baquetas suspendidas sobre la caja.">
         <div class="genre-copy">
             <h2 id="family-metal">Metal y música pesada</h2>
             <p class="genre-example">En la fotografía · <span lang="en">Doom metal</span></p>
@@ -349,12 +353,12 @@
         <figure><img class="genre-option-shot" src="/assets/genres/picker/power-metal.png" width="1054" height="670"
             loading="lazy" decoding="async" alt="El selector Genre &amp; mood muestra Power metal y la sugerencia de escritura correspondiente.">
             <figcaption>Versión preliminar para Mac · Interfaz en inglés · <a class="genre-option-capture" href="/assets/genres/picker/power-metal.png">Abrir la captura a tamaño completo</a></figcaption>
-        </figure></details></li><li data-option="symphonic-metal"><details class="genre-hint">
+        </figure></details></li><li data-option="symphonic-metal" data-aliases="metal sinfónico"><details class="genre-hint">
         <summary lang="en">Symphonic metal</summary><p>Define qué hacen la voz, la base rítmica pesada y la respuesta orquestal antes de superponerlas.</p>
         <figure><img class="genre-option-shot" src="/assets/genres/picker/symphonic-metal.png" width="1054" height="670"
             loading="lazy" decoding="async" alt="El selector Genre &amp; mood muestra Symphonic metal y la sugerencia de escritura correspondiente.">
             <figcaption>Versión preliminar para Mac · Interfaz en inglés · <a class="genre-option-capture" href="/assets/genres/picker/symphonic-metal.png">Abrir la captura a tamaño completo</a></figcaption>
-        </figure></details></li><li data-option="progressive-metal"><details class="genre-hint">
+        </figure></details></li><li data-option="progressive-metal" data-aliases="metal progresivo"><details class="genre-hint">
         <summary lang="en">Progressive metal</summary><p>Dale una función a cada movimiento y marca el motivo que enlaza las secciones cuando cambian.</p>
         <figure><img class="genre-option-shot" src="/assets/genres/picker/progressive-metal.png" width="1054" height="670"
             loading="lazy" decoding="async" alt="El selector Genre &amp; mood muestra Progressive metal y la sugerencia de escritura correspondiente.">
@@ -382,7 +386,7 @@
         </figure></details></li></ul>
             </details>
         </div></article><article id="rap" data-genre-card="rap" aria-labelledby="family-rap">
-        <img class="genre-photo" src="/assets/genres/rap-800.webp" srcset="/assets/genres/rap-448.webp 448w, /assets/genres/rap-800.webp 800w, /assets/genres/rap-1280.webp 1280w" sizes="(min-width: 70em) min(30vw, 25rem), (min-width: 47em) 45vw, 92vw" width="800" height="533" decoding="async" loading="lazy" alt="Un poeta señala con el lápiz un punto de la hoja doblada y mira a la mujer que lo escucha con la barbilla apoyada en la mano.">
+        <img class="genre-photo" src="/assets/genres/rap-800.webp" srcset="/assets/genres/rap-448.webp 448w, /assets/genres/rap-800.webp 800w, /assets/genres/rap-1280.webp 1280w" sizes="(min-width: 70em) min(30vw, 25rem), (min-width: 47em) 45vw, 92vw" width="800" height="533" decoding="async" loading="lazy" alt="Con el lápiz sobre una marca en la hoja doblada, un poeta de pelo canoso levanta la vista. La mujer que lo escucha apoya la barbilla en la mano.">
         <div class="genre-copy">
             <h2 id="family-rap">Rap y ritmo hablado</h2>
             <p class="genre-example">En la fotografía · <span lang="en">Spoken word</span></p>
@@ -458,7 +462,7 @@
         </figure></details></li></ul>
             </details>
         </div></article><article id="soul" data-genre-card="soul" aria-labelledby="family-soul">
-        <img class="genre-photo" src="/assets/genres/soul-800.webp" srcset="/assets/genres/soul-448.webp 448w, /assets/genres/soul-800.webp 800w, /assets/genres/soul-1280.webp 1280w" sizes="(min-width: 70em) min(30vw, 25rem), (min-width: 47em) 45vw, 92vw" width="800" height="533" decoding="async" loading="lazy" alt="Un cantante levanta la mano para marcar una pausa. La pianista lo mira con los dedos sobre las teclas.">
+        <img class="genre-photo" src="/assets/genres/soul-800.webp" srcset="/assets/genres/soul-448.webp 448w, /assets/genres/soul-800.webp 800w, /assets/genres/soul-1280.webp 1280w" sizes="(min-width: 70em) min(30vw, 25rem), (min-width: 47em) 45vw, 92vw" width="800" height="533" decoding="async" loading="lazy" alt="Un cantante con una chaqueta de punto calado levanta la mano para marcar una pausa. La pianista lo mira con las manos en el teclado.">
         <div class="genre-copy">
             <h2 id="family-soul">R&amp;B, soul y funk</h2>
             <p class="genre-example">En la fotografía · <span lang="en">Neo-soul</span></p>
@@ -534,7 +538,7 @@
         </figure></details></li></ul>
             </details>
         </div></article><article id="electronic" data-genre-card="electronic" aria-labelledby="family-electronic">
-        <img class="genre-photo" src="/assets/genres/electronic-800.webp" srcset="/assets/genres/electronic-448.webp 448w, /assets/genres/electronic-800.webp 800w, /assets/genres/electronic-1280.webp 1280w" sizes="(min-width: 70em) min(30vw, 25rem), (min-width: 47em) 45vw, 92vw" width="800" height="533" decoding="async" loading="lazy" alt="Con la letra en la mano, una cantante lanza una frase a un bailarín en pleno movimiento. Detrás, otra persona ajusta la mesa de mezclas.">
+        <img class="genre-photo" src="/assets/genres/electronic-800.webp" srcset="/assets/genres/electronic-448.webp 448w, /assets/genres/electronic-800.webp 800w, /assets/genres/electronic-1280.webp 1280w" sizes="(min-width: 70em) min(30vw, 25rem), (min-width: 47em) 45vw, 92vw" width="800" height="533" decoding="async" loading="lazy" alt="Con la letra en la mano, una cantante de chaqueta plateada lanza una frase a un bailarín de traje azul que levanta un pie. Un músico ajusta la mesa de mezclas.">
         <div class="genre-copy">
             <h2 id="family-electronic">Música electrónica y de baile</h2>
             <p class="genre-example">En la fotografía · <span lang="en">House</span></p>
@@ -547,7 +551,7 @@
                 </figure><a href="/manual/es/genre-selection/">Lee la guía para elegir un género</a>
             </details>
             <details class="genre-options"><summary data-match-label="Opciones que coinciden en esta familia">Todas las opciones de esta familia (30)</summary>
-                <ul><li data-option="electronic"><details class="genre-hint">
+                <ul><li data-option="electronic" data-aliases="electrónica|música electrónica"><details class="genre-hint">
         <summary lang="en">Electronic</summary><p>Elige un pulso y un motivo sonoro. Haz que cada cambio de sección se oiga en la densidad y el registro.</p>
         <figure><img class="genre-option-shot" src="/assets/genres/picker/electronic.png" width="1054" height="670"
             loading="lazy" decoding="async" alt="El selector Genre &amp; mood muestra Electronic y la sugerencia de escritura correspondiente.">
@@ -612,7 +616,7 @@
         <figure><img class="genre-option-shot" src="/assets/genres/picker/2-step.png" width="1054" height="670"
             loading="lazy" decoding="async" alt="El selector Genre &amp; mood muestra 2-step y la sugerencia de escritura correspondiente.">
             <figcaption>Versión preliminar para Mac · Interfaz en inglés · <a class="genre-option-capture" href="/assets/genres/picker/2-step.png">Abrir la captura a tamaño completo</a></figcaption>
-        </figure></details></li><li data-option="drum-and-bass"><details class="genre-hint">
+        </figure></details></li><li data-option="drum-and-bass" data-aliases="drum &amp; bass|dnb"><details class="genre-hint">
         <summary lang="en">Drum and bass</summary><p>Decide si la voz sigue las subdivisiones rápidas o se extiende sobre una frase más lenta.</p>
         <figure><img class="genre-option-shot" src="/assets/genres/picker/drum-and-bass.png" width="1054" height="670"
             loading="lazy" decoding="async" alt="El selector Genre &amp; mood muestra Drum and bass y la sugerencia de escritura correspondiente.">
@@ -700,7 +704,7 @@
         </figure></details></li></ul>
             </details>
         </div></article><article id="jazz" data-genre-card="jazz" aria-labelledby="family-jazz">
-        <img class="genre-photo" src="/assets/genres/jazz-800.webp" srcset="/assets/genres/jazz-448.webp 448w, /assets/genres/jazz-800.webp 800w, /assets/genres/jazz-1280.webp 1280w" sizes="(min-width: 70em) min(30vw, 25rem), (min-width: 47em) 45vw, 92vw" width="800" height="533" decoding="async" loading="lazy" alt="Una cantante señala la letra con un dedo y abre la otra mano hacia el trompetista mientras él toca.">
+        <img class="genre-photo" src="/assets/genres/jazz-800.webp" srcset="/assets/genres/jazz-448.webp 448w, /assets/genres/jazz-800.webp 800w, /assets/genres/jazz-1280.webp 1280w" sizes="(min-width: 70em) min(30vw, 25rem), (min-width: 47em) 45vw, 92vw" width="800" height="533" decoding="async" loading="lazy" alt="Una cantante de pelo plateado señala la letra con un dedo y abre la otra mano hacia el trompetista de chaqueta verde, que está tocando.">
         <div class="genre-copy">
             <h2 id="family-jazz">Jazz y blues</h2>
             <p class="genre-example">En la fotografía · <span lang="en">Vocal jazz</span></p>
@@ -718,7 +722,7 @@
         <figure><img class="genre-option-shot" src="/assets/genres/picker/jazz.png" width="1054" height="670"
             loading="lazy" decoding="async" alt="El selector Genre &amp; mood muestra Jazz y la sugerencia de escritura correspondiente.">
             <figcaption>Versión preliminar para Mac · Interfaz en inglés · <a class="genre-option-capture" href="/assets/genres/picker/jazz.png">Abrir la captura a tamaño completo</a></figcaption>
-        </figure></details></li><li data-option="vocal-jazz"><details class="genre-hint">
+        </figure></details></li><li data-option="vocal-jazz" data-aliases="jazz vocal"><details class="genre-hint">
         <summary lang="en">Vocal jazz</summary><p>Deja que los acentos de las palabras guíen el fraseo al pasar de un acorde a otro. Reserva espacio para que responda un instrumento.</p>
         <figure><img class="genre-option-shot" src="/assets/genres/jazz-picker.png" width="1054" height="670"
             loading="lazy" decoding="async" alt="El selector Genre &amp; mood muestra Vocal jazz y la sugerencia de escritura correspondiente.">
@@ -743,12 +747,12 @@
         <figure><img class="genre-option-shot" src="/assets/genres/picker/cool-jazz.png" width="1054" height="670"
             loading="lazy" decoding="async" alt="El selector Genre &amp; mood muestra Cool jazz y la sugerencia de escritura correspondiente.">
             <figcaption>Versión preliminar para Mac · Interfaz en inglés · <a class="genre-option-capture" href="/assets/genres/picker/cool-jazz.png">Abrir la captura a tamaño completo</a></figcaption>
-        </figure></details></li><li data-option="modal-jazz"><details class="genre-hint">
+        </figure></details></li><li data-option="modal-jazz" data-aliases="jazz modal"><details class="genre-hint">
         <summary lang="en">Modal jazz</summary><p>Mantén un mismo conjunto de notas el tiempo suficiente para explorar un motivo, cambiar de registro y variar el ritmo.</p>
         <figure><img class="genre-option-shot" src="/assets/genres/picker/modal-jazz.png" width="1054" height="670"
             loading="lazy" decoding="async" alt="El selector Genre &amp; mood muestra Modal jazz y la sugerencia de escritura correspondiente.">
             <figcaption>Versión preliminar para Mac · Interfaz en inglés · <a class="genre-option-capture" href="/assets/genres/picker/modal-jazz.png">Abrir la captura a tamaño completo</a></figcaption>
-        </figure></details></li><li data-option="jazz-fusion"><details class="genre-hint">
+        </figure></details></li><li data-option="jazz-fusion" data-aliases="jazz fusión"><details class="genre-hint">
         <summary lang="en">Jazz fusion</summary><p>Elige primero el groove. Decide después qué cambios de armonía o instrumentación favorecen al tema principal.</p>
         <figure><img class="genre-option-shot" src="/assets/genres/picker/jazz-fusion.png" width="1054" height="670"
             loading="lazy" decoding="async" alt="El selector Genre &amp; mood muestra Jazz fusion y la sugerencia de escritura correspondiente.">
@@ -796,7 +800,7 @@
         </figure></details></li></ul>
             </details>
         </div></article><article id="folk" data-genre-card="folk" aria-labelledby="family-folk">
-        <img class="genre-photo" src="/assets/genres/folk-800.webp" srcset="/assets/genres/folk-448.webp 448w, /assets/genres/folk-800.webp 800w, /assets/genres/folk-1280.webp 1280w" sizes="(min-width: 70em) min(30vw, 25rem), (min-width: 47em) 45vw, 92vw" width="800" height="533" decoding="async" loading="lazy" alt="En un café del puerto, una compositora toca la foto de un ferry. Al lado están la foto del muelle vacío y su cuaderno abierto.">
+        <img class="genre-photo" src="/assets/genres/folk-800.webp" srcset="/assets/genres/folk-448.webp 448w, /assets/genres/folk-800.webp 800w, /assets/genres/folk-1280.webp 1280w" sizes="(min-width: 70em) min(30vw, 25rem), (min-width: 47em) 45vw, 92vw" width="800" height="533" decoding="async" loading="lazy" alt="En un café junto al puerto, una compositora de pelo canoso señala una foto del transbordador. Junto al cuaderno abierto, otra foto muestra el embarcadero vacío.">
         <div class="genre-copy">
             <h2 id="family-folk">Folk, country y música acústica</h2>
             <p class="genre-example">En la fotografía · <span lang="en">Folk</span></p>
@@ -819,7 +823,7 @@
         <figure><img class="genre-option-shot" src="/assets/genres/picker/singer-songwriter.png" width="1054" height="670"
             loading="lazy" decoding="async" alt="El selector Genre &amp; mood muestra Singer-songwriter y la sugerencia de escritura correspondiente.">
             <figcaption>Versión preliminar para Mac · Interfaz en inglés · <a class="genre-option-capture" href="/assets/genres/picker/singer-songwriter.png">Abrir la captura a tamaño completo</a></figcaption>
-        </figure></details></li><li data-option="acoustic-pop"><details class="genre-hint">
+        </figure></details></li><li data-option="acoustic-pop" data-aliases="pop acústico"><details class="genre-hint">
         <summary lang="en">Acoustic pop</summary><p>Prueba la letra y la frase que se queda en el oído con un acompañamiento mínimo. Cuando ambas se oigan con claridad, añade detalles al arreglo.</p>
         <figure><img class="genre-option-shot" src="/assets/genres/picker/acoustic-pop.png" width="1054" height="670"
             loading="lazy" decoding="async" alt="El selector Genre &amp; mood muestra Acoustic pop y la sugerencia de escritura correspondiente.">
@@ -829,7 +833,7 @@
         <figure><img class="genre-option-shot" src="/assets/genres/picker/indie-folk.png" width="1054" height="670"
             loading="lazy" decoding="async" alt="El selector Genre &amp; mood muestra Indie folk y la sugerencia de escritura correspondiente.">
             <figcaption>Versión preliminar para Mac · Interfaz en inglés · <a class="genre-option-capture" href="/assets/genres/picker/indie-folk.png">Abrir la captura a tamaño completo</a></figcaption>
-        </figure></details></li><li data-option="folk-rock"><details class="genre-hint">
+        </figure></details></li><li data-option="folk-rock" data-aliases="rock folk"><details class="genre-hint">
         <summary lang="en">Folk rock</summary><p>Mantén el hilo del relato y elige los momentos a los que la banda dará más fuerza.</p>
         <figure><img class="genre-option-shot" src="/assets/genres/picker/folk-rock.png" width="1054" height="670"
             loading="lazy" decoding="async" alt="El selector Genre &amp; mood muestra Folk rock y la sugerencia de escritura correspondiente.">
@@ -902,7 +906,7 @@
         </figure></details></li></ul>
             </details>
         </div></article><article id="latin" data-genre-card="latin" aria-labelledby="family-latin">
-        <img class="genre-photo" src="/assets/genres/latin-800.webp" srcset="/assets/genres/latin-448.webp 448w, /assets/genres/latin-800.webp 800w, /assets/genres/latin-1280.webp 1280w" sizes="(min-width: 70em) min(30vw, 25rem), (min-width: 47em) 45vw, 92vw" width="800" height="533" decoding="async" loading="lazy" alt="En un ensayo de salsa, un letrista sostiene un cuaderno y levanta un dedo para dar la entrada a dos cantantes que comparten un micrófono.">
+        <img class="genre-photo" src="/assets/genres/latin-800.webp" srcset="/assets/genres/latin-448.webp 448w, /assets/genres/latin-800.webp 800w, /assets/genres/latin-1280.webp 1280w" sizes="(min-width: 70em) min(30vw, 25rem), (min-width: 47em) 45vw, 92vw" width="800" height="533" decoding="async" loading="lazy" alt="En un ensayo de salsa, el letrista levanta un dedo sobre el cuaderno abierto. Los dos cantantes del coro se acercan al mismo micrófono para responderle.">
         <div class="genre-copy">
             <h2 id="family-latin">Música de América Latina y el Caribe</h2>
             <p class="genre-example">En la fotografía · <span lang="en">Salsa</span></p>
@@ -915,12 +919,12 @@
                 </figure><a href="/manual/es/genre-selection/">Lee la guía para elegir un género</a>
             </details>
             <details class="genre-options"><summary data-match-label="Opciones que coinciden en esta familia">Todas las opciones de esta familia (23)</summary>
-                <ul><li data-option="reggaeton"><details class="genre-hint">
+                <ul><li data-option="reggaeton" data-aliases="reguetón|reggaetón"><details class="genre-hint">
         <summary lang="en">Reggaeton</summary><p>Elige una referencia rítmica y una frase breve que se quede en el oído. Varía la forma de decir las estrofas para crear contraste con el estribillo.</p>
         <figure><img class="genre-option-shot" src="/assets/genres/picker/reggaeton.png" width="1054" height="670"
             loading="lazy" decoding="async" alt="El selector Genre &amp; mood muestra Reggaeton y la sugerencia de escritura correspondiente.">
             <figcaption>Versión preliminar para Mac · Interfaz en inglés · <a class="genre-option-capture" href="/assets/genres/picker/reggaeton.png">Abrir la captura a tamaño completo</a></figcaption>
-        </figure></details></li><li data-option="latin-trap"><details class="genre-hint">
+        </figure></details></li><li data-option="latin-trap" data-aliases="trap latino"><details class="genre-hint">
         <summary lang="en">Latin trap</summary><p>Piensa cómo encajan el ritmo del habla, la melodía y la base rítmica en el idioma que has elegido.</p>
         <figure><img class="genre-option-shot" src="/assets/genres/picker/latin-trap.png" width="1054" height="670"
             loading="lazy" decoding="async" alt="El selector Genre &amp; mood muestra Latin trap y la sugerencia de escritura correspondiente.">
@@ -980,7 +984,7 @@
         <figure><img class="genre-option-shot" src="/assets/genres/picker/tango.png" width="1054" height="670"
             loading="lazy" decoding="async" alt="El selector Genre &amp; mood muestra Tango y la sugerencia de escritura correspondiente.">
             <figcaption>Versión preliminar para Mac · Interfaz en inglés · <a class="genre-option-capture" href="/assets/genres/picker/tango.png">Abrir la captura a tamaño completo</a></figcaption>
-        </figure></details></li><li data-option="nueva-cancion"><details class="genre-hint">
+        </figure></details></li><li data-option="nueva-cancion" data-aliases="nueva canción"><details class="genre-hint">
         <summary lang="en">Nueva cancion approach</summary><p>Deja que la idea que defiendes en la letra y los detalles de la vida de las personas guíen la forma. Investiga la tradición y el contexto en los que te inspiras.</p>
         <figure><img class="genre-option-shot" src="/assets/genres/picker/nueva-cancion.png" width="1054" height="670"
             loading="lazy" decoding="async" alt="El selector Genre &amp; mood muestra Nueva cancion approach y la sugerencia de escritura correspondiente.">
@@ -990,7 +994,7 @@
         <figure><img class="genre-option-shot" src="/assets/genres/picker/corridos.png" width="1054" height="670"
             loading="lazy" decoding="async" alt="El selector Genre &amp; mood muestra Corridos approach y la sugerencia de escritura correspondiente.">
             <figcaption>Versión preliminar para Mac · Interfaz en inglés · <a class="genre-option-capture" href="/assets/genres/picker/corridos.png">Abrir la captura a tamaño completo</a></figcaption>
-        </figure></details></li><li data-option="regional-mexican"><details class="genre-hint">
+        </figure></details></li><li data-option="regional-mexican" data-aliases="regional mexicano"><details class="genre-hint">
         <summary lang="en">Regional Mexican approaches</summary><p>Elige una tradición o un conjunto concreto antes de decidir la forma. Usa la etiqueta general « música regional mexicana » solo para orientar la búsqueda.</p>
         <figure><img class="genre-option-shot" src="/assets/genres/picker/regional-mexican.png" width="1054" height="670"
             loading="lazy" decoding="async" alt="El selector Genre &amp; mood muestra Regional Mexican approaches y la sugerencia de escritura correspondiente.">
@@ -1033,7 +1037,7 @@
         </figure></details></li></ul>
             </details>
         </div></article><article id="africa" data-genre-card="africa" aria-labelledby="family-africa">
-        <img class="genre-photo" src="/assets/genres/africa-800.webp" srcset="/assets/genres/africa-448.webp 448w, /assets/genres/africa-800.webp 800w, /assets/genres/africa-1280.webp 1280w" sizes="(min-width: 70em) min(30vw, 25rem), (min-width: 47em) 45vw, 92vw" width="800" height="533" decoding="async" loading="lazy" alt="En un ensayo de highlife, una letrista escucha con el cuaderno abierto en el regazo mientras su compañero de composición toca la guitarra eléctrica.">
+        <img class="genre-photo" src="/assets/genres/africa-800.webp" srcset="/assets/genres/africa-448.webp 448w, /assets/genres/africa-800.webp 800w, /assets/genres/africa-1280.webp 1280w" sizes="(min-width: 70em) min(30vw, 25rem), (min-width: 47em) 45vw, 92vw" width="800" height="533" decoding="async" loading="lazy" alt="En un ensayo de highlife, una letrista apoya la barbilla en la mano, con el cuaderno abierto en el regazo. Mira al guitarrista que toca una frase a su lado.">
         <div class="genre-copy">
             <h2 id="family-africa">Escenas y tradiciones musicales africanas</h2>
             <p class="genre-example">En la fotografía · <span lang="en">Highlife</span></p>
@@ -1109,7 +1113,7 @@
         </figure></details></li></ul>
             </details>
         </div></article><article id="regional" data-genre-card="regional" aria-labelledby="family-regional">
-        <img class="genre-photo" src="/assets/genres/regional-800.webp" srcset="/assets/genres/regional-448.webp 448w, /assets/genres/regional-800.webp 800w, /assets/genres/regional-1280.webp 1280w" sizes="(min-width: 70em) min(30vw, 25rem), (min-width: 47em) 45vw, 92vw" width="800" height="533" decoding="async" loading="lazy" alt="Una cantante prueba un estribillo mientras su compañero sostiene la hoja de letra y marca el pulso en la mesa.">
+        <img class="genre-photo" src="/assets/genres/regional-800.webp" srcset="/assets/genres/regional-448.webp 448w, /assets/genres/regional-800.webp 800w, /assets/genres/regional-1280.webp 1280w" sizes="(min-width: 70em) min(30vw, 25rem), (min-width: 47em) 45vw, 92vw" width="800" height="533" decoding="async" loading="lazy" alt="Una cantante con blusa verde petróleo sostiene el micrófono y dibuja una frase con la mano libre. Su compañero sostiene la hoja doblada con la letra y marca el pulso con dos dedos sobre la mesa.">
         <div class="genre-copy">
             <h2 id="family-regional">Enfoques de Asia, Oriente Medio y otras regiones</h2>
             <p class="genre-example">En la fotografía · <span lang="en">Arabic pop</span></p>
@@ -1122,7 +1126,7 @@
                 </figure><a href="/manual/es/genre-selection/">Lee la guía para elegir un género</a>
             </details>
             <details class="genre-options"><summary data-match-label="Opciones que coinciden en esta familia">Todas las opciones de esta familia (16)</summary>
-                <ul><li data-option="arabic-pop"><details class="genre-hint">
+                <ul><li data-option="arabic-pop" data-aliases="pop árabe"><details class="genre-hint">
         <summary lang="en">Arabic pop</summary><p>Empieza por el enfoque melódico y rítmico. Las sugerencias de acordes occidentales son opcionales. La afinación del maqam queda fuera de su alcance.</p>
         <figure><img class="genre-option-shot" src="/assets/genres/regional-picker.png" width="1054" height="670"
             loading="lazy" decoding="async" alt="El selector Genre &amp; mood muestra Arabic pop y la sugerencia de escritura correspondiente.">
@@ -1205,7 +1209,7 @@
         </figure></details></li></ul>
             </details>
         </div></article><article id="stage" data-genre-card="stage" aria-labelledby="family-stage">
-        <img class="genre-photo" src="/assets/genres/stage-800.webp" srcset="/assets/genres/stage-448.webp 448w, /assets/genres/stage-800.webp 800w, /assets/genres/stage-1280.webp 1280w" sizes="(min-width: 70em) min(30vw, 25rem), (min-width: 47em) 45vw, 92vw" width="800" height="533" decoding="async" loading="lazy" alt="Una intérprete canta sobre una marca de cinta en el suelo mientras el letrista sigue las palabras en una hoja.">
+        <img class="genre-photo" src="/assets/genres/stage-800.webp" srcset="/assets/genres/stage-448.webp 448w, /assets/genres/stage-800.webp 800w, /assets/genres/stage-1280.webp 1280w" sizes="(min-width: 70em) min(30vw, 25rem), (min-width: 47em) 45vw, 92vw" width="800" height="533" decoding="async" loading="lazy" alt="Sobre una X de cinta en el suelo, una actriz vestida de granate extiende la mano hacia una silla vacía. Un letrista sigue la escena, sentado con la hoja en las manos.">
         <div class="genre-copy">
             <h2 id="family-stage">Música clásica, de cine y escénica</h2>
             <p class="genre-example">En la fotografía · <span lang="en">Musical theatre</span></p>
@@ -1228,7 +1232,7 @@
         <figure><img class="genre-option-shot" src="/assets/genres/picker/choral.png" width="1054" height="670"
             loading="lazy" decoding="async" alt="El selector Genre &amp; mood muestra Choral y la sugerencia de escritura correspondiente.">
             <figcaption>Versión preliminar para Mac · Interfaz en inglés · <a class="genre-option-capture" href="/assets/genres/picker/choral.png">Abrir la captura a tamaño completo</a></figcaption>
-        </figure></details></li><li data-option="chamber-music"><details class="genre-hint">
+        </figure></details></li><li data-option="chamber-music" data-aliases="música de cámara"><details class="genre-hint">
         <summary lang="en">Chamber music</summary><p>Dale a cada instrumento un papel en la conversación y deja que los motivos enlacen las distintas secciones.</p>
         <figure><img class="genre-option-shot" src="/assets/genres/picker/chamber-music.png" width="1054" height="670"
             loading="lazy" decoding="async" alt="El selector Genre &amp; mood muestra Chamber music y la sugerencia de escritura correspondiente.">
@@ -1253,7 +1257,7 @@
         <figure><img class="genre-option-shot" src="/assets/genres/picker/film-ballad.png" width="1054" height="670"
             loading="lazy" decoding="async" alt="El selector Genre &amp; mood muestra Film ballad y la sugerencia de escritura correspondiente.">
             <figcaption>Versión preliminar para Mac · Interfaz en inglés · <a class="genre-option-capture" href="/assets/genres/picker/film-ballad.png">Abrir la captura a tamaño completo</a></figcaption>
-        </figure></details></li><li data-option="musical-theatre"><details class="genre-hint">
+        </figure></details></li><li data-option="musical-theatre" data-aliases="teatro musical"><details class="genre-hint">
         <summary lang="en">Musical theatre</summary><p>Dale un objetivo claro al personaje que canta. Deja que lo que sucede en la canción cambie lo que podrá hacer después.</p>
         <figure><img class="genre-option-shot" src="/assets/genres/stage-picker.png" width="1054" height="670"
             loading="lazy" decoding="async" alt="El selector Genre &amp; mood muestra Musical theatre y la sugerencia de escritura correspondiente.">
@@ -1268,12 +1272,12 @@
         <figure><img class="genre-option-shot" src="/assets/genres/picker/operatic.png" width="1054" height="670"
             loading="lazy" decoding="async" alt="El selector Genre &amp; mood muestra Operatic approach y la sugerencia de escritura correspondiente.">
             <figcaption>Versión preliminar para Mac · Interfaz en inglés · <a class="genre-option-capture" href="/assets/genres/picker/operatic.png">Abrir la captura a tamaño completo</a></figcaption>
-        </figure></details></li><li data-option="lullaby"><details class="genre-hint">
+        </figure></details></li><li data-option="lullaby" data-aliases="canción de cuna|nana"><details class="genre-hint">
         <summary lang="en">Lullaby</summary><p>Prueba una melodía de tesitura reducida y una frase que vuelva y dé calma. Varíala lo suficiente para que siga sonando personal.</p>
         <figure><img class="genre-option-shot" src="/assets/genres/picker/lullaby.png" width="1054" height="670"
             loading="lazy" decoding="async" alt="El selector Genre &amp; mood muestra Lullaby y la sugerencia de escritura correspondiente.">
             <figcaption>Versión preliminar para Mac · Interfaz en inglés · <a class="genre-option-capture" href="/assets/genres/picker/lullaby.png">Abrir la captura a tamaño completo</a></figcaption>
-        </figure></details></li><li data-option="children-song"><details class="genre-hint">
+        </figure></details></li><li data-option="children-song" data-aliases="canción infantil"><details class="genre-hint">
         <summary lang="en">Children&#x27;s song</summary><p>Elige una frase clara que invite a cantar y usa imágenes concretas. Adapta las palabras a la edad de los niños que la cantarán.</p>
         <figure><img class="genre-option-shot" src="/assets/genres/picker/children-song.png" width="1054" height="670"
             loading="lazy" decoding="async" alt="El selector Genre &amp; mood muestra Children&#x27;s song y la sugerencia de escritura correspondiente.">
@@ -1281,7 +1285,7 @@
         </figure></details></li></ul>
             </details>
         </div></article><article id="ambient" data-genre-card="ambient" aria-labelledby="family-ambient">
-        <img class="genre-photo" src="/assets/genres/ambient-800.webp" srcset="/assets/genres/ambient-448.webp 448w, /assets/genres/ambient-800.webp 800w, /assets/genres/ambient-1280.webp 1280w" sizes="(min-width: 70em) min(30vw, 25rem), (min-width: 47em) 45vw, 92vw" width="800" height="533" decoding="async" loading="lazy" alt="Una compositora sostiene una grabadora portátil y una nota con la letra a orillas de un río entre la niebla.">
+        <img class="genre-photo" src="/assets/genres/ambient-800.webp" srcset="/assets/genres/ambient-448.webp 448w, /assets/genres/ambient-800.webp 800w, /assets/genres/ambient-1280.webp 1280w" sizes="(min-width: 70em) min(30vw, 25rem), (min-width: 47em) 45vw, 92vw" width="800" height="533" decoding="async" loading="lazy" alt="A orillas de un río entre la niebla, una compositora con capa de lluvia lee una nota doblada. Lleva auriculares y acerca una grabadora a los labios.">
         <div class="genre-copy">
             <h2 id="family-ambient">Ambient y música experimental</h2>
             <p class="genre-example">En la fotografía · <span lang="en">Ambient</span></p>
@@ -1334,12 +1338,12 @@
         <figure><img class="genre-option-shot" src="/assets/genres/picker/noise-pop.png" width="1054" height="670"
             loading="lazy" decoding="async" alt="El selector Genre &amp; mood muestra Noise pop y la sugerencia de escritura correspondiente.">
             <figcaption>Versión preliminar para Mac · Interfaz en inglés · <a class="genre-option-capture" href="/assets/genres/picker/noise-pop.png">Abrir la captura a tamaño completo</a></figcaption>
-        </figure></details></li><li data-option="musique-concrete"><details class="genre-hint">
+        </figure></details></li><li data-option="musique-concrete" data-aliases="música concreta"><details class="genre-hint">
         <summary lang="en">Musique concrete approach</summary><p>Organiza objetos sonoros contrastantes y gestos que vuelvan. Usa las indicaciones escritas para formular tu intención. Trabaja el sonido grabado por separado.</p>
         <figure><img class="genre-option-shot" src="/assets/genres/picker/musique-concrete.png" width="1054" height="670"
             loading="lazy" decoding="async" alt="El selector Genre &amp; mood muestra Musique concrete approach y la sugerencia de escritura correspondiente.">
             <figcaption>Versión preliminar para Mac · Interfaz en inglés · <a class="genre-option-capture" href="/assets/genres/picker/musique-concrete.png">Abrir la captura a tamaño completo</a></figcaption>
-        </figure></details></li><li data-option="free-improvisation"><details class="genre-hint">
+        </figure></details></li><li data-option="free-improvisation" data-aliases="improvisación libre"><details class="genre-hint">
         <summary lang="en">Free improvisation approach</summary><p>Acuerda una regla para escuchar o responder y una manera de terminar. Puedes tocar sin fijar la armonía de antemano.</p>
         <figure><img class="genre-option-shot" src="/assets/genres/picker/free-improvisation.png" width="1054" height="670"
             loading="lazy" decoding="async" alt="El selector Genre &amp; mood muestra Free improvisation approach y la sugerencia de escritura correspondiente.">

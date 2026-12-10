@@ -89,3 +89,21 @@
     [data-manual-chapter="rhyme"] .article-head h1 { font-size: 1.55rem; line-height: 1.12; }
     .rhyme-field-guide .method-lesson h2 { font-size: 1.1rem; }
 }
+
+/* The internal rhyme menu pairs each method with the words a reader can hear. */
+main .method-menu.method-cues ul {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 15.5rem), 1fr));
+    gap: .65rem;
+}
+main .method-menu.method-cues a {
+    display: grid;
+    height: 100%;
+    align-content: start;
+    gap: .35rem;
+    padding: .7rem .85rem;
+    overflow-wrap: anywhere;
+}
+.method-cues .cue-title { font-weight: 650; }
+.method-cues .cue-purpose { color: var(--muted); line-height: 1.4; }
+.method-cues .cue-excerpt { color: var(--text); font-family: var(--serif); line-height: 1.35; }

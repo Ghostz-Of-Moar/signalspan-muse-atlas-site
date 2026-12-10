@@ -15,7 +15,7 @@
     <meta property="og:description" content="The Mac preview offers 218 choices across 13 genre families. Each illustrated scene explores one choice. Find a detail, a voice or a line you can take into your own draft.">
     <meta property="og:url" content="https://signalspan.app/muse-atlas/genres/">
     <meta property="og:image" content="https://signalspan.app/assets/genres/pop-1280.webp">
-    <meta property="og:image:alt" content="A singer holds a lyric sheet and extends her hand as two dancers sing back mid-step.">
+    <meta property="og:image:alt" content="A singer in a plum suit holds a lyric sheet and cues two dancers with her open hand. They sing back mid-step.">
     <link rel="alternate" hreflang="en" href="https://signalspan.app/muse-atlas/genres/">
     <link rel="alternate" hreflang="es" href="https://signalspan.app/muse-atlas/es/genres/">
     <link rel="alternate" hreflang="fr" href="https://signalspan.app/muse-atlas/fr/genres/">
@@ -44,17 +44,21 @@
                 <div class="genre-filter" hidden>
                     <label for="genre-search">Find a genre</label>
                     <div class="genre-input"><input id="genre-search" type="search" aria-describedby="genre-help"
-                        aria-controls="genre-cards" placeholder="Shoegaze, rock…">
+                        aria-controls="genre-exact genre-cards" placeholder="Shoegaze, rock…">
                         <button type="button" id="genre-clear" hidden>Clear search</button></div>
-                    <small id="genre-help">Search by an app option, such as Shoegaze, or by a family name in your language.</small>
+                    <small id="genre-help">Search by an app name or a family. Try Shoegaze, drum &amp; bass or Jazz and blues.</small>
                 </div>
                 <details class="genre-jump"><summary>Find a genre family</summary>
                     <nav aria-label="Find a genre family"><ul><li><a href="#pop">Pop and global pop</a></li><li><a href="#rock">Rock and alternative</a></li><li><a href="#metal">Metal and heavy music</a></li><li><a href="#rap">Rap and spoken rhythm</a></li><li><a href="#soul">R&amp;B, soul and funk</a></li><li><a href="#electronic">Electronic and dance</a></li><li><a href="#jazz">Jazz and blues</a></li><li><a href="#folk">Folk, country and acoustic</a></li><li><a href="#latin">Latin American and Caribbean</a></li><li><a href="#africa">African scenes and traditions</a></li><li><a href="#regional">Asian, Middle Eastern and regional approaches</a></li><li><a href="#stage">Classical, cinematic and stage</a></li><li><a href="#ambient">Ambient and experimental</a></li></ul></nav></details>
             </div>
         </header>
         <p id="genre-status" role="status" data-matches="Matching choices" data-none="No matching genres. Clear the search to see all choices."></p>
+        <section id="genre-exact" class="genre-exact" aria-labelledby="genre-exact-name" hidden>
+            <div><h2 id="genre-exact-name" lang="en"></h2><p class="genre-exact-hint"></p></div>
+            <div class="genre-exact-proof"></div>
+        </section>
         <div id="genre-cards"><article id="pop" data-genre-card="pop" aria-labelledby="family-pop">
-        <img class="genre-photo" src="/assets/genres/pop-800.webp" srcset="/assets/genres/pop-448.webp 448w, /assets/genres/pop-800.webp 800w, /assets/genres/pop-1280.webp 1280w" sizes="(min-width: 70em) min(30vw, 25rem), (min-width: 47em) 45vw, 92vw" width="800" height="533" decoding="async" fetchpriority="high" alt="A singer holds a lyric sheet and extends her hand as two dancers sing back mid-step.">
+        <img class="genre-photo" src="/assets/genres/pop-800.webp" srcset="/assets/genres/pop-448.webp 448w, /assets/genres/pop-800.webp 800w, /assets/genres/pop-1280.webp 1280w" sizes="(min-width: 70em) min(30vw, 25rem), (min-width: 47em) 45vw, 92vw" width="800" height="533" decoding="async" fetchpriority="high" alt="A singer in a plum suit holds a lyric sheet and cues two dancers with her open hand. They sing back mid-step.">
         <div class="genre-copy">
             <h2 id="family-pop">Pop and global pop</h2>
             <p class="genre-example">In the photograph · <span lang="en">K-pop · dance focus</span></p>
@@ -190,7 +194,7 @@
         </figure></details></li></ul>
             </details>
         </div></article><article id="rock" data-genre-card="rock" aria-labelledby="family-rock">
-        <img class="genre-photo" src="/assets/genres/rock-800.webp" srcset="/assets/genres/rock-448.webp 448w, /assets/genres/rock-800.webp 800w, /assets/genres/rock-1280.webp 1280w" sizes="(min-width: 70em) min(30vw, 25rem), (min-width: 47em) 45vw, 92vw" width="800" height="533" decoding="async" loading="lazy" alt="In a garage, a guitarist watches his writing partner try a line, pencil on the page. A bicycle wheel casts a shadow behind them.">
+        <img class="genre-photo" src="/assets/genres/rock-800.webp" srcset="/assets/genres/rock-448.webp 448w, /assets/genres/rock-800.webp 800w, /assets/genres/rock-1280.webp 1280w" sizes="(min-width: 70em) min(30vw, 25rem), (min-width: 47em) 45vw, 92vw" width="800" height="533" decoding="async" loading="lazy" alt="In a garage, a writer in red tries a line, pencil on her notebook. A guitarist listens beneath the shadow of a bicycle wheel.">
         <div class="genre-copy">
             <h2 id="family-rock">Rock and alternative</h2>
             <p class="genre-example">In the photograph · <span lang="en">Indie rock</span></p>
@@ -306,7 +310,7 @@
         </figure></details></li></ul>
             </details>
         </div></article><article id="metal" data-genre-card="metal" aria-labelledby="family-metal">
-        <img class="genre-photo" src="/assets/genres/metal-800.webp" srcset="/assets/genres/metal-448.webp 448w, /assets/genres/metal-800.webp 800w, /assets/genres/metal-1280.webp 1280w" sizes="(min-width: 70em) min(30vw, 25rem), (min-width: 47em) 45vw, 92vw" width="800" height="533" decoding="async" loading="lazy" alt="A singer raises one hand and holds a lyric sheet in the other. A drummer watches with both sticks poised above the snare.">
+        <img class="genre-photo" src="/assets/genres/metal-800.webp" srcset="/assets/genres/metal-448.webp 448w, /assets/genres/metal-800.webp 800w, /assets/genres/metal-1280.webp 1280w" sizes="(min-width: 70em) min(30vw, 25rem), (min-width: 47em) 45vw, 92vw" width="800" height="533" decoding="async" loading="lazy" alt="In black and white, a singer holds a lyric sheet and raises one hand. The drummer watches her, both sticks poised above the snare.">
         <div class="genre-copy">
             <h2 id="family-metal">Metal and heavy music</h2>
             <p class="genre-example">In the photograph · <span lang="en">Doom metal</span></p>
@@ -382,7 +386,7 @@
         </figure></details></li></ul>
             </details>
         </div></article><article id="rap" data-genre-card="rap" aria-labelledby="family-rap">
-        <img class="genre-photo" src="/assets/genres/rap-800.webp" srcset="/assets/genres/rap-448.webp 448w, /assets/genres/rap-800.webp 800w, /assets/genres/rap-1280.webp 1280w" sizes="(min-width: 70em) min(30vw, 25rem), (min-width: 47em) 45vw, 92vw" width="800" height="533" decoding="async" loading="lazy" alt="A poet touches his pencil to a folded page and looks up at a listener resting her chin on her hand.">
+        <img class="genre-photo" src="/assets/genres/rap-800.webp" srcset="/assets/genres/rap-448.webp 448w, /assets/genres/rap-800.webp 800w, /assets/genres/rap-1280.webp 1280w" sizes="(min-width: 70em) min(30vw, 25rem), (min-width: 47em) 45vw, 92vw" width="800" height="533" decoding="async" loading="lazy" alt="A silver-haired poet looks up at his listener as his pencil touches a mark on a folded page. She rests her chin on her hand.">
         <div class="genre-copy">
             <h2 id="family-rap">Rap and spoken rhythm</h2>
             <p class="genre-example">In the photograph · <span lang="en">Spoken word</span></p>
@@ -395,7 +399,7 @@
                 </figure><a href="/manual/genre-selection/">Read the guide to choosing a genre</a>
             </details>
             <details class="genre-options"><summary data-match-label="Matching choices in this family">All genre choices in this family (12)</summary>
-                <ul><li data-option="hip-hop"><details class="genre-hint">
+                <ul><li data-option="hip-hop" data-aliases="hiphop"><details class="genre-hint">
         <summary lang="en">Hip-hop</summary><p>Build a clear verbal idea, then place internal sound links around the beat without losing meaning.</p>
         <figure><img class="genre-option-shot" src="/assets/genres/picker/hip-hop.png" width="1054" height="670"
             loading="lazy" decoding="async" alt="The Genre &amp; mood picker shows Hip-hop and its writing suggestion.">
@@ -458,7 +462,7 @@
         </figure></details></li></ul>
             </details>
         </div></article><article id="soul" data-genre-card="soul" aria-labelledby="family-soul">
-        <img class="genre-photo" src="/assets/genres/soul-800.webp" srcset="/assets/genres/soul-448.webp 448w, /assets/genres/soul-800.webp 800w, /assets/genres/soul-1280.webp 1280w" sizes="(min-width: 70em) min(30vw, 25rem), (min-width: 47em) 45vw, 92vw" width="800" height="533" decoding="async" loading="lazy" alt="A singer lifts a hand to mark a pause. A pianist watches him with her fingers on the keys.">
+        <img class="genre-photo" src="/assets/genres/soul-800.webp" srcset="/assets/genres/soul-448.webp 448w, /assets/genres/soul-800.webp 800w, /assets/genres/soul-1280.webp 1280w" sizes="(min-width: 70em) min(30vw, 25rem), (min-width: 47em) 45vw, 92vw" width="800" height="533" decoding="async" loading="lazy" alt="A singer in an open-knit cardigan raises his hand to mark a pause. The pianist watches him with her hands on the keys.">
         <div class="genre-copy">
             <h2 id="family-soul">R&amp;B, soul and funk</h2>
             <p class="genre-example">In the photograph · <span lang="en">Neo-soul</span></p>
@@ -534,7 +538,7 @@
         </figure></details></li></ul>
             </details>
         </div></article><article id="electronic" data-genre-card="electronic" aria-labelledby="family-electronic">
-        <img class="genre-photo" src="/assets/genres/electronic-800.webp" srcset="/assets/genres/electronic-448.webp 448w, /assets/genres/electronic-800.webp 800w, /assets/genres/electronic-1280.webp 1280w" sizes="(min-width: 70em) min(30vw, 25rem), (min-width: 47em) 45vw, 92vw" width="800" height="533" decoding="async" loading="lazy" alt="Holding a lyric sheet, a singer calls to a dancer mid-step. Behind them, a third person adjusts a mixer.">
+        <img class="genre-photo" src="/assets/genres/electronic-800.webp" srcset="/assets/genres/electronic-448.webp 448w, /assets/genres/electronic-800.webp 800w, /assets/genres/electronic-1280.webp 1280w" sizes="(min-width: 70em) min(30vw, 25rem), (min-width: 47em) 45vw, 92vw" width="800" height="533" decoding="async" loading="lazy" alt="Lyric sheet in hand, a singer in silver calls to a dancer in a blue suit mid-step. A third musician adjusts the mixer.">
         <div class="genre-copy">
             <h2 id="family-electronic">Electronic and dance</h2>
             <p class="genre-example">In the photograph · <span lang="en">House</span></p>
@@ -602,7 +606,7 @@
         <figure><img class="genre-option-shot" src="/assets/genres/picker/psytrance.png" width="1054" height="670"
             loading="lazy" decoding="async" alt="The Genre &amp; mood picker shows Psytrance and its writing suggestion.">
             <figcaption>Mac preview · English interface · <a class="genre-option-capture" href="/assets/genres/picker/psytrance.png">Open full-size app screenshot</a></figcaption>
-        </figure></details></li><li data-option="uk-garage"><details class="genre-hint">
+        </figure></details></li><li data-option="uk-garage" data-aliases="ukg"><details class="genre-hint">
         <summary lang="en">UK garage</summary><p>Try vocal phrases that play against a skipping pulse; leave room for the groove&#x27;s gaps.</p>
         <figure><img class="genre-option-shot" src="/assets/genres/picker/uk-garage.png" width="1054" height="670"
             loading="lazy" decoding="async" alt="The Genre &amp; mood picker shows UK garage and its writing suggestion.">
@@ -612,7 +616,7 @@
         <figure><img class="genre-option-shot" src="/assets/genres/picker/2-step.png" width="1054" height="670"
             loading="lazy" decoding="async" alt="The Genre &amp; mood picker shows 2-step and its writing suggestion.">
             <figcaption>Mac preview · English interface · <a class="genre-option-capture" href="/assets/genres/picker/2-step.png">Open full-size app screenshot</a></figcaption>
-        </figure></details></li><li data-option="drum-and-bass"><details class="genre-hint">
+        </figure></details></li><li data-option="drum-and-bass" data-aliases="drum &amp; bass|dnb"><details class="genre-hint">
         <summary lang="en">Drum and bass</summary><p>Choose whether the voice rides the fast subdivision or floats across a slower phrase.</p>
         <figure><img class="genre-option-shot" src="/assets/genres/picker/drum-and-bass.png" width="1054" height="670"
             loading="lazy" decoding="async" alt="The Genre &amp; mood picker shows Drum and bass and its writing suggestion.">
@@ -687,7 +691,7 @@
         <figure><img class="genre-option-shot" src="/assets/genres/picker/trip-hop.png" width="1054" height="670"
             loading="lazy" decoding="async" alt="The Genre &amp; mood picker shows Trip-hop and its writing suggestion.">
             <figcaption>Mac preview · English interface · <a class="genre-option-capture" href="/assets/genres/picker/trip-hop.png">Open full-size app screenshot</a></figcaption>
-        </figure></details></li><li data-option="lofi-beats"><details class="genre-hint">
+        </figure></details></li><li data-option="lofi-beats" data-aliases="lofi|lo-fi"><details class="genre-hint">
         <summary lang="en">Lo-fi beats</summary><p>Use a short harmonic idea and gentle variation; decide whether words lead or remain a sparse texture.</p>
         <figure><img class="genre-option-shot" src="/assets/genres/picker/lofi-beats.png" width="1054" height="670"
             loading="lazy" decoding="async" alt="The Genre &amp; mood picker shows Lo-fi beats and its writing suggestion.">
@@ -700,7 +704,7 @@
         </figure></details></li></ul>
             </details>
         </div></article><article id="jazz" data-genre-card="jazz" aria-labelledby="family-jazz">
-        <img class="genre-photo" src="/assets/genres/jazz-800.webp" srcset="/assets/genres/jazz-448.webp 448w, /assets/genres/jazz-800.webp 800w, /assets/genres/jazz-1280.webp 1280w" sizes="(min-width: 70em) min(30vw, 25rem), (min-width: 47em) 45vw, 92vw" width="800" height="533" decoding="async" loading="lazy" alt="A singer keeps a finger on her lyric sheet and opens her other hand toward the trumpeter as he plays.">
+        <img class="genre-photo" src="/assets/genres/jazz-800.webp" srcset="/assets/genres/jazz-448.webp 448w, /assets/genres/jazz-800.webp 800w, /assets/genres/jazz-1280.webp 1280w" sizes="(min-width: 70em) min(30vw, 25rem), (min-width: 47em) 45vw, 92vw" width="800" height="533" decoding="async" loading="lazy" alt="A silver-haired singer keeps a finger on her lyric sheet and opens her other palm toward a trumpeter playing in a green jacket.">
         <div class="genre-copy">
             <h2 id="family-jazz">Jazz and blues</h2>
             <p class="genre-example">In the photograph · <span lang="en">Vocal jazz</span></p>
@@ -796,7 +800,7 @@
         </figure></details></li></ul>
             </details>
         </div></article><article id="folk" data-genre-card="folk" aria-labelledby="family-folk">
-        <img class="genre-photo" src="/assets/genres/folk-800.webp" srcset="/assets/genres/folk-448.webp 448w, /assets/genres/folk-800.webp 800w, /assets/genres/folk-1280.webp 1280w" sizes="(min-width: 70em) min(30vw, 25rem), (min-width: 47em) 45vw, 92vw" width="800" height="533" decoding="async" loading="lazy" alt="At a harbor café, a songwriter touches a photograph of a ferry. Beside it lie a photograph of the empty pier and her open notebook.">
+        <img class="genre-photo" src="/assets/genres/folk-800.webp" srcset="/assets/genres/folk-448.webp 448w, /assets/genres/folk-800.webp 800w, /assets/genres/folk-1280.webp 1280w" sizes="(min-width: 70em) min(30vw, 25rem), (min-width: 47em) 45vw, 92vw" width="800" height="533" decoding="async" loading="lazy" alt="At a café by the harbor, a silver-haired songwriter points to a photo of a ferry. A second photo shows the empty landing beside her open notebook.">
         <div class="genre-copy">
             <h2 id="family-folk">Folk, country and acoustic</h2>
             <p class="genre-example">In the photograph · <span lang="en">Folk</span></p>
@@ -902,7 +906,7 @@
         </figure></details></li></ul>
             </details>
         </div></article><article id="latin" data-genre-card="latin" aria-labelledby="family-latin">
-        <img class="genre-photo" src="/assets/genres/latin-800.webp" srcset="/assets/genres/latin-448.webp 448w, /assets/genres/latin-800.webp 800w, /assets/genres/latin-1280.webp 1280w" sizes="(min-width: 70em) min(30vw, 25rem), (min-width: 47em) 45vw, 92vw" width="800" height="533" decoding="async" loading="lazy" alt="At a salsa rehearsal, a lyricist holds a notebook and raises a finger as two singers lean toward a shared microphone.">
+        <img class="genre-photo" src="/assets/genres/latin-800.webp" srcset="/assets/genres/latin-448.webp 448w, /assets/genres/latin-800.webp 800w, /assets/genres/latin-1280.webp 1280w" sizes="(min-width: 70em) min(30vw, 25rem), (min-width: 47em) 45vw, 92vw" width="800" height="533" decoding="async" loading="lazy" alt="At a salsa rehearsal, a lyricist raises one finger above his open notebook. The two coro singers lean toward a shared microphone to answer him.">
         <div class="genre-copy">
             <h2 id="family-latin">Latin American and Caribbean</h2>
             <p class="genre-example">In the photograph · <span lang="en">Salsa</span></p>
@@ -1033,7 +1037,7 @@
         </figure></details></li></ul>
             </details>
         </div></article><article id="africa" data-genre-card="africa" aria-labelledby="family-africa">
-        <img class="genre-photo" src="/assets/genres/africa-800.webp" srcset="/assets/genres/africa-448.webp 448w, /assets/genres/africa-800.webp 800w, /assets/genres/africa-1280.webp 1280w" sizes="(min-width: 70em) min(30vw, 25rem), (min-width: 47em) 45vw, 92vw" width="800" height="533" decoding="async" loading="lazy" alt="During a highlife rehearsal, a lyricist listens with her notebook open on her lap while her co-writer plays an electric guitar.">
+        <img class="genre-photo" src="/assets/genres/africa-800.webp" srcset="/assets/genres/africa-448.webp 448w, /assets/genres/africa-800.webp 800w, /assets/genres/africa-1280.webp 1280w" sizes="(min-width: 70em) min(30vw, 25rem), (min-width: 47em) 45vw, 92vw" width="800" height="533" decoding="async" loading="lazy" alt="In a highlife rehearsal, a lyricist rests her chin on her hand, an open notebook on her lap. She watches the guitarist beside her play a phrase.">
         <div class="genre-copy">
             <h2 id="family-africa">African scenes and traditions</h2>
             <p class="genre-example">In the photograph · <span lang="en">Highlife</span></p>
@@ -1109,7 +1113,7 @@
         </figure></details></li></ul>
             </details>
         </div></article><article id="regional" data-genre-card="regional" aria-labelledby="family-regional">
-        <img class="genre-photo" src="/assets/genres/regional-800.webp" srcset="/assets/genres/regional-448.webp 448w, /assets/genres/regional-800.webp 800w, /assets/genres/regional-1280.webp 1280w" sizes="(min-width: 70em) min(30vw, 25rem), (min-width: 47em) 45vw, 92vw" width="800" height="533" decoding="async" loading="lazy" alt="A singer tries a refrain while a collaborator holds a lyric sheet and taps the beat on the table.">
+        <img class="genre-photo" src="/assets/genres/regional-800.webp" srcset="/assets/genres/regional-448.webp 448w, /assets/genres/regional-800.webp 800w, /assets/genres/regional-1280.webp 1280w" sizes="(min-width: 70em) min(30vw, 25rem), (min-width: 47em) 45vw, 92vw" width="800" height="533" decoding="async" loading="lazy" alt="A singer in teal holds a microphone and shapes a phrase with her free hand. Her partner holds a folded lyric sheet and taps two fingers on the table.">
         <div class="genre-copy">
             <h2 id="family-regional">Asian, Middle Eastern and regional approaches</h2>
             <p class="genre-example">In the photograph · <span lang="en">Arabic pop</span></p>
@@ -1205,7 +1209,7 @@
         </figure></details></li></ul>
             </details>
         </div></article><article id="stage" data-genre-card="stage" aria-labelledby="family-stage">
-        <img class="genre-photo" src="/assets/genres/stage-800.webp" srcset="/assets/genres/stage-448.webp 448w, /assets/genres/stage-800.webp 800w, /assets/genres/stage-1280.webp 1280w" sizes="(min-width: 70em) min(30vw, 25rem), (min-width: 47em) 45vw, 92vw" width="800" height="533" decoding="async" loading="lazy" alt="An actor sings at a taped floor mark while a lyricist follows the words on a sheet nearby.">
+        <img class="genre-photo" src="/assets/genres/stage-800.webp" srcset="/assets/genres/stage-448.webp 448w, /assets/genres/stage-800.webp 800w, /assets/genres/stage-1280.webp 1280w" sizes="(min-width: 70em) min(30vw, 25rem), (min-width: 47em) 45vw, 92vw" width="800" height="533" decoding="async" loading="lazy" alt="Standing on a taped X, an actor in burgundy reaches toward an empty chair. A lyricist sits on the stage floor with the page in his hands.">
         <div class="genre-copy">
             <h2 id="family-stage">Classical, cinematic and stage</h2>
             <p class="genre-example">In the photograph · <span lang="en">Musical theatre</span></p>
@@ -1281,7 +1285,7 @@
         </figure></details></li></ul>
             </details>
         </div></article><article id="ambient" data-genre-card="ambient" aria-labelledby="family-ambient">
-        <img class="genre-photo" src="/assets/genres/ambient-800.webp" srcset="/assets/genres/ambient-448.webp 448w, /assets/genres/ambient-800.webp 800w, /assets/genres/ambient-1280.webp 1280w" sizes="(min-width: 70em) min(30vw, 25rem), (min-width: 47em) 45vw, 92vw" width="800" height="533" decoding="async" loading="lazy" alt="A composer holds a field recorder and a lyric note by a misty river.">
+        <img class="genre-photo" src="/assets/genres/ambient-800.webp" srcset="/assets/genres/ambient-448.webp 448w, /assets/genres/ambient-800.webp 800w, /assets/genres/ambient-1280.webp 1280w" sizes="(min-width: 70em) min(30vw, 25rem), (min-width: 47em) 45vw, 92vw" width="800" height="533" decoding="async" loading="lazy" alt="Beside a misty river, a composer in a rain cape reads a folded note, headphones on and a handheld recorder near her lips.">
         <div class="genre-copy">
             <h2 id="family-ambient">Ambient and experimental</h2>
             <p class="genre-example">In the photograph · <span lang="en">Ambient</span></p>

@@ -4,45 +4,75 @@
     const clear = document.querySelector("#genre-clear");
     const status = document.querySelector("#genre-status");
     const jump = document.querySelector(".genre-jump");
-    const normalize = value => value.normalize("NFD").replace(/[\u0300-\u036f]/g, "")
-        .toLocaleLowerCase().replace(/[^\p{L}\p{N}]+/gu, " ").trim();
-    const cards = Array.from(document.querySelectorAll("[data-genre-card]"), card => ({
-        card,
-        family: normalize(card.querySelector("h2").textContent),
-        options: Array.from(card.querySelectorAll("[data-option]"), item => ({
-            item, name: normalize(item.querySelector("summary").textContent)
-        })),
-        disclosure: card.querySelector(".genre-options"),
-        summary: card.querySelector(".genre-options > summary"),
-        allLabel: card.querySelector(".genre-options > summary").textContent,
-        openBeforeSearch: false
-    }));
+    const exactResult = document.querySelector("#genre-exact");
+    const exactName = exactResult.querySelector("h2");
+    const exactHint = exactResult.querySelector(".genre-exact-hint");
+    const exactProof = exactResult.querySelector(".genre-exact-proof");
+    const gallery = document.querySelector("#genre-cards");
+    const normalize = value => value.normalize("NFD").replace(/\p{M}/gu, "")
+        .toLowerCase().replace(/[^\p{L}\p{N}]+/gu, " ").trim();
+    const cards = Array.from(gallery.querySelectorAll("[data-genre-card]"), card => {
+        const family = normalize(card.querySelector("h2").textContent);
+        const disclosure = card.querySelector(".genre-options");
+        const summary = disclosure.querySelector("summary");
+        const options = Array.from(disclosure.querySelectorAll("[data-option]"), item => {
+            const label = item.querySelector("summary").textContent;
+            const names = [label, ...(item.dataset.aliases?.split("|") ?? [])].map(normalize);
+            return {item, label, names, source: [family, ...names].join(" ")};
+        });
+        return {card, disclosure, summary, options, allLabel: summary.textContent, openBeforeSearch: false};
+    });
+    const options = cards.flatMap(entry => entry.options);
     let filtering = false;
+    let exactMatch = null;
+
+    function showExact(match) {
+        if (exactMatch === match) return;
+        exactResult.hidden = !match;
+        gallery.classList.toggle("genre-cards-exact", Boolean(match));
+        if (match) {
+            exactName.textContent = match.label;
+            exactHint.textContent = match.item.querySelector("p").textContent;
+            exactProof.replaceChildren(match.item.querySelector("figure").cloneNode(true));
+        } else {
+            exactName.textContent = "";
+            exactHint.textContent = "";
+            exactProof.replaceChildren();
+        }
+        exactMatch = match;
+    }
+
     function update() {
         const query = normalize(field.value);
-        const words = query.split(" ").filter(Boolean);
+        const words = query ? query.split(" ") : [];
+        const exactOptions = query ? options.filter(option => option.names.includes(query)) : [];
+        const match = exactOptions.length === 1 ? exactOptions[0] : null;
+        showExact(match);
+
         let count = 0;
         for (const entry of cards) {
             if (!filtering && query) entry.openBeforeSearch = entry.disclosure.open;
             let matches = 0;
-            for (const {item, name} of entry.options) {
-                const source = entry.family + " " + name;
-                item.hidden = !words.every(word => source.includes(word));
-                if (!item.hidden) matches++;
+            for (const option of entry.options) {
+                option.item.hidden = match ? option !== match : !words.every(word => option.source.includes(word));
+                if (!option.item.hidden) matches++;
             }
             entry.card.hidden = matches === 0;
+            entry.disclosure.hidden = Boolean(match);
             entry.summary.textContent = query
                 ? entry.summary.dataset.matchLabel + " (" + matches + " / " + entry.options.length + ")"
                 : entry.allLabel;
-            if (query) entry.disclosure.open = matches > 0;
+            if (query) entry.disclosure.open = !match && matches > 0;
             else if (filtering) entry.disclosure.open = entry.openBeforeSearch;
             count += matches;
         }
         filtering = Boolean(query);
         clear.hidden = !field.value;
         jump.hidden = filtering;
-        status.textContent = !filtering ? "" : count ? status.dataset.matches + " · " + count : status.dataset.none;
+        const message = !filtering ? "" : count ? status.dataset.matches + " · " + count : status.dataset.none;
+        if (status.textContent !== message) status.textContent = message;
     }
+
     clear.addEventListener("click", () => {
         field.value = "";
         update();

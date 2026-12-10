@@ -48,7 +48,13 @@
 @media (min-width: 54em) {
     .desk-study { grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr); }
 }
+@media (max-width: 40em) {
+    html { scroll-padding-block-start: .5rem; }
+    .identity-revision-desk .site-header { position: static; }
+}
 @media (max-width: 30em) {
     .identity-revision-desk .desk-head h1 { font-size: clamp(1.5rem, 1.1rem + 4vw, 2.2rem); }
+    .desk-copy h2 { font-size: clamp(1.35rem, 1.15rem + 2vw, 1.8rem); }
+    .desk-copy .eyebrow { letter-spacing: .07em; }
     .desk-copy h2, .desk-paper, .desk-study .writing-demo { overflow-wrap: anywhere; hyphens: auto; }
 }

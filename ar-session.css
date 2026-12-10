@@ -14,6 +14,23 @@
 .ar-handoff .ar-feedback { min-height: 1.55em; }
 .ar-feedback:empty { margin: 0; }
 .ar-example-actions, .ar-options { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem .9rem; }
+.ar-example-actions { margin-block: .8rem 0; }
+.ar-example-actions > button { max-inline-size: 100%; overflow-wrap: anywhere; }
+.ar-entry-preview {
+    grid-column: 1; max-inline-size: 44ch; margin: 1rem 0;
+    padding: .65rem .9rem; background: var(--panel);
+    border: 1px solid var(--line); border-inline-start: 3px solid var(--take-b); border-radius: .3rem;
+}
+.ar-entry-preview figcaption { color: var(--take-b); font-weight: 650; margin-block-end: .3rem; }
+.ar-entry-preview dl { margin: 0; }
+.ar-entry-preview dt { color: var(--muted); font-size: .92rem; }
+.ar-entry-preview dd { margin: 0 0 .45rem; white-space: pre-line; }
+.ar-entry-preview dd:last-child { margin-block-end: 0; }
+@media (max-width: 40em) {
+    .ar-heading { padding-block-start: 1rem; }
+    main .ar-heading h2 { font-size: clamp(1.3rem, 1.15rem + 2vw, 2.4rem); }
+    .ar-example-actions { row-gap: .4rem; }
+}
 .ar-step { border-top: 1px solid var(--line); padding-block: clamp(1.65rem, 4vw, 3rem); display: grid; align-items: start; gap: 1.5rem 2.5rem; }
 .ar-step-work, .ar-reading { min-inline-size: 0; }
 .ar-step h3 { font: 500 clamp(1.6rem, 1.2rem + 1.4vw, 2.3rem)/1.12 var(--serif); margin: 0; }

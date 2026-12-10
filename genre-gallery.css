@@ -77,3 +77,35 @@
     .shell.genre-gallery { width: calc(100% - 24px); }
     .genre-copy h2 { font-size: 1.25rem; }
 }
+
+.genre-gallery .genre-exact {
+    display: grid;
+    gap: 1rem 2rem;
+    align-items: start;
+    padding-block: 1.25rem;
+    border-block: 1px solid var(--line-strong);
+    margin-block-end: 2rem;
+    overflow-wrap: anywhere;
+}
+.genre-exact h2 {
+    margin: 0;
+    font-size: clamp(1.6rem, 4.5vw, 3rem);
+    animation: none;
+}
+.genre-exact-hint { margin: .65rem 0 0; max-inline-size: 48ch; color: var(--text); }
+.genre-exact figure { margin: 0; }
+.genre-exact figcaption { color: var(--muted); font-size: .9rem; padding-block-start: .5rem; }
+.genre-gallery #genre-cards.genre-cards-exact { grid-template-columns: minmax(0, 1fr); }
+.genre-gallery .genre-cards-exact .genre-copy h2 { font-size: clamp(1.25rem, 2vw, 1.6rem); }
+
+@media (min-width: 47em) {
+    .genre-gallery .genre-exact {
+        grid-template-columns: minmax(15rem, 2fr) minmax(0, 3fr);
+    }
+    .genre-cards-exact article {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+        gap: 1.25rem;
+    }
+    .genre-cards-exact .genre-copy { padding-block-start: 0; }
+}
