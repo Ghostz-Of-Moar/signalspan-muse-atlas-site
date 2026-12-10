@@ -76,7 +76,14 @@ These rules sit near the top of the file. Later page rules stay as they were.
 .identity-product, .identity-example, .writing-demo { border-radius: var(--radius); }
 .writing-demo { box-shadow: var(--shadow-plate); }
 .identity-product { transition: border-color var(--dur-base) ease-out, background-color var(--dur-base) ease-out; }
-.identity-product:hover, .identity-product:focus-within { border-color: var(--line-strong); background: var(--panel-hover); }
+.identity-product:hover, .identity-product:focus-within { border-color: var(--accent); background: var(--panel-hover); }
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+    .identity-product {
+        transition: border-color var(--dur-base) ease-out, background-color var(--dur-base) ease-out,
+            box-shadow var(--dur-base) ease-out, translate var(--dur-base) var(--ease-enter);
+    }
+    .identity-product:hover { translate: 0 -4px; box-shadow: var(--shadow-plate); }
+}
 
 /* Choices in a writing demo: the chosen reading holds a warm fill. */
 .demo-choices label {
@@ -86,23 +93,23 @@ These rules sit near the top of the file. Later page rules stay as they were.
 }
 .demo-choices label:has(input:checked) { background: color-mix(in oklab, var(--accent) 13%, transparent); }
 
-/* The first demo on a page invites one try: the reading not yet chosen gives two quiet rings, then rests. */
+/* The first demo on a page invites one try: the reading not yet chosen gives three clear rings, then rests. */
 @media (prefers-reduced-motion: no-preference) {
     .identity-head .demo-ready:not(.demo-used) .demo-choices label:not(:has(input:checked))::after {
         content: "";
         position: absolute;
         inset: -1px;
-        border: 1px solid var(--accent);
+        border: 2px solid var(--accent);
         border-radius: inherit;
         opacity: 0;
         pointer-events: none;
-        animation: demo-invite 1300ms var(--ease-enter) 1500ms 2;
+        animation: demo-invite 1400ms var(--ease-enter) 1700ms 3;
     }
 }
 @keyframes demo-invite {
     0% { opacity: 0; scale: 1; }
-    25% { opacity: 0.9; scale: 1; }
-    100% { opacity: 0; scale: 1.09 1.28; }
+    20% { opacity: 1; scale: 1; }
+    100% { opacity: 0; scale: 1.14 1.5; }
 }
 
 /* Links that sit side by side keep a clear gap. The sentence between them keeps a full row. */
@@ -403,13 +410,30 @@ These rules sit near the top of the file. Later page rules stay as they were.
 .demo-variant { margin-block-start: 1rem; font-weight: 650; }
 .demo-ready .demo-variant { display: none; }
 @media (prefers-reduced-motion: no-preference) {
-    .demo-used [data-result]:not([hidden]) blockquote { animation: reading-in var(--dur-slow) var(--ease-enter); }
-    .demo-choices label:active { transform: translateY(1px); }
-    @keyframes reading-in {
-        from { opacity: 0; transform: translateY(0.45rem); }
-        to { opacity: 1; transform: translateY(0); }
+    /* A new reading arrives line by line. The words that changed stay lit for a moment. */
+    .demo-used [data-result]:not([hidden]) blockquote p { animation: reading-in 420ms var(--ease-enter) backwards; }
+    .demo-used [data-result]:not([hidden]) blockquote p:nth-child(2) { animation-delay: 90ms; }
+    .demo-used [data-result]:not([hidden]) blockquote p:nth-child(3) { animation-delay: 180ms; }
+    .demo-used [data-result]:not([hidden]) blockquote p:nth-child(n + 4) { animation-delay: 270ms; }
+    .demo-used [data-result]:not([hidden]) .demo-note { animation: reading-in 420ms var(--ease-enter) 220ms backwards; }
+    .demo-used [data-result]:not([hidden]) blockquote em { animation: word-lit 1100ms ease-out 200ms backwards; }
+    .demo-choices label:active { transform: translateY(2px) scale(0.97); }
+
+    /* "Who gets the light?": the lines hold still and the two endings trade places. */
+    [data-demo="endings"].demo-used [data-result]:not([hidden]) blockquote p { animation: none; }
+    [data-demo="endings"].demo-used [data-result]:not([hidden]) blockquote p:first-child em {
+        animation: ending-rises 680ms var(--ease-move) backwards, word-lit 1400ms ease-out 400ms backwards;
+    }
+    [data-demo="endings"].demo-used [data-result]:not([hidden]) blockquote p:last-child em {
+        animation: ending-falls 680ms var(--ease-move) backwards, word-lit 1400ms ease-out 400ms backwards;
     }
 }
+[data-demo="endings"] .demo-readings em { display: inline-block; }
+.demo-readings em { border-radius: 0.14em; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+@keyframes reading-in { from { opacity: 0; transform: translateY(1rem); } }
+@keyframes word-lit { from { background-color: color-mix(in oklab, var(--accent) 42%, transparent); } }
+@keyframes ending-rises { from { opacity: 0.2; transform: translateY(1.28em); } }
+@keyframes ending-falls { from { opacity: 0.2; transform: translateY(-1.28em); } }
 @media (forced-colors: active) {
     .demo-choices label:has(input:checked), .demo-choices label:focus-within { outline: 2px solid Highlight; }
 }

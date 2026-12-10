@@ -47,8 +47,10 @@
     --dur-fast: 100ms;
     --dur-base: 200ms;
     --dur-slow: 300ms;
+    --dur-entrance: 560ms;
     --ease-enter: cubic-bezier(0.2, 0.7, 0.2, 1);
     --ease-exit: cubic-bezier(0.4, 0, 1, 1);
+    --ease-move: cubic-bezier(0.45, 0, 0.2, 1);
 }
 
 *, *::before, *::after { box-sizing: border-box; }
@@ -84,6 +86,10 @@ a {
 }
 a:hover { color: var(--accent-hover); text-decoration-color: currentColor; }
 a:active { color: var(--accent); }
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+    a { transition: color var(--dur-base) ease-out, text-decoration-color var(--dur-base) ease-out, text-underline-offset var(--dur-base) var(--ease-enter); }
+    a:hover { text-underline-offset: 0.38em; }
+}
 
 /* The ↗ and ← marks lean the way the link goes. */
 a span[aria-hidden="true"]:not(.brand-mark) { display: inline-block; }
@@ -216,17 +222,27 @@ h3 { font-size: 1.16rem; line-height: 1.25; }
 .brand-mark i:nth-child(3) { block-size: 0.93rem; }
 .brand-mark i:nth-child(4) { block-size: 0.46rem; }
 
-/* The four bars play one short phrase when the pointer or the keyboard reaches the name. */
+/* The four bars play one short phrase when the page arrives, and again when the pointer or the keyboard reaches the name. */
 @media (prefers-reduced-motion: no-preference) {
-    .brand:is(:hover, :focus-visible) .brand-mark i { animation: bar-play 520ms var(--ease-enter); }
+    .brand-mark i { animation: bar-arrive 760ms var(--ease-enter) 300ms backwards; }
+    .brand-mark i:nth-child(2) { animation-delay: 390ms; }
+    .brand-mark i:nth-child(3) { animation-delay: 480ms; }
+    .brand-mark i:nth-child(4) { animation-delay: 570ms; }
+    .brand:is(:hover, :focus-visible) .brand-mark i { animation: bar-play 620ms var(--ease-enter); }
     .brand:is(:hover, :focus-visible) .brand-mark i:nth-child(2) { animation-delay: 60ms; }
     .brand:is(:hover, :focus-visible) .brand-mark i:nth-child(3) { animation-delay: 120ms; }
     .brand:is(:hover, :focus-visible) .brand-mark i:nth-child(4) { animation-delay: 180ms; }
 }
 @keyframes bar-play {
     0% { scale: 1 1; }
-    35% { scale: 1 0.45; }
-    70% { scale: 1 1.22; }
+    30% { scale: 1 0.3; }
+    62% { scale: 1 1.4; }
+    100% { scale: 1 1; }
+}
+@keyframes bar-arrive {
+    0% { scale: 1 0.15; opacity: 0.25; }
+    45% { scale: 1 1.45; opacity: 1; }
+    72% { scale: 1 0.78; }
     100% { scale: 1 1; }
 }
 
@@ -337,7 +353,7 @@ h3 { font-size: 1.16rem; line-height: 1.25; }
 .button.secondary { border-color: var(--line-strong); color: var(--text); background: color-mix(in oklab, var(--panel) 55%, transparent); }
 .button.secondary:hover { border-color: var(--accent); color: var(--accent-hover); background: var(--panel-hover); }
 
-/* Press feedback: the button rises a hair under the pointer and settles when pressed. */
+/* Press feedback: the button rises under the pointer, its light grows, and it settles when pressed. */
 @media (prefers-reduced-motion: no-preference) {
     .button {
         transition:
@@ -348,11 +364,15 @@ h3 { font-size: 1.16rem; line-height: 1.25; }
             translate var(--dur-base) var(--ease-enter),
             scale var(--dur-fast) ease-out;
     }
-    .button:active { scale: 0.975; }
+    .button:active { scale: 0.955; }
     @media (hover: hover) {
-        .button:hover { translate: 0 -1px; }
+        .button:hover { translate: 0 -3px; }
         .button:active { translate: 0 0; }
     }
+}
+@media (hover: hover) {
+    .button:hover { box-shadow: 0 1rem 1.7rem -0.8rem color-mix(in oklab, var(--accent) 80%, transparent); }
+    .button.primary:hover { box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.4), 0 1.1rem 2rem -0.7rem var(--accent); }
 }
 
 .feature {
@@ -387,7 +407,20 @@ h3 { font-size: 1.16rem; line-height: 1.25; }
     transition: background-color var(--dur-base) ease-out, border-color var(--dur-base) ease-out;
 }
 
-.guide-card:hover, .guide-card:focus-within { background-color: var(--panel-hover); border-color: var(--line-strong); }
+.guide-card:hover, .guide-card:focus-within { background-color: var(--panel-hover); border-color: var(--accent); }
+/* A card lifts toward the pointer. */
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+    .guide-card {
+        transition: background-color var(--dur-base) ease-out, border-color var(--dur-base) ease-out,
+            box-shadow var(--dur-base) ease-out, translate var(--dur-base) var(--ease-enter);
+    }
+    .guide-card:hover { translate: 0 -4px; box-shadow: var(--shadow-plate); }
+    /* The chapter cards of the manual (styled in handbook.css) lift the same way. */
+    main .chapter-card {
+        transition: border-color var(--dur-base) ease-out, box-shadow var(--dur-base) ease-out, translate var(--dur-base) var(--ease-enter);
+    }
+    main .chapter-card:hover { translate: 0 -4px; box-shadow: var(--shadow-plate); }
+}
 .guide-card a {
     display: block;
     height: 100%;
@@ -560,6 +593,8 @@ h3 { font-size: 1.16rem; line-height: 1.25; }
 }
 .manual-article .prose { max-inline-size: 58rem; overflow-wrap: anywhere; }
 .manual-article .prose li, .manual-article .step-result { max-inline-size: 65ch; }
+/* Running text keeps a reading measure; only the screenshots use the full column. */
+.manual-article .prose p { max-inline-size: 65ch; }
 .manual-article .article-head { padding-block-start: 0.7rem; }
 .manual-article .step-result { color: var(--muted); }
 
@@ -577,6 +612,15 @@ h3 { font-size: 1.16rem; line-height: 1.25; }
 }
 .manual-shot img {
     background-color: var(--matte);
+}
+/* A plate answers the pointer: its frame lights and the picture comes a little closer. */
+.manual-shot { transition: border-color var(--dur-base) ease-out; }
+@media (hover: hover) {
+    .manual-shot:hover { border-color: var(--line-strong); }
+}
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+    .manual-shot > img { transition: scale var(--dur-slow) var(--ease-enter); }
+    .manual-shot:hover > img { scale: 1.018; }
 }
 .manual-shot figcaption {
     padding: 0.8rem 1rem 0.45rem;
@@ -640,7 +684,7 @@ main :where(input, textarea, select):focus-visible { outline-offset: 0.1rem; }
             box-shadow var(--dur-base) ease-out,
             scale var(--dur-fast) ease-out;
     }
-    main :where(button:not(:disabled)):active { scale: 0.97; }
+    main :where(button:not(:disabled)):active { scale: 0.95; }
 }
 
 /* Disclosures: one chevron for every "show more" on the site. It turns as the panel opens. */
@@ -677,15 +721,47 @@ Everything that moves sits inside "no-preference". Without it the same end state
     /* Moving between pages: the old page lets go, the new one rises into place. The header holds still. */
     @view-transition { navigation: auto; }
     .site-header { view-transition-name: site-header; }
-    ::view-transition-old(root) { animation: page-leave 120ms var(--ease-exit) both; }
-    ::view-transition-new(root) { animation: page-arrive 280ms var(--ease-enter) both; }
+    ::view-transition-old(root) { animation: page-leave 170ms var(--ease-exit) both; }
+    ::view-transition-new(root) { animation: page-arrive 420ms var(--ease-enter) both; }
 
-    @supports (animation-timeline: view()) {
-        /* A plate comes up to full strength as it enters the window. */
+    /* Arrival: the top of each page rises into place, one part after another. It plays once and lets go. */
+    :is(.index-head, .article-shell) > :not(.identity-intro),
+    .identity-intro > :first-child > *,
+    .identity-intro > :last-child {
+        animation: rise-in var(--dur-entrance) var(--ease-enter) backwards;
+    }
+    :is(.index-head, .article-shell) > :nth-child(2), .identity-intro > :first-child > :nth-child(2) { animation-delay: 80ms; }
+    :is(.index-head, .article-shell) > :nth-child(3), .identity-intro > :first-child > :nth-child(3) { animation-delay: 160ms; }
+    :is(.index-head, .article-shell) > :nth-child(4), .identity-intro > :first-child > :nth-child(4) { animation-delay: 240ms; }
+    :is(.index-head, .article-shell) > :nth-child(n + 5), .identity-intro > :first-child > :nth-child(n + 5) { animation-delay: 320ms; }
+    .identity-intro > :last-child { animation: rise-in-far 760ms var(--ease-enter) 240ms backwards; }
+    /* A manual chapter or an essay is for reading: its body slides up but is never hidden. */
+    .article-shell > :not(.manual-toolbar, .back-link) { animation-name: slide-in; }
+
+    @supports ((animation-timeline: view()) and (animation-range: entry)) {
+        /*
+        Rewards for scrolling. Each one plays over the first 7 to 10rem of its way into the window,
+        whatever the size of the element. The band is short on purpose: on the first screen only
+        the lowest strip of the window can show an element part way in.
+        */
         .manual-shot, .hero-art, .identity-preview {
             animation: plate-develop linear both;
             animation-timeline: view();
-            animation-range: entry 0% cover 18%;
+            animation-range: entry 0rem entry 10rem;
+        }
+        main > :not(:first-child) h2:not(:is(.guide-card, .chapter-card, .identity-example, .identity-product, .comparison-maker) h2),
+        .guide-card, .chapter-card, .identity-example, .identity-product, .comparison-maker {
+            animation: text-rise linear both;
+            animation-timeline: view();
+            animation-range: entry 0rem entry 7rem;
+        }
+        /* Cards in a row arrive one after another. */
+        :is(.guide-card, .identity-example):nth-child(3n + 2) { animation-range: entry 1.5rem entry 8.5rem; }
+        :is(.guide-card, .identity-example):nth-child(3n) { animation-range: entry 3rem entry 10rem; }
+        /* Never leave the keyboard on a half-shown element. Slides in a sideways gallery do not scroll in. */
+        :is(.manual-shot, .hero-art, .identity-preview, .guide-card, .chapter-card, .identity-example, .identity-product, .comparison-maker):focus-within,
+        .ar-gallery-track > .manual-shot {
+            animation: none;
         }
         /* Reading progress: a lamp-coloured line grows along the header's lower edge. */
         .site-header::after {
@@ -705,13 +781,149 @@ Everything that moves sits inside "no-preference". Without it the same end state
 @media print {
     .site-header { position: static; }
     .site-header::after { display: none; }
-    .manual-shot, .hero-art, .identity-preview { animation: none; }
+    .manual-shot, .hero-art, .identity-preview, .guide-card, .identity-example, .identity-product, .comparison-maker, main h2, main * { animation: none !important; }
 }
-@keyframes panel-open { from { opacity: 0; translate: 0 -0.35rem; } }
-@keyframes page-leave { to { opacity: 0; } }
-@keyframes page-arrive { from { opacity: 0; translate: 0 0.6rem; } }
-@keyframes plate-develop { from { opacity: 0.5; translate: 0 1.25rem; } }
+@keyframes panel-open { from { opacity: 0; translate: 0 -0.7rem; } }
+@keyframes page-leave { to { opacity: 0; translate: 0 -0.75rem; } }
+@keyframes page-arrive { from { opacity: 0; translate: 0 1.75rem; } }
+@keyframes rise-in { from { opacity: 0; transform: translateY(1.6rem); } }
+@keyframes slide-in { from { transform: translateY(1.6rem); } }
+@keyframes rise-in-far { from { opacity: 0; transform: translateY(3rem) scale(0.97); } }
+@keyframes plate-develop { from { opacity: 0; transform: translateY(3.25rem) scale(0.955); } }
+@keyframes text-rise { from { opacity: 0; transform: translateY(2rem); } }
 @keyframes page-progress { to { scale: 1 1; } }
+@keyframes bridge-rise { from { opacity: 0; transform: scaleY(0.06); } }
 @media (forced-colors: active) {
     .site-header::after { background: Highlight; }
+}
+
+/*
+Plates, 10 December 2026. Line drawings from plates_source/make_plates.py.
+They are decoration, so the style sheet places them as backgrounds: no text to translate,
+nothing for a screen reader to read, and no page markup to keep in step.
+*/
+
+/* The light in the two windows. The values are registered, so the light can fade from one window to the other. */
+@property --lit-left { syntax: "<percentage>"; inherits: true; initial-value: 0%; }
+@property --lit-right { syntax: "<percentage>"; inherits: true; initial-value: 100%; }
+
+/* Two windows in the rain: beside the opening lyric of Muse Atlas, and as the picture of the product on the Signalspan page. */
+.identity-muse .identity-intro > :first-child::after,
+.identity-home .identity-product::before {
+    content: "";
+    aspect-ratio: 2 / 1;
+    --lamp: #f0b674;
+    --lamp-high: #ffd29e;
+    background:
+        url("/assets/plates/rain-windows.svg") center / 100% 100% no-repeat,
+        linear-gradient(color-mix(in oklab, var(--lamp-high) var(--lit-left, 0%), transparent), color-mix(in oklab, color-mix(in oklab, var(--lamp) 62%, transparent) var(--lit-left, 0%), transparent)) 27.78% 43.75% / 15.625% 50% no-repeat,
+        linear-gradient(color-mix(in oklab, var(--lamp-high) var(--lit-right, 100%), transparent), color-mix(in oklab, color-mix(in oklab, var(--lamp) 62%, transparent) var(--lit-right, 100%), transparent)) 72.22% 43.75% / 15.625% 50% no-repeat,
+        linear-gradient(color-mix(in oklab, color-mix(in oklab, var(--lamp) 32%, transparent) var(--lit-left, 0%), transparent), transparent) 27.78% 98.5% / 15.625% 14.4% no-repeat,
+        linear-gradient(color-mix(in oklab, color-mix(in oklab, var(--lamp) 32%, transparent) var(--lit-right, 100%), transparent), transparent) 72.22% 98.5% / 15.625% 14.4% no-repeat,
+        radial-gradient(closest-side, color-mix(in oklab, color-mix(in oklab, var(--lamp) 24%, transparent) var(--lit-left, 0%), transparent), transparent) 14.7% 0% / 46.875% 93.75% no-repeat,
+        radial-gradient(closest-side, color-mix(in oklab, color-mix(in oklab, var(--lamp) 24%, transparent) var(--lit-right, 100%), transparent), transparent) 85.3% 0% / 46.875% 93.75% no-repeat;
+}
+.identity-muse .identity-intro > :first-child::after { display: none; }
+@media (min-width: 64em) {
+    .identity-muse .identity-intro > :first-child::after {
+        display: block;
+        max-inline-size: 35rem;
+        margin-block-start: clamp(1.5rem, 3vw, 2.75rem);
+        mask-image: linear-gradient(to right, transparent, #000 9%, #000 91%, transparent);
+    }
+}
+/* Trade the endings in the demo and the light changes windows. */
+.identity-muse .identity-intro:has(input[name="endings"][value="1"]:checked) > :first-child::after {
+    --lit-left: 100%;
+    --lit-right: 0%;
+}
+.identity-home .identity-product::before {
+    flex: 0 0 min(100%, 15rem);
+    background-color: #14120f;
+    border: 1px solid var(--line);
+    border-radius: var(--radius-small);
+}
+.identity-home .identity-product > div { flex: 1 1 18rem; }
+@media (max-width: 40em) {
+    .identity-home .identity-product::before { flex-basis: 100%; }
+}
+
+/* A page head with a plate beside it: the signal bridge of Signalspan, and the verse with one word gone. */
+.identity-home .identity-head::after,
+.missing::after {
+    content: "";
+    display: block;
+    max-inline-size: 34rem;
+    margin-block-start: 2.25rem;
+    background: center / contain no-repeat;
+}
+.identity-home .identity-head::after { aspect-ratio: 720 / 300; background-image: url("/assets/plates/span.svg"); }
+.missing::after { aspect-ratio: 480 / 200; background-image: url("/assets/plates/missing-word.svg"); }
+@media (min-width: 56em) {
+    .identity-home .identity-head,
+    .missing {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
+        column-gap: clamp(2rem, 5vw, 4.5rem);
+        align-content: start;
+        justify-items: start;
+    }
+    .identity-home .identity-head > *,
+    .missing > * { grid-column: 1; }
+    .identity-home .identity-head::after,
+    .missing::after {
+        grid-column: 2;
+        grid-row: 1 / span 4;
+        align-self: end;
+        justify-self: end;
+        inline-size: 100%;
+        margin: 0;
+    }
+    .missing::after { align-self: center; }
+}
+
+/* Blog covers: a small score for each essay. A dash is a word, a dot is a syllable. */
+:root:has(link[rel="canonical"][href*="/blog/the-chorus-test/"]),
+.post-list li:has(a[href*="/blog/the-chorus-test/"]) { --cover: url("/assets/plates/cover-chorus.svg"); }
+:root:has(link[rel="canonical"][href*="/blog/give-a-line-room/"]),
+.post-list li:has(a[href*="/blog/give-a-line-room/"]) { --cover: url("/assets/plates/cover-room.svg"); }
+:root:has(link[rel="canonical"][href*="/blog/objects-before-feelings/"]),
+.post-list li:has(a[href*="/blog/objects-before-feelings/"]) { --cover: url("/assets/plates/cover-object.svg"); }
+.post-list article::before {
+    content: "";
+    display: block;
+    aspect-ratio: 16 / 5;
+    margin-block-end: 0.95rem;
+    background: var(--cover, url("/assets/plates/cover-default.svg")) center / contain no-repeat var(--matte);
+    border: 1px solid var(--line);
+    border-radius: var(--radius-small);
+    transition: border-color var(--dur-base) ease-out;
+}
+.post-list li:is(:hover, :focus-within) article::before { border-color: var(--line-strong); }
+@media (min-width: 72em) {
+    .article-head { background: var(--cover, none) right center / 25rem auto no-repeat; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    .identity-muse .identity-intro > :first-child::after {
+        animation: rise-in var(--dur-entrance) var(--ease-enter) 400ms backwards;
+        transition: --lit-left 700ms var(--ease-move), --lit-right 700ms var(--ease-move);
+    }
+    /* The bridge rises from its deck, and its mirror grows down from it, one time. */
+    .identity-home .identity-head::after {
+        transform-origin: 50% 62%;
+        animation: bridge-rise 900ms var(--ease-enter) 260ms backwards;
+    }
+    .missing::after { animation: rise-in var(--dur-entrance) var(--ease-enter) 320ms backwards; }
+    .post-list article::before { animation: rise-in var(--dur-entrance) var(--ease-enter) 200ms backwards; }
+    .post-list li:nth-child(2) article::before { animation-delay: 280ms; }
+    .post-list li:nth-child(n + 3) article::before { animation-delay: 360ms; }
+}
+@media (forced-colors: active), print {
+    .identity-muse .identity-intro > :first-child::after,
+    .identity-home .identity-product::before,
+    .identity-home .identity-head::after,
+    .missing::after,
+    .post-list article::before { display: none; }
+    .article-head { background: none; }
 }
