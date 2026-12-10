@@ -2,7 +2,7 @@
     "use strict";
     const workshop = document.querySelector("[data-workshop]");
     if (!workshop || !globalThis.VerseEngine) return;
-    const {labels, methods, chainSample} = JSON.parse(workshop.querySelector("[data-workshop-config]").textContent);
+    const {labels, methods, chainSample, phraseSample, revisedPhraseSample} = JSON.parse(workshop.querySelector("[data-workshop-config]").textContent);
     const {tokenize, parseDictionary, compare} = globalThis.VerseEngine;
     const input = workshop.querySelector("#verse-input");
     const sample = input.defaultValue;
@@ -12,7 +12,7 @@
     let draft = null;
     let dictionary = null;
     let dictionaryState = "idle";
-    let active = false;
+    let active = location.hash === "#verse-workshop";
     let raw = [];
     let lines = [];
     let problem = "";
@@ -46,9 +46,6 @@
             if (["multi-syllabic-rhyme","multisyllabic-clustering","chain-internal-rhyme","cross-line-internal-rhyme"].includes(item.dataset.rhymeMethod)) {
                 const compareLink = element("a", labels.runAdvanced, "verse-use-method");
                 compareLink.href = "#rhyme-chains";
-                compareLink.addEventListener("click", () => {
-                    if (location.hash === "#rhyme-chains") openAdvancedLink();
-                });
                 item.append(compareLink);
             }
         }
@@ -56,7 +53,7 @@
     }
 
     function parseInput() {
-        input.lang = (input.value === sample || input.value === chainSample) ? "en" : document.documentElement.lang;
+        input.lang = examples.includes(input.value) ? "en" : document.documentElement.lang;
         for (const node of workshop.querySelectorAll("[data-poem]")) node.lang = input.lang;
         raw = input.value.split("\n");
         lines = [];
@@ -102,6 +99,8 @@
         let pairs = [];
         let advancedResults = [];
         const depthControl = section.querySelector("[data-depth]");
+        const near = section.querySelector("[data-phrase-near]");
+        near.addEventListener("change", () => render());
         const depth = () => Number(depthControl.querySelector(":checked").value);
         depthControl.addEventListener("change", () => render());
 
@@ -149,7 +148,9 @@
                     title = kind + " " + (index + 1) + " · " + labels.lines + " " + first + "–" + last;
                 } else {
                     const match = [labels.exact, labels.nearOne, labels.nearTwo][entry.distance];
-                    title = entry.a.text + " ↔ " + entry.b.text + " · " + match;
+                    const left = entry.left ? entry.left.map(token => token.text).join(" ") : entry.a.text;
+                    const right = entry.right ? entry.right.map(token => token.text).join(" ") : entry.b.text;
+                    title = left + " ↔ " + right + " · " + match;
                 }
                 const button = element("button", title);
                 button.type = "button";
@@ -159,12 +160,42 @@
             evidence.append(actions, element("div", undefined, "verse-trace"));
         }
 
+        function phraseDetail(entry) {
+            const content = document.createDocumentFragment();
+            content.append(element("p", labels.wordBreaks, "verse-hint"));
+            const rows = element("dl", undefined, "phrase-rows");
+            for (const [tokens, parts] of [[entry.left, entry.leftParts], [entry.right, entry.rightParts]]) {
+                const row = element("div");
+                const groups = element("dd");
+                tokens.forEach((token, index) => {
+                    const group = element("span", undefined, "phrase-group");
+                    group.lang = "en";
+                    group.append(element("strong", token.text), element("code", parts[index].join(" ")));
+                    groups.append(group);
+                });
+                row.append(element("dt", labels.line + " " + (tokens[0].line + 1)), groups);
+                rows.append(row);
+            }
+            content.append(rows);
+            if (entry.distance) {
+                const left = entry.leftParts.flat(), right = entry.rightParts.flat();
+                let index = 0;
+                while (index < Math.min(left.length, right.length) && left[index] === right[index]) index++;
+                const from = left.length >= right.length ? left[index] : "∅";
+                const to = right.length >= left.length ? right[index] : "∅";
+                content.append(element("p", labels.soundChange + " · " + from + " → " + to, "verse-hint"));
+            }
+            return content;
+        }
+
         function showAdvancedDetail() {
             const box = evidence.querySelector(".verse-trace");
             if (!box || selectedPair < 0) return;
             const entry = advancedResults[selectedPair];
             const content = document.createDocumentFragment();
-            if (entry.links) {
+            if (entry.leftParts) {
+                content.append(phraseDetail(entry));
+            } else if (entry.links) {
                 const list = element("ol", undefined, "verse-links");
                 entry.links.forEach(({a, b}, index) => {
                     const row = element("li");
@@ -204,7 +235,8 @@
         function render() {
             const id = select.value;
             const isGuided = guided.has(id);
-            depthControl.hidden = id !== "multi";
+            depthControl.hidden = id !== "multi" && id !== "phrase";
+            section.querySelector("[data-near-control]").hidden = id !== "phrase";
             const method = methods[id];
             rule.textContent = isGuided ? select.selectedOptions[0].textContent + " · " + guided.get(id) : method.rule;
             task.textContent = isGuided ? labels.guidedHelp : method.try;
@@ -220,16 +252,24 @@
                 paintWords(marked, true);
                 status = labels.marked + " · " + marked.size;
             } else if (!problem && (id === "opening" || dictionary)) {
-                const result = compare(lines, id, dictionary, depth());
+                const result = compare(lines, id, dictionary, depth(), near.checked);
                 pairs = result.pairs;
                 status = pairs.length ? labels.connections + " · " + pairs.length : labels.none;
-                if (id === "multi" || id === "chain") {
-                    const chain = id === "chain";
-                    advancedResults = chain ? result.chains : result.matches;
-                    pairs = advancedResults.map(entry => chain ? entry.links.flatMap(link => [link.a, link.b]) : [entry.a, entry.b]);
+                if (id === "multi" || id === "chain" || id === "phrase") {
+                    advancedResults = id === "chain" ? result.chains : result.matches;
+                    pairs = advancedResults.map(entry => {
+                        if (entry.links) return entry.links.flatMap(link => [link.a, link.b]);
+                        if (entry.left) return [...entry.left, ...entry.right];
+                        return [entry.a, entry.b];
+                    });
                     selectedPair = pairs.length ? 0 : -1;
-                    status = pairs.length ? (chain ? labels.routes : labels.connections) + " · " + pairs.length
-                        : (chain ? labels.chainEmpty : labels.multiEmpty.replace("{n}", String(depth())));
+                    if (id === "phrase" && near.checked && pairs.length) {
+                        const firstNear = advancedResults.findIndex(entry => entry.distance === 1);
+                        if (firstNear >= 0) selectedPair = firstNear;
+                    }
+                    const empty = id === "phrase" ? labels.phraseEmpty : labels.multiEmpty.replace("{n}", String(depth()));
+                    status = pairs.length ? (id === "chain" ? labels.routes : labels.connections) + " · " + pairs.length
+                        : (id === "chain" ? labels.chainEmpty : empty);
                     advancedEvidence(id, advancedResults);
                 } else if (pairs.length) {
                     evidence.append(element("p", labels.pairHelp, "verse-hint"));
@@ -312,11 +352,14 @@
             words[Math.max(0, Math.min(words.length-1, next))].focus();
         });
         select.addEventListener("change", () => { active = true; loadDictionary(); render(); });
-        return {select, render, marksByMethod};
+        return {select, render, marksByMethod, near, depthControl};
     }
 
     function update() {
         parseInput();
+        const revised = input.value === revisedPhraseSample;
+        editSample.hidden = lesson !== "phrase" || (input.value !== phraseSample && !revised);
+        editSample.textContent = revised ? labels.undoSample : labels.editSample;
         loadDictionary();
         panes.forEach(pane => pane.render());
     }
@@ -330,15 +373,43 @@
         active = true;
         changeVerse();
     });
-    function chooseAdvanced() {
-        panes[0].select.value = "multi";
-        panes[1].select.value = "chain";
+    const exampleButton = workshop.querySelector("[data-chain-example]");
+    const compareButton = workshop.querySelector("[data-compare-advanced]");
+    const editSample = workshop.querySelector("[data-phrase-edit]");
+    const examples = [sample, chainSample, phraseSample, revisedPhraseSample];
+    editSample.addEventListener("click", () => {
+        if (input.value !== phraseSample && input.value !== revisedPhraseSample) return;
+        useExample(input.value === phraseSample ? revisedPhraseSample : phraseSample);
+        update();
+    });
+    let lesson = "chains";
+    function showLesson(name) {
+        lesson = name;
+        const phrase = name === "phrase";
+        workshop.querySelector("[data-chain-lesson]").hidden = phrase;
+        workshop.querySelector("[data-phrase-lesson]").hidden = !phrase;
+        exampleButton.textContent = phrase ? labels.phraseExample : labels.chainSample;
+        compareButton.textContent = phrase ? labels.comparePhrase : labels.compareOwn;
+        for (const link of workshop.querySelectorAll("[data-lesson-nav] a")) {
+            if (link.hash === (phrase ? "#phrase-rhymes" : "#rhyme-chains")) link.setAttribute("aria-current", "true");
+            else link.removeAttribute("aria-current");
+        }
+    }
+    function chooseReadings() {
+        const phrase = lesson === "phrase";
+        panes[0].select.value = phrase ? "phrase" : "multi";
+        panes[1].select.value = phrase ? "phrase" : "chain";
+        if (phrase) {
+            for (const [index, pane] of panes.entries()) {
+                pane.near.checked = index === 1;
+                pane.depthControl.querySelector('[value="2"]').checked = true;
+            }
+        }
         active = true;
     }
-
     function useExample(text) {
         if (input.value === text) return;
-        if (draft === null && input.value !== sample && input.value !== chainSample) {
+        if (draft === null && !examples.includes(input.value)) {
             draft = input.value;
             restore.hidden = false;
         }
@@ -346,15 +417,15 @@
         for (const pane of panes) pane.marksByMethod.clear();
     }
 
-    workshop.querySelector("[data-compare-advanced]").addEventListener("click", () => {
-        chooseAdvanced();
+    compareButton.addEventListener("click", () => {
+        chooseReadings();
         update();
         panes[0].select.focus();
     });
-    workshop.querySelector("[data-chain-example]").addEventListener("click", () => {
-        chooseAdvanced();
-        panes[0].select.closest("[data-pane]").querySelector('[data-depth] input[value="2"]').checked = true;
-        useExample(chainSample);
+    exampleButton.addEventListener("click", () => {
+        chooseReadings();
+        panes[0].depthControl.querySelector('[value="2"]').checked = true;
+        useExample(lesson === "phrase" ? phraseSample : chainSample);
         update();
         input.focus();
     });
@@ -364,11 +435,26 @@
         input.focus();
     });
     function openAdvancedLink() {
-        if (location.hash !== "#rhyme-chains") return;
-        chooseAdvanced();
-        if (input.value === sample && draft === null) useExample(chainSample);
+        if (location.hash === "#verse-workshop") {
+            active = true;
+            loadDictionary();
+            return;
+        }
+        if (!["#rhyme-chains", "#phrase-rhymes"].includes(location.hash)) return;
+        showLesson(location.hash === "#phrase-rhymes" ? "phrase" : "chains");
+        chooseReadings();
+        if (examples.includes(input.value)) useExample(lesson === "phrase" ? phraseSample : chainSample);
         update();
     }
+    // Activate a lesson before the browser scrolls to its newly visible heading.
+    document.addEventListener("click", event => {
+        const link = event.target.closest("a");
+        if (!link || event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey ||
+            event.shiftKey || event.altKey || link.origin !== location.origin || link.pathname !== location.pathname) return;
+        if (link.hash !== "#phrase-rhymes" && link.hash !== "#rhyme-chains") return;
+        showLesson(link.hash === "#phrase-rhymes" ? "phrase" : "chains");
+        if (link.hash === location.hash) openAdvancedLink();
+    });
     window.addEventListener("hashchange", openAdvancedLink);
     restore.addEventListener("click", () => {
         if (draft !== null) input.value = draft;
@@ -380,7 +466,9 @@
     workshop.querySelector("[data-editor]").hidden = false;
     workshop.querySelector("[data-static]").hidden = true;
     workshop.querySelector("[data-chain-static]").hidden = true;
-    if (location.hash === "#rhyme-chains") openAdvancedLink();
+    workshop.querySelector("[data-phrase-static]").hidden = true;
+    showLesson("chains");
+    if (["#rhyme-chains","#phrase-rhymes"].includes(location.hash)) openAdvancedLink();
     else update();
     if ("IntersectionObserver" in window) {
         const observer = new IntersectionObserver(entries => {

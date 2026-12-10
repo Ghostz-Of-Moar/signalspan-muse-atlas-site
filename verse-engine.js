@@ -21,6 +21,7 @@
           start: match.index,
           end: match.index + match[0].length,
           id: line + "-" + wordIndex,
+          breakBefore: wordIndex > 0 && !/^\s+$/.test(source.slice(tokens[wordIndex - 1].end, match.index)),
           key: normalize(match[0]),
           line
         });
@@ -207,7 +208,96 @@
     return selected;
   }
 
-  function compare(lines, method, dict, depth = 2) {
+  function phraseSpan(tokens, start, size, dict, depth, order) {
+    const chosen = tokens.slice(start, start + size);
+    const words = [];
+
+    for (let i = 0; i < chosen.length; i += 1) {
+      if (i && chosen[i].breakBefore === true) return null;
+      const pronunciation = dict.get(chosen[i].key);
+      if (!Array.isArray(pronunciation) || pronunciation.length === 0) return null;
+      words.push(pronunciation);
+    }
+
+    const phones = words.flat();
+    let vowelsLeft = depth;
+    let tailStart = -1;
+    for (let i = phones.length - 1; i >= 0; i -= 1) {
+      if (VOWEL.test(phones[i])) {
+        vowelsLeft -= 1;
+        if (vowelsLeft === 0) {
+          tailStart = i;
+          break;
+        }
+      }
+    }
+    if (tailStart < 0 || tailStart >= words[0].length) return null;
+
+    const parts = [];
+    let offset = 0;
+    for (const word of words) {
+      const from = Math.max(0, tailStart - offset);
+      parts.push(word.slice(from).map(phone => phone.replace(/\d$/, "")));
+      offset += word.length;
+    }
+
+    return {
+      tokens: chosen,
+      parts,
+      tail: parts.flat(),
+      line: chosen[0].line,
+      size,
+      order,
+      finalSpelling: chosen[chosen.length - 1].key,
+    };
+  }
+
+
+  function phraseReading(lines, dict, depth, includeNear) {
+    const spans = [];
+    for (const tokens of lines) {
+      const seenOnLine = new Set();
+      for (let start = 0; start < tokens.length; start++) {
+        for (let size = 1; size <= 3 && start + size <= tokens.length; size++) {
+          const span = phraseSpan(tokens, start, size, dict, depth, spans.length);
+          if (!span) continue;
+          span.words = span.tokens.map(token => token.key).join(" ");
+          if (seenOnLine.has(span.words)) continue;
+          seenOnLine.add(span.words);
+          span.sound = span.tail.join(" ");
+          spans.push(span);
+        }
+      }
+    }
+
+    const matches = [[], []];
+    const seen = new Set();
+    for (let i = 0; i < spans.length; i++) {
+      const left = spans[i];
+      for (let j = i + 1; j < spans.length; j++) {
+        const right = spans[j];
+        if (left.line === right.line || (left.size === 1 && right.size === 1) ||
+            left.finalSpelling === right.finalSpelling) continue;
+        const distance = left.sound === right.sound ? 0 : 1;
+        if (distance && (!includeNear || !editDistanceOne(left.tail, right.tail))) continue;
+        const identity = [left.words, right.words].sort().join("|");
+        if (seen.has(identity)) continue;
+        seen.add(identity);
+        matches[distance].push({left, right, distance});
+      }
+    }
+    // Prefer the longer matching sound sequence within each distance, then verse order.
+    for (const bucket of matches) bucket.sort((a, b) =>
+      Math.min(b.left.tail.length, b.right.tail.length) - Math.min(a.left.tail.length, a.right.tail.length) ||
+      a.left.order - b.left.order || a.right.order - b.right.order);
+    const [exact, near] = matches;
+    const exactSlots = 10 - Math.min(near.length, 5);
+    return exact.slice(0, exactSlots).concat(near).slice(0, 10).map(({left, right, distance}) => ({
+      left: left.tokens, right: right.tokens, leftParts: left.parts, rightParts: right.parts, distance
+    }));
+  }
+
+  function compare(lines, method, dict, depth = 2, includeNear = false) {
     const all = lines.flat();
     const unknown = [];
     const unknownKeys = new Set();
@@ -222,6 +312,7 @@
       }
     }
 
+    if (method === "phrase") return {pairs: [], matches: phraseReading(lines, dict, depth, includeNear), unknown};
     if (method === "multi") return {pairs: [], matches: multiReading(lines, dict, depth), unknown};
     if (method === "chain") return {pairs: [], chains: chainReading(lines, dict), unknown};
 
