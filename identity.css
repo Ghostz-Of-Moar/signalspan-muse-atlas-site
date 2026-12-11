@@ -695,3 +695,27 @@ These rules sit near the top of the file. Later page rules stay as they were.
 @media (min-width: 56em) {
     .identity-home .identity-head { padding-block: clamp(2.5rem, 5vw, 4rem); }
 }
+
+.product-introduction, .product-value, .product-lead, .mac-example { min-inline-size: 0; }
+.product-introduction, .product-value { display: grid; gap: clamp(1.5rem, 4vw, 4rem); align-items: start; }
+.product-lead .studio-credit { display: inline-block; color: var(--muted); font: 600 .95rem/1.5 var(--sans); text-underline-offset: .22em; }
+.product-lead h1 { margin-block-start: .35rem; }
+.product-lead .deck { margin-block: .9rem .55rem; }
+.product-lead .identity-detail { max-inline-size: 55ch; margin: 0; line-height: 1.55; }
+.actions.product-actions { margin-block: 1.2rem .85rem; }
+.product-actions a { max-inline-size: 100%; white-space: normal; }
+.platform-status { display: flex; align-items: baseline; flex-wrap: wrap; gap: .1em .65em; color: var(--muted); font: .94rem/1.5 var(--sans); margin-block: .65rem 0; }
+.platform-status strong { color: var(--text); }
+.mac-example { margin: 0; }
+.mac-example img { display: block; inline-size: 100%; block-size: auto; border-radius: .35rem; border: 1px solid var(--line-strong); }
+.mac-example a { display: block; cursor: zoom-in; }
+.mac-example figcaption { color: var(--muted); font-size: .98rem; line-height: 1.5; margin-block-start: .55rem; }
+.product-value { border-block-start: 1px solid var(--line); padding-block: clamp(2rem, 5vw, 4.5rem); }
+.product-reasons h2 { max-inline-size: 22ch; font: 500 clamp(1.75rem, 3.5vw, 3rem)/1.12 var(--serif); }
+.product-reasons h3 { font: 500 1.35rem/1.25 var(--serif); margin: 1.3rem 0 .35rem; }
+.product-reasons p { max-inline-size: 56ch; color: var(--muted); line-height: 1.6; }
+.product-reasons .actions, .identity-home .identity-head .actions { margin-block-start: 1rem; }
+.identity-home .identity-head .identity-detail { max-inline-size: 48ch; }
+@media (min-width: 58em) {
+    .product-introduction, .product-value { grid-template-columns: minmax(0,1fr) minmax(0,1fr); }
+}

@@ -1298,3 +1298,25 @@ the other columns. Two cases: the last card of the full list, and the only match
     .article-shell:has(> .back-link[href="/blog/"]) .lyric { border-inline-start-width: 3px; }
 }
 /* ---------- End of blog pass ---------- */
+
+/* The four links stay visible at narrow widths and work without JavaScript. */
+.site-header .product-navigation { gap: 0 clamp(.8rem, 2vw, 1.5rem); }
+.product-context { background: var(--background); border-block-end: 1px solid var(--line); }
+.product-context > .shell {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: .2rem 1rem;
+    padding-block: .65rem;
+    color: var(--muted);
+    font: .94rem/1.5 var(--sans);
+}
+.product-context strong { color: var(--accent); }
+.product-context span { max-inline-size: 78ch; }
+@media (max-width: 38em) {
+    .site-header .product-navigation { flex-basis: 100%; }
+    .site-header:has(.product-navigation) { position: static; }
+    .site-header .header-inner:has(.product-navigation) { padding-block: .2rem; gap: 0; }
+    .product-context > .shell { display: block; }
+    .product-context strong { margin-inline-end: .6rem; }
+}

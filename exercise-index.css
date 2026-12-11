@@ -1,0 +1,108 @@
+/* Keep the four product links visible when they wrap at larger text sizes. */
+.exercise-index .site-header {
+    position: relative;
+}
+
+.exercise-index .product-navigation {
+    column-gap: clamp(0.75rem, 2vw, 1.5rem);
+}
+
+.exercise-index .product-navigation [aria-current="page"] {
+    font-weight: 700;
+    text-decoration: underline;
+    text-underline-offset: 0.27em;
+}
+
+.exercise-index .product-navigation [aria-current="page"]::after {
+    display: none;
+}
+
+.exercise-intro {
+    padding-block: clamp(1.5rem, 4vw, 3.5rem) clamp(2rem, 6vw, 4.75rem);
+}
+
+.exercise-intro .language-nav {
+    margin-block-end: clamp(1rem, 3vw, 2rem);
+}
+
+.exercise-intro h1 {
+    max-inline-size: 21ch;
+    text-wrap: wrap;
+}
+
+.exercise-intro > p {
+    max-inline-size: 54ch;
+    margin-block-start: 0.9rem;
+    color: var(--muted);
+    font-size: clamp(1.08rem, 1rem + 0.4vw, 1.35rem);
+}
+
+.exercise-directory {
+    display: grid;
+    gap: clamp(2.5rem, 6vw, 5rem);
+}
+
+.exercise-group h2,
+.exercise-context h2 {
+    margin-block-end: 1.1rem;
+    font-size: clamp(1.6rem, 1.32rem + 1.1vw, 2.25rem);
+}
+
+.exercise-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 25rem), 1fr));
+    gap: 0 clamp(1.25rem, 4vw, 3rem);
+    padding: 0;
+    list-style: none;
+}
+
+.exercise-list-featured {
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+    gap: 1rem;
+}
+
+.exercise-list li {
+    padding-block: 0.85rem 1.25rem;
+    border-block-start: 1px solid var(--line-strong);
+}
+
+.exercise-list-featured li {
+    padding-inline: clamp(1rem, 2.5vw, 1.6rem);
+    border: 1px solid var(--line);
+    border-block-start: 2px solid var(--accent);
+    background: var(--panel);
+}
+
+.exercise-list h3 {
+    font-family: var(--serif);
+    font-size: clamp(1.12rem, 1.02rem + 0.4vw, 1.35rem);
+    font-weight: 550;
+    line-height: 1.35;
+}
+
+.exercise-list h3 a {
+    display: inline-block;
+    align-content: center;
+    min-block-size: 2.75rem;
+    padding-block: 0.25rem;
+}
+
+.exercise-list p {
+    max-inline-size: 46ch;
+    color: var(--muted);
+}
+
+.exercise-context {
+    margin-block: clamp(2.5rem, 6vw, 5rem);
+    padding-block-start: 1.5rem;
+    border-block-start: 1px solid var(--line-strong);
+}
+
+.exercise-context p {
+    max-inline-size: 65ch;
+    color: var(--muted);
+}
+
+.exercise-context p + p {
+    margin-block-start: 0.7rem;
+}
