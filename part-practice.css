@@ -46,3 +46,48 @@
 .sp-count .sp-entry { border-color: var(--accent); color: var(--accent); background: #392919; }
 .sp-article-action { display: block; margin: .75rem 0; }
 @media (prefers-reduced-motion:no-preference) { .sp-nav a, .sp-keep { transition: background-color .12s ease, border-color .12s ease; } }
+
+/* Arrange full lyrics from the six writing lessons. */
+.sa-studio { scroll-margin-block-start:4rem; overflow-wrap:anywhere; }
+.sa-studio [hidden] { display:none !important; }
+.sa-studio .sp-intro { max-width:52rem; }
+.sa-studio #sa-live { margin-block:1.25rem 2rem; }
+.sa-studio details, .sa-studio #sa-shelf { border:1px solid var(--line); border-radius:.45rem; background:#201d18; padding:clamp(.9rem,2vw,1.4rem); }
+.sa-studio summary { cursor:pointer; font-size:1.18rem; font-weight:650; color:var(--text); }
+.sa-studio #sa-name { max-inline-size:32rem; }
+.sa-studio #sa-experiment, .sa-studio #sa-shelf, .sa-proofs { margin-block-start:1.6rem; }
+.sa-studio :is(ol,ul) { margin:0; padding:0; list-style:none; }
+.sa-groups, .sa-order { display:grid; gap:.55rem; }
+.sa-groups { margin-block:1rem !important; }
+.sa-group { border-inline-start:2px solid var(--accent); padding:.5rem .8rem; background:#171612; border-radius:.15rem; }
+.sa-group-head, .sa-order > li, .sa-actions, .sa-presets { display:flex; flex-wrap:wrap; align-items:center; gap:.35rem .65rem; }
+.sa-group-head, .sa-order > li { justify-content:space-between; }
+.sa-group-head h4, .sa-takes h5 { color:var(--accent); margin:.3rem 0; font:650 1rem/1.4 system-ui,sans-serif; }
+.sa-line { border-block-start:1px solid var(--line); padding:.55rem 0; display:grid; gap:.35rem .75rem; align-items:center; grid-template-columns:minmax(9rem,1fr) minmax(8rem,13rem) auto; }
+.sa-words { white-space:pre-wrap; overflow-wrap:anywhere; min-inline-size:0; }
+.sa-words small { display:block; color:#acd0b9; line-height:1.45; }
+.sa-actions .sp-text-button { margin:0; min-height:2.45rem; min-width:2.45rem; }
+.sa-studio button:disabled, .sa-studio [aria-disabled="true"] { color:#bfb6a7; border-color:var(--line); cursor:default; background:transparent; }
+.sa-studio #sa-replace { margin-block:1rem; }
+.sa-order { counter-reset:parts; margin-block:1rem !important; }
+.sa-order > li { counter-increment:parts; border-bottom:1px solid var(--line); padding:.3rem 0; }
+.sa-order > li > span::before { content:counter(parts) ". "; color:var(--muted); font-variant-numeric:tabular-nums; }
+.sa-takes { align-items:start; }
+.sa-take { min-width:0; }
+.sa-takes li { margin-block:1rem; }
+.sa-takes .sa-words { margin:0; }
+.sa-song-name { font-weight:650; }
+.sa-proofs > div { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:clamp(.8rem,2vw,1.6rem); }
+.sa-proofs figure { margin:0; min-width:0; }
+.sa-proofs img { display:block; width:100%; height:auto; border:1px solid var(--line); border-radius:.35rem; }
+.sa-proofs figcaption { color:var(--muted); font-size:.94rem; margin-block-start:.55rem; }
+.sa-proofs h4 { margin-block:.4rem; }
+.sa-studio #sa-saved-list { max-width:52rem; }
+.sa-studio #sa-status:empty, .sa-studio #sa-storage:empty { margin:0; }
+@media (max-width:48rem) {
+  .sa-line, .sa-proofs > div { grid-template-columns:minmax(0,1fr); }
+  .sa-studio :is(.sp-text-button,.button) { white-space:normal; max-width:100%; }
+}
+@media (prefers-reduced-motion:no-preference) {
+  .sa-studio .sa-actions button { transition:background-color .12s ease,border-color .12s ease; }
+}

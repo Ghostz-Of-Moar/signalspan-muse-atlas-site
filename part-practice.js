@@ -85,8 +85,10 @@
     button.textContent=pressed?ui.kept:ui.keep;
     button.setAttribute("aria-label",format(pressed?ui.keptLabel:ui.keepLabel,{n:Number(index)+1,side:sideNames[side]}));
   }
+  const arrangement = globalThis.startSongArrangement?.();
   function renderNotebook() {
     const list=el("kept"), entries=orderEntries();
+    arrangement?.update(entries);
     list.replaceChildren();
     for (const [index,item] of entries.entries()) {
       const li=create("li"), words=create("span",undefined,"sp-line");
