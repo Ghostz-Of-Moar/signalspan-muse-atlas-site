@@ -63,6 +63,7 @@ window.startSongArrangement = function startSongArrangement() {
   let entries = new Map();
   let library = new Map();
   let lastSong = null;
+  let refreshDesktop;
   const lineRows = new Map();
   el("name").value = title;
   function persist() {
@@ -297,6 +298,7 @@ window.startSongArrangement = function startSongArrangement() {
     return article;
   }
   function drawTrial() {
+    refreshDesktop?.();
     el("experiment").hidden = !take;
     if (!take) return;
     el("copy-fallback").hidden = true;
@@ -433,5 +435,15 @@ window.startSongArrangement = function startSongArrangement() {
   drawTrial();
   el("builder").open = !take;
   el("live").hidden = false;
+  if (ui.desktop && document.getElementById("ds-controls")) {
+    import("/desktop-song-client.js").then(({mountDesktopSong}) => {
+      refreshDesktop = mountDesktopSong({copy:ui.desktop, locale:document.documentElement.lang,
+        selectedTake:() => take});
+    }).catch(() => {
+      document.getElementById("ds-controls").hidden = false;
+      document.getElementById("ds-check").hidden = true;
+      document.getElementById("ds-status").textContent = ui.desktop.unknown;
+    });
+  }
   return {update};
 };
