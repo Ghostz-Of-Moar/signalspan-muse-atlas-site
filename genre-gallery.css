@@ -109,3 +109,32 @@
     }
     .genre-cards-exact .genre-copy { padding-block-start: 0; }
 }
+
+.genre-essay-link { display: inline-block; margin: .25rem 0 .9rem; }
+.genre-essay { padding-block: 2rem 4rem; overflow-wrap: break-word; }
+.genre-essay > header, .genre-essay > section, .genre-essay .essay-back {
+    max-inline-size: 70ch;
+    margin-inline: auto;
+}
+.genre-essay .essay-back { margin-block: 2rem 1rem; }
+.genre-essay h1 { font-size: clamp(2.15rem, 5vw, 4.15rem); line-height: 1.08; margin-block: 0 .4em; }
+.genre-essay .deck { font-size: clamp(1.1rem, 2vw, 1.4rem); line-height: 1.55; }
+.genre-essay > section { padding-block-start: 1.25rem; margin-block-start: 1.65rem; border-block-start: 1px solid var(--line-strong); }
+.genre-essay h2 { margin: 0 0 .65rem; font-size: clamp(1.45rem, 3vw, 2.05rem); }
+.genre-essay p, .genre-essay li { line-height: 1.65; }
+.genre-essay li + li { margin-block-start: .6rem; }
+.genre-essay a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+.genre-essay figure { margin: 1.25rem 0 .8rem; }
+.genre-essay figure img { display: block; max-width: 100%; height: auto; }
+.genre-essay figcaption { margin-top: .45rem; color: var(--muted); font-size: .9rem; }
+.genre-essay .essay-shapes { padding-inline-start: 1.4rem; }
+
+.genre-essay .essay-lead { max-inline-size: 70ch; }
+.essay-lead .genre-photo { width: 100%; height: auto; margin-block-start: 1rem; }
+.genre-essay section p + p { margin-block-start: .85rem; }
+.genre-essay .language-nav { max-inline-size: 70ch; margin-inline: auto; }
+@media (min-width: 55em) {
+    .genre-essay .essay-lead { max-inline-size: 68rem; display: grid; align-items: center; grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); gap: clamp(2rem, 5vw, 5rem); }
+    .essay-lead .genre-photo { margin: 0; }
+    .genre-essay .essay-back, .genre-essay .language-nav { max-inline-size: 68rem; }
+}
