@@ -20,7 +20,7 @@
   }).map(([word, phones]) => [word, phones.split(" ")]));
   let dictionary = fixedDictionary;
   let dictionaryStatus = "small";
-  let state = fresh(original, "en");
+  let state = fresh(original, locale);
   let backup = null;
   let previousSources = null;
   let sourceLines = [];
@@ -37,7 +37,7 @@
   }
   try {
     const saved = JSON.parse(sessionStorage.getItem(storeKey));
-    if (validSaved(saved?.current)) state = saved.current;
+    if (validSaved(saved?.current) && (!saved.current.sample || saved.current.text === original)) state = saved.current;
     if (validSaved(saved?.backup)) backup = saved.backup;
   } catch { /* The editor also works with storage turned off. */ }
   function save() {
@@ -131,21 +131,25 @@
     const routeAt = Math.max(0,Math.min(2,m-width));
     const windowWidth = Math.max(1,Math.min(width,n));
     const match = aWords[Math.min(2,n-1)] || "";
-    const modifier = state.text === original ? "chipped" : bWords[Math.min(2,m-1)] || "";
-    return {
+    const modifier = bWords[Math.min(2,m-1)] || "";
+    const values = {
       melt:{amount:25}, route:{keepStart,keepEnd:Math.max(1,Math.min(3,n-keepStart-1)),routeAt,width},
       weave:{chunkA:Math.max(1,Math.min(3,n)),chunkB:Math.max(1,Math.min(3,m)),start:"A"},
       windows:{position:0,separation:Math.max(0,Math.min(2,m-windowWidth)),width:windowWidth},
       grow:{match,replacement:[modifier,match].filter(Boolean).join(" "),passes:2},
       swap:{word:Math.max(0,Math.min(2,n-1)),candidate:Math.max(0,Math.min(3,m-1))}
     };
+    return state.text===original && state.a===0 && state.b===1 ? {...values,...ui.presets} : values;
   }
   function guidePhone(word) {
     if (state.sound === "en") return dictionary.get(word)?.join(" ") || "";
     return globalThis.BowlSounds.suggest(word,state.sound) || "";
   }
+  function suppliedWords(){
+    return new Set(sourceLines.flatMap(line=>engine.words(line).map(norm)));
+  }
   function phoneMap() {
-    const words = new Set([...aWords,...bWords].map(norm));
+    const words = suppliedWords();
     const overrides = state.phoneEdits[state.sound] || {};
     const result = new Map();
     for (const word of words) {
@@ -159,7 +163,7 @@
     const box = document.getElementById("bowl-phones");
     if (!box || box === document.activeElement) return;
     const phones = phoneMap();
-    box.value = [...new Set([...aWords,...bWords].map(norm))]
+    box.value = [...suppliedWords()]
       .map(word => word + " = " + (phones.get(word) || "")).join("\n");
   }
   function phoneFields() {
@@ -178,7 +182,7 @@
     box.addEventListener("input", () => {
       const edits = Object.assign(Object.create(null), state.phoneEdits[state.sound]);
       invalidPhones=false;
-      const sourceWords = new Set([...aWords,...bWords].map(norm));
+      const sourceWords = suppliedWords();
       for (const word of sourceWords) delete edits[word];
       for (const line of box.value.split("\n").filter(s=>s.trim())) {
         const row = line.match(/^\s*([^=\s]+)\s*=\s*(.*?)\s*$/);
@@ -207,8 +211,8 @@
         choices("route","routeAt",ui.position,wordB,d.route.routeAt),choices("route","width",ui.width,steps(Math.min(16,m)),d.route.width)],
       weave:()=>[choices("weave","chunkA",ui.chunkA,steps(Math.min(16,n)),d.weave.chunkA),
         choices("weave","chunkB",ui.chunkB,steps(Math.min(16,m)),d.weave.chunkB),choices("weave","start",ui.first,[["A","A"],["B","B"]],"A")],
-      windows:()=>[choices("windows","position",ui.shared,wordA,0),choices("windows","separation",ui.offset,steps(Math.min(32,m-1)+Math.min(32,n-1)+1,-Math.min(32,n-1)),d.windows.separation),choices("windows","width",ui.width,steps(Math.min(16,n,m)),d.windows.width)],
-      grow:()=>[textSetting("grow","match",ui.match,d.grow.match),textSetting("grow","replacement",ui.replacement,d.grow.replacement),choices("grow","passes",ui.passes,steps(9,0),2)],
+      windows:()=>[choices("windows","position",ui.shared,wordA,d.windows.position),choices("windows","separation",ui.offset,steps(Math.min(32,m-1)+Math.min(32,n-1)+1,-Math.min(32,n-1)),d.windows.separation),choices("windows","width",ui.width,steps(Math.min(16,n,m)),d.windows.width)],
+      grow:()=>[textSetting("grow","match",ui.match,d.grow.match),textSetting("grow","replacement",ui.replacement,d.grow.replacement),choices("grow","passes",ui.passes,steps(9,0),d.grow.passes)],
       swap:()=>[choices("swap","word",ui.word,wordA,d.swap.word),choices("swap","candidate",ui.donor,wordB,d.swap.candidate)],
       clocks:()=>[choices("clocks","ratio",ui.cycles,[["3/4","3 ∶ 4"],["4/3","4 ∶ 3"],["2/3","2 ∶ 3"],["3/2","3 ∶ 2"]],"3/4"),
         choices("clocks","phaseTicks",ui.phase,[[0,ui.none],[6,ui.quarter],[12,ui.half]],0)]
@@ -265,7 +269,7 @@
     const d=defaults();
     const mapped=phoneMap();
     let loading=false;
-    if (!common && state.sound==="en" && mapped.size < new Set([...aWords,...bWords].map(norm)).size) {
+    if (state.sound==="en" && suppliedWords().size && dictionaryStatus!=="ready") {
       if(dictionaryStatus==="small") loadDictionary();
       loading=dictionaryStatus==="loading";
     }
@@ -289,12 +293,12 @@
         continue;
       }
       out.removeAttribute("data-error");out.removeAttribute("lang");out.dir="auto";
-      if(state.text===original)out.lang="en";
+      if(state.text===original)out.lang=locale;
       const genre=card.querySelector(".bowl-genre");
       genre.hidden=false;
-      const originalOptions=id==="clocks"?{cycleA:72,cycleB:96,initialGridTicks:12,phaseTicks:0}:d[id];
-      const originalReading=state.text===original && state.a===0 && state.b===1 &&
-        (id!=="melt" || (state.sound==="en" && !Object.keys(state.phoneEdits.en||{}).length)) &&
+      const originalOptions=id==="clocks"?{...timedOptions(),phaseTicks:0}:d[id];
+      const originalReading=(id!=="clocks" || !settingsFor("clocks").ratio || settingsFor("clocks").ratio==="3/4") && state.text===original && state.a===0 && state.b===1 &&
+        (id!=="melt" || (state.sound===locale && !Object.keys(state.phoneEdits[locale]||{}).length)) &&
         Object.keys(originalOptions).every(key=>cfg[key]===originalOptions[key]);
       if(originalReading) genre.textContent=bookCues.get(id);
       else {
@@ -314,6 +318,16 @@
       }
       if(id==="grow" && cfg.passes>0 && result.changes===0) facts.append(el("p",ui.growNo));
     }
+    const edits=state.phoneEdits[state.sound] || {};
+    const phones=word=>{
+      const key=norm(word);
+      const reading=Object.hasOwn(edits,key)?edits[key]:guidePhone(key);
+      return reading?reading.trim().split(/\s+/u):[];
+    };
+    const sampleWord={en:"laugh",es:"risa",fr:"rire"};
+    globalThis.VerseChain?.update({text:verse.value,lines:sourceLines,lineA:a,aIndex:state.a,bIndex:state.b,
+      a:aWords,b:bWords.length?bWords:aWords,phones,sound:state.sound,same:state.a===state.b,
+      seam:state.text===original && state.a===0 && state.b===1 ? sampleWord[locale] : null});
   }
   function refresh() {
     state.text=verse.value;
@@ -343,15 +357,19 @@
   verse.value=state.text;
   verse.addEventListener("input",()=>{
     state.sample=false;
-    if(!state.pinned)state.sound=verse.value===original?"en":locale;
+    if(!state.pinned)state.sound=verse.value===ui.englishVerse?"en":locale;
     if(state.text===original || state.text===ui.localVerse) state.settings={};
     clearTimeout(timer);timer=setTimeout(refresh,90);
+  });
+  // The next action must read the line the writer just left, including an empty edit.
+  verse.addEventListener("blur",()=>{
+    if(state.text!==verse.value){clearTimeout(timer);refresh();}
   });
   for(const [menu,key] of [[selectA,"a"],[selectB,"b"]]) menu.addEventListener("change",()=>{
     state[key]=Number(menu.value);refresh();status.textContent=ui.resultStatus;
   });
-  document.getElementById("bowl-original").addEventListener("click",()=>changeSample(original,"en"));
-  document.getElementById("bowl-local")?.addEventListener("click",()=>changeSample(ui.localVerse,locale));
+  document.getElementById("bowl-original").addEventListener("click",()=>changeSample(original,locale));
+  document.getElementById("bowl-local")?.addEventListener("click",()=>changeSample(ui.englishVerse,"en"));
   restore.addEventListener("click",()=>{
     if(!backup) return;
     clearTimeout(timer);
@@ -371,9 +389,16 @@
   });
   function revealFragment(){
     const target=document.getElementById(location.hash.slice(1));
-    const opening=target?.closest("details.bowl-chapter");
-    if(opening && !opening.open){opening.open=true;target.scrollIntoView();}
+    if(!target) return;
+    let parent=target;let changed=false;
+    while(parent){
+      if(parent.tagName==="DETAILS" && !parent.open){parent.open=true;changed=true;}
+      parent=parent.parentElement;
+    }
+    if(changed)target.scrollIntoView();
+    if(target.id==="bowl-phones")target.focus();
   }
+  document.querySelector('#vc-sound-help a')?.addEventListener('click',()=>requestAnimationFrame(revealFragment));
   window.addEventListener("hashchange",revealFragment);
   window.addEventListener("pagehide",()=>{clearTimeout(timer);state.text=verse.value;save();});
   editor.hidden=false;refresh();revealFragment();

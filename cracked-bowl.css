@@ -1,9 +1,9 @@
-.identity-cracked-bowl {
+.identity-verse-workshop {
   --bowl-paper:#fff1da; --bowl-ink:#e8e1d5; --bowl-dim:#c4b9a9;
   --bowl-gold:#edb979; --bowl-mint:#a7d4bd; --bowl-border:#5e5344;
   --bowl-panel:#201e1a; --bowl-reading:#18241f;
 }
-.identity-cracked-bowl [hidden] { display:none !important; }
+.identity-verse-workshop [hidden] { display:none !important; }
 .bowl-language { padding-top:1.2rem; }
 .bowl-hero { display:grid; grid-template-columns:minmax(0,1.08fr) minmax(0,.83fr); gap:clamp(1.5rem,4.5vw,4.8rem); align-items:center; padding-block:clamp(1.75rem,4vw,4rem); }
 .bowl-hero h1 { font:normal 600 clamp(3.2rem,7vw,7rem)/.96 Georgia,serif; letter-spacing:-.06em; color:var(--bowl-paper); margin:0 0 1.3rem; }
@@ -77,15 +77,15 @@
 .bowl-image-pair { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:.65rem; }
 .bowl-image-link { display:block; width:fit-content; max-width:100%; }
 .bowl-bottom { padding-block:0 3rem; }
-.identity-cracked-bowl :is(a,button,select,input,textarea,summary,[tabindex]):focus-visible { outline:3px solid var(--bowl-mint); outline-offset:3px; }
-.identity-cracked-bowl :is([id^=study-],#workbench,#book,#field-guide,#readings) { scroll-margin-top:5.5rem; }
+.identity-verse-workshop :is(a,button,select,input,textarea,summary,[tabindex]):focus-visible { outline:3px solid var(--bowl-mint); outline-offset:3px; }
+.identity-verse-workshop :is([id^=study-],#workbench,#book,#field-guide,#readings) { scroll-margin-top:5.5rem; }
 @media (min-width:55em) {
   .bowl-card:last-child { grid-column:1/-1; }
 }
 @media (max-width:49.9em) {
-  .identity-cracked-bowl .site-header { position:relative; }
-  html:has(.identity-cracked-bowl) { scroll-padding-block-start:0; }
-  .identity-cracked-bowl :is([id^=study-],#workbench,#book,#field-guide,#readings) { scroll-margin-top:.8rem; }
+  .identity-verse-workshop .site-header { position:relative; }
+  html:has(.identity-verse-workshop) { scroll-padding-block-start:0; }
+  .identity-verse-workshop :is([id^=study-],#workbench,#book,#field-guide,#readings) { scroll-margin-top:.8rem; }
   .bowl-hero { grid-template-columns:minmax(0,1fr); }
   .bowl-hero-image { aspect-ratio:2.75; object-position:center 46%; }
   .bowl-grid { grid-template-columns:minmax(0,1fr); }
