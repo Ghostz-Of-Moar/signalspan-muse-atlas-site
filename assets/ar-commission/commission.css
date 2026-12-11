@@ -1,0 +1,278 @@
+.ar-commission {
+    --commission-paper: #281f17;
+    --commission-selected: #36271a;
+    margin-block: 1rem clamp(3rem, 8vw, 7rem);
+    padding-block: clamp(1.5rem, 4vw, 3rem) 0;
+    border-block-start: 1px solid var(--accent);
+    scroll-margin-block-start: 1rem;
+    overflow-wrap: anywhere;
+}
+
+.ar-commission .commission-header {
+    margin-block-end: clamp(1.5rem, 3vw, 2.5rem);
+}
+
+.ar-commission :is(.commission-header, .commission-handoff) > :first-child {
+    margin-block-start: 0;
+    margin-block-end: .45rem;
+}
+
+.ar-commission :is(.commission-header, .commission-handoff) > p {
+    max-inline-size: 64ch;
+    margin-block: 0 1rem;
+}
+
+.ar-commission :is(.commission-overview, .commission-brief-grid, .commission-options, .commission-people) {
+    display: grid;
+    align-items: start;
+    gap: 1rem;
+}
+
+.ar-commission :is(.commission-overview, .commission-brief-grid) {
+    gap: clamp(1.2rem, 3vw, 2.5rem);
+}
+
+.ar-commission :is(form, fieldset, .commission-brief-grid > *, .commission-overview > *, .commission-people > *) {
+    min-inline-size: 0;
+}
+
+.ar-commission .commission-source {
+    padding: clamp(1.05rem, 3vw, 2rem);
+    background: var(--commission-paper);
+    border: 1px solid var(--line);
+    border-block-start: 3px solid var(--accent);
+    border-radius: var(--radius);
+}
+
+.ar-commission .commission-source h3,
+.ar-commission .commission-paths legend {
+    margin: 0;
+    color: var(--text);
+    font: 650 1.15rem / 1.45 var(--sans);
+}
+
+.ar-commission .commission-song {
+    margin-block: .3rem 1.25rem;
+    color: var(--accent-hover);
+    font: 550 clamp(1.6rem, 1.25rem + 1.3vw, 2.55rem) / 1.16 var(--serif);
+}
+
+.ar-commission .commission-passage-label {
+    margin-block: .8rem .15rem;
+    color: var(--muted);
+    font-size: .9rem;
+}
+
+.ar-commission .commission-source blockquote {
+    margin: 0;
+    font: 450 1.1rem / 1.55 var(--serif);
+}
+
+.ar-commission .commission-source blockquote p {
+    margin: 0;
+}
+
+.ar-commission .commission-own {
+    display: flex;
+    align-items: center;
+    gap: .6rem;
+    min-block-size: 2.75rem;
+    margin-block-start: 1rem;
+    inline-size: fit-content;
+    cursor: pointer;
+}
+
+.ar-commission .commission-custom-source {
+    margin-block-start: .5rem;
+}
+
+.ar-commission .commission-paths fieldset {
+    border: 0;
+    margin: 0;
+    padding: 0;
+}
+
+.ar-commission .commission-paths legend {
+    margin-block-end: .6rem;
+    padding: 0;
+}
+
+.ar-commission .commission-options {
+    align-items: stretch;
+    gap: .7rem;
+}
+
+.ar-commission .commission-choice {
+    display: flex;
+    align-items: baseline;
+    gap: .65rem;
+    padding: .75rem;
+    background: var(--panel);
+    border: 1px solid var(--line-strong);
+    border-radius: var(--radius);
+    color: var(--text);
+    line-height: 1.45;
+    cursor: pointer;
+}
+
+.ar-commission .commission-choice:has(input:checked) {
+    background: var(--commission-selected);
+    border-color: var(--accent);
+}
+
+.ar-commission .commission-choice:is(:hover, :focus-within) {
+    border-color: var(--accent-hover);
+}
+
+.ar-commission :is(.commission-choice, .commission-own) input {
+    flex: none;
+    inline-size: 1em;
+    block-size: 1em;
+    margin: 0;
+}
+
+.ar-commission .commission-choice :is(strong, .commission-model) {
+    display: block;
+}
+
+.ar-commission .commission-choice strong {
+    color: var(--accent-hover);
+    font-size: 1rem;
+}
+
+.ar-commission .commission-model {
+    margin-block: .16rem .3rem;
+    color: var(--muted);
+    font-weight: 600;
+    font-size: .9rem;
+}
+
+.ar-commission .commission-links {
+    display: flex;
+    flex-wrap: wrap;
+    column-gap: 1.2rem;
+    margin-block-start: .45rem;
+}
+
+.ar-commission .commission-links a:not([hidden]) {
+    display: inline-flex;
+    align-items: center;
+    min-block-size: 2.75rem;
+    color: var(--accent);
+}
+
+.ar-commission .commission-handoff {
+    margin-block-start: clamp(1.5rem, 4vw, 3rem);
+    padding-block-start: clamp(1.2rem, 3vw, 2rem);
+    border-block-start: 1px solid var(--line);
+}
+
+.ar-commission .commission-fields {
+    display: grid;
+    gap: .85rem;
+}
+
+.ar-commission :is(.commission-fields, .commission-output, .commission-custom-source) label {
+    display: block;
+    margin-block-end: .25rem;
+    font-weight: 650;
+}
+
+.ar-commission :is(input[type="text"], textarea) {
+    display: block;
+    inline-size: 100%;
+    min-block-size: 2.75rem;
+    padding: .65rem .75rem;
+    border: 1px solid var(--line-strong);
+    border-radius: var(--radius-small);
+    background: var(--matte);
+    color: var(--text);
+    font: inherit;
+    line-height: 1.5;
+    scroll-margin-block: 1rem;
+}
+
+.ar-commission textarea {
+    resize: vertical;
+}
+
+.ar-commission .commission-hint {
+    margin-block: .3rem 0;
+    color: var(--muted);
+    font-size: .93rem;
+}
+
+.ar-commission .commission-output {
+    padding: clamp(.85rem, 2vw, 1.25rem);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    background: var(--commission-paper);
+}
+
+.ar-commission #commission-preview {
+    min-block-size: 12rem;
+    font-family: var(--mono);
+    font-size: .93rem;
+}
+
+.ar-commission .commission-copy {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: .6rem .8rem;
+    margin-block-start: .75rem;
+}
+
+.ar-commission .commission-copy button {
+    min-block-size: 2.75rem;
+    padding: .55rem .9rem;
+    border: 1px solid var(--accent);
+    border-radius: var(--radius-small);
+    background: var(--accent);
+    color: var(--ink);
+    font: inherit;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.ar-commission .commission-copy button:is(:hover, :focus-visible) {
+    background: var(--accent-hover);
+}
+
+.ar-commission :is(a:any-link, input, textarea, button):focus-visible {
+    outline: 2px solid var(--accent-hover);
+    outline-offset: 3px;
+}
+
+.ar-commission [hidden] {
+    display: none;
+}
+
+.ar-commission .commission-reference {
+    margin-block: .4rem .2rem;
+    color: var(--muted);
+    font-size: .95rem;
+    line-height: 1.55;
+}
+
+.ar-commission .commission-source .commission-reference {
+    margin-block-start: 1.2rem;
+    padding-block-start: .7rem;
+    border-block-start: 1px solid var(--line-strong);
+}
+
+@media (min-width: 40em) {
+    .ar-commission :is(.commission-options, .commission-people) {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (min-width: 60em) {
+    .ar-commission .commission-overview {
+        grid-template-columns: minmax(0, 4fr) minmax(0, 6fr);
+    }
+
+    .ar-commission .commission-brief-grid {
+        grid-template-columns: minmax(0, 6fr) minmax(0, 5fr);
+    }
+}

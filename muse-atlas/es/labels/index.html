@@ -25,6 +25,8 @@
     <link rel="stylesheet" href="/identity.css">
     <link rel="stylesheet" href="/photography.css">
     <link rel="stylesheet" href="/ar-session.css">
+    <link rel="stylesheet" href="/assets/ar-commission/commission.css">
+    <script src="/assets/ar-commission/commission.js" defer></script>
     <script src="/ar-session.js" defer></script>
     <script type="module" src="/ar-builder.js"></script>
 </head>
@@ -40,10 +42,134 @@
 <section class="shell index-head identity-head room-head" aria-labelledby="page-title">
         <nav class="language-nav" aria-label="Idioma de la página"><ul><li><a href="/muse-atlas/labels/" lang="en" hreflang="en">English</a></li><li><a href="/muse-atlas/es/labels/" lang="es" hreflang="es" aria-current="page">Español</a></li><li><a href="/muse-atlas/fr/labels/" lang="fr" hreflang="fr">Français</a></li></ul></nav>
         <h1 id="page-title" tabindex="-1">Para sellos y equipos de A&amp;R</h1>
-        <p class="deck">¿Qué estribillo llevamos al ensayo?</p>
-        <p class="identity-detail">Muse Atlas es el Almanaque de la canción. Basta un teléfono para leer estos ejemplos en voz alta con tu artista.</p>
-        <div class="actions"><a class="button primary" href="#session">Empezar una sesión de A&amp;R</a> <a class="button" href="/manual/es/ar/">Capítulo sobre A&amp;R</a></div>
-    </section><section class="shell ar-session" id="session" tabindex="-1" aria-labelledby="ar-heading">
+        <p class="deck">Te llega una canción. De ella podrían salir cuatro discos distintos.</p>
+        <p class="identity-detail">Ponte al frente del sello. Decide qué hacer, a quién encargárselo y qué tiene que escuchar el equipo en el ensayo.</p>
+        <div class="actions"><a class="button primary" href="#session">Abrir la mesa de encargos</a> <a class="button" href="/manual/es/ar/">Capítulo sobre A&amp;R</a> <a class="button" href="#chorus-rehearsal">Probar el estribillo de la luz del porche</a></div>
+    </section>
+    <section class="shell ar-commission" id="session" tabindex="-1" aria-labelledby="commission-title">
+        <header class="commission-header">
+            <h2 id="commission-title">La mesa de encargos del sello</h2>
+            <p>La artista trae cuatro versos de una maqueta que había dejado en el cajón. Queda una sesión. Lee los versos en voz alta. Luego encarga al equipo una tarea que pueda empezar.</p>
+        </header>
+        <noscript><p class="commission-hint">Puedes leer y copiar el ejemplo de abajo. Activa JavaScript para elegir otra opción o escribir tu propio encargo.</p></noscript>
+        <form data-commission-form autocomplete="off">
+            <div class="commission-overview">
+                <div class="commission-source">
+                    <h3>Canción de partida</h3>
+                    <div data-commission-sample>
+                        <p class="commission-song" lang="en">The Key That Sticks</p>
+                        <p class="commission-passage-label">Estribillo</p>
+                        <blockquote lang="en"><p>Your key still sticks when it rains.<br>I lift the handle like you showed me.</p></blockquote>
+                        <p class="commission-passage-label">Estrofa</p>
+                        <blockquote lang="en"><p>The locksmith keeps a jar of teeth.<br>I brought him yours on Mercer Street.</p></blockquote>
+                        <p class="commission-reference">La llave que se atasca y el cerrajero nacieron de la propuesta original. Esta grabación orientó el regreso del gesto en una versión posterior. <a href="https://www.youtube.com/watch?v=AIOAlaACuv4" lang="en">Tracy Chapman · <cite>Fast Car</cite></a></p>
+                    </div>
+                    <label class="commission-own" data-commission-enhanced hidden>
+                        <input type="checkbox" name="commission-own"> Usar mi propia letra
+                    </label>
+                    <div class="commission-custom-source" data-commission-custom hidden>
+                        <label for="commission-source-title">Título de la canción de partida</label>
+                        <input type="text" dir="auto" id="commission-source-title" name="source" aria-describedby="commission-own-hint" disabled>
+                        <p class="commission-hint" id="commission-own-hint">Incluye el título de tu canción y un verso exacto o un detalle musical concreto en el encargo.</p>
+                    </div>
+                </div>
+                <div class="commission-paths">
+                    <fieldset data-commission-options disabled>
+                        <legend>¿Qué vas a encargar?</legend>
+                        <div class="commission-options">
+                    <label class="commission-choice">
+                        <input type="radio" name="commission-path" value="keep" checked>
+                        <span><strong>Conservar el mejor verso</strong><span class="commission-model">Sello familiar de folk</span>Protege el primer verso del estribillo. Haz que la mano de quien canta repita el gesto en la cerrajería.</span>
+                    </label>
+                    <label class="commission-choice">
+                        <input type="radio" name="commission-path" value="guest">
+                        <span><strong>Encargar una estrofa invitada</strong><span class="commission-model">Colectivo queer de soul</span>Deja que el cerrajero cuente por qué podría atascarse la llave. Devuelve el estribillo a su voz original.</span>
+                    </label>
+                    <label class="commission-choice">
+                        <input type="radio" name="commission-path" value="remix">
+                        <span><strong>Preparar una remezcla</strong><span class="commission-model">Sello de electrónica dirigido por DJs</span>Conserva la letra. Haz que dos voces respondan y que el bajo espere.</span>
+                    </label>
+                    <label class="commission-choice">
+                        <input type="radio" name="commission-path" value="new-song">
+                        <span><strong>Empezar otra canción</strong><span class="commission-model">Sello de folk-soul de la artista</span>Sigue la llave rota hasta la cocina del sindicato a las tres de la madrugada.</span>
+                    </label>
+                        </div>
+                    </fieldset>
+                <p class="commission-reference" data-commission-reference="keep"><a href="https://www.youtube.com/watch?v=AIOAlaACuv4" lang="en">Tracy Chapman · <cite>Fast Car</cite></a>. El coche cambia de significado cuando cambia la vida de quien canta. Prueba ese cambio cuando la mano vuelva a alzarse en la cerrajería.</p>
+                <p class="commission-reference" data-commission-reference="guest" hidden><a href="https://www.youtube.com/watch?v=uPudE8nDog0" lang="en">The Human League · <cite>Don’t You Want Me</cite></a>. La segunda voz recuerda el encuentro de otra manera. Dale al cerrajero un dato que la primera voz nunca habría podido contar.</p>
+                <p class="commission-reference" data-commission-reference="remix" hidden><a href="https://www.youtube.com/watch?v=9ZNkPA_zUd4" lang="en">LCD Soundsystem · <cite>Dance Yrself Clean</cite></a>. El inicio tranquilo da fuerza a la entrada de toda la banda. Haz que las dos voces entren en «I» y que el bajo espere hasta «handle».</p>
+                <p class="commission-reference" data-commission-reference="new-song" hidden><a href="https://www.youtube.com/watch?v=UbxUSsFXYo4" lang="en">Dolly Parton · <cite>9 to 5</cite></a>. El pulso de máquina de escribir convierte el trabajo en ritmo. Deja que el reloj de fichar, la llave, la tetera y las cucharas le den el pulso al final.</p>
+                    <nav class="commission-links" aria-label="Capítulo sobre A&amp;R">
+                <a href="/manual/es/ar/#keep" data-commission-guide="keep">Leer esta opción en el manual</a>
+                <a href="/manual/es/ar/#guest" data-commission-guide="guest" hidden>Leer esta opción en el manual</a>
+                <a href="/manual/es/ar/#remix" data-commission-guide="remix" hidden>Leer esta opción en el manual</a>
+                <a href="/manual/es/ar/#new-song" data-commission-guide="new-song" hidden>Leer esta opción en el manual</a>
+                        <a href="/manual/es/ar/#exercises">Más ejercicios de A&amp;R</a>
+                    </nav>
+                </div>
+            </div>
+            <section class="commission-handoff" aria-labelledby="commission-spec">
+                <h3 id="commission-spec">Encargo para el equipo</h3>
+                <p class="commission-hint">Cada opción trae un ejemplo. Edítalo hasta que puedas entregárselo al equipo. Copia el encargo antes de cerrar la pestaña.</p>
+                <div class="commission-brief-grid">
+                    <div class="commission-fields">
+                        <div>
+                            <label for="commission-anchor">Punto de partida</label>
+                            <textarea id="commission-anchor" name="anchor" rows="2" dir="auto" aria-describedby="commission-anchor-hint" required readonly>Your key still sticks when it rains.</textarea>
+                            <p class="commission-hint" id="commission-anchor-hint">Indica el verso exacto o el detalle musical del que debe partir el equipo.</p>
+                        </div>
+                        <div class="commission-people">
+                            <div>
+                                <label for="commission-owner">Responsable del encargo</label>
+                                <textarea id="commission-owner" name="owner" rows="2" dir="auto" required readonly>Quien dirige el sello de folk</textarea>
+                            </div>
+                            <div>
+                                <label for="commission-recipient">Para quién es el encargo</label>
+                                <textarea id="commission-recipient" name="recipient" rows="2" dir="auto" required readonly>Quienes escribieron e interpretan la canción original</textarea>
+                            </div>
+                        </div>
+                        <div>
+                            <label for="commission-deliverable">Letra o música que debe entregar el equipo</label>
+                            <textarea id="commission-deliverable" name="deliverable" rows="5" dir="auto" required readonly>Conservad ambos versos del estribillo y proteged el primero en una copia de trabajo. Añadid a la estrofa «I set it down. The teeth point home.» y «I lift my wrist. There is no door.». Guardad la estrofa de cuatro versos y dejad el original en el catálogo.</textarea>
+                        </div>
+                        <div>
+                            <label for="commission-question">Pregunta para el ensayo</label>
+                            <textarea id="commission-question" name="question" rows="3" dir="auto" required readonly>Cuando se alza la muñeca en el mostrador, ¿hace falta otro verso para saber a quién echa de menos quien canta?</textarea>
+                        </div>
+                    </div>
+                    <div class="commission-output">
+                        <label for="commission-preview">Encargo en texto sin formato</label>
+                        <textarea id="commission-preview" rows="13" readonly>Canción de partida
+The Key That Sticks
+
+Opción
+Conservar el mejor verso
+
+Punto de partida
+Your key still sticks when it rains.
+
+Responsable del encargo
+Quien dirige el sello de folk
+
+Para quién es el encargo
+Quienes escribieron e interpretan la canción original
+
+Letra o música que debe entregar el equipo
+Conservad ambos versos del estribillo y proteged el primero en una copia de trabajo. Añadid a la estrofa «I set it down. The teeth point home.» y «I lift my wrist. There is no door.». Guardad la estrofa de cuatro versos y dejad el original en el catálogo.
+
+Pregunta para el ensayo
+Cuando se alza la muñeca en el mostrador, ¿hace falta otro verso para saber a quién echa de menos quien canta?</textarea>
+                        <div class="commission-copy" data-commission-enhanced hidden>
+                            <button type="submit">Copiar el encargo</button>
+                            <span class="commission-hint" role="status" data-commission-status></span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </form>
+        <script type="application/json" data-commission-config>{"labels": {"source": "Canción de partida", "branch": "Opción", "anchor": "Punto de partida", "owner": "Responsable del encargo", "recipient": "Para quién es el encargo", "deliverable": "Letra o música que debe entregar el equipo", "question": "Pregunta para el ensayo"}, "drafts": {"keep": {"anchor": "Your key still sticks when it rains.", "owner": "Quien dirige el sello de folk", "recipient": "Quienes escribieron e interpretan la canción original", "deliverable": "Conservad ambos versos del estribillo y proteged el primero en una copia de trabajo. Añadid a la estrofa «I set it down. The teeth point home.» y «I lift my wrist. There is no door.». Guardad la estrofa de cuatro versos y dejad el original en el catálogo.", "question": "Cuando se alza la muñeca en el mostrador, ¿hace falta otro verso para saber a quién echa de menos quien canta?"}, "guest": {"anchor": "The locksmith keeps a jar of teeth.", "owner": "Responsable de A&R del colectivo de soul", "recipient": "Quienes escriben la estrofa invitada y cantan el original", "deliverable": "Escribid dos versos desde detrás del mostrador. Probad «I filed six teeth and left one high.» y «She tried it twice and paid me double.». Colocad esos versos entre la estrofa original y el estribillo. Guardad la nueva estrofa y la indicación de escritura en la copia de trabajo.", "question": "Después de oír al cerrajero, ¿quién crees que quería que la llave se atascara? ¿Qué palabra te hizo decidir?"}, "remix": {"anchor": "I lift the handle like you showed me.", "owner": "DJ que encarga la remezcla para el sello", "recipient": "Producción, voz principal y dos voces de respuesta", "deliverable": "Traed la letra y las indicaciones de producción para The Key That Sticks (Room Mix). Dad a la estrofa cuatro compases, con una sola voz cercana, sin efectos, y el cuarto pulso vacío después de «Mercer Street». En los cuatro compases del estribillo, la voz principal canta el primer verso. Las otras dos entran juntas en «I». El bajo entra en «handle».", "question": "Probad la entrada del bajo en «I» y luego en «handle». ¿En cuál parece que las otras dos voces recuerdan la misma puerta?"}, "new-song": {"anchor": "The locksmith keeps a jar of teeth.\nI brought him yours on Mercer Street.", "owner": "Artista al frente del sello de folk-soul", "recipient": "Una persona que coescriba, una voz y un grupo pequeño", "deliverable": "Guardad One for the Night Shift como canción aparte. Abrid con los dos versos del cerrajero. Haced que la limpiadora entre en la segunda estrofa y dad al estribillo una frase nueva, «Cut one for the night shift». Entregad dos estrofas, un estribillo y un final de dos versos que marque el ritmo con el reloj de fichar, la llave, la tetera y las cucharas.", "question": "Cantad el último verso a solas y luego a dos voces. ¿Con qué final parece que hay seis personas en la cocina?"}}, "copied": "Encargo copiado.", "needsText": "Escribe algo en este campo.", "manualCopy": "El encargo está seleccionado. Usa la opción de copiar de tu dispositivo."}</script>
+    </section>
+    <section class="shell ar-session" id="chorus-rehearsal" tabindex="-1" aria-labelledby="ar-heading">
         <div data-ar-studio><header class="ar-heading"><h2 id="ar-heading" tabindex="-1">Lleva tu estribillo al ensayo</h2>
             <div class="ar-example-actions" data-ar-enhanced hidden>
                 <button class="ar-action" type="button" data-ar-start-one>Cargar solo el estribillo A del ejemplo</button>

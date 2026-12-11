@@ -25,6 +25,8 @@
     <link rel="stylesheet" href="/identity.css">
     <link rel="stylesheet" href="/photography.css">
     <link rel="stylesheet" href="/ar-session.css">
+    <link rel="stylesheet" href="/assets/ar-commission/commission.css">
+    <script src="/assets/ar-commission/commission.js" defer></script>
     <script src="/ar-session.js" defer></script>
     <script type="module" src="/ar-builder.js"></script>
 </head>
@@ -40,10 +42,134 @@
 <section class="shell index-head identity-head room-head" aria-labelledby="page-title">
         <nav class="language-nav" aria-label="Page language"><ul><li><a href="/muse-atlas/labels/" lang="en" hreflang="en" aria-current="page">English</a></li><li><a href="/muse-atlas/es/labels/" lang="es" hreflang="es">Español</a></li><li><a href="/muse-atlas/fr/labels/" lang="fr" hreflang="fr">Français</a></li></ul></nav>
         <h1 id="page-title" tabindex="-1">For labels &amp; A&amp;R</h1>
-        <p class="deck">Which chorus are we taking into rehearsal?</p>
-        <p class="identity-detail">Muse Atlas is the Songwriter’s Almanac. You and an artist can read these examples aloud from the same phone.</p>
-        <div class="actions"><a class="button primary" href="#session">Start an A&amp;R session</a> <a class="button" href="/manual/ar/">A&amp;R chapter</a></div>
-    </section><section class="shell ar-session" id="session" tabindex="-1" aria-labelledby="ar-heading">
+        <p class="deck">One song lands on your desk. Four records could come out of it.</p>
+        <p class="identity-detail">Take the label owner’s seat. Choose what to make, who should make it, and what the team needs to hear in rehearsal.</p>
+        <div class="actions"><a class="button primary" href="#session">Open the commission desk</a> <a class="button" href="/manual/ar/">A&amp;R chapter</a> <a class="button" href="#chorus-rehearsal">Try the porch-light chorus exercise</a></div>
+    </section>
+    <section class="shell ar-commission" id="session" tabindex="-1" aria-labelledby="commission-title">
+        <header class="commission-header">
+            <h2 id="commission-title">The label commission desk</h2>
+            <p>The artist brings four lines from a shelved demo. You have one session left. Read the lines aloud. Then give the team one job they can start.</p>
+        </header>
+        <noscript><p class="commission-hint">You can read and copy the example below. Turn on JavaScript to choose a different path or write your own brief.</p></noscript>
+        <form data-commission-form autocomplete="off">
+            <div class="commission-overview">
+                <div class="commission-source">
+                    <h3>Source song</h3>
+                    <div data-commission-sample>
+                        <p class="commission-song" lang="en">The Key That Sticks</p>
+                        <p class="commission-passage-label">Chorus</p>
+                        <blockquote lang="en"><p>Your key still sticks when it rains.<br>I lift the handle like you showed me.</p></blockquote>
+                        <p class="commission-passage-label">Verse</p>
+                        <blockquote lang="en"><p>The locksmith keeps a jar of teeth.<br>I brought him yours on Mercer Street.</p></blockquote>
+                        <p class="commission-reference">The sticking key and locksmith come from the original writing prompt. This recording shaped how the gesture returns in a later draft. <a href="https://www.youtube.com/watch?v=AIOAlaACuv4" lang="en">Tracy Chapman · <cite>Fast Car</cite></a></p>
+                    </div>
+                    <label class="commission-own" data-commission-enhanced hidden>
+                        <input type="checkbox" name="commission-own"> Use my own words
+                    </label>
+                    <div class="commission-custom-source" data-commission-custom hidden>
+                        <label for="commission-source-title">Source song title</label>
+                        <input type="text" dir="auto" id="commission-source-title" name="source" aria-describedby="commission-own-hint" disabled>
+                        <p class="commission-hint" id="commission-own-hint">Use your song title and an exact line or musical detail in the brief.</p>
+                    </div>
+                </div>
+                <div class="commission-paths">
+                    <fieldset data-commission-options disabled>
+                        <legend>What will you commission?</legend>
+                        <div class="commission-options">
+                    <label class="commission-choice">
+                        <input type="radio" name="commission-path" value="keep" checked>
+                        <span><strong>Keep the best line</strong><span class="commission-model">Sibling-run folk imprint</span>Protect the first chorus line. Bring the singer’s hand back at the locksmith’s counter.</span>
+                    </label>
+                    <label class="commission-choice">
+                        <input type="radio" name="commission-path" value="guest">
+                        <span><strong>Commission a guest verse</strong><span class="commission-model">Queer-led soul collective</span>Let the locksmith tell us why the key might stick. Give the chorus back to the singer.</span>
+                    </label>
+                    <label class="commission-choice">
+                        <input type="radio" name="commission-path" value="remix">
+                        <span><strong>Plan a remix</strong><span class="commission-model">DJ-run electronic label</span>Keep the words. Let the room answer the singer, and make the bass wait.</span>
+                    </label>
+                    <label class="commission-choice">
+                        <input type="radio" name="commission-path" value="new-song">
+                        <span><strong>Start a different song</strong><span class="commission-model">Artist-owned folk-soul label</span>Follow the broken key into the union kitchen at three in the morning.</span>
+                    </label>
+                        </div>
+                    </fieldset>
+                <p class="commission-reference" data-commission-reference="keep"><a href="https://www.youtube.com/watch?v=AIOAlaACuv4" lang="en">Tracy Chapman · <cite>Fast Car</cite></a>. The car changes meaning as the singer’s circumstances change. Try the same shift when the hand lifts again at the locksmith’s counter.</p>
+                <p class="commission-reference" data-commission-reference="guest" hidden><a href="https://www.youtube.com/watch?v=uPudE8nDog0" lang="en">The Human League · <cite>Don’t You Want Me</cite></a>. The second singer remembers the encounter differently. Give the locksmith one fact the first voice could never have told us.</p>
+                <p class="commission-reference" data-commission-reference="remix" hidden><a href="https://www.youtube.com/watch?v=9ZNkPA_zUd4" lang="en">LCD Soundsystem · <cite>Dance Yrself Clean</cite></a>. The quiet opening gives the full-band entrance its force. Let the two voices arrive on “I,” then hold the bass until “handle.”</p>
+                <p class="commission-reference" data-commission-reference="new-song" hidden><a href="https://www.youtube.com/watch?v=UbxUSsFXYo4" lang="en">Dolly Parton · <cite>9 to 5</cite></a>. The typewriter-like pulse turns work into rhythm. Let the clock, key, kettle and spoons set the pace of the ending.</p>
+                    <nav class="commission-links" aria-label="A&amp;R chapter">
+                <a href="/manual/ar/#keep" data-commission-guide="keep">Read this path in the manual</a>
+                <a href="/manual/ar/#guest" data-commission-guide="guest" hidden>Read this path in the manual</a>
+                <a href="/manual/ar/#remix" data-commission-guide="remix" hidden>Read this path in the manual</a>
+                <a href="/manual/ar/#new-song" data-commission-guide="new-song" hidden>Read this path in the manual</a>
+                        <a href="/manual/ar/#exercises">More A&amp;R exercises</a>
+                    </nav>
+                </div>
+            </div>
+            <section class="commission-handoff" aria-labelledby="commission-spec">
+                <h3 id="commission-spec">Brief for the team</h3>
+                <p class="commission-hint">Each path starts with an example. Edit it until you could hand it to the team. Copy the brief before closing the tab.</p>
+                <div class="commission-brief-grid">
+                    <div class="commission-fields">
+                        <div>
+                            <label for="commission-anchor">Source anchor</label>
+                            <textarea id="commission-anchor" name="anchor" rows="2" dir="auto" aria-describedby="commission-anchor-hint" required readonly>Your key still sticks when it rains.</textarea>
+                            <p class="commission-hint" id="commission-anchor-hint">Name the exact lyric or musical detail your team should start from.</p>
+                        </div>
+                        <div class="commission-people">
+                            <div>
+                                <label for="commission-owner">Commission owner</label>
+                                <textarea id="commission-owner" name="owner" rows="2" dir="auto" required readonly>Folk imprint’s label owner</textarea>
+                            </div>
+                            <div>
+                                <label for="commission-recipient">Give the brief to</label>
+                                <textarea id="commission-recipient" name="recipient" rows="2" dir="auto" required readonly>The original songwriter and singer</textarea>
+                            </div>
+                        </div>
+                        <div>
+                            <label for="commission-deliverable">Lyric or musical deliverable</label>
+                            <textarea id="commission-deliverable" name="deliverable" rows="5" dir="auto" required readonly>Keep both chorus lines and protect the first in a working copy. Extend the verse with “I set it down. The teeth point home.” and “I lift my wrist. There is no door.” Save the four-line verse and leave the original in the catalog.</textarea>
+                        </div>
+                        <div>
+                            <label for="commission-question">Rehearsal question</label>
+                            <textarea id="commission-question" name="question" rows="3" dir="auto" required readonly>When the wrist lifts at the counter, do you need another line to tell you whom the singer misses?</textarea>
+                        </div>
+                    </div>
+                    <div class="commission-output">
+                        <label for="commission-preview">Plain-text brief</label>
+                        <textarea id="commission-preview" rows="13" readonly>Source song
+The Key That Sticks
+
+Path
+Keep the best line
+
+Source anchor
+Your key still sticks when it rains.
+
+Commission owner
+Folk imprint’s label owner
+
+Give the brief to
+The original songwriter and singer
+
+Lyric or musical deliverable
+Keep both chorus lines and protect the first in a working copy. Extend the verse with “I set it down. The teeth point home.” and “I lift my wrist. There is no door.” Save the four-line verse and leave the original in the catalog.
+
+Rehearsal question
+When the wrist lifts at the counter, do you need another line to tell you whom the singer misses?</textarea>
+                        <div class="commission-copy" data-commission-enhanced hidden>
+                            <button type="submit">Copy the brief</button>
+                            <span class="commission-hint" role="status" data-commission-status></span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </form>
+        <script type="application/json" data-commission-config>{"labels": {"source": "Source song", "branch": "Path", "anchor": "Source anchor", "owner": "Commission owner", "recipient": "Give the brief to", "deliverable": "Lyric or musical deliverable", "question": "Rehearsal question"}, "drafts": {"keep": {"anchor": "Your key still sticks when it rains.", "owner": "Folk imprint’s label owner", "recipient": "The original songwriter and singer", "deliverable": "Keep both chorus lines and protect the first in a working copy. Extend the verse with “I set it down. The teeth point home.” and “I lift my wrist. There is no door.” Save the four-line verse and leave the original in the catalog.", "question": "When the wrist lifts at the counter, do you need another line to tell you whom the singer misses?"}, "guest": {"anchor": "The locksmith keeps a jar of teeth.", "owner": "Soul collective’s A&R lead", "recipient": "The guest writer and original singer", "deliverable": "Write two lines from behind the counter. Try “I filed six teeth and left one high.” and “She tried it twice and paid me double.” Put the two lines between the original verse and chorus. Save the guest verse and its writing instruction with the working copy.", "question": "After the locksmith speaks, who do you think wanted that key to stick? What word made you decide?"}, "remix": {"anchor": "I lift the handle like you showed me.", "owner": "Electronic label’s commissioning DJ", "recipient": "The producer, lead singer and two room voices", "deliverable": "Bring a lyric sheet and a set of producer cues for The Key That Sticks (Room Mix). Give the verse four bars with one close, dry lead and an empty fourth beat after “Mercer Street.” In the four-bar chorus, the lead takes the first line. Two voices enter together on “I.” The first bass note lands on “handle.”", "question": "Try the bass on “I,” then on “handle.” Which entry makes the room sound like it remembers the same door?"}, "new-song": {"anchor": "The locksmith keeps a jar of teeth.\nI brought him yours on Mercer Street.", "owner": "Artist who runs the folk-soul label", "recipient": "A co-writer, one singer and a small band", "deliverable": "Save One for the Night Shift as a separate song. Open with the locksmith couplet. Write the cleaner into the second verse and give the chorus a new hook, “Cut one for the night shift.” Deliver a lyric sheet with two verses, a chorus and a two-line ending built from the clock, key, kettle and spoons.", "question": "Sing the last line once alone and once with a second voice. Which ending makes six people feel present in the room?"}}, "copied": "Brief copied.", "needsText": "Enter text in this field.", "manualCopy": "The brief is selected. Use your device’s Copy command."}</script>
+    </section>
+    <section class="shell ar-session" id="chorus-rehearsal" tabindex="-1" aria-labelledby="ar-heading">
         <div data-ar-studio><header class="ar-heading"><h2 id="ar-heading" tabindex="-1">Take your chorus into rehearsal</h2>
             <div class="ar-example-actions" data-ar-enhanced hidden>
                 <button class="ar-action" type="button" data-ar-start-one>Load just the original chorus</button>

@@ -1,0 +1,168 @@
+{
+  "chains": {},
+  "cues": {},
+  "drifts": {},
+  "exclude": "",
+  "flow": {
+    "applied": {},
+    "graphs": {},
+    "templates": {}
+  },
+  "format": "muse-atlas-song",
+  "groupBindings": {},
+  "groups": {},
+  "moodBoard": {
+    "cards": [],
+    "removed": null
+  },
+  "musicalPlan": {
+    "key": null,
+    "meter": null,
+    "parts": {},
+    "tempo": null
+  },
+  "phraseBeats": {},
+  "recipes": {},
+  "rhyme": {
+    "collected": [],
+    "goals": {},
+    "methodRecipes": {},
+    "overrides": {}
+  },
+  "savedAt": "2026-12-11T06:41:56.968Z",
+  "songOrder": {
+    "accepted": null
+  },
+  "songStructure": {
+    "cuePolicy": {},
+    "familyCascade": {},
+    "imageGroups": [],
+    "takes": {},
+    "targets": {}
+  },
+  "style": "",
+  "version": 1,
+  "versions": {},
+  "vocals": {},
+  "work": {
+    "chords": [],
+    "contentPackVersion": "m1-local-templates-1",
+    "evidence": [],
+    "facetAssignments": [],
+    "id": "m1-local-work-639ef0e819b798293727c9fe88a162a6",
+    "intent": "Open a shelved song. Keep the chorus line that still hurts.",
+    "languages": [
+      "en"
+    ],
+    "meterMap": [],
+    "motifs": [],
+    "notes": [],
+    "performancePlans": [],
+    "relations": [],
+    "renderTraces": [],
+    "revisionId": "m1-rev-1",
+    "schemaVersion": "2.1.0",
+    "sections": [
+      {
+        "id": "key-verse",
+        "lines": [
+          {
+            "id": "key-verse-1",
+            "locked": false,
+            "performanceVariant": null,
+            "provenance": {
+              "actorId": "signalspan-lab",
+              "kind": "authored",
+              "locator": null,
+              "observedAt": "2026-12-11T00:00:00Z",
+              "sourceId": null
+            },
+            "span": null,
+            "text": "The locksmith keeps a jar of teeth."
+          },
+          {
+            "id": "key-verse-2",
+            "locked": false,
+            "performanceVariant": null,
+            "provenance": {
+              "actorId": "signalspan-lab",
+              "kind": "authored",
+              "locator": null,
+              "observedAt": "2026-12-11T00:00:00Z",
+              "sourceId": null
+            },
+            "span": null,
+            "text": "I brought him yours on Mercer Street."
+          }
+        ],
+        "locked": false,
+        "name": "Verse",
+        "role": "verse",
+        "span": null,
+        "writingPlan": {
+          "addressee": "You",
+          "instruction": "",
+          "purpose": "",
+          "speaker": "Narrator",
+          "targetLineCount": 2,
+          "unresolvedDecisions": [],
+          "viewpoint": "First person"
+        }
+      },
+      {
+        "id": "key-chorus",
+        "lines": [
+          {
+            "id": "key-chorus-1",
+            "locked": false,
+            "performanceVariant": null,
+            "provenance": {
+              "actorId": "signalspan-lab",
+              "kind": "authored",
+              "locator": null,
+              "observedAt": "2026-12-11T00:00:00Z",
+              "sourceId": null
+            },
+            "span": null,
+            "text": "Your key still sticks when it rains."
+          },
+          {
+            "id": "key-chorus-2",
+            "locked": false,
+            "performanceVariant": null,
+            "provenance": {
+              "actorId": "signalspan-lab",
+              "kind": "authored",
+              "locator": null,
+              "observedAt": "2026-12-11T00:00:00Z",
+              "sourceId": null
+            },
+            "span": null,
+            "text": "I lift the handle like you showed me."
+          }
+        ],
+        "locked": false,
+        "name": "Chorus",
+        "role": "chorus",
+        "span": null,
+        "writingPlan": {
+          "addressee": "You",
+          "instruction": "",
+          "purpose": "",
+          "speaker": "Narrator",
+          "targetLineCount": 2,
+          "unresolvedDecisions": [],
+          "viewpoint": "First person"
+        }
+      }
+    ],
+    "tempoMap": [],
+    "title": "The Key That Sticks",
+    "tuning": {
+      "description": "Standard tuning",
+      "referenceHz": 440.0,
+      "referenceMidi": 69
+    },
+    "voices": []
+  }
+}
