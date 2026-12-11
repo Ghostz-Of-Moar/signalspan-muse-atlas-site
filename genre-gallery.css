@@ -138,3 +138,19 @@
     .essay-lead .genre-photo { margin: 0; }
     .genre-essay .essay-back, .genre-essay .language-nav { max-inline-size: 68rem; }
 }
+
+.genre-essay p.lineated {
+    padding-inline-start: 1rem;
+    border-inline-start: 2px solid var(--line-strong);
+    margin-block: 1.2rem;
+}
+.workshop-links, .workshop-guide {
+    margin: 1.6rem auto;
+    padding-block-start: 1rem;
+    border-block-start: 1px solid var(--line-strong);
+}
+.genre-essay .workshop-links, .genre-essay .workshop-guide { max-inline-size: 70ch; }
+.workshop-links h2 { margin: 0 0 .6rem; font-size: 1.25rem; }
+.workshop-links ul { display: flex; flex-wrap: wrap; gap: .5rem 2rem; padding: 0; list-style: none; }
+.workshop-links li { max-inline-size: 36ch; }
+.genre-essay .workshop-links li { margin: 0; }
