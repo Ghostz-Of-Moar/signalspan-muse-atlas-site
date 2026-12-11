@@ -2,10 +2,12 @@
 <html lang="en">
 <head>
     <meta charset="utf-8">
-    <meta name="color-scheme" content="dark">
+    <meta name="color-scheme" content="dark light">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="text-scale" content="scale">
-    <meta name="theme-color" content="#14120f">
+    <meta name="theme-color" content="#1a1524" media="(prefers-color-scheme: dark)">
+    <meta name="theme-color" content="#f4f2f7" media="(prefers-color-scheme: light)">
+    <link rel="expect" href="#page-title" blocking="render" media="(prefers-reduced-motion: no-preference)">
     <title>Try three verbs and keep one line · Muse Atlas</title>
     <meta name="description" content="Write three versions of an image. Pin the line you want to keep, with a note that tells you why.">
     <link rel="canonical" href="https://signalspan.app/manual/collect-words/">
@@ -22,7 +24,7 @@
     <link rel="alternate" hreflang="x-default" href="https://signalspan.app/manual/collect-words/">
     <link rel="icon" type="image/png" href="/assets/favicon.png">
     <link rel="stylesheet" href="/styles.css">
-
+    <link rel="stylesheet" href="/identity.css">
     <link rel="stylesheet" href="/handbook.css">
 </head>
 <body>
@@ -30,11 +32,12 @@
     <header class="site-header">
         <div class="shell header-inner">
             <a class="brand" href="/muse-atlas/"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>Muse Atlas</span></a>
-            <nav class="product-navigation" aria-label="Main navigation"><a class="nav-link" href="/muse-atlas/">Overview</a><a class="nav-link" href="/muse-atlas/exercises/">Exercises</a><a class="nav-link is-active" href="/manual/" aria-current="location">Manual</a><a class="nav-link" href="/blog/">Blog</a></nav>
+            <nav aria-label="Main navigation"><a class="nav-link" href="/muse-atlas/">Overview</a><a class="nav-link" href="/muse-atlas/exercises/">Exercises</a><a class="nav-link is-active" href="/manual/">Manual</a><a class="nav-link" href="/blog/">Blog</a></nav>
         </div>
+
     </header>
-    <div class="product-context"><div class="shell"><strong>Manual</strong><span>Use this chapter alongside Muse Atlas on your Mac to learn the controls and try the steps on a draft.</span></div></div>
-    <main>
+    <main class="site-folio">
+
 
         <div class="shell article-shell manual-article">
             <div class="manual-toolbar">
@@ -45,8 +48,8 @@
                 <header class="article-head">
                     <h1 id="page-title" tabindex="-1">Try three verbs and keep one line</h1>
                     <p class="deck">A verb can make an image hold still or move. Compare three versions of the same scene, then keep one version where you can find it again.</p>
-                    <p class="manual-scope"><a href="/manual/first-draft/">Write and save your first draft <span aria-hidden="true">↗</span></a></p>
-                    <p class="manual-scope">The screenshots show the English interface in the December 3, 2026 preview build.</p>
+                    <p class="manual-scope"><a href="/manual/first-draft/">Write and save your first draft</a></p>
+                    <p class="manual-scope">The screenshots show the Mac app in English.</p>
 
                 </header>
                 <div class="article-layout">
@@ -57,31 +60,32 @@
                         <section aria-labelledby="try-verbs">
 
             <h2 id="try-verbs" tabindex="-1">Compare three versions</h2>
-            <ol><li>Open <strong>Write</strong> in a practice song.</li><li>Use a blank section in the Sheet. If you need one, choose <strong>Add section</strong>.</li><li>In <strong>New lyric line</strong>, type “Rain gathers on the handrail.” Press <strong>Enter</strong> to add the line. Use the same field for each new line.</li><li>Add “Rain beads on the handrail.”</li><li>Add “Rain runs down the handrail.”</li><li>Read all three lines. Notice the difference between water gathering, forming drops, and running. For this exercise, keep the second line.</li></ol>
+            <ol><li>Open <strong>Write</strong> in a practice song.</li><li>Use a blank section in the Sheet. If you need one, choose <strong>Add section</strong>.</li><li>In <strong>New lyric line</strong>, type “Frost grips the handrail.” Press <strong>Enter</strong> to add the line. Use the same field for each new line.</li><li>Add “Frost beads on the handrail.”</li><li>Add “Frost lets go of the handrail.”</li><li>Read all three lines. Listen for the difference between gripping, beading and letting go. For this exercise, keep the second line.</li></ol>
             <figure class="manual-shot" style="--shot-width: 670px">
         <img src="/assets/manual/almanac-verb-study.png" width="670" height="272"
              alt="Three lines in the Sheet describe rain on the same handrail, using “gathers,” “beads,” and “runs down.”" loading="lazy" decoding="async">
         <figcaption>
-            Three verbs give the water three different motions. English app preview from 3 December 2026.
-            <a href="/assets/manual/almanac-verb-study.png">Open full-size screenshot <span aria-hidden="true">↗</span></a>
+            The screenshot shows the same exercise with rain.
+            <a href="/assets/manual/almanac-verb-study.png">Open full-size screenshot<span class="sr-only"> · Three lines in the Sheet describe rain on the same handrail, using “gathers,” “beads,” and “runs down.”</span></a>
         </figcaption>
     </figure>
             <p class="step-purpose"><strong>Why it helps.</strong> Choose a verb by deciding whether the next line should stay with one drop or follow the water as it moves.</p>
         </section><section aria-labelledby="pin-line">
 
             <h2 id="pin-line" tabindex="-1">Keep the line with a note</h2>
-            <ol><li>Open <strong>Search</strong>, type <strong>Library</strong>, then choose <strong>Go to Library</strong>.</li><li>Choose <strong>Saved lines</strong>.</li><li>In <strong>Section</strong>, select the section with your three lines.</li><li>In <strong>Line to pin</strong>, choose line 2.</li><li>In <strong>Why remember it</strong>, type “Beads shows small drops collecting before they move.”</li><li>Choose <strong>Pin chosen line</strong>.</li><li>Check that the line and note appear under <strong>Saved lines</strong>.</li><li>Choose <strong>Save</strong> and wait for the saved confirmation.</li></ol>
+            <ol><li>Open <strong>Search everything</strong>, type <strong>Library</strong>, then choose <strong>Go to Library</strong>.</li><li>Choose <strong>Saved lines</strong>.</li><li>In <strong>Section</strong>, select the section with your three lines.</li><li>In <strong>Line to pin</strong>, choose line 2.</li><li>In <strong>Why remember it</strong>, type “Beads lets me see the frost in separate drops.”</li><li>Choose <strong>Pin chosen line</strong>.</li><li>Check that the line and note appear under <strong>Saved lines</strong>.</li><li>Choose <strong>Save</strong> and wait for the saved confirmation.</li></ol>
             <figure class="manual-shot" style="--shot-width: 703px">
         <img src="/assets/manual/almanac-pin-line.png" width="703" height="470"
              alt="The saved-line form shows line two selected, a note about the verb “beads,” and the Pin chosen line button." loading="lazy" decoding="async">
         <figcaption>
-            Pin the complete line with a note about the word you chose. English app preview from 3 December 2026.
-            <a href="/assets/manual/almanac-pin-line.png">Open full-size screenshot <span aria-hidden="true">↗</span></a>
+            Pin the complete line with a note about the word you chose.
+            <a href="/assets/manual/almanac-pin-line.png">Open full-size screenshot<span class="sr-only"> · The saved-line form shows line two selected, a note about the verb “beads,” and the Pin chosen line button.</span></a>
         </figcaption>
     </figure>
             <p class="step-result">Your line and note are on the saved-line shelf. The original three lines remain in the Sheet.</p><p class="step-purpose"><strong>Why it helps.</strong> Note why you wanted small drops so you can tell when that detail belongs in another scene.</p>
         </section>
-                        <ul class="guide-adjacent"><li><a href="/manual/poem-refrain/"><span>Previous guide</span>Write a refrain that changes meaning <span aria-hidden="true">↗</span></a></li><li><a href="/manual/interface/"><span>Next guide</span>Find your way around the song window <span aria-hidden="true">↗</span></a></li></ul>
+
+                        <ul class="guide-adjacent"><li><a href="/manual/poem-refrain/"><span>Previous guide:</span>Write a refrain that changes meaning</a></li><li><a href="/manual/interface/"><span>Next guide:</span>Find your way around the song window</a></li></ul>
                     </div>
                 </div>
             </article>
@@ -92,6 +96,8 @@
             <a class="brand" href="/muse-atlas/"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>Muse Atlas</span></a>
             <nav aria-label="Footer navigation">
                 <a href="/">Signalspan</a>
+                <a href="/muse-atlas/">Overview</a>
+                <a href="/muse-atlas/exercises/">Exercises</a>
                 <a href="/manual/">Manual</a>
                 <a href="/blog/">Blog</a>
             </nav>

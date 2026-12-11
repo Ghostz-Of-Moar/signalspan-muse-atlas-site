@@ -24,18 +24,6 @@
 }
 
 :root {
-    color-scheme: dark;
-    --background: #14120f;
-    --panel: #1e1b16;
-    --panel-hover: #272119;
-    --matte: #0d0c0a;
-    --text: #f3eee4;
-    --muted: #c0b6a6;
-    --accent: #f0b674;
-    --accent-hover: #ffd29e;
-    --ink: #23160b;
-    --line: #443b30;
-    --line-strong: #7b6650;
     --serif: "Literata", "Literata Fallback", Georgia, Cambria, "Times New Roman", serif;
     --sans: "Public Sans", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
     --mono: ui-monospace, SFMono-Regular, Consolas, monospace;
@@ -47,10 +35,8 @@
     --dur-fast: 100ms;
     --dur-base: 200ms;
     --dur-slow: 300ms;
-    --dur-entrance: 560ms;
-    --ease-enter: cubic-bezier(0.2, 0.7, 0.2, 1);
+    --ease-enter: cubic-bezier(0.2, 0, 0, 1);
     --ease-exit: cubic-bezier(0.4, 0, 1, 1);
-    --ease-move: cubic-bezier(0.45, 0, 0.2, 1);
 }
 
 *, *::before, *::after { box-sizing: border-box; }
@@ -66,15 +52,6 @@ html {
     scroll-padding-block-start: 1rem;
 }
 
-body {
-    margin: 0;
-    overflow-wrap: anywhere;
-    /* Lamp light on the desk: one warm pool behind the top of each page. */
-    background:
-        radial-gradient(58rem 30rem at 8% -9rem, color-mix(in oklab, var(--accent) 11%, transparent), transparent 72%)
-        no-repeat;
-}
-
 ::selection { background: color-mix(in oklab, var(--accent) 38%, transparent); color: var(--text); }
 
 a {
@@ -82,22 +59,12 @@ a {
     text-decoration-thickness: 0.06em;
     text-decoration-color: color-mix(in oklab, currentColor 55%, transparent);
     text-underline-offset: 0.24em;
-    transition: color var(--dur-base) ease-out, text-decoration-color var(--dur-base) ease-out;
 }
 a:hover { color: var(--accent-hover); text-decoration-color: currentColor; }
 a:active { color: var(--accent); }
-@media (hover: hover) and (prefers-reduced-motion: no-preference) {
-    a { transition: color var(--dur-base) ease-out, text-decoration-color var(--dur-base) ease-out, text-underline-offset var(--dur-base) var(--ease-enter); }
-    a:hover { text-underline-offset: 0.38em; }
-}
 
-/* The ↗ and ← marks lean the way the link goes. */
+/* Keep the navigation mark with its link. */
 a span[aria-hidden="true"]:not(.brand-mark) { display: inline-block; }
-@media (hover: hover) and (prefers-reduced-motion: no-preference) {
-    a span[aria-hidden="true"]:not(.brand-mark) { transition: translate var(--dur-base) var(--ease-enter); }
-    a:hover span[aria-hidden="true"]:not(.brand-mark) { translate: 0.14em -0.14em; }
-    a.back-link:hover span[aria-hidden="true"] { translate: -0.22em 0; }
-}
 
 :focus-visible {
     outline: 2px solid var(--accent-hover);
@@ -137,12 +104,12 @@ h3 { font-size: 1.16rem; line-height: 1.25; }
     padding: 0.65rem 1rem;
     border-radius: var(--radius-small);
     background: var(--accent);
-    color: var(--ink);
+    color: var(--page);
     font-weight: 650;
     transform: translateY(calc(-100% - 1rem));
 }
 
-.skip-link:focus { transform: none; color: var(--ink); }
+.skip-link:focus { transform: none; color: var(--page); }
 
 .site-header, .site-footer { border-color: var(--line); border-style: solid; border-width: 0; }
 .site-header { position: relative; border-bottom-width: 1px; }
@@ -222,30 +189,6 @@ h3 { font-size: 1.16rem; line-height: 1.25; }
 .brand-mark i:nth-child(3) { block-size: 0.93rem; }
 .brand-mark i:nth-child(4) { block-size: 0.46rem; }
 
-/* The four bars play one short phrase when the page arrives, and again when the pointer or the keyboard reaches the name. */
-@media (prefers-reduced-motion: no-preference) {
-    .brand-mark i { animation: bar-arrive 760ms var(--ease-enter) 300ms backwards; }
-    .brand-mark i:nth-child(2) { animation-delay: 390ms; }
-    .brand-mark i:nth-child(3) { animation-delay: 480ms; }
-    .brand-mark i:nth-child(4) { animation-delay: 570ms; }
-    .brand:is(:hover, :focus-visible) .brand-mark i { animation: bar-play 620ms var(--ease-enter); }
-    .brand:is(:hover, :focus-visible) .brand-mark i:nth-child(2) { animation-delay: 60ms; }
-    .brand:is(:hover, :focus-visible) .brand-mark i:nth-child(3) { animation-delay: 120ms; }
-    .brand:is(:hover, :focus-visible) .brand-mark i:nth-child(4) { animation-delay: 180ms; }
-}
-@keyframes bar-play {
-    0% { scale: 1 1; }
-    30% { scale: 1 0.3; }
-    62% { scale: 1 1.4; }
-    100% { scale: 1 1; }
-}
-@keyframes bar-arrive {
-    0% { scale: 1 0.15; opacity: 0.25; }
-    45% { scale: 1 1.45; opacity: 1; }
-    72% { scale: 1 0.78; }
-    100% { scale: 1 1; }
-}
-
 .nav-link, .site-footer nav a {
     position: relative;
     color: var(--muted);
@@ -255,7 +198,6 @@ h3 { font-size: 1.16rem; line-height: 1.25; }
 
 .nav-link:hover, .nav-link.is-active, .site-footer nav a:hover { color: var(--accent); }
 
-/* One rule under the current section. It also draws in under the link the pointer is on. */
 .nav-link::after {
     content: "";
     position: absolute;
@@ -266,7 +208,6 @@ h3 { font-size: 1.16rem; line-height: 1.25; }
     background: currentColor;
     scale: 0 1;
     transform-origin: 0 50%;
-    transition: scale var(--dur-base) var(--ease-enter);
 }
 .nav-link:hover::after, .nav-link.is-active::after { scale: 1 1; }
 @media (forced-colors: active) {
@@ -337,39 +278,17 @@ h3 { font-size: 1.16rem; line-height: 1.25; }
     border: 1px solid transparent;
     border-radius: var(--radius);
     text-decoration: none;
-    transition:
-        background-color var(--dur-base) ease-out,
-        border-color var(--dur-base) ease-out,
-        color var(--dur-base) ease-out,
-        box-shadow var(--dur-base) ease-out;
 }
 
 .button.primary {
     background: var(--accent);
-    color: var(--ink);
+    color: var(--page);
     box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.28), 0 0.7rem 1.4rem -0.9rem color-mix(in oklab, var(--accent) 70%, transparent);
 }
-.button.primary:hover { background: var(--accent-hover); color: var(--ink); }
+.button.primary:hover { background: var(--accent-hover); color: var(--page); }
 .button.secondary { border-color: var(--line-strong); color: var(--text); background: color-mix(in oklab, var(--panel) 55%, transparent); }
 .button.secondary:hover { border-color: var(--accent); color: var(--accent-hover); background: var(--panel-hover); }
 
-/* Press feedback: the button rises under the pointer, its light grows, and it settles when pressed. */
-@media (prefers-reduced-motion: no-preference) {
-    .button {
-        transition:
-            background-color var(--dur-base) ease-out,
-            border-color var(--dur-base) ease-out,
-            color var(--dur-base) ease-out,
-            box-shadow var(--dur-base) ease-out,
-            translate var(--dur-base) var(--ease-enter),
-            scale var(--dur-fast) ease-out;
-    }
-    .button:active { scale: 0.955; }
-    @media (hover: hover) {
-        .button:hover { translate: 0 -3px; }
-        .button:active { translate: 0 0; }
-    }
-}
 @media (hover: hover) {
     .button:hover { box-shadow: 0 1rem 1.7rem -0.8rem color-mix(in oklab, var(--accent) 80%, transparent); }
     .button.primary:hover { box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.4), 0 1.1rem 2rem -0.7rem var(--accent); }
@@ -404,23 +323,10 @@ h3 { font-size: 1.16rem; line-height: 1.25; }
     background-color: var(--panel);
     border: 1px solid var(--line);
     border-radius: var(--radius);
-    transition: background-color var(--dur-base) ease-out, border-color var(--dur-base) ease-out;
 }
 
 .guide-card:hover, .guide-card:focus-within { background-color: var(--panel-hover); border-color: var(--accent); }
-/* A card lifts toward the pointer. */
-@media (hover: hover) and (prefers-reduced-motion: no-preference) {
-    .guide-card {
-        transition: background-color var(--dur-base) ease-out, border-color var(--dur-base) ease-out,
-            box-shadow var(--dur-base) ease-out, translate var(--dur-base) var(--ease-enter);
-    }
-    .guide-card:hover { translate: 0 -4px; box-shadow: var(--shadow-plate); }
-    /* The chapter cards of the manual (styled in handbook.css) lift the same way. */
-    main .chapter-card {
-        transition: border-color var(--dur-base) ease-out, box-shadow var(--dur-base) ease-out, translate var(--dur-base) var(--ease-enter);
-    }
-    main .chapter-card:hover { translate: 0 -4px; box-shadow: var(--shadow-plate); }
-}
+
 .guide-card a {
     display: block;
     height: 100%;
@@ -438,7 +344,6 @@ h3 { font-size: 1.16rem; line-height: 1.25; }
     font: 640 1.08rem/1.3 var(--sans);
     letter-spacing: normal;
     text-wrap: wrap;
-    transition: color var(--dur-base) ease-out;
 }
 
 .guide-card h2 span, .guide-card h3 span, .post-list a span { color: var(--accent); font-weight: 400; }
@@ -613,15 +518,10 @@ h3 { font-size: 1.16rem; line-height: 1.25; }
 .manual-shot img {
     background-color: var(--matte);
 }
-/* A plate answers the pointer: its frame lights and the picture comes a little closer. */
-.manual-shot { transition: border-color var(--dur-base) ease-out; }
 @media (hover: hover) {
     .manual-shot:hover { border-color: var(--line-strong); }
 }
-@media (hover: hover) and (prefers-reduced-motion: no-preference) {
-    .manual-shot > img { transition: scale var(--dur-slow) var(--ease-enter); }
-    .manual-shot:hover > img { scale: 1.018; }
-}
+
 .manual-shot figcaption {
     padding: 0.8rem 1rem 0.45rem;
     border-block-start: 1px solid var(--line);
@@ -653,7 +553,6 @@ h3 { font-size: 1.16rem; line-height: 1.25; }
     border-radius: var(--radius);
     background: var(--panel);
     text-decoration: none;
-    transition: background-color var(--dur-base) ease-out, border-color var(--dur-base) ease-out;
 }
 .guide-adjacent a:hover { background: var(--panel-hover); border-color: var(--line-strong); }
 .guide-adjacent a span:first-child {
@@ -667,25 +566,7 @@ h3 { font-size: 1.16rem; line-height: 1.25; }
 Working controls. The demos on the product pages style their own buttons and fields.
 These low-weight rules give all of them one answer to the hand: the edge warms, the press gives.
 */
-main :where(button, label:has(> input:is([type="radio"], [type="checkbox"])), input, textarea, select) {
-    transition:
-        border-color var(--dur-base) ease-out,
-        background-color var(--dur-base) ease-out,
-        color var(--dur-base) ease-out,
-        box-shadow var(--dur-base) ease-out;
-}
 main :where(input, textarea, select):focus-visible { outline-offset: 0.1rem; }
-@media (prefers-reduced-motion: no-preference) {
-    main :where(button) {
-        transition:
-            border-color var(--dur-base) ease-out,
-            background-color var(--dur-base) ease-out,
-            color var(--dur-base) ease-out,
-            box-shadow var(--dur-base) ease-out,
-            scale var(--dur-fast) ease-out;
-    }
-    main :where(button:not(:disabled)):active { scale: 0.95; }
-}
 
 /* Disclosures: one chevron for every "show more" on the site. It turns as the panel opens. */
 summary { list-style: none; }
@@ -710,89 +591,12 @@ details[open] > summary::before { rotate: 45deg; translate: 0 -0.22em; }
 Motion. Each rule below is a reaction to the reader or a reward for scrolling.
 Everything that moves sits inside "no-preference". Without it the same end state appears at once.
 */
-@media (prefers-reduced-motion: no-preference) {
-    /* A link to a section glides there. Keyboard travel stays instant, so focus is never chased. */
-    html:not(:has(:focus-visible)) { scroll-behavior: smooth; }
-    .skip-link { transition: transform var(--dur-base) var(--ease-enter); }
-    summary::before { transition: rotate var(--dur-base) var(--ease-enter), translate var(--dur-base) var(--ease-enter); }
-    /* A panel that opens: its contents settle in from just under the summary. */
-    details[open] > :not(summary) { animation: panel-open var(--dur-slow) var(--ease-enter); }
 
-    /* Moving between pages: the old page lets go, the new one rises into place. The header holds still. */
-    @view-transition { navigation: auto; }
-    .site-header { view-transition-name: site-header; }
-    ::view-transition-old(root) { animation: page-leave 170ms var(--ease-exit) both; }
-    ::view-transition-new(root) { animation: page-arrive 420ms var(--ease-enter) both; }
-
-    /* Arrival: the top of each page rises into place, one part after another. It plays once and lets go. */
-    :is(.index-head, .article-shell) > :not(.identity-intro),
-    .identity-intro > :first-child > *,
-    .identity-intro > :last-child {
-        animation: rise-in var(--dur-entrance) var(--ease-enter) backwards;
-    }
-    :is(.index-head, .article-shell) > :nth-child(2), .identity-intro > :first-child > :nth-child(2) { animation-delay: 80ms; }
-    :is(.index-head, .article-shell) > :nth-child(3), .identity-intro > :first-child > :nth-child(3) { animation-delay: 160ms; }
-    :is(.index-head, .article-shell) > :nth-child(4), .identity-intro > :first-child > :nth-child(4) { animation-delay: 240ms; }
-    :is(.index-head, .article-shell) > :nth-child(n + 5), .identity-intro > :first-child > :nth-child(n + 5) { animation-delay: 320ms; }
-    .identity-intro > :last-child { animation: rise-in-far 760ms var(--ease-enter) 240ms backwards; }
-    /* A manual chapter or an essay is for reading: its body slides up but is never hidden. */
-    .article-shell > :not(.manual-toolbar, .back-link) { animation-name: slide-in; }
-
-    @supports ((animation-timeline: view()) and (animation-range: entry)) {
-        /*
-        Rewards for scrolling. Each one plays over the first 7 to 10rem of its way into the window,
-        whatever the size of the element. The band is short on purpose: on the first screen only
-        the lowest strip of the window can show an element part way in.
-        */
-        .manual-shot, .hero-art, .identity-preview {
-            animation: plate-develop linear both;
-            animation-timeline: view();
-            animation-range: entry 0rem entry 10rem;
-        }
-        main > :not(:first-child) h2:not(:is(.guide-card, .chapter-card, .identity-example, .identity-product, .comparison-maker) h2),
-        .guide-card, .chapter-card, .identity-example, .identity-product, .comparison-maker {
-            animation: text-rise linear both;
-            animation-timeline: view();
-            animation-range: entry 0rem entry 7rem;
-        }
-        /* Cards in a row arrive one after another. */
-        :is(.guide-card, .identity-example):nth-child(3n + 2) { animation-range: entry 1.5rem entry 8.5rem; }
-        :is(.guide-card, .identity-example):nth-child(3n) { animation-range: entry 3rem entry 10rem; }
-        /* Never leave the keyboard on a half-shown element. Slides in a sideways gallery do not scroll in. */
-        :is(.manual-shot, .hero-art, .identity-preview, .guide-card, .chapter-card, .identity-example, .identity-product, .comparison-maker):focus-within,
-        .ar-gallery-track > .manual-shot {
-            animation: none;
-        }
-        /* Reading progress: a lamp-coloured line grows along the header's lower edge. */
-        .site-header::after {
-            content: "";
-            position: absolute;
-            inset-inline: 0;
-            inset-block-end: -1px;
-            block-size: 2px;
-            background: var(--accent);
-            transform-origin: 0 50%;
-            scale: 0 1;
-            animation: page-progress linear both;
-            animation-timeline: scroll(root block);
-        }
-    }
-}
 @media print {
     .site-header { position: static; }
     .site-header::after { display: none; }
-    .manual-shot, .hero-art, .identity-preview, .guide-card, .identity-example, .identity-product, .comparison-maker, main h2, main * { animation: none !important; }
 }
-@keyframes panel-open { from { opacity: 0; translate: 0 -0.7rem; } }
-@keyframes page-leave { to { opacity: 0; translate: 0 -0.75rem; } }
-@keyframes page-arrive { from { opacity: 0; translate: 0 1.75rem; } }
-@keyframes rise-in { from { opacity: 0; transform: translateY(1.6rem); } }
-@keyframes slide-in { from { transform: translateY(1.6rem); } }
-@keyframes rise-in-far { from { opacity: 0; transform: translateY(3rem) scale(0.97); } }
-@keyframes plate-develop { from { opacity: 0; transform: translateY(3.25rem) scale(0.955); } }
-@keyframes text-rise { from { opacity: 0; transform: translateY(2rem); } }
-@keyframes page-progress { to { scale: 1 1; } }
-@keyframes bridge-rise { from { opacity: 0; transform: scaleY(0.06); } }
+
 @media (forced-colors: active) {
     .site-header::after { background: Highlight; }
 }
@@ -803,17 +607,15 @@ They are decoration, so the style sheet places them as backgrounds: no text to t
 nothing for a screen reader to read, and no page markup to keep in step.
 */
 
-/* The light in the two windows. The values are registered, so the light can fade from one window to the other. */
-@property --lit-left { syntax: "<percentage>"; inherits: true; initial-value: 0%; }
-@property --lit-right { syntax: "<percentage>"; inherits: true; initial-value: 100%; }
+/* The active ending lights one of the two windows. */
 
 /* Two windows in the rain: beside the opening lyric of Muse Atlas, and as the picture of the product on the Signalspan page. */
 .identity-muse .identity-intro > :first-child::after,
 .identity-home .identity-product::before {
     content: "";
     aspect-ratio: 2 / 1;
-    --lamp: #f0b674;
-    --lamp-high: #ffd29e;
+    --lamp: var(--accent);
+    --lamp-high: var(--accent-hover);
     background:
         url("/assets/plates/rain-windows.svg") center / 100% 100% no-repeat,
         linear-gradient(color-mix(in oklab, var(--lamp-high) var(--lit-left, 0%), transparent), color-mix(in oklab, color-mix(in oklab, var(--lamp) 62%, transparent) var(--lit-left, 0%), transparent)) 27.78% 43.75% / 15.625% 50% no-repeat,
@@ -839,7 +641,7 @@ nothing for a screen reader to read, and no page markup to keep in step.
 }
 .identity-home .identity-product::before {
     flex: 0 0 min(100%, 15rem);
-    background-color: #14120f;
+    background-color: var(--page);
     border: 1px solid var(--line);
     border-radius: var(--radius-small);
 }
@@ -897,28 +699,12 @@ nothing for a screen reader to read, and no page markup to keep in step.
     background: var(--cover, url("/assets/plates/cover-default.svg")) center / contain no-repeat var(--matte);
     border: 1px solid var(--line);
     border-radius: var(--radius-small);
-    transition: border-color var(--dur-base) ease-out;
 }
 .post-list li:is(:hover, :focus-within) article::before { border-color: var(--line-strong); }
 @media (min-width: 72em) {
     .article-head { background: var(--cover, none) right center / 25rem auto no-repeat; }
 }
 
-@media (prefers-reduced-motion: no-preference) {
-    .identity-muse .identity-intro > :first-child::after {
-        animation: rise-in var(--dur-entrance) var(--ease-enter) 400ms backwards;
-        transition: --lit-left 700ms var(--ease-move), --lit-right 700ms var(--ease-move);
-    }
-    /* The bridge rises from its deck, and its mirror grows down from it, one time. */
-    .identity-home .identity-head::after {
-        transform-origin: 50% 62%;
-        animation: bridge-rise 900ms var(--ease-enter) 260ms backwards;
-    }
-    .missing::after { animation: rise-in var(--dur-entrance) var(--ease-enter) 320ms backwards; }
-    .post-list article::before { animation: rise-in var(--dur-entrance) var(--ease-enter) 200ms backwards; }
-    .post-list li:nth-child(2) article::before { animation-delay: 280ms; }
-    .post-list li:nth-child(n + 3) article::before { animation-delay: 360ms; }
-}
 @media (forced-colors: active), print {
     .identity-muse .identity-intro > :first-child::after,
     .identity-home .identity-product::before,
@@ -1013,16 +799,6 @@ main .method-lesson { padding-block: clamp(2rem, 4vw, 3.25rem) clamp(2.25rem, 4.
 main .method-lesson h2 { text-wrap: balance; }
 main .method-choice { font-size: 0.86rem; letter-spacing: 0.01em; }
 
-@media (prefers-reduced-motion: no-preference) {
-    :is(.identity-tour, .identity-compare, .identity-labels, .identity-writing-room, .identity-rhyme-library,
-        .identity-creative-tools, .identity-revision-desk) .identity-head::after,
-    .manual-index::after { animation: rise-in var(--dur-entrance) var(--ease-enter) 320ms backwards; }
-    main :is(.room-jumps, .manual-jumps, .rhyme-page-nav, .method-menu) a {
-        transition: border-color var(--dur-fast) ease-out, background-color var(--dur-fast) ease-out,
-            color var(--dur-fast) ease-out, scale var(--dur-fast) ease-out;
-    }
-    main :is(.room-jumps, .manual-jumps, .rhyme-page-nav, .method-menu) a:active { scale: 0.97; }
-}
 @media (forced-colors: active), print {
     :is(.identity-tour, .identity-compare, .identity-labels, .identity-writing-room, .identity-rhyme-library,
         .identity-creative-tools, .identity-revision-desk) .identity-head::after,
@@ -1188,16 +964,6 @@ the other columns. Two cases: the last card of the full list, and the only match
 /* The tour: the two links below the idea text stand as one group. */
 .tour-text > .section-link + p:has(> .section-link:only-child) { margin-block: 0; }
 
-@media (prefers-reduced-motion: no-preference) {
-    .identity-genres .genre-tools::before { animation: rise-in var(--dur-entrance) var(--ease-enter) 320ms backwards; }
-    .identity-genres .genre-tools::after {
-        animation: rise-in var(--dur-entrance) var(--ease-enter) 320ms backwards;
-        transition: translate var(--dur-slow) var(--ease-enter), opacity var(--dur-base) linear;
-    }
-    /* The content of a list that opens arrives from its summary. */
-    .identity-genres .genre-gallery details[open] > :not(summary) { animation: reveal-in var(--dur-base) var(--ease-enter) backwards; }
-}
-@keyframes reveal-in { from { opacity: 0; transform: translateY(-0.4rem); } }
 @media (forced-colors: active), print {
     .identity-genres .genre-tools::before, .identity-genres .genre-tools::after { display: none; }
 }
@@ -1287,11 +1053,6 @@ the other columns. Two cases: the last card of the full list, and the only match
     .article-shell:has(> .back-link[href="/blog/"]) .toc:not(:has(li:nth-child(4))) { display: none; }
 }
 
-@media (prefers-reduced-motion: no-preference) {
-    /* The arrow of the end card moves toward its target on hover or keyboard focus. */
-    .article-shell:has(> .back-link[href="/blog/"]) .related a span { transition: translate var(--dur-base) var(--ease-enter); }
-    .article-shell:has(> .back-link[href="/blog/"]) .related a:is(:hover, :focus-visible) span { translate: 0.18em -0.18em; }
-}
 @media (forced-colors: active), print {
     .article-shell:has(> .back-link[href="/blog/"]) .article-head { padding-inline-end: 0; background: none; }
     .article-shell:has(> .back-link[href="/blog/"]) .lyric::before { display: none; }
@@ -1299,24 +1060,14 @@ the other columns. Two cases: the last card of the full list, and the only match
 }
 /* ---------- End of blog pass ---------- */
 
-/* The four links stay visible at narrow widths and work without JavaScript. */
-.site-header .product-navigation { gap: 0 clamp(.8rem, 2vw, 1.5rem); }
-.product-context { background: var(--background); border-block-end: 1px solid var(--line); }
-.product-context > .shell {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: baseline;
-    gap: .2rem 1rem;
-    padding-block: .65rem;
-    color: var(--muted);
-    font: .94rem/1.5 var(--sans);
-}
-.product-context strong { color: var(--accent); }
-.product-context span { max-inline-size: 78ch; }
-@media (max-width: 38em) {
-    .site-header .product-navigation { flex-basis: 100%; }
-    .site-header:has(.product-navigation) { position: static; }
-    .site-header .header-inner:has(.product-navigation) { padding-block: .2rem; gap: 0; }
-    .product-context > .shell { display: block; }
-    .product-context strong { margin-inline-end: .6rem; }
+body { margin: 0; overflow-wrap: anywhere; }
+
+.sr-only {
+    position: absolute;
+    inline-size: 1px;
+    block-size: 1px;
+    padding: 0;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
 }

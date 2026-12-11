@@ -2,10 +2,12 @@
 <html lang="en">
 <head>
     <meta charset="utf-8">
-    <meta name="color-scheme" content="dark">
+    <meta name="color-scheme" content="dark light">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="text-scale" content="scale">
-    <meta name="theme-color" content="#14120f">
+    <meta name="theme-color" content="#1a1524" media="(prefers-color-scheme: dark)">
+    <meta name="theme-color" content="#f4f2f7" media="(prefers-color-scheme: light)">
+    <link rel="expect" href="#page-title" blocking="render" media="(prefers-reduced-motion: no-preference)">
     <title>Inside Muse Atlas · Muse Atlas</title>
     <meta name="description" content="Explore how the Muse Atlas Mac preview helps songwriters and poets develop an idea, find words by sound and meaning, shape a line, arrange its returns, and share a version.">
     <link rel="canonical" href="https://signalspan.app/muse-atlas/tour/">
@@ -30,162 +32,148 @@
     <header class="site-header">
         <div class="shell header-inner">
             <a class="brand" href="/muse-atlas/"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>Muse Atlas</span></a>
-            <nav class="product-navigation" aria-label="Main navigation"><a class="nav-link is-active" href="/muse-atlas/" aria-current="location">Overview</a><a class="nav-link" href="/muse-atlas/exercises/">Exercises</a><a class="nav-link" href="/manual/">Manual</a><a class="nav-link" href="/blog/">Blog</a></nav>
+            <nav aria-label="Main navigation"><a class="nav-link is-active" href="/muse-atlas/">Overview</a><a class="nav-link" href="/muse-atlas/exercises/">Exercises</a><a class="nav-link" href="/manual/">Manual</a><a class="nav-link" href="/blog/">Blog</a></nav>
         </div>
+
     </header>
-    <div class="product-context"><div class="shell"><strong>See the Mac app</strong><span>See how the Muse Atlas Mac preview helps you take a song or poem from a first idea to a version you can share.</span></div></div>
-    <main>
+    <main class="site-folio">
+
 
         <section class="shell index-head identity-head room-head" aria-labelledby="page-title">
             <nav class="language-nav" aria-label="Page language"><ul><li><a href="/muse-atlas/tour/" lang="en" hreflang="en" aria-current="page">English</a></li><li><a href="/muse-atlas/es/tour/" lang="es" hreflang="es">Español</a></li><li><a href="/muse-atlas/fr/tour/" lang="fr" hreflang="fr">Français</a></li></ul></nav>
-            <h1 id="page-title" tabindex="-1">Muse Atlas for Mac</h1>
-            <p class="deck">Follow a draft through the Mac preview. See how you can revise a line, arrange a return and prepare a lyric sheet for rehearsal. Each example shows the writing decision and the app controls behind it.</p><p class="platform-status"><strong>Mac preview</strong><span>Coming soon for mobile, Windows PC and Linux.</span></p>
+            <h1 id="page-title" tabindex="-1">Inside Muse Atlas</h1>
+            <p class="deck">Try these moves in the Muse Atlas preview for Mac.</p><p>Coming soon for mobile, Windows PC and Linux</p>
             <div>
-                <nav class="actions" aria-label="Jump to a writing decision"><a class="button secondary" href="#rhyme">Find a rhyme inside a line</a><a class="button secondary" href="#voices">Let a second voice answer</a><a class="button secondary" href="#form">Change the last chorus</a></nav>
+                <nav class="actions" aria-label="Jump to a writing decision"><a class="button secondary" href="#rhyme">Find a rhyme inside a line</a><a class="button secondary" href="#voices">Let a second voice answer</a><a class="button secondary" href="#form">Let the last return say less</a></nav>
                 <details class="app-walk-compact">
                     <summary class="section-link" id="tour-index-label">All tour topics</summary>
-                    <nav class="room-jumps" aria-labelledby="tour-index-label"><a href="#rhyme">Design a rhyme</a><a href="#voices">Place two voices</a><a href="#form">Arrange the returns</a><a href="#idea">Find the scene</a><a href="#almanac">Learn a move</a><a href="#discovery">Find the word</a><a href="#process">Transform a line</a><a href="#constraints">Write with fragments</a><a href="#phrasing">Time the words</a><a href="#revision">Read the whole draft</a><a href="#handoff">Share and return</a></nav>
+                    <nav class="room-jumps" aria-labelledby="tour-index-label"><a href="#rhyme">Design a rhyme</a><a href="#voices">Place two voices</a><a href="#form">Arrange the returns</a><a href="#almanac">Learn a move</a><a href="#discovery">Find the word</a><a href="#process">Change a line</a><a href="#constraints">Write with fragments</a><a href="#phrasing">Time the words</a><a href="#revision">Read the whole draft</a><a href="#handoff">Share and return</a></nav>
                 </details>
             </div>
         </section>
 
         <section class="shell tour-chapter illustrated" id="rhyme" aria-labelledby="rhyme-heading" tabindex="-1">
             <div class="tour-text">
-                <h2 id="rhyme-heading">What if the important rhyme happens before the line ends?</h2>
+                <h2 id="rhyme-heading">Move the rhyme inside the line</h2>
                 <div class="writing-demo demo-readings"><p class="demo-variant">Original verse</p><blockquote lang="en">The <em>brass</em> key taps the <em>glass</em> once more<br>Your coat still drinks the hallway light<br>I hang mine next to yours at night<br>Two shadows lean against the door</blockquote><p class="demo-variant">Revised last line</p><blockquote lang="en">Two shadows lean against the <em>wall</em></blockquote></div>
                 <p>Read the first line aloud. Brass and glass already rhyme before the line ends. Change the last word of the verse to wall. The rhyme between more and door drops out, but the rhyme inside the first line still rings.</p>
-                <p>The Practice library has 108 method entries and 570 teaching examples. Among them are clustered internal rhymes, slant-rhyme drift, hooks that grow, and hybrids that ask a verse to do two things at once. The app can check some relationships in Combine methods. Other methods give you a pattern to try and judge for yourself.</p>
+                <p>Choose from 108 rhyme methods. Among them are clustered internal rhymes, slant-rhyme drift, hooks that grow, and hybrids that ask a verse to do two things at once. The app can check some relationships in Combine methods. Other methods give you a pattern to try and judge for yourself.</p>
                 <a class="section-link" href="/muse-atlas/rhyme-library/">Work through the rhyme library</a>
             </div>
-            <div><div class="app-walk" data-walk="tour-rhyme">
+            <div><details><summary>Show the app steps</summary><div class="app-walk" data-walk="tour-rhyme">
         <strong class="app-walk-title">In Muse Atlas</strong>
         <p class="craft-purpose">Change “door” to “wall” and hear which sounds still tie the verse together.</p><ol><li>Enter the four lines on the Sheet. Open <span lang="en">Rhyme</span>, then choose <span lang="en">Sounds</span> to inspect the sounds in the lines.</li><li>To read a method and its example, choose <span lang="en">Practise</span>. Choose <span lang="en">Combine</span> to check supported internal and end-rhyme relationships on your own verse.</li><li>Return to the Sheet and replace <span lang="en">door</span> with <span lang="en">wall</span>. Check again for the echo between <span lang="en">brass</span> and <span lang="en">glass</span>.</li></ol><div class="app-walk-figures"><figure class="manual-shot" style="--shot-width:1488px">
         <img src="/assets/identity/rhyme-map-verse.png" width="1488" height="587" alt="The four-line verse has an A B B A pattern. Each line has eight syllables." loading="lazy" decoding="async">
         <figcaption>Mac preview · The four-line verse has an A B B A pattern. Each line has eight syllables.
-        <a href="/assets/identity/rhyme-map-verse.png">Open full-size screenshot</a></figcaption></figure><figure class="manual-shot" style="--shot-width:1488px">
+        <a href="/assets/identity/rhyme-map-verse.png">Open full-size screenshot<span class="sr-only"> · The four-line verse has an A B B A pattern. Each line has eight syllables.</span></a></figcaption></figure><figure class="manual-shot" style="--shot-width:1488px">
         <img src="/assets/identity/map-internal.png" width="1488" height="417" alt="Internal rhyme links “brass” with “glass” inside the first line." loading="lazy" decoding="async">
         <figcaption>Mac preview · Internal rhyme links “brass” with “glass” inside the first line.
-        <a href="/assets/identity/map-internal.png">Open full-size screenshot</a></figcaption></figure></div></div></div>
+        <a href="/assets/identity/map-internal.png">Open full-size screenshot<span class="sr-only"> · Internal rhyme links “brass” with “glass” inside the first line.</span></a></figcaption></figure></div></div></details></div>
         </section>
         <section class="shell tour-chapter illustrated" id="voices" aria-labelledby="voices-heading" tabindex="-1">
             <div class="tour-text">
-                <h2 id="voices-heading">Is “Here” an interruption or an answer?</h2>
+                <h2 id="voices-heading">Make room for an answer</h2>
                 <div class="writing-demo demo-readings"><p class="demo-variant">Answer right away</p><blockquote lang="en">I wait. <em>Here.</em></blockquote><p class="demo-variant">Answer a quarter beat later</p><blockquote lang="en">I wait. … <em>Here.</em></blockquote></div>
                 <p>Try both readings from Two Umbrellas aloud. Does “Here” feel more like an interruption or an answer when you give it room?</p>
                 <p>Muse Atlas lays out the two voices as written events. You can also align phrases in two languages yourself and let one language answer the other. In the Writing Room, change which language closes the scene at the pier. Does it end with lights that wait, or lamps that are awake?</p>
                 <a class="section-link" href="/muse-atlas/writing-room/#relay">Try the bilingual exchange</a><p><a class="section-link" href="/muse-atlas/creative-tools/#chant">Turn one line into a crowd chant</a></p>
             </div>
-            <div><div class="app-walk" data-walk="tour-voices">
+            <div><details><summary>Show the app steps</summary><div class="app-walk" data-walk="tour-voices">
         <strong class="app-walk-title">In Muse Atlas</strong>
-        <p class="craft-purpose">Let the other language open the exchange and see who seems to be waiting for whom.</p><ol><li>In <span lang="en">Shape</span>, use <span lang="en">Reply in the gaps</span> with one written lead and one written response. In Two Umbrellas change <span lang="en">Clearance padding</span> from 0 to 6 ticks and compare when the replies start.</li><li>For a bilingual exchange, use <span lang="en">Alternate aligned languages</span>. Pair your own phrases in the two languages. Compare routes A → B and B → A.</li></ol><div class="app-walk-figures"><figure class="manual-shot" style="--shot-width:462px">
+        <p class="craft-purpose">Let the other language open the exchange and see who seems to be waiting for whom.</p><ol><li>In <span lang="en">Shape</span>, use <span lang="en">Reply in the gaps</span> with one written lead and one written response. In Two Umbrellas change <span lang="en">Clearance padding</span> from 0 to 6, which adds a quarter beat of space. Compare when the replies start.</li><li>For a bilingual exchange, use <span lang="en">Alternate aligned languages</span>. Pair your own phrases in the two languages. Compare routes A → B and B → A.</li></ol><div class="app-walk-figures"><figure class="manual-shot" style="--shot-width:462px">
         <img src="/assets/identity/duet.png" width="462" height="173" alt="The Two Umbrellas treatment places the reply in a measured gap after the lead voice." loading="lazy" decoding="async">
         <figcaption>Mac preview · The Two Umbrellas treatment places the reply in a measured gap after the lead voice.
-        <a href="/assets/identity/duet.png">Open full-size screenshot</a></figcaption></figure><figure class="manual-shot" style="--shot-width:1137px">
+        <a href="/assets/identity/duet.png">Open full-size screenshot<span class="sr-only"> · The Two Umbrellas treatment places the reply in a measured gap after the lead voice.</span></a></figcaption></figure><figure class="manual-shot" style="--shot-width:1137px">
         <img src="/assets/identity/bilingual-relay.png" width="1137" height="531" alt="The Lantern Language treatment links phrases in two languages and sets the route between them." loading="lazy" decoding="async">
         <figcaption>Mac preview · The Lantern Language treatment links phrases in two languages and sets the route between them.
-        <a href="/assets/identity/bilingual-relay.png">Open full-size screenshot</a></figcaption></figure></div></div></div>
+        <a href="/assets/identity/bilingual-relay.png">Open full-size screenshot<span class="sr-only"> · The Lantern Language treatment links phrases in two languages and sets the route between them.</span></a></figcaption></figure></div></div></details></div>
         </section>
         <section class="shell tour-chapter illustrated" id="form" aria-labelledby="form-heading" tabindex="-1">
             <div class="tour-text">
-                <h2 id="form-heading">Should the final chorus know what the first one didn’t?</h2>
-                <div class="writing-demo demo-readings"><p class="demo-variant">Three choruses</p><blockquote lang="en">Return again<br>Return again again<br>Return again again again</blockquote><p class="demo-variant">Revised last chorus</p><blockquote lang="en">Return again again again <em>again</em></blockquote></div>
+                <h2 id="form-heading">Change what the chorus does on its return</h2>
+                <div class="writing-demo demo-readings"><p class="demo-variant">The call</p><blockquote lang="en">Mama, come home before the river rises</blockquote><p class="demo-variant">Four shorter returns</p><blockquote lang="en">Mama, come home before the river<br>Mama, come home before the<br>Mama, come home before<br>Mama, come home</blockquote></div>
                 <p>In Song Map, move the chorus ahead of the verse and read the song from the top. A confession can become a premise. Link two appearances to the same chorus to carry an edit through both. Or protect a hook and vary what surrounds it on a particular return.</p>
-                <p>In Three Returns, raise the final value from three to four. Does the extra “again” in the last chorus sound more determined or more afraid? In Song form you can plan the build before writing a line. In Song templates, an acrostic lets the verses spell a name while the chorus speaks freely.</p>
+                <p>Shorten ending · Fall brings the line back one word shorter each time. By the fourth return, only the want is left. In Song form you can plan the build before writing a line. In Song templates, an acrostic lets the verses spell a name while the chorus speaks freely.</p>
                 <a class="section-link" href="/manual/arrange-a-song/">Try a different song order</a><p><a class="section-link" href="/muse-atlas/revision-desk/#chorus">What are you promising in the chorus?</a></p>
             </div>
-            <div><div class="app-walk" data-walk="tour-form">
+            <div><details><summary>Show the app steps</summary><div class="app-walk" data-walk="tour-form">
         <strong class="app-walk-title">In Muse Atlas</strong>
         <p class="craft-purpose">What do we make of the first verse if the singer has already confessed in the chorus?</p><ol><li>In <span lang="en">Arrange</span>, expand <span lang="en">Song order</span> and choose <span lang="en">Preview another order</span>. Choose <span lang="en">Chorus first</span>, then <span lang="en">Preview order</span>.</li><li>For a linked return, choose <span lang="en">Verse–chorus</span>, open <span lang="en">Linked chorus or refrain repeats</span> and choose <span lang="en">Add linked repeat</span>. Set <span lang="en">Repeat source</span> to <span lang="en">Chorus</span> and <span lang="en">After each</span> to <span lang="en">Verse</span>. Review the preview before choosing <span lang="en">Keep order</span>.</li><li>To plan a build, choose <span lang="en">Song form</span> from <span lang="en">Search everything</span>. Choose <span lang="en">Add song form</span> and inspect <span lang="en">Energy Path</span>.</li><li>Check the path from <span lang="en">Start</span> 25 to <span lang="en">End</span> 85. Choose <span lang="en">Preview</span> to see the proposed changes by section. Choose <span lang="en">Keep in song</span> if you want to apply them.</li><li>For the acrostic starter, open <span lang="en">Search everything</span>, then <span lang="en">Song templates</span>. Enter <span lang="en">Acrostic</span> in <span lang="en">Find a song template</span> and choose <span lang="en">Acrostic</span> under <span lang="en">Starting point</span>. Read the directions for the verse initials and the free chorus in the preview.</li></ol><div class="app-walk-figures"><figure class="manual-shot" style="--shot-width: 1440px">
         <img src="/assets/manual/arrange-a-song-repeat.png" width="1440" height="900"
              alt="The suggested order shows a linked chorus after the second verse alongside the linked repeat settings." loading="lazy" decoding="async">
         <figcaption>
             One linked chorus returns after the second verse. The first chorus already follows the first verse.
-            <a href="/assets/manual/arrange-a-song-repeat.png">Open full-size screenshot <span aria-hidden="true">↗</span></a>
+            <a href="/assets/manual/arrange-a-song-repeat.png">Open full-size screenshot<span class="sr-only"> · The suggested order shows a linked chorus after the second verse alongside the linked repeat settings.</span></a>
         </figcaption>
     </figure><figure class="manual-shot" style="--shot-width:1593px">
         <img src="/assets/identity/song-form-checked-result.png" width="1593" height="401" alt="The preview lists six changes. Energy rises from 25 in the first verse to 37 in the chorus and 49 in the second verse. Keep in song is available." loading="lazy" decoding="async">
         <figcaption>Mac preview · Check how the energy changes from section to section before you keep the arrangement.
-        <a href="/assets/identity/song-form-checked-result.png">Open full-size screenshot</a></figcaption></figure><figure class="manual-shot" style="--shot-width:1152px">
+        <a href="/assets/identity/song-form-checked-result.png">Open full-size screenshot<span class="sr-only"> · The preview lists six changes. Energy rises from 25 in the first verse to 37 in the chorus and 49 in the second verse. Keep in song is available.</span></a></figcaption></figure><figure class="manual-shot" style="--shot-width:1152px">
         <img src="/assets/identity/song-templates-acrostic.png" width="1152" height="434" alt="The template previews five parts, including First letters, Free chorus and Finish the spelling." loading="lazy" decoding="async">
         <figcaption>Mac preview · The template previews five parts, including First letters, Free chorus and Finish the spelling.
-        <a href="/assets/identity/song-templates-acrostic.png">Open full-size screenshot</a></figcaption></figure></div></div></div>
-        </section>
-        <section class="shell tour-chapter illustrated" id="idea" aria-labelledby="idea-heading" tabindex="-1">
-            <div class="tour-text">
-                <h2 id="idea-heading">What happens after the bus has gone?</h2>
-
-                <p>A speaker believes one good decision can save the night. The bus has left. Their sister hasn’t called. In Adage Weaver, you work from two to four reference ideas and write four things yourself: what the speaker believes, what tests that belief, a scene that lets us see it, and what the speaker does next.</p>
-                <p>In the worked example, rain gathers on the timetable. The speaker turns the phone over and makes the call. You now have an action for the last line and a reason to put it there. The plan keeps the ideas you started from.</p>
-                <a class="section-link" href="/manual/first-draft/">Start a first draft</a><p><a class="section-link" href="/muse-atlas/genres/">Explore scenes by genre</a></p>
-            </div>
-            <div><div class="app-walk" data-walk="tour-idea">
-        <strong class="app-walk-title">In Muse Atlas</strong>
-        <p class="craft-purpose">At the bus stop, give the speaker one thing they can do about the call that never came.</p><ol><li>In <span lang="en">Search everything</span>, enter <span lang="en">Sayings</span> and choose <span lang="en">Go to Sayings</span>.</li><li>Open <span lang="en">Combine ideas</span>. Add <span lang="en">What is mine to choose</span> and <span lang="en">The story I give it</span>. Choose <span lang="en">Build an arc</span>.</li><li>Enter the four parts in <span lang="en">Belief</span>, <span lang="en">Contradiction</span>, <span lang="en">Concrete scene</span>, and <span lang="en">Speaker’s response</span>. Read the arc before choosing <span lang="en">Add completed arc to writing plan</span>.</li><li>Review the plan, then choose <span lang="en">Keep writing plan</span>. Open <span lang="en">Write</span> to put the scene into your own words.</li></ol><div class="app-walk-figures"><figure class="manual-shot" style="--shot-width:1569px">
-        <img src="/assets/identity/adage-completed-arc.png" width="1569" height="924" alt="The bus-stop scene sits beside the speaker’s belief, contradiction and response. Both sources remain visible." loading="lazy" decoding="async">
-        <figcaption>Mac preview · The bus-stop scene sits beside the speaker’s belief, contradiction and response. Both sources remain visible.
-        <a href="/assets/identity/adage-completed-arc.png">Open full-size screenshot</a></figcaption></figure></div></div></div>
+        <a href="/assets/identity/song-templates-acrostic.png">Open full-size screenshot<span class="sr-only"> · The template previews five parts, including First letters, Free chorus and Finish the spelling.</span></a></figcaption></figure></div></div></details></div>
         </section>
         <section class="shell tour-chapter illustrated" id="almanac" aria-labelledby="almanac-heading" tabindex="-1">
             <div class="tour-text">
-                <h2 id="almanac-heading">Write the same line twice. What changes the second time?</h2>
+                <h2 id="almanac-heading">Give a refrain a second meaning</h2>
 
-                <p>Put “Leave the hall light on” at the beginning and end of four lines. Between them, let the last bus pass without stopping. Read the refrain again. The words are identical. Have you turned a welcome into a vigil?</p>
-                <p>The base collection in The Songwriter’s Almanac has 125 in-app tutorials on 35 topics. Try repeated openings, inspect the words that changed, or look for an accidental repeat across two verses. The book tools let you search available collections for a phrase and follow a passage back to its book and location. Your reading can send you back to your own line with a better question.</p>
+                <p>Open and close a verse with “I kept your supper warm.” Between those lines, let the river cover the second step. Read the last line again. What does the son want his mother to hear now?</p>
+                <p>Try repeated openings, inspect the words that changed, or look for an accidental repeat across two verses. The book tools let you search available collections for a phrase and follow a passage back to its book and location. Your reading can send you back to your own line with a better question.</p>
                 <a class="section-link" href="/manual/poem-refrain/">Try the refrain exercise</a><p><a class="section-link" href="/muse-atlas/creative-tools/#libraries">Find a starting image in the libraries</a></p>
             </div>
-            <div><div class="app-walk" data-walk="tour-almanac">
+            <div><details><summary>Show the app steps</summary><div class="app-walk" data-walk="tour-almanac">
         <strong class="app-walk-title">In Muse Atlas</strong>
         <p class="craft-purpose">Give the speaker one new fact before the refrain and see if the same words still ring true.</p><ol><li>Open <span lang="en">Write</span>. On the Sheet, choose <span lang="en">Add section</span>, then <span lang="en">Add lyric line</span>.</li><li>Enter four lines. Repeat line 1 at line 4. Change only what happens in line 3 and read both refrains aloud.</li></ol><div class="app-walk-figures"><figure class="manual-shot" style="--shot-width: 670px">
         <img src="/assets/manual/almanac-poem-refrain.png" width="670" height="298"
              alt="Four lines in the Sheet. Lines one and four both read “Leave the hall light on.”" loading="lazy" decoding="async">
         <figcaption>
-            The refrain begins and ends the stanza. English app preview from 3 December 2026.
-            <a href="/assets/manual/almanac-poem-refrain.png">Open full-size screenshot <span aria-hidden="true">↗</span></a>
+            The refrain begins and ends the stanza.
+            <a href="/assets/manual/almanac-poem-refrain.png">Open full-size screenshot<span class="sr-only"> · Four lines in the Sheet. Lines one and four both read “Leave the hall light on.”</span></a>
         </figcaption>
-    </figure></div></div></div>
+    </figure></div></div></details></div>
         </section>
         <section class="shell tour-chapter illustrated" id="discovery" aria-labelledby="discovery-heading" tabindex="-1">
             <div class="tour-text">
-                <h2 id="discovery-heading">You know the meaning. You have one syllable left.</h2>
+                <h2 id="discovery-heading">Find a word that fits the count</h2>
 
                 <p>Start with “happy.” The English word finder can offer “glad” and “felicitous.” Ask for one syllable and “glad” survives. Or start without a word at all. Searching definitions for “absence of light” turns up “darkness.”</p>
                 <p>With “slow motion” on your list of collected phrases, look for a multisyllable rhyme with “ocean.” Inspect the pronunciation behind the match. Keep finds with notes. When you search for a line’s end word, try a rhyme in its partner line and read the result in context. The built-in pronunciation and dictionary examples here use English. Want to save the thought for another song? Pin an accepted line with a note. The handrail exercise keeps “Rain beads on the handrail” alongside the reason for choosing that verb.</p>
                 <a class="section-link" href="/manual/collect-words/">Collect words for a draft</a>
             </div>
-            <div><div class="app-walk" data-walk="tour-discovery">
+            <div><details><summary>Show the app steps</summary><div class="app-walk" data-walk="tour-discovery">
         <strong class="app-walk-title">In Muse Atlas</strong>
         <p class="craft-purpose">Try “glad” where you wrote “happy” and decide whether one beat gives the feeling enough room.</p><ol><li>Open <span lang="en">Rhyme</span>, then <span lang="en">Find</span>. Expand <span lang="en">Search type and filters</span> and choose <span lang="en">Synonyms</span>. Enter <span lang="en">happy</span> in <span lang="en">Word or phrase</span> and choose <span lang="en">Search</span>. Set <span lang="en">Maximum syllables</span> to 1 and check that <span lang="en">glad</span> remains.</li><li>To start from an idea, choose <span lang="en">Meaning</span> under <span lang="en">Look for</span> and search <span lang="en">absence of light</span>. Read the result for <span lang="en">darkness</span>.</li><li>Use <span lang="en">Collect</span> to keep a word. To try it in context, choose <span lang="en">Line to try</span>, <span lang="en">Try in line</span>, then <span lang="en">Preview discovery line</span>. The pin screenshot is from a separate Almanac lesson on keeping a full line.</li></ol><div class="app-walk-figures"><figure class="manual-shot" style="--shot-width:1125px">
         <img src="/assets/identity/word-discovery.png" width="1125" height="446" alt="The search starts from “happy.” With a maximum of one syllable, “glad” remains." loading="lazy" decoding="async">
         <figcaption>Mac preview · The search starts from “happy.” With a maximum of one syllable, “glad” remains.
-        <a href="/assets/identity/word-discovery.png">Open full-size screenshot</a></figcaption></figure><figure class="manual-shot" style="--shot-width: 703px">
+        <a href="/assets/identity/word-discovery.png">Open full-size screenshot<span class="sr-only"> · The search starts from “happy.” With a maximum of one syllable, “glad” remains.</span></a></figcaption></figure><figure class="manual-shot" style="--shot-width: 703px">
         <img src="/assets/manual/almanac-pin-line.png" width="703" height="470"
              alt="The saved-line form shows line two selected, a note about the verb “beads,” and the Pin chosen line button." loading="lazy" decoding="async">
         <figcaption>
-            Pin the complete line with a note about the word you chose. English app preview from 3 December 2026.
-            <a href="/assets/manual/almanac-pin-line.png">Open full-size screenshot <span aria-hidden="true">↗</span></a>
+            Pin the complete line with a note about the word you chose.
+            <a href="/assets/manual/almanac-pin-line.png">Open full-size screenshot<span class="sr-only"> · The saved-line form shows line two selected, a note about the verb “beads,” and the Pin chosen line button.</span></a>
         </figcaption>
-    </figure></div></div></div>
+    </figure></div></div></details></div>
         </section>
         <section class="shell tour-chapter illustrated" id="process" aria-labelledby="process-heading" tabindex="-1">
             <div class="tour-text">
                 <h2 id="process-heading">Let one word outlast its line.</h2>
 
                 <p>Write “home light home.” Give the line an echo, then stretch the vowel in its last “home.” The page reads “home light hooome,” then “(light hooome),” then “(hooome).” The first home stays short. The later one keeps coming back. What would it do to a song about leaving?</p>
-                <p>Muse Atlas treats the words as material you can send through a sequence of steps. Select a step to see its input and output. Bypass it and compare the two readings before keeping the change. You can save a call-and-answer recipe for a different song and choose fresh lines to feed it.</p>
+                <p>Send a line through a chain of steps. Click any step to read what went in and what came out. Bypass it and compare the two readings before keeping the change. You can save a call-and-answer recipe for a different song and choose fresh lines to feed it.</p>
                 <a class="section-link" href="/manual/rework-a-line/">Compare the versions of a line</a><p><a class="section-link" href="/muse-atlas/creative-tools/#flowchart">Arrange a dialogue on a flowchart</a></p>
             </div>
-            <div><div class="app-walk" data-walk="tour-process">
+            <div><details><summary>Show the app steps</summary><div class="app-walk" data-walk="tour-process">
         <strong class="app-walk-title">In Muse Atlas</strong>
         <p class="craft-purpose">Read the line once without its echo and decide which word you miss hearing twice.</p><ol><li>In <span lang="en">Shape</span>, select a part, add <span lang="en">Echo</span> and inspect the incoming and outgoing text. The screenshot shows <span lang="en">Echo</span> in the letter exercise.</li><li>Open <span lang="en">Compare result with this stage bypassed</span>. Choose <span lang="en">Render comparison</span> and read both versions.</li></ol><div class="app-walk-figures"><figure class="manual-shot" style="--shot-width:968px">
         <img src="/assets/identity/echo-workbench.png" width="968" height="519" alt="The Echo inspector targets “I fold the final letter” with one tail return. The three original lines and four-line result appear side by side." loading="lazy" decoding="async">
         <figcaption>Mac preview · In the Low Tide Letter exercise, Echo brings back “letter.” The plus sign shows where it entered the draft.
-        <a href="/assets/identity/echo-workbench.png">Open full-size screenshot</a></figcaption></figure></div></div></div>
+        <a href="/assets/identity/echo-workbench.png">Open full-size screenshot<span class="sr-only"> · The Echo inspector targets “I fold the final letter” with one tail return. The three original lines and four-line result appear side by side.</span></a></figcaption></figure></div></div></details></div>
         </section>
         <section class="shell tour-chapter illustrated" id="constraints" aria-labelledby="constraints-heading" tabindex="-1">
             <div class="tour-text">
-                <h2 id="constraints-heading">What if the poem had to use every scrap?</h2>
+                <h2 id="constraints-heading">Make a line from the scraps you kept</h2>
 
-                <p>Give Phrase Mosaic three pieces: “amber door,” “we return,” and “under rain.” Require all three and choose which pieces may follow one another. One permitted route ends in the weather. Change two joins and the same six words lead you back to the door.</p>
+                <p>Give Phrase mosaic three pieces: “amber door,” “we return,” and “under rain.” Require all three and choose which pieces may follow one another. One permitted route ends in the weather. Change two joins and the same six words lead you back to the door.</p>
                 <p>The fragments keep their words. You’re composing the path between them. Try the two readings below on the same breath. In one, the return is an action in the rain. In the other, the door is the last thing the reader sees. Each row below shows one of the three scraps.</p>
                 <a class="section-link" href="/muse-atlas/writing-room/#mosaic-session">Try more writing decisions</a>
             </div>
@@ -204,94 +192,90 @@
             <blockquote lang="en"><p>under rain</p><p>we return</p><p><em>amber door</em></p></blockquote>
             <p class="demo-note">The last two words leave the reader at a threshold.</p>
         </div></div>
-    </section><div class="app-walk" data-walk="tour-constraints">
+    </section><details><summary>Show the app steps</summary><div class="app-walk" data-walk="tour-constraints">
         <strong class="app-walk-title">In Muse Atlas</strong>
         <p class="craft-purpose">Changing which fragment can come first lets you give the reader a different first glimpse of the same scene.</p><ol><li>In <span lang="en">Shape</span>, choose <span lang="en">Build from marked fragments</span> and mark three fragments. Require all three and choose which fragments may follow one another.</li><li>Preview, change the allowed joins and preview again. Check that the words within each fragment keep their order.</li></ol><div class="app-walk-figures"><figure class="manual-shot" style="--shot-width:408px">
-        <img src="/assets/identity/mosaic-controls.png" width="408" height="348" alt="From slot and To slot specify which fragment may follow another." loading="lazy" decoding="async">
-        <figcaption>Mac preview · From slot and To slot specify which fragment may follow another.
-        <a href="/assets/identity/mosaic-controls.png">Open full-size screenshot</a></figcaption></figure><figure class="manual-shot" style="--shot-width:1137px">
+        <img src="/assets/identity/mosaic-controls.png" width="408" height="348" alt="Use From slot and To slot to choose which scrap may follow which." loading="lazy" decoding="async">
+        <figcaption>Mac preview · Use From slot and To slot to choose which scrap may follow which.
+        <a href="/assets/identity/mosaic-controls.png">Open full-size screenshot<span class="sr-only"> · Use From slot and To slot to choose which scrap may follow which.</span></a></figcaption></figure><figure class="manual-shot" style="--shot-width:1137px">
         <img src="/assets/identity/phrase-mosaic.png" width="1137" height="531" alt="In Paper City, Build from marked fragments sets the route between the scraps of text." loading="lazy" decoding="async">
         <figcaption>Mac preview · In Paper City, Build from marked fragments sets the route between the scraps of text.
-        <a href="/assets/identity/phrase-mosaic.png">Open full-size screenshot</a></figcaption></figure></div></div></div>
+        <a href="/assets/identity/phrase-mosaic.png">Open full-size screenshot<span class="sr-only"> · In Paper City, Build from marked fragments sets the route between the scraps of text.</span></a></figcaption></figure></div></div></details></div>
         </section>
         <section class="shell tour-chapter illustrated" id="phrasing" aria-labelledby="phrasing-heading" tabindex="-1">
             <div class="tour-text">
-                <h2 id="phrasing-heading">You wrote the right word. Where should it land?</h2>
+                <h2 id="phrasing-heading">Place the word on the beat</h2>
 
                 <p>Place the pieces of a line against a beat, mark a hold or a falling finish, and see the space before the next word. In The Spare Key, “brass” fits between “leave” and “key.” Shortening it opens an almost beat-long rest. “Key” still enters on time.</p>
-                <p>You can also plan a word against a written chord change. In the Last Window exercise you can put “room” in “The room warms” six ticks ahead of a C chord, then directly on it. The phrase moves together. These are directions to read, tap or sing. Muse Atlas does not make music.</p>
+                <p>All of this is written timing. Nothing plays.</p>
                 <a class="section-link" href="/muse-atlas/writing-room/#breath">Try the written timing</a>
             </div>
-            <div><div class="app-walk" data-walk="tour-phrasing">
+            <div><details><summary>Show the app steps</summary><div class="app-walk" data-walk="tour-phrasing">
         <strong class="app-walk-title">In Muse Atlas</strong>
-        <p class="craft-purpose">Say “The room warms” both ways to decide whether “room” should arrive just ahead of the chord.</p><ol><li>Use <span lang="en">Search everything</span> to find <span lang="en">Phrasing</span>. Select your lyric under <span lang="en">Line</span> and enter its word groups under <span lang="en">Pieces of the line</span>. The first screenshot shows the manual’s heater line.</li><li>Under <span lang="en">Piece timing and delivery</span>, set each start and duration. Leave an empty subdivision before the last word. Check the grid before choosing <span lang="en">Keep in Verse</span>.</li><li>In <span lang="en">Shape</span>, use <span lang="en">Fit revised words to timing</span> to compare an old timed line with its revision. For The Spare Key, set <span lang="en">Fill available interval</span> to 50% and check the rest before <span lang="en">key</span>.</li><li>In Last Window, open <span lang="en">Write</span> and select <span lang="en">Verse</span>. Open <span lang="en">Word treatments</span>, choose <span lang="en">More treatment tools</span> and open <span lang="en">Land words on chords</span>. Open <span lang="en">More settings</span>.</li><li>In the chord row, enter 2 for <span lang="en">Word position</span> (<span lang="en">room</span>), 60 for <span lang="en">Landing tick</span>, and 1 for <span lang="en">Chord number</span>. Compare <span lang="en">Anticipate or delay</span> at −6 and at 0.</li><li>Open Read worked examples to see where each of the three words lands with either offset.</li></ol><div class="app-walk-figures"><figure class="manual-shot" style="--shot-width: 1440px">
+        <p class="craft-purpose">Move the pause and read the line aloud. Which word stays with you?</p><ol><li>Use <span lang="en">Search everything</span> to find <span lang="en">Phrasing</span>. Select your lyric under <span lang="en">Line</span> and enter its word groups under <span lang="en">Pieces of the line</span>. The first screenshot shows the manual’s heater line.</li><li>Under <span lang="en">Piece timing and delivery</span>, set each start and duration. Leave an empty subdivision before the last word. Check the grid before choosing <span lang="en">Keep in Verse</span>.</li><li>In <span lang="en">Shape</span>, use <span lang="en">Fit revised words to timing</span> to compare an old timed line with its revision. For The Spare Key, set <span lang="en">Fill available interval</span> to 50% and check the rest before <span lang="en">key</span>.</li></ol><div class="app-walk-figures"><figure class="manual-shot" style="--shot-width: 1440px">
         <img src="/assets/manual/phrase-a-line.png" width="1440" height="900"
              alt="The Phrasing workspace shows a timing grid for the selected line." loading="lazy" decoding="async">
         <figcaption>
             Use the Phrasing grid to compare where the words start and how long they last.
-            <a href="/assets/manual/phrase-a-line.png">Open full-size screenshot <span aria-hidden="true">↗</span></a>
+            <a href="/assets/manual/phrase-a-line.png">Open full-size screenshot<span class="sr-only"> · The Phrasing workspace shows a timing grid for the selected line.</span></a>
         </figcaption>
     </figure><figure class="manual-shot" style="--shot-width:405px">
         <img src="/assets/identity/timing-refit-controls.png" width="405" height="709" alt="The controls set the written timing in the Timing refit exercise." loading="lazy" decoding="async">
         <figcaption>Mac preview · The controls set the written timing in the Timing refit exercise.
-        <a href="/assets/identity/timing-refit-controls.png">Open full-size screenshot</a></figcaption></figure><figure class="manual-shot" style="--shot-width:396px">
-        <img src="/assets/identity/last-window-chord-row.png" width="396" height="378" alt="In Last Window, the second word is assigned to chord 1 at tick 60." loading="lazy" decoding="async">
-        <figcaption>Mac preview · In Last Window, the second word is assigned to chord 1 at tick 60.
-        <a href="/assets/identity/last-window-chord-row.png">Open full-size screenshot</a></figcaption></figure><figure class="manual-shot" style="--shot-width:402px">
-        <img src="/assets/identity/last-window-worked-example.png" width="402" height="396" alt="The app’s worked example shows “room” at tick 54 with a six-tick lead, then at 60 with zero offset." loading="lazy" decoding="async">
-        <figcaption>Mac preview · The app’s worked example shows “room” at tick 54 with a six-tick lead, then at 60 with zero offset.
-        <a href="/assets/identity/last-window-worked-example.png">Open full-size screenshot</a></figcaption></figure></div></div></div>
+        <a href="/assets/identity/timing-refit-controls.png">Open full-size screenshot<span class="sr-only"> · The controls set the written timing in the Timing refit exercise.</span></a></figcaption></figure></div></div></details></div>
         </section>
         <section class="shell tour-chapter illustrated" id="revision" aria-labelledby="revision-heading" tabindex="-1">
             <div class="tour-text">
-                <h2 id="revision-heading">What did you write twice without meaning to?</h2>
+                <h2 id="revision-heading">Find a repeat you did not plan</h2>
 
                 <p>Readback looks across sections. In one exercise the verse ends on “door” and the chorus ends on “floor.” Look at that crossing alongside the lines you repeated exactly. Which echo belongs to the song, and which one slipped through because you liked the sound?</p>
-                <p>Revision Compass can quote “Light returns but light fades” and ask what changes on either side of “but.” The image workshop asks a different question. You listed a boat, a rope, a gull, a net and wet sand. Which of those things actually made it into the verse? The checks point to the words. You decide whether a missing image matters. On the Mac you can also give an alternate ending its own branch and come back to either version later.</p>
+                <p>Revision compass can quote “Light returns but light fades” and ask what changes on either side of “but.” The image workshop asks a different question. You listed a boat, a rope, a gull, a net and wet sand. Which of those things actually made it into the verse? The checks point to the words. You decide whether a missing image matters. On the Mac you can also give an alternate ending its own branch and come back to either version later.</p>
                 <a class="section-link" href="/manual/rework-a-line/">Compare two drafts of a line</a>
             </div>
-            <div><div class="app-walk" data-walk="tour-revision">
+            <div><details><summary>Show the app steps</summary><div class="app-walk" data-walk="tour-revision">
         <strong class="app-walk-title">In Muse Atlas</strong>
         <p class="craft-purpose">Read both drafts at the same pace so you can hear exactly what the new word asks you to stress.</p><ol><li>In <span lang="en">Write</span>, choose <span lang="en">Show bottom pane</span>, then <span lang="en">Readback</span>. Check the repeated lines and end words across sections. Pick a line to revise.</li><li>In <span lang="en">Rework</span>, open <span lang="en">Technique workshop</span>. Set <span lang="en">Song section</span> and <span lang="en">Focus line</span>. Select <span lang="en">Offer word alternatives</span> and enter your wording in <span lang="en">Alternative for this line</span>.</li><li>Choose <span lang="en">Find suggestions</span> and <span lang="en">Review your exact word alternative</span>. Read both versions at the same speed.</li></ol><div class="app-walk-figures"><figure class="manual-shot" style="--shot-width:938px">
         <img src="/assets/identity/readback.png" width="938" height="345" alt="Readback lists the line endings by section and counts the repeated hall-light line." loading="lazy" decoding="async">
         <figcaption>Mac preview · Readback lists the line endings by section and counts the repeated hall-light line.
-        <a href="/assets/identity/readback.png">Open full-size screenshot</a></figcaption></figure><figure class="manual-shot" style="--shot-width: 1440px">
+        <a href="/assets/identity/readback.png">Open full-size screenshot<span class="sr-only"> · Readback lists the line endings by section and counts the repeated hall-light line.</span></a></figcaption></figure><figure class="manual-shot" style="--shot-width: 1440px">
         <img src="/assets/manual/rework-a-line.png" width="1440" height="900"
              alt="The Rework comparison shows the original and proposed words side by side." loading="lazy" decoding="async">
         <figcaption>
             Read the full comparison before you choose whether to use your alternative.
-            <a href="/assets/manual/rework-a-line.png">Open full-size screenshot <span aria-hidden="true">↗</span></a>
+            <a href="/assets/manual/rework-a-line.png">Open full-size screenshot<span class="sr-only"> · The Rework comparison shows the original and proposed words side by side.</span></a>
         </figcaption>
-    </figure></div></div></div>
+    </figure></div></div></details></div>
         </section>
         <section class="shell tour-chapter illustrated" id="handoff" aria-labelledby="handoff-heading" tabindex="-1">
             <div class="tour-text">
-                <h2 id="handoff-heading">What did the singer actually need from your draft?</h2>
+                <h2 id="handoff-heading">Send a singer the line and its cue</h2>
 
                 <p>Preview the whole lyric in song order, including linked returns. A co-writer can read the words on their own. Copy a section direction to show where the second voice enters. Copy Style for the overall sound or Exclude for sounds to leave out.</p>
                 <p>Save a listening note with the revision you heard. In a checked example, “The letter waits by the bell” has the direction “Leave a breath after the letter.” Change “waits” to “burns” and ask for the words to run together. Reopen the old note and you can still read “waits” alongside the original request for a breath. Now your next rehearsal has a real comparison.</p>
                 <a class="section-link" href="/manual/export-a-song/">Review and export a version</a><p><a class="section-link" href="/muse-atlas/revision-desk/#rehearsal">Which line did the singer rehearse?</a></p>
             </div>
-            <div><div class="app-walk" data-walk="tour-handoff">
+            <div><details><summary>Show the app steps</summary><div class="app-walk" data-walk="tour-handoff">
         <strong class="app-walk-title">In Muse Atlas</strong>
-        <p class="craft-purpose">Check that the words you want the singer to try still match the direction you saved for them.</p><ol><li>Open <span lang="en">Export</span>, then <span lang="en">Lyrics</span>. Set <span lang="en">Export scope</span> to <span lang="en">All sections</span>. Check the words and section order in <span lang="en">Reviewed Lyrics export</span>.</li><li>For a text copy, choose <span lang="en">Writing only (no music service)</span> under <span lang="en">Destination</span>, then choose <span lang="en">Copy lyrics</span>.</li><li>To revisit a version you heard, open <span lang="en">Project</span> in <span lang="en">Export</span>, then <span lang="en">Result references and listening notes</span>. Open the earlier note and check the words and directions saved with it.</li></ol><div class="app-walk-figures"><figure class="manual-shot" style="--shot-width: 1440px">
+        <p class="craft-purpose">Check that the words you want the singer to try still match the direction you saved for them.</p><ol><li>Open <span lang="en">Export</span>, then <span lang="en">Lyrics</span>. Set <span lang="en">Export scope</span> to <span lang="en">All sections</span>. Check the words and section order in <span lang="en">Reviewed Lyrics export</span>.</li><li>For a text copy, choose <span lang="en">Writing only (no music service)</span> under <span lang="en">Destination</span>, then choose <span lang="en">Copy lyrics</span>.</li></ol><div class="app-walk-figures"><figure class="manual-shot" style="--shot-width: 1440px">
         <img src="/assets/manual/export-a-song.png" width="1440" height="900"
              alt="The Export workspace shows the preview of the lyrics and the available copy controls." loading="lazy" decoding="async">
         <figcaption>
             Read the reviewed lyrics before you copy them. Use the written directions separately.
-            <a href="/assets/manual/export-a-song.png">Open full-size screenshot <span aria-hidden="true">↗</span></a>
+            <a href="/assets/manual/export-a-song.png">Open full-size screenshot<span class="sr-only"> · The Export workspace shows the preview of the lyrics and the available copy controls.</span></a>
         </figcaption>
-    </figure><figure class="manual-shot" style="--shot-width:840px">
-        <img src="/assets/identity/rehearsal-note-comparison.png" width="840" height="472" alt="The two saved listening notes keep their own lyric and the singer’s direction." loading="lazy" decoding="async">
-        <figcaption>Mac preview · The two saved listening notes keep their own lyric and the singer’s direction.
-        <a href="/assets/identity/rehearsal-note-comparison.png">Open full-size screenshot</a></figcaption></figure></div></div></div>
-        </section>
+    </figure></div></div></details></div>
+        </section><section class="shell feature">
+        <p>That is one draft, from a line that almost landed to a sheet a singer can use. Take a line of your own through the same steps.</p>
+        <a class="section-link" href="/manual/first-draft/">Write and save your first draft</a>
+    </section>
     </main>
     <footer class="site-footer">
         <div class="shell footer-inner">
             <a class="brand" href="/muse-atlas/"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>Muse Atlas</span></a>
             <nav aria-label="Footer navigation">
                 <a href="/">Signalspan</a>
+                <a href="/muse-atlas/">Overview</a>
+                <a href="/muse-atlas/exercises/">Exercises</a>
                 <a href="/manual/">Manual</a>
                 <a href="/blog/">Blog</a>
             </nav>

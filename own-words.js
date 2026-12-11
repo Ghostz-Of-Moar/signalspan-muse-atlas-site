@@ -20,10 +20,13 @@ function startFlow(root) {
     const listing = root.querySelector('[data-flow-lines]');
     const restore = action(root, 'draft');
     const empty = root.querySelector('[data-empty]');
+    const status = root.querySelector('[data-flow-status]');
+    const statusMessages = JSON.parse(status.dataset.flowStatus);
     const snapshot = () => ({call:call.value, answer:answer.value, join:selected(root,'join')});
     const example = snapshot();
     let draft;
     let isDraft = false;
+    let editAnnouncement;
 
     function render() {
         const lines = field => field.value.split(/\r?\n/).filter(line => line.trim());
@@ -53,28 +56,38 @@ function startFlow(root) {
         listing.replaceChildren(fragment);
         restore.hidden = !draft;
     }
-    function display(state, own) {
+    function announce(message) {
+        clearTimeout(editAnnouncement);
+        status.textContent = message;
+    }
+    function display(state, own, message) {
         call.value = state.call;
         answer.value = state.answer;
         select(root, 'join', state.join);
         isDraft = own;
         render();
+        announce(message);
     }
     for (const field of [call, answer]) {
         field.addEventListener('input', () => {
             isDraft = true;
             draft = snapshot();
             render();
+            clearTimeout(editAnnouncement);
+            editAnnouncement = setTimeout(() => {
+                status.textContent = empty.hidden ? statusMessages.edited : empty.textContent;
+            }, 350);
         });
     }
     root.addEventListener('change', event => {
         if (event.target.name === 'join') {
             if (isDraft) draft = snapshot();
             render();
+            announce(empty.hidden ? statusMessages[event.target.value] : empty.textContent);
         }
     });
-    action(root,'example').addEventListener('click', () => display(example, false));
-    restore.addEventListener('click', () => display(draft, true));
+    action(root,'example').addEventListener('click', () => display(example, false, statusMessages.example));
+    restore.addEventListener('click', () => display(draft, true, statusMessages.restored));
     render();
     showEditor(root);
 }
@@ -134,6 +147,7 @@ function startChant(root) {
         else cue.removeAttribute('lang');
         keep.hidden = !sounds;
         credit.hidden = !sounds;
+        if (document.activeElement === retry) field.focus();
         retry.hidden = true;
         restore.hidden = !draft;
         if (!words.length) return status('empty');

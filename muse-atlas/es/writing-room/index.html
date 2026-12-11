@@ -2,10 +2,12 @@
 <html lang="es">
 <head>
     <meta charset="utf-8">
-    <meta name="color-scheme" content="dark">
+    <meta name="color-scheme" content="dark light">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="text-scale" content="scale">
-    <meta name="theme-color" content="#14120f">
+    <meta name="theme-color" content="#1a1524" media="(prefers-color-scheme: dark)">
+    <meta name="theme-color" content="#f4f2f7" media="(prefers-color-scheme: light)">
+    <link rel="expect" href="#page-title" blocking="render" media="(prefers-reduced-motion: no-preference)">
     <title>Taller de escritura · Muse Atlas</title>
     <meta name="description" content="Prueba tres decisiones de escritura en Muse Atlas. Haz que una palabra vuelva como un eco, deja un silencio en una letra y cambia de idioma a mitad de un verso.">
     <link rel="canonical" href="https://signalspan.app/muse-atlas/es/writing-room/">
@@ -31,18 +33,19 @@
     <header class="site-header">
         <div class="shell header-inner">
             <a class="brand" href="/muse-atlas/es/"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>Muse Atlas</span></a>
-            <nav class="product-navigation" aria-label="Navegación principal"><a class="nav-link" href="/muse-atlas/es/">Presentación</a><a class="nav-link is-active" href="/muse-atlas/es/exercises/" aria-current="location">Ejercicios</a><a class="nav-link" href="/manual/es/">Manual</a><a class="nav-link" href="/blog/" hreflang="en">Blog (en inglés)</a></nav>
+            <nav aria-label="Navegación principal"><a class="nav-link is-active" href="/muse-atlas/es/">Inicio</a><a class="nav-link" href="/muse-atlas/es/exercises/">Ejercicios</a><a class="nav-link" href="/manual/es/">Manual de uso</a><a class="nav-link" href="/blog/" hreflang="en">Blog (en inglés)</a></nav>
         </div>
+
     </header>
-    <div class="product-context"><div class="shell"><strong>Ejercicios</strong><span>Prueba un eco, deja una pausa o cambia de idioma a mitad de verso en un ejercicio de escritura en el navegador.</span></div></div>
-    <main>
+    <main class="site-folio">
+        <p class="translation-note">Traducción preliminar, pendiente de revisión humana. (vista previa)</p>
 
         <section class="shell index-head identity-head room-head" aria-labelledby="page-title">
             <nav class="language-nav" aria-label="Idioma de la página"><ul><li><a href="/muse-atlas/writing-room/" lang="en" hreflang="en">English</a></li><li><a href="/muse-atlas/es/writing-room/" lang="es" hreflang="es" aria-current="page">Español</a></li><li><a href="/muse-atlas/fr/writing-room/" lang="fr" hreflang="fr">Français</a></li></ul></nav>
             <h1 id="page-title" tabindex="-1">Taller de escritura</h1>
             <p class="deck">Alguien dobla una carta. A quien canta le queda una palabra por decir. En el muelle, alguien espera una respuesta. Prueba dos lecturas de cada escena, tomadas de la versión preliminar de Muse Atlas para Mac. ¿Con cuál te quedas?</p>
             <nav class="room-jumps" aria-label="Ejercicios de escritura"><a href="#echo">El eco</a><a href="#breath">La pausa</a><a href="#relay">La respuesta</a></nav>
-            <a class="section-link session-shortcut" href="#writer-sessions">Cuatro ejercicios de escritura</a>
+            <a class="section-link session-shortcut" href="#writer-sessions">Ejercicios de escritura</a>
         </section>
 
         <section class="shell room-exercise" id="echo" aria-labelledby="echo-heading">
@@ -73,7 +76,7 @@
         <p class="craft-purpose">Lee el verso con uno y dos ecos para decidir cuánto énfasis o intimidad le conviene.</p><ol><li>Abre el borrador en <span lang="en">Write</span>. Elige <span lang="en">Word treatments</span> y después <span lang="en">More treatment tools</span>. Abre <span lang="en">Repeat the tail · Echo</span>.</li><li>Selecciona el verso al que quieres dar eco. Pon <span lang="en">Tail returns</span> en 1, como en la captura. Lee las palabras originales junto al resultado.</li><li>Pon <span lang="en">Tail returns</span> en 2 y lee el resultado en voz alta. Decide qué parte del verso quieres volver a oír.</li></ol><div class="app-walk-figures"><figure class="manual-shot" style="--shot-width:968px">
         <img src="/assets/identity/echo-workbench.png" width="968" height="519" alt="El inspector de eco aplica una repetición a «I fold the final letter». Los tres versos originales aparecen junto al resultado de cuatro versos." loading="lazy" decoding="async">
         <figcaption>Versión para Mac en inglés · En el ejercicio Low Tide Letter, el eco hace que vuelva «letter». El signo más señala dónde se ha añadido al borrador.
-        <a href="/assets/identity/echo-workbench.png">Abrir la captura a tamaño completo</a></figcaption></figure></div></div></div>
+        <a href="/assets/identity/echo-workbench.png">Abrir la captura a tamaño completo<span class="sr-only"> · El inspector de eco aplica una repetición a «I fold the final letter». Los tres versos originales aparecen junto al resultado de cuatro versos.</span></a></figcaption></figure></div></div></div>
         </section>
         <section class="shell room-exercise" id="breath" aria-labelledby="breath-heading">
             <div class="room-prompt">
@@ -103,12 +106,12 @@
         <p class="craft-purpose">Prueba una pausa más larga o más corta antes de una palabra clave para cambiar cuánto pesa al decirla.</p><ol><li>En el ejercicio Spare Key, abre la estrofa en Write. En Word treatments, abre Fit revised words to timing.</li><li>Usa «leave brass key» como verso revisado y «leave key» como referencia rítmica. Pon Fill available interval al 100 % y después al 50 %. Lee el pasaje con una pausa antes de «key».</li><li>La primera captura muestra el ajuste del intervalo. Para colocar cada fragmento a mano, usa Piece timing and delivery. La segunda captura muestra estos controles con el ejemplo del radiador del manual.</li></ol><div class="app-walk-figures"><figure class="manual-shot" style="--shot-width:405px">
         <img src="/assets/identity/timing-refit-controls.png" width="405" height="709" alt="Los controles ajustan el ritmo escrito en el ejercicio Timing refit." loading="lazy" decoding="async">
         <figcaption>Versión para Mac en inglés · Los controles ajustan el ritmo escrito en el ejercicio Timing refit.
-        <a href="/assets/identity/timing-refit-controls.png">Abrir la captura a tamaño completo</a></figcaption></figure><figure class="manual-shot" style="--shot-width: 1440px">
+        <a href="/assets/identity/timing-refit-controls.png">Abrir la captura a tamaño completo<span class="sr-only"> · Los controles ajustan el ritmo escrito en el ejercicio Timing refit.</span></a></figcaption></figure><figure class="manual-shot" style="--shot-width: 1440px">
         <img src="/assets/manual/phrase-a-line.png" width="1440" height="900"
              alt="La vista de fraseo muestra la línea de ejemplo, sus tres fragmentos y la cuadrícula de un compás." loading="lazy" decoding="async">
         <figcaption>
             Usa la cuadrícula para ver dónde puedes colocar cada fragmento.
-            <a href="/assets/manual/phrase-a-line.png">Abrir la captura a tamaño completo <span aria-hidden="true">↗</span></a>
+            <a href="/assets/manual/phrase-a-line.png">Abrir la captura a tamaño completo<span class="sr-only"> · La vista de fraseo muestra la línea de ejemplo, sus tres fragmentos y la cuadrícula de un compás.</span></a>
         </figcaption>
     </figure></div></div></div>
         </section>
@@ -140,13 +143,13 @@
         <p class="craft-purpose">Invierte el orden de los idiomas y escucha cómo cambia la escena cuando otra voz abre o cierra el intercambio.</p><ol><li>Escribe una llegada y una respuesta en cada idioma. En <span lang="en">Write</span>, abre <span lang="en">Word treatments</span> en tu sección y elige <span lang="en">More treatment tools</span>. Abre <span lang="en">Alternate aligned languages</span>.</li><li>Elige los dos versos de origen. En <span lang="en">Matching phrases in two languages</span>, pon las dos llegadas en la misma posición. Asigna otra posición a las respuestas.</li><li>Comprueba en qué idiomas quedan la primera y la última frase. Compara el orden que empieza con Source A con el que empieza con Source B. Lee los dos en voz alta.</li></ol><div class="app-walk-figures"><figure class="manual-shot" style="--shot-width:408px">
         <img src="/assets/identity/relay-controls.png" width="408" height="348" alt="En Lantern Language, el recorrido asigna la llegada a Source B." loading="lazy" decoding="async">
         <figcaption>Versión para Mac en inglés · En Lantern Language, el recorrido asigna la llegada a Source B.
-        <a href="/assets/identity/relay-controls.png">Abrir la captura a tamaño completo</a></figcaption></figure><figure class="manual-shot" style="--shot-width:1137px">
+        <a href="/assets/identity/relay-controls.png">Abrir la captura a tamaño completo<span class="sr-only"> · En Lantern Language, el recorrido asigna la llegada a Source B.</span></a></figcaption></figure><figure class="manual-shot" style="--shot-width:1137px">
         <img src="/assets/identity/bilingual-relay.png" width="1137" height="531" alt="En Lantern Language, el tratamiento enlaza frases en dos lenguas y define su orden." loading="lazy" decoding="async">
         <figcaption>Versión para Mac en inglés · En Lantern Language, el tratamiento enlaza frases en dos lenguas y define su orden.
-        <a href="/assets/identity/bilingual-relay.png">Abrir la captura a tamaño completo</a></figcaption></figure></div></div></div>
+        <a href="/assets/identity/bilingual-relay.png">Abrir la captura a tamaño completo<span class="sr-only"> · En Lantern Language, el tratamiento enlaza frases en dos lenguas y define su orden.</span></a></figcaption></figure></div></div></div>
         </section>
         <section id="writer-sessions" class="shell session-set" aria-labelledby="writer-sessions-title">
-        <h2 id="writer-sessions-title">Cuatro ejercicios de escritura</h2><article class="writer-session" id="duet-session" data-session="duet" aria-labelledby="duet-session-title">
+        <h2 id="writer-sessions-title">Ejercicios de escritura</h2><article class="writer-session" id="duet-session" data-session="duet" aria-labelledby="duet-session-title">
             <div class="session-scene"><h3 id="duet-session-title">La última caja dice COCINA</h3>
                 <p>Dale las preguntas a quien tocó el timbre. Dale las respuestas a quien envolvió los platos.</p><blockquote><p>¿Dejaste encendida la luz del pasillo?</p><p>Hasta que se fundió la bombilla.</p><p>¿Me guardaste un sitio?</p><p>Hasta que se enfrió la sopa.</p></blockquote></div>
             <div class="session-move"><p>En «Pasos de escritura», abre «Orden de unión» y elige «Alternar». La primera respuesta le da valor a quien vino a recoger la caja para volver a preguntar. Elige «Primero uno, luego el otro». Ahora se arriesga a hacer las dos preguntas antes de oír una respuesta. Las dos respuestas caen como dos cargos en la misma factura.</p>
@@ -157,10 +160,10 @@
         <p class="craft-purpose">Lee los dos órdenes en voz alta y decide en cuál las voces conversan y en cuál se enfrentan.</p><ol><li>Pon las dos preguntas y las dos respuestas en una sola sección de <span lang="en">Write</span>. En <span lang="en">Arrange</span>, abre <span lang="en">Writing steps</span> y elige <span lang="en">Call and answer</span>.</li><li>Elige esa sección. Asigna las preguntas a <span lang="en">Call</span> y las respuestas a <span lang="en">Answer</span>. Inicia el flujo.</li><li>Abre los ajustes de <span lang="en">Join</span>. Pon <span lang="en">Join order</span> en <span lang="en">Alternate</span> y elige <span lang="en">Update settings</span>. Pulsa <span lang="en">Cook output</span> para leer el resultado.</li><li>Repite con <span lang="en">First one, then the other</span>. Lee los dos órdenes como un diálogo antes de quedarte con uno.</li></ol><div class="app-walk-figures"><figure class="manual-shot" style="--shot-width:780px">
         <img src="/assets/identity/flow-alternating-detail.png" width="780" height="548" alt="El diálogo de la cocina alterna las dos voces. Lee los cuatro versos de arriba abajo." loading="lazy" decoding="async">
         <figcaption>Versión para Mac en inglés · El diálogo de la cocina alterna las dos voces. Lee los cuatro versos de arriba abajo.
-        <a href="/assets/identity/flow-alternating-detail.png">Abrir la captura a tamaño completo</a></figcaption></figure><figure class="manual-shot" style="--shot-width:780px">
+        <a href="/assets/identity/flow-alternating-detail.png">Abrir la captura a tamaño completo<span class="sr-only"> · El diálogo de la cocina alterna las dos voces. Lee los cuatro versos de arriba abajo.</span></a></figcaption></figure><figure class="manual-shot" style="--shot-width:780px">
         <img src="/assets/identity/flow-grouped-detail.png" width="780" height="548" alt="Ahora se leen las dos llamadas antes de las dos respuestas. Cada voz conserva sus palabras." loading="lazy" decoding="async">
         <figcaption>Versión para Mac en inglés · Ahora se leen las dos llamadas antes de las dos respuestas. Cada voz conserva sus palabras.
-        <a href="/assets/identity/flow-grouped-detail.png">Abrir la captura a tamaño completo</a></figcaption></figure></div></div>
+        <a href="/assets/identity/flow-grouped-detail.png">Abrir la captura a tamaño completo<span class="sr-only"> · Ahora se leen las dos llamadas antes de las dos respuestas. Cada voz conserva sus palabras.</span></a></figcaption></figure></div></div>
             </div></article><article class="writer-session" id="crowd-session" data-session="crowd" aria-labelledby="crowd-session-title">
             <div class="session-scene"><h3 id="crowd-session-title">El turno de noche se queda sin autobús</h3>
                 <p>En la parada del hospital Santa Ana hay una foto de la alcaldesa con unas tijeras. Esta noche tiene delante al personal de enfermería, todavía de uniforme.</p><blockquote><p>Alcaldesa — ¿Quién cortó la cinta de nuestro servicio de medianoche?</p><p>Enfermeras — Tú, June.</p><p>Alcaldesa, después del recorte — ¿Quién cortó nuestro servicio de medianoche?</p><p>Enfermeras — Tú, June.</p></blockquote></div>
@@ -172,22 +175,7 @@
         <p class="craft-purpose">Conserva palabras enteras y prueba un eco para decidir si el grupo suena acogedor, enérgico o juguetón.</p><ol><li>En el taller <span lang="en">Call and response (chant)</span>, empieza con la plantilla <span lang="en">Work song</span>. Escribe la llamada en su sección y la respuesta fija en la sección de respuesta.</li><li>En <span lang="en">Sheet</span>, selecciona el verso de respuesta en inglés. Abre <span lang="en">More line actions</span> y elige <span lang="en">Make a chant from this</span>.</li><li>Pon <span lang="en">Words kept whole</span> en 2. Lee <span lang="en">Sung spelling</span> en voz alta. Añade <span lang="en">Echo</span> y vuelve a leer.</li><li>Usa el botón de tu sección para conservar la indicación escrita. La captura muestra <span lang="en">Keep in Chorus</span>, dos palabras enteras y el eco de «June».</li></ol><div class="app-walk-figures"><figure class="manual-shot" style="--shot-width:1152px">
         <img src="/assets/identity/june-chant.png" width="1152" height="1592" alt="Con dos palabras enteras y Echo, «June» vuelve en un verso aparte. Keep in Chorus guarda la indicación." loading="lazy" decoding="async">
         <figcaption>Versión para Mac en inglés · Con dos palabras enteras y Echo, «June» vuelve en un verso aparte. Keep in Chorus guarda la indicación.
-        <a href="/assets/identity/june-chant.png">Abrir la captura a tamaño completo</a></figcaption></figure></div></div>
-            </div></article><article class="writer-session" id="source-session" data-session="source" aria-labelledby="source-session-title">
-            <div class="session-scene"><h3 id="source-session-title">El lucio crece con cada cuento</h3>
-                <p>En «Dichos», busca «<span lang="en">grief</span>» (duelo) y abre «<span lang="en">Don&#x27;t explain my grief to me</span>» («No me expliques mi duelo»). La entrada parte del Libro de Job. Elige «<span lang="en">Start from this idea</span>». El plan de la sección queda pendiente con esta pregunta. ¿Puede quien habla acompañar a alguien en su duelo sin tratar de arreglar nada? Estos dos versos podrían salir mientras secas los platos al volver de un funeral.</p><blockquote><p>Deberías alegrarte de haber pasado tantos años a su lado.</p><p>Seco dos veces la misma tapa azul mientras tú separas las manos.</p></blockquote></div>
-            <div class="session-move"><p>Prueba la lección del Almanaque «Escribe un estribillo que cambie de sentido». En la cena, un «¿Cuánto medía?» reta a tu tío a añadir unos centímetros al lucio del cuento. Después del funeral, hazle a tu tía la misma pregunta mientras le ayudas con los platos. Prueba con este verso antes del estribillo: «Su pulgar sigue el contorno de una muesca en la salsera».</p>
-                <details><summary>Pruébalo en tu borrador</summary><p>Cambia solo el verso anterior a la pregunta. Lee las dos versiones en voz alta. ¿Dónde te cambia la voz?</p></details>
-                <a class="section-link" href="/muse-atlas/es/creative-tools/#libraries">Explora las bibliotecas de referencia</a>
-                <div class="app-walk" data-walk="session-source">
-        <strong class="app-walk-title">En Muse Atlas</strong>
-        <p class="craft-purpose">Pon tu estribillo a ambos lados de unos versos nuevos y escucha cómo cambia lo que sientes al oírlo de nuevo.</p><ol><li>En <span lang="en">Search everything</span>, busca «<span lang="en">sayings</span>» y elige <span lang="en">Go to Sayings</span>. Busca «<span lang="en">grief</span>» (duelo) y abre «<span lang="en">Don&#x27;t explain my grief to me</span>». Lee la fuente en el Libro de Job.</li><li>Elige <span lang="en">Start from this idea</span>. Lee la pregunta en el plan pendiente de la sección.</li><li>En <span lang="en">Write</span>, pon tu propio estribillo antes y después de unos versos. Cambia el verso que precede a su regreso. Lee las dos versiones en voz alta.</li></ol><div class="app-walk-figures"><figure class="manual-shot" style="--shot-width:1334px">
-        <img src="/assets/identity/sayings-job-card.png" width="1334" height="330" alt="La ficha de Sayings identifica el libro de Job y propone una pregunta para el ejercicio de escritura." loading="lazy" decoding="async">
-        <figcaption>Versión para Mac en inglés · La ficha de Sayings identifica el libro de Job y propone una pregunta para el ejercicio de escritura.
-        <a href="/assets/identity/sayings-job-card.png">Abrir la captura a tamaño completo</a></figcaption></figure><figure class="manual-shot" style="--shot-width:2092px">
-        <img src="/assets/identity/sayings-job-pending-plan.png" width="2092" height="504" alt="La cita elegida aparece en el plan pendiente, con opciones para revisarlo o conservarlo." loading="lazy" decoding="async">
-        <figcaption>Versión para Mac en inglés · La cita elegida aparece en el plan pendiente, con opciones para revisarlo o conservarlo.
-        <a href="/assets/identity/sayings-job-pending-plan.png">Abrir la captura a tamaño completo</a></figcaption></figure></div></div>
+        <a href="/assets/identity/june-chant.png">Abrir la captura a tamaño completo<span class="sr-only"> · Con dos palabras enteras y Echo, «June» vuelve en un verso aparte. Keep in Chorus guarda la indicación.</span></a></figcaption></figure></div></div>
             </div></article><article class="writer-session" id="mosaic-session" data-session="mosaic" aria-labelledby="mosaic-session-title">
             <div class="session-scene"><h3 id="mosaic-session-title">Billete de vuelta</h3>
                 <p>En <span lang="en">Phrase Mosaic</span>, marca tres fragmentos de un verso que hayas escrito. Elige qué fragmento puede seguir a cada uno. Deja el sombrero en medio y prueba el orden que empieza con el ferri. Cambia las uniones para que el río vaya primero.</p><blockquote><p>saludo desde el ferri / con el sombrero de paja de mi padre / el río me devuelve el saludo</p><p>el río me devuelve el saludo / con el sombrero de paja de mi padre / saludo desde el ferri</p></blockquote></div>
@@ -199,10 +187,10 @@
         <p class="craft-purpose">Reordena los mismos tres fragmentos para cambiar quién lleva el sombrero y quién saluda al final.</p><ol><li>En <span lang="en">Write</span>, abre <span lang="en">Word treatments</span> en tu sección y elige <span lang="en">More treatment tools</span>. Abre <span lang="en">Build from marked fragments</span>. Elige el verso de origen y marca tus tres fragmentos.</li><li>En <span lang="en">Allowed fragment pairs</span>, pon el ferri antes del sombrero y el sombrero antes del río. Previsualiza el resultado.</li><li>Cambia las uniones permitidas para empezar con el río y terminar con el ferri. Deja el sombrero en medio y lee los dos órdenes en voz alta.</li></ol><div class="app-walk-figures"><figure class="manual-shot" style="--shot-width:408px">
         <img src="/assets/identity/mosaic-controls.png" width="408" height="348" alt="From slot y To slot indican qué fragmento puede ir después de otro." loading="lazy" decoding="async">
         <figcaption>Versión para Mac en inglés · From slot y To slot indican qué fragmento puede ir después de otro.
-        <a href="/assets/identity/mosaic-controls.png">Abrir la captura a tamaño completo</a></figcaption></figure><figure class="manual-shot" style="--shot-width:948px">
+        <a href="/assets/identity/mosaic-controls.png">Abrir la captura a tamaño completo<span class="sr-only"> · From slot y To slot indican qué fragmento puede ir después de otro.</span></a></figcaption></figure><figure class="manual-shot" style="--shot-width:948px">
         <img src="/assets/identity/return-fare.png" width="948" height="443" alt="En el resultado, el pasajero va primero, el sombrero queda en medio y el río tiene la última palabra." loading="lazy" decoding="async">
         <figcaption>Versión para Mac en inglés · En el resultado, el pasajero va primero, el sombrero queda en medio y el río tiene la última palabra.
-        <a href="/assets/identity/return-fare.png">Abrir la captura a tamaño completo</a></figcaption></figure></div></div>
+        <a href="/assets/identity/return-fare.png">Abrir la captura a tamaño completo<span class="sr-only"> · En el resultado, el pasajero va primero, el sombrero queda en medio y el río tiene la última palabra.</span></a></figcaption></figure></div></div>
             </div></article></section>
     </main>
     <footer class="site-footer">
@@ -210,6 +198,8 @@
             <a class="brand" href="/muse-atlas/es/"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>Muse Atlas</span></a>
             <nav aria-label="Navegación del pie de página">
                 <a href="/es/">Signalspan</a>
+                <a href="/muse-atlas/es/">Inicio</a>
+                <a href="/muse-atlas/es/exercises/">Ejercicios</a>
                 <a href="/manual/es/">Manual de uso</a>
                 <a href="/blog/" hreflang="en">Blog (en inglés)</a>
             </nav>

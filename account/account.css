@@ -1,6 +1,6 @@
 .account-page {
-    background: #10131a;
-    color: #f1eee8;
+    background: var(--page);
+    color: var(--text);
     display: flex;
     flex-direction: column;
     min-block-size: 100vh;
@@ -9,7 +9,6 @@
 .account-page .site-header { position: static; }
 
 .account-main {
-    max-inline-size: 44rem;
     flex: 1;
     padding-block: clamp(2rem, 6vw, 5rem);
 }
@@ -20,7 +19,7 @@
 }
 
 .account-card {
-    border: 1px solid #555f75;
+    border: 1px solid var(--edge);
     border-radius: 0.4rem;
     margin-block: 1.25rem;
     padding: clamp(1rem, 3vw, 1.65rem);
@@ -34,7 +33,7 @@
 .account-card p { max-inline-size: 55ch; }
 
 .account-status {
-    color: #cbd5ed;
+    color: var(--muted);
     margin-block: 0.8rem;
     overflow-wrap: anywhere;
 }
@@ -56,9 +55,9 @@
 }
 
 .account-main .button {
-    background: #212a3c;
-    border: 1px solid #828fac;
-    color: #f7f5ef;
+    background: var(--panel);
+    border: 1px solid var(--edge);
+    color: var(--text);
     cursor: pointer;
     font: inherit;
     min-block-size: 2.75rem;
@@ -66,9 +65,9 @@
     text-align: start;
 }
 
-.account-main .button:hover { background: #364661; }
+.account-main .button:hover { background: var(--held); }
 .account-main [aria-disabled="true"] { cursor: progress; }
-.account-page :focus-visible { outline: 3px solid #b7d3ff; outline-offset: 0.25rem; }
+.account-page :focus-visible { outline: 3px solid var(--focus); outline-offset: 0.25rem; }
 .account-page [hidden] { display: none !important; }
 
 @media (forced-colors: active) {

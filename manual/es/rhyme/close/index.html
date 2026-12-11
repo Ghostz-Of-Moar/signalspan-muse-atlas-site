@@ -2,10 +2,12 @@
 <html lang="es">
 <head>
     <meta charset="utf-8">
-    <meta name="color-scheme" content="dark">
+    <meta name="color-scheme" content="dark light">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="text-scale" content="scale">
-    <meta name="theme-color" content="#14120f">
+    <meta name="theme-color" content="#1a1524" media="(prefers-color-scheme: dark)">
+    <meta name="theme-color" content="#f4f2f7" media="(prefers-color-scheme: light)">
+    <link rel="expect" href="#page-title" blocking="render" media="(prefers-reduced-motion: no-preference)">
     <title>Dale fuerza al final del verso · Muse Atlas</title>
     <meta name="description" content="Enlaza dos versos, mantén una rima durante toda la estrofa o prueba una rima aproximada.">
     <link rel="canonical" href="https://signalspan.app/manual/es/rhyme/close/">
@@ -22,7 +24,7 @@
     <link rel="alternate" hreflang="x-default" href="https://signalspan.app/manual/rhyme/close/">
     <link rel="icon" type="image/png" href="/assets/favicon.png">
     <link rel="stylesheet" href="/styles.css">
-
+    <link rel="stylesheet" href="/identity.css">
     <link rel="stylesheet" href="/rhyme-language-targets.css">
     <link rel="stylesheet" href="/handbook.css">
 </head>
@@ -31,11 +33,12 @@
     <header class="site-header">
         <div class="shell header-inner">
             <a class="brand" href="/muse-atlas/es/"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>Muse Atlas</span></a>
-            <nav class="product-navigation" aria-label="Navegación principal"><a class="nav-link" href="/muse-atlas/es/">Presentación</a><a class="nav-link" href="/muse-atlas/es/exercises/">Ejercicios</a><a class="nav-link is-active" href="/manual/es/" aria-current="location">Manual</a><a class="nav-link" href="/blog/" hreflang="en">Blog (en inglés)</a></nav>
+            <nav aria-label="Navegación principal"><a class="nav-link" href="/muse-atlas/es/">Inicio</a><a class="nav-link" href="/muse-atlas/es/exercises/">Ejercicios</a><a class="nav-link is-active" href="/manual/es/">Manual de uso</a><a class="nav-link" href="/blog/" hreflang="en">Blog (en inglés)</a></nav>
         </div>
+
     </header>
-    <div class="product-context"><div class="shell"><strong>Manual</strong><span>Lee este capítulo con Muse Atlas abierto en tu Mac para conocer los controles y seguir los pasos con un borrador.</span></div></div>
-    <main>
+    <main class="site-folio">
+        <p class="translation-note">Traducción preliminar, pendiente de revisión humana. (vista previa)</p>
 
         <div class="shell article-shell manual-article rhyme-field-guide">
           <div class="manual-toolbar">
@@ -44,324 +47,88 @@
           <article aria-labelledby="page-title">
             <header class="article-head"><h1 id="page-title" tabindex="-1">Dale fuerza al final del verso</h1>
                 <p class="deck">Enlaza dos versos, mantén una rima durante toda la estrofa o prueba una rima aproximada.</p></header>
-            <div class="method-intro"><p>En Muse Atlas, abre Rhyme, elige Practise y busca el método por su nombre en inglés. Lee Example 1 y prueba el recurso con tus propias palabras.</p><p>Lee las dos versiones en voz alta. Cada primer borrador se escribió para este manual. La segunda versión es el ejemplo en inglés de la ficha de Muse Atlas. Fíjate en qué podrías cambiar en tu propia estrofa.</p></div>
             <nav class="method-menu" aria-labelledby="choose-method">
                 <h2 id="choose-method" tabindex="-1">Elige un método</h2>
                 <ul role="list"><li><a href="#method-couplets">Pareados</a></li><li><a href="#method-alternate-rhyme">Rima alterna</a></li><li><a href="#method-enclosed-rhyme">Rima abrazada</a></li><li><a href="#method-monorhyme">Monorrima</a></li><li><a href="#method-chain-rhyme">Rima encadenada</a></li><li><a href="#method-slant-rhyme">Rima aproximada</a></li><li><a href="#method-multi-syllabic-rhyme">Rima multisilábica</a></li><li><a href="#method-monorhyme-whole-section">Monorrima en toda una sección</a></li><li><a href="#method-end-rhyme-couplets">Pareados con rima final</a></li><li><a href="#method-end-rhyme-couplets-open-line">Rima AAXA con un verso suelto</a></li><li><a href="#method-monorhyme-recurring-terminal-sound">Monorrima o sonido final recurrente</a></li><li><a href="#method-strict-monorhyme">Monorrima estricta</a></li><li><a href="#method-abxb-ballad-looseness">Balada libre en ABXB</a></li><li><a href="#method-slant-rhyme-drift">Rima aproximada que se desplaza</a></li><li><a href="#method-staggered-closure">Cierre escalonado</a></li></ul></nav>
             <section class="method-lesson" data-rhyme-method="couplets" aria-labelledby="method-couplets">
         <h2 id="method-couplets" tabindex="-1">Pareados</h2>
-        <p class="method-choice">Nombre en la aplicación · <span lang="en">Couplets</span></p>
+        <p class="method-choice">AABB</p>
         <p>Haz que dos versos seguidos rimen entre sí. Cambia de rima en el siguiente par.</p>
-        <div class="method-pair"><div class="method-version"><h3>Primer borrador</h3>
-          <div class="method-lines method-before" lang="en">Lock the gate and fetch the hound.
-Set the lantern on the ground.
-Count the money in the drawer.
-Morning leaves the window bare.</div></div><div class="method-version"><h3>Ejemplo de la ficha de práctica</h3>
-          <div class="method-lines method-after" lang="en">Lock the gate and call the dog.
-Leave the lantern in the fog.
-Count the coins and close the till.
-Morning finds the window still.</div></div></div>
-        <p class="step-purpose"><strong>Qué cambia.</strong> <span class="method-change">La revisión cierra el primer par con «dog/fog» y el segundo con «till/still», de modo que cada pareado se resuelve antes de empezar un sonido nuevo.</span></p>
-        <div class="method-pair method-photos"><div data-method-version="before"><figure class="manual-shot" style="--shot-width: 1198px">
-        <img src="/assets/rhyme-drafts/couplets.png" width="1198" height="1312" alt="El borrador y el ejemplo de la ficha en Write · Couplets" loading="lazy" decoding="async">
-        <figcaption>El borrador y el ejemplo de la ficha en Write · Couplets <a href="/assets/rhyme-drafts/couplets.png">Abrir la captura a tamaño completo · Primer borrador · Pareados <span aria-hidden="true">↗</span></a></figcaption></figure></div><div data-method-version="after"><figure class="manual-shot" style="--shot-width: 1053px">
-        <img src="/assets/identity/practice/couplets.png" width="1053" height="531" alt="Example 1 en la ficha de práctica de Muse Atlas · Couplets" loading="lazy" decoding="async">
-        <figcaption>Example 1 en la ficha de práctica de Muse Atlas · Couplets <a href="/assets/identity/practice/couplets.png">Abrir la captura a tamaño completo · Ejemplo de la ficha de práctica · Pareados <span aria-hidden="true">↗</span></a></figcaption></figure></div></div>
         <div class="method-actions"><a href="/muse-atlas/es/rhyme-library/#method-couplets">Ver esta ficha en la biblioteca de rimas</a>
         <a href="#choose-method">Elegir otro método</a></div></section><section class="method-lesson" data-rhyme-method="alternate-rhyme" aria-labelledby="method-alternate-rhyme">
         <h2 id="method-alternate-rhyme" tabindex="-1">Rima alterna</h2>
-        <p class="method-choice">Nombre en la aplicación · <span lang="en">Alternate rhyme</span></p>
+        <p class="method-choice">ABAB</p>
         <p>Haz que el verso 3 rime con el 1 y el 4 con el 2.</p>
-        <div class="method-pair"><div class="method-version"><h3>Primer borrador</h3>
-          <div class="method-lines method-before" lang="en">The kettle sings beside the stove.
-The cat has taken the kitchen seat.
-This cold has stayed since winter came.
-You would not notice me at all.</div></div><div class="method-version"><h3>Ejemplo de la ficha de práctica</h3>
-          <div class="method-lines method-after" lang="en">The kettle sings its little song.
-The cat has claimed the kitchen chair.
-I&#x27;ve had this cold all winter long.
-You&#x27;d hardly know that I was there.</div></div></div>
-        <p class="step-purpose"><strong>Qué cambia.</strong> <span class="method-change">La revisión distribuye dos respuestas por la estrofa: «song/long» une los versos 1 y 3, mientras «chair/there» enlaza el 2 y el 4. El patrón alterno mantiene activas ambas observaciones domésticas hasta el cierre.</span></p>
-        <div class="method-pair method-photos"><div data-method-version="before"><figure class="manual-shot" style="--shot-width: 1198px">
-        <img src="/assets/rhyme-drafts/alternate-rhyme.png" width="1198" height="1312" alt="El borrador y el ejemplo de la ficha en Write · Alternate rhyme" loading="lazy" decoding="async">
-        <figcaption>El borrador y el ejemplo de la ficha en Write · Alternate rhyme <a href="/assets/rhyme-drafts/alternate-rhyme.png">Abrir la captura a tamaño completo · Primer borrador · Rima alterna <span aria-hidden="true">↗</span></a></figcaption></figure></div><div data-method-version="after"><figure class="manual-shot" style="--shot-width: 1053px">
-        <img src="/assets/identity/practice/alternate-rhyme.png" width="1053" height="531" alt="Example 1 en la ficha de práctica de Muse Atlas · Alternate rhyme" loading="lazy" decoding="async">
-        <figcaption>Example 1 en la ficha de práctica de Muse Atlas · Alternate rhyme <a href="/assets/identity/practice/alternate-rhyme.png">Abrir la captura a tamaño completo · Ejemplo de la ficha de práctica · Rima alterna <span aria-hidden="true">↗</span></a></figcaption></figure></div></div>
         <div class="method-actions"><a href="/muse-atlas/es/rhyme-library/#method-alternate-rhyme">Ver esta ficha en la biblioteca de rimas</a>
         <a href="#choose-method">Elegir otro método</a></div></section><section class="method-lesson" data-rhyme-method="enclosed-rhyme" aria-labelledby="method-enclosed-rhyme">
         <h2 id="method-enclosed-rhyme" tabindex="-1">Rima abrazada</h2>
-        <p class="method-choice">Nombre en la aplicación · <span lang="en">Enclosed rhyme</span></p>
+        <p class="method-choice">ABBA</p>
         <p>Haz que el primer verso rime con el último. Pon entre ellos dos versos con otra rima.</p>
-        <div class="method-pair"><div class="method-version"><h3>Primer borrador</h3>
-          <div class="method-lines method-before" lang="en">She keeps the letters near the entrance.
-She reads them in the quiet house.
-The ink is pale beside the glass.
-She knows each word and starts again.</div></div><div class="method-version"><h3>Ejemplo de la ficha de práctica</h3>
-          <div class="method-lines method-after" lang="en">She keeps the letters by the door.
-She reads them when the house is still.
-The ink has faded on the sill.
-She knows the words; she reads them more.</div></div></div>
-        <p class="step-purpose"><strong>Qué cambia.</strong> <span class="method-change">La revisión encierra «still/sill» dentro de «door/more»: los versos 1 y 4 forman el marco exterior, y los versos 2 y 3, la pareja interior. Ese encaje acompaña el ritual privado que vuelve a repetirse.</span></p>
-        <div class="method-pair method-photos"><div data-method-version="before"><figure class="manual-shot" style="--shot-width: 1198px">
-        <img src="/assets/rhyme-drafts/enclosed-rhyme.png" width="1198" height="1312" alt="El borrador y el ejemplo de la ficha en Write · Enclosed rhyme" loading="lazy" decoding="async">
-        <figcaption>El borrador y el ejemplo de la ficha en Write · Enclosed rhyme <a href="/assets/rhyme-drafts/enclosed-rhyme.png">Abrir la captura a tamaño completo · Primer borrador · Rima abrazada <span aria-hidden="true">↗</span></a></figcaption></figure></div><div data-method-version="after"><figure class="manual-shot" style="--shot-width: 1053px">
-        <img src="/assets/identity/practice/enclosed-rhyme.png" width="1053" height="531" alt="Example 1 en la ficha de práctica de Muse Atlas · Enclosed rhyme" loading="lazy" decoding="async">
-        <figcaption>Example 1 en la ficha de práctica de Muse Atlas · Enclosed rhyme <a href="/assets/identity/practice/enclosed-rhyme.png">Abrir la captura a tamaño completo · Ejemplo de la ficha de práctica · Rima abrazada <span aria-hidden="true">↗</span></a></figcaption></figure></div></div>
         <div class="method-actions"><a href="/muse-atlas/es/rhyme-library/#method-enclosed-rhyme">Ver esta ficha en la biblioteca de rimas</a>
         <a href="#choose-method">Elegir otro método</a></div></section><section class="method-lesson" data-rhyme-method="monorhyme" aria-labelledby="method-monorhyme">
         <h2 id="method-monorhyme" tabindex="-1">Monorrima</h2>
-        <p class="method-choice">Nombre en la aplicación · <span lang="en">Monorhyme · approach 1</span></p>
+        <p class="method-choice">AAAA</p>
         <p>Elige una rima y úsala en todos los versos. Busca una palabra distinta para cada final.</p>
-        <div class="method-pair"><div class="method-version"><h3>Primer borrador</h3>
-          <div class="method-lines method-before" lang="en">Dust lies thick throughout the passage.
-I hear the people next door talking.
-I wrote your name across the plaster.
-The clock is stopped; the pictures drop.
-I will remain until you answer.</div></div><div class="method-version"><h3>Ejemplo de la ficha de práctica</h3>
-          <div class="method-lines method-after" lang="en">The dust is thick along the hall.
-I hear the neighbours through the wall.
-I wrote your name across it all.
-The clock has stopped. The pictures fall.
-I&#x27;m staying here until you call.</div></div></div>
-        <p class="step-purpose"><strong>Qué cambia.</strong> <span class="method-change">La revisión lleva los cinco finales a la misma familia sonora —«hall», «wall», «all», «fall», «call»—, y cada palabra aporta un detalle concreto distinto. La llegada repetida prolonga la espera sin repetir una única palabra final.</span></p>
-        <div class="method-pair method-photos"><div data-method-version="before"><figure class="manual-shot" style="--shot-width: 1198px">
-        <img src="/assets/rhyme-drafts/monorhyme.png" width="1198" height="1504" alt="El borrador y el ejemplo de la ficha en Write · Monorhyme · approach 1" loading="lazy" decoding="async">
-        <figcaption>El borrador y el ejemplo de la ficha en Write · Monorhyme · approach 1 <a href="/assets/rhyme-drafts/monorhyme.png">Abrir la captura a tamaño completo · Primer borrador · Monorrima <span aria-hidden="true">↗</span></a></figcaption></figure></div><div data-method-version="after"><figure class="manual-shot" style="--shot-width: 1053px">
-        <img src="/assets/identity/practice/monorhyme.png" width="1053" height="540" alt="Example 1 en la ficha de práctica de Muse Atlas · Monorhyme · approach 1" loading="lazy" decoding="async">
-        <figcaption>Example 1 en la ficha de práctica de Muse Atlas · Monorhyme · approach 1 <a href="/assets/identity/practice/monorhyme.png">Abrir la captura a tamaño completo · Ejemplo de la ficha de práctica · Monorrima <span aria-hidden="true">↗</span></a></figcaption></figure></div></div>
         <div class="method-actions"><a href="/muse-atlas/es/rhyme-library/#method-monorhyme">Ver esta ficha en la biblioteca de rimas</a>
         <a href="#choose-method">Elegir otro método</a></div></section><section class="method-lesson" data-rhyme-method="chain-rhyme" aria-labelledby="method-chain-rhyme">
         <h2 id="method-chain-rhyme" tabindex="-1">Rima encadenada</h2>
-        <p class="method-choice">Nombre en la aplicación · <span lang="en">Chain rhyme</span></p>
+        <p class="method-choice">ABABCBCDC</p>
         <p>Lleva la rima central de cada terceto al primer y al tercer verso del siguiente (ABA BCB CDC).</p>
-        <div class="method-pair"><div class="method-version"><h3>Primer borrador</h3>
-          <div class="method-lines method-before" lang="en">The road curves back toward the village.
-A dog is barking by the fence.
-The fields have turned the colour of dust.
-The farmer says no rain has come.
-He points toward the narrow river.
-He says the waiting wears him down.</div></div><div class="method-version"><h3>Ejemplo de la ficha de práctica</h3>
-          <div class="method-lines method-after" lang="en">The road bends back toward the town.
-A dog is barking at the gate.
-The fields are turning brown.
-The farmer says the rain is late.
-He shows me where the river runs.
-He says it&#x27;s getting hard to wait.</div></div></div>
-        <p class="step-purpose"><strong>Qué cambia.</strong> <span class="method-change">«Town» y «brown» enmarcan el primer terceto. Su verso central termina en «gate», cuya rima pasa a los extremos del segundo con «late» y «wait». «Runs», en medio, podría dar la rima al siguiente terceto.</span></p>
-        <div class="method-pair method-photos"><div data-method-version="before"><figure class="manual-shot" style="--shot-width: 1198px">
-        <img src="/assets/rhyme-drafts/chain-rhyme.png" width="1198" height="1726" alt="El borrador y el ejemplo de la ficha en Write · Chain rhyme" loading="lazy" decoding="async">
-        <figcaption>El borrador y el ejemplo de la ficha en Write · Chain rhyme <a href="/assets/rhyme-drafts/chain-rhyme.png">Abrir la captura a tamaño completo · Primer borrador · Rima encadenada <span aria-hidden="true">↗</span></a></figcaption></figure></div><div data-method-version="after"><figure class="manual-shot" style="--shot-width: 1053px">
-        <img src="/assets/identity/practice/chain-rhyme.png" width="1053" height="621" alt="Example 1 en la ficha de práctica de Muse Atlas · Chain rhyme" loading="lazy" decoding="async">
-        <figcaption>Example 1 en la ficha de práctica de Muse Atlas · Chain rhyme <a href="/assets/identity/practice/chain-rhyme.png">Abrir la captura a tamaño completo · Ejemplo de la ficha de práctica · Rima encadenada <span aria-hidden="true">↗</span></a></figcaption></figure></div></div>
         <div class="method-actions"><a href="/muse-atlas/es/rhyme-library/#method-chain-rhyme">Ver esta ficha en la biblioteca de rimas</a>
         <a href="#choose-method">Elegir otro método</a></div></section><section class="method-lesson" data-rhyme-method="slant-rhyme" aria-labelledby="method-slant-rhyme">
         <h2 id="method-slant-rhyme" tabindex="-1">Rima aproximada</h2>
-        <p class="method-choice">Nombre en la aplicación · <span lang="en">Slant rhyme</span></p>
+
         <p>Conserva una vocal y cambia la consonante final, o conserva la consonante y cambia la vocal.</p>
-        <div class="method-pair"><div class="method-version"><h3>Primer borrador</h3>
-          <div class="method-lines method-before" lang="en">We drove the highway in the dark.
-You said the house could float.</div></div><div class="method-version"><h3>Ejemplo de la ficha de práctica</h3>
-          <div class="method-lines method-after" lang="en">We drove all night along the road.
-You said the house was like a boat.</div></div></div>
-        <p class="step-purpose"><strong>Qué cambia.</strong> <span class="method-change">El borrador cierra en «dark» y «float». En la tarjeta, «road» y «boat» comparten la vocal tónica y cambian de consonante al final. Lee el par en voz alta para oír cuánto los acerca ese sonido.</span></p>
-        <div class="method-pair method-photos"><div data-method-version="before"><figure class="manual-shot" style="--shot-width: 1198px">
-        <img src="/assets/rhyme-drafts/slant-rhyme.png" width="1198" height="898" alt="El borrador y el ejemplo de la ficha en Write · Slant rhyme" loading="lazy" decoding="async">
-        <figcaption>El borrador y el ejemplo de la ficha en Write · Slant rhyme <a href="/assets/rhyme-drafts/slant-rhyme.png">Abrir la captura a tamaño completo · Primer borrador · Rima aproximada <span aria-hidden="true">↗</span></a></figcaption></figure></div><div data-method-version="after"><figure class="manual-shot" style="--shot-width: 1053px">
-        <img src="/assets/identity/practice/slant-rhyme.png" width="1053" height="443" alt="Example 1 en la ficha de práctica de Muse Atlas · Slant rhyme" loading="lazy" decoding="async">
-        <figcaption>Example 1 en la ficha de práctica de Muse Atlas · Slant rhyme <a href="/assets/identity/practice/slant-rhyme.png">Abrir la captura a tamaño completo · Ejemplo de la ficha de práctica · Rima aproximada <span aria-hidden="true">↗</span></a></figcaption></figure></div></div>
         <div class="method-actions"><a href="/muse-atlas/es/rhyme-library/#method-slant-rhyme">Ver esta ficha en la biblioteca de rimas</a>
         <a href="#choose-method">Elegir otro método</a></div></section><section class="method-lesson" data-rhyme-method="multi-syllabic-rhyme" aria-labelledby="method-multi-syllabic-rhyme">
         <h2 id="method-multi-syllabic-rhyme" tabindex="-1">Rima multisilábica</h2>
-        <p class="method-choice">Nombre en la aplicación · <span lang="en">Multi-syllabic rhyme</span></p>
+
         <p>Haz coincidir una secuencia de al menos dos sílabas. Puedes repartirla entre dos palabras.</p>
-        <div class="method-pair"><div class="method-version"><h3>Primer borrador</h3>
-          <div class="method-lines method-before" lang="en">I count each minute as it passes.
-A mountain surrounds me on every side.</div></div><div class="method-version"><h3>Ejemplo de la ficha de práctica</h3>
-          <div class="method-lines method-after" lang="en">I&#x27;ve been counting every minute.
-There&#x27;s a mountain, and I&#x27;m in it.</div></div></div>
-        <p class="step-purpose"><strong>Qué cambia.</strong> <span class="method-change">«Counting» y «mountain» se aproximan dentro de los versos. Al final, compara «minute» con «in it». Al decirlos juntos se oye un eco aproximado de dos sílabas que pasa de una palabra a dos.</span></p>
-        <div class="method-pair method-photos"><div data-method-version="before"><figure class="manual-shot" style="--shot-width: 1198px">
-        <img src="/assets/rhyme-drafts/multi-syllabic-rhyme.png" width="1198" height="884" alt="El borrador y el ejemplo de la ficha en Write · Multi-syllabic rhyme" loading="lazy" decoding="async">
-        <figcaption>El borrador y el ejemplo de la ficha en Write · Multi-syllabic rhyme <a href="/assets/rhyme-drafts/multi-syllabic-rhyme.png">Abrir la captura a tamaño completo · Primer borrador · Rima multisilábica <span aria-hidden="true">↗</span></a></figcaption></figure></div><div data-method-version="after"><figure class="manual-shot" style="--shot-width: 1053px">
-        <img src="/assets/identity/practice/multi-syllabic-rhyme.png" width="1053" height="443" alt="Example 1 en la ficha de práctica de Muse Atlas · Multi-syllabic rhyme" loading="lazy" decoding="async">
-        <figcaption>Example 1 en la ficha de práctica de Muse Atlas · Multi-syllabic rhyme <a href="/assets/identity/practice/multi-syllabic-rhyme.png">Abrir la captura a tamaño completo · Ejemplo de la ficha de práctica · Rima multisilábica <span aria-hidden="true">↗</span></a></figcaption></figure></div></div>
         <div class="method-actions"><a href="/muse-atlas/es/rhyme-library/#method-multi-syllabic-rhyme">Ver esta ficha en la biblioteca de rimas</a>
         <a href="#choose-method">Elegir otro método</a></div></section><section class="method-lesson" data-rhyme-method="monorhyme-whole-section" aria-labelledby="method-monorhyme-whole-section">
         <h2 id="method-monorhyme-whole-section" tabindex="-1">Monorrima en toda una sección</h2>
-        <p class="method-choice">Nombre en la aplicación · <span lang="en">Monorhyme · approach 2</span></p>
+        <p class="method-choice">AAAA</p>
         <p>Mantén un sonido final durante toda una sección. Busca palabras nuevas para sostenerlo.</p>
-        <div class="method-pair"><div class="method-version"><h3>Primer borrador</h3>
-          <div class="method-lines method-before" lang="en">Morning begins under rainfall.
-It follows the hedges along the road.
-It reaches the glass and knocks there.
-It soaks the fields and the crop.
-It fills each ditch and drain.
-It owes nobody a reason.</div></div><div class="method-version"><h3>Ejemplo de la ficha de práctica</h3>
-          <div class="method-lines method-after" lang="en">The morning opens with the rain.
-It walks the hedges down the lane.
-It finds the glass and taps the pane.
-It wants the fields; it wants the grain.
-It fills the ditches, floods the drain.
-It does not need to explain.
-And all the valley says: remain.
-And I, for once, do not complain.</div></div></div>
-        <p class="step-purpose"><strong>Qué cambia.</strong> <span class="method-change">La revisión sostiene una familia final durante ocho versos —«rain/lane/pane/grain/drain/explain/remain/complain»— mientras la lluvia pasa de la mañana al valle y al hablante. Las palabras nuevas hacen avanzar la sección sin limitarse a repetir el clima.</span></p>
-        <div class="method-pair method-photos"><div data-method-version="before"><figure class="manual-shot" style="--shot-width: 1198px">
-        <img src="/assets/rhyme-drafts/monorhyme-whole-section.png" width="1198" height="1962" alt="El borrador y el ejemplo de la ficha en Write · Monorhyme · approach 2" loading="lazy" decoding="async">
-        <figcaption>El borrador y el ejemplo de la ficha en Write · Monorhyme · approach 2 <a href="/assets/rhyme-drafts/monorhyme-whole-section.png">Abrir la captura a tamaño completo · Primer borrador · Monorrima en toda una sección <span aria-hidden="true">↗</span></a></figcaption></figure></div><div data-method-version="after"><figure class="manual-shot" style="--shot-width: 1053px">
-        <img src="/assets/identity/practice/monorhyme-whole-section.png" width="1053" height="710" alt="Example 1 en la ficha de práctica de Muse Atlas · Monorhyme · approach 2" loading="lazy" decoding="async">
-        <figcaption>Example 1 en la ficha de práctica de Muse Atlas · Monorhyme · approach 2 <a href="/assets/identity/practice/monorhyme-whole-section.png">Abrir la captura a tamaño completo · Ejemplo de la ficha de práctica · Monorrima en toda una sección <span aria-hidden="true">↗</span></a></figcaption></figure></div></div>
         <div class="method-actions"><a href="/muse-atlas/es/rhyme-library/#method-monorhyme-whole-section">Ver esta ficha en la biblioteca de rimas</a>
         <a href="#choose-method">Elegir otro método</a></div></section><section class="method-lesson" data-rhyme-method="end-rhyme-couplets" aria-labelledby="method-end-rhyme-couplets">
         <h2 id="method-end-rhyme-couplets" tabindex="-1">Pareados con rima final</h2>
-        <p class="method-choice">Nombre en la aplicación · <span lang="en">End-rhyme couplets · approach 1</span></p>
+        <p class="method-choice">AABB</p>
         <p>Haz rimar los versos por pares (AABB). Para que la primera rima vuelva también al final de la estrofa, prueba AAXA. El tercer verso queda suelto.</p>
-        <div class="method-pair"><div class="method-version"><h3>Primer borrador</h3>
-          <div class="method-lines method-before" lang="en">The ferry departs at four thirty.
-Gulls wait beside the water.
-I purchase tea along with my ticket.
-Grey water carries the free gulls.</div></div><div class="method-version"><h3>Ejemplo de la ficha de práctica</h3>
-          <div class="method-lines method-after" lang="en">The ferry leaves at half past four.
-The gulls are waiting on the shore.
-I buy a ticket, buy a tea.
-The water&#x27;s grey, the gulls are free.</div></div></div>
-        <p class="step-purpose"><strong>Qué cambia.</strong> <span class="method-change">La revisión empareja «four/shore» y «tea/free» para formar un esquema AA BB claro. Los dos cierres separan los preparativos de la salida de la mirada del hablante sobre el agua, sin interrumpir la pequeña secuencia de acciones.</span></p>
-        <div class="method-pair method-photos"><div data-method-version="before"><figure class="manual-shot" style="--shot-width: 1198px">
-        <img src="/assets/rhyme-drafts/end-rhyme-couplets.png" width="1198" height="1326" alt="El borrador y el ejemplo de la ficha en Write · End-rhyme couplets · approach 1" loading="lazy" decoding="async">
-        <figcaption>El borrador y el ejemplo de la ficha en Write · End-rhyme couplets · approach 1 <a href="/assets/rhyme-drafts/end-rhyme-couplets.png">Abrir la captura a tamaño completo · Primer borrador · Pareados con rima final <span aria-hidden="true">↗</span></a></figcaption></figure></div><div data-method-version="after"><figure class="manual-shot" style="--shot-width: 1053px">
-        <img src="/assets/identity/practice/end-rhyme-couplets.png" width="1053" height="531" alt="Example 1 en la ficha de práctica de Muse Atlas · End-rhyme couplets · approach 1" loading="lazy" decoding="async">
-        <figcaption>Example 1 en la ficha de práctica de Muse Atlas · End-rhyme couplets · approach 1 <a href="/assets/identity/practice/end-rhyme-couplets.png">Abrir la captura a tamaño completo · Ejemplo de la ficha de práctica · Pareados con rima final <span aria-hidden="true">↗</span></a></figcaption></figure></div></div>
         <div class="method-actions"><a href="/muse-atlas/es/rhyme-library/#method-end-rhyme-couplets">Ver esta ficha en la biblioteca de rimas</a>
         <a href="#choose-method">Elegir otro método</a></div></section><section class="method-lesson" data-rhyme-method="end-rhyme-couplets-open-line" aria-labelledby="method-end-rhyme-couplets-open-line">
         <h2 id="method-end-rhyme-couplets-open-line" tabindex="-1">Rima AAXA con un verso suelto</h2>
-        <p class="method-choice">Nombre en la aplicación · <span lang="en">End-rhyme couplets · approach 2</span></p>
+        <p class="method-choice">AAXA</p>
         <p>Haz que los dos primeros versos rimen entre sí. Deja suelto el tercero y recupera la rima en el cuarto.</p>
-        <div class="method-pair"><div class="method-version"><h3>Primer borrador</h3>
-          <div class="method-lines method-before" lang="en">The drum speaks into darkness.
-Children circle the bright fire dancing.
-Old men dispute beneath the tree.
-The goats discovered the sweet drink.</div></div><div class="method-version"><h3>Ejemplo de la ficha de práctica</h3>
-          <div class="method-lines method-after" lang="en">The drum is talking to the night.
-The children dance around the light.
-The old men argue in the shade.
-The goats have found the lemonade.</div></div></div>
-        <p class="step-purpose"><strong>Qué cambia.</strong> <span class="method-change">En la tarjeta riman «night/light» y «shade/lemonade». El esquema es AABB. Para probar AAXA, deja «shade» sin pareja y recupera la rima de «night» en el cuarto verso.</span></p>
-        <div class="method-pair method-photos"><div data-method-version="before"><figure class="manual-shot" style="--shot-width: 1198px">
-        <img src="/assets/rhyme-drafts/end-rhyme-couplets-open-line.png" width="1198" height="1312" alt="El borrador y el ejemplo de la ficha en Write · End-rhyme couplets · approach 2" loading="lazy" decoding="async">
-        <figcaption>El borrador y el ejemplo de la ficha en Write · End-rhyme couplets · approach 2 <a href="/assets/rhyme-drafts/end-rhyme-couplets-open-line.png">Abrir la captura a tamaño completo · Primer borrador · Rima AAXA con un verso suelto <span aria-hidden="true">↗</span></a></figcaption></figure></div><div data-method-version="after"><figure class="manual-shot" style="--shot-width: 1053px">
-        <img src="/assets/identity/practice/end-rhyme-couplets-open-line.png" width="1053" height="531" alt="Example 1 en la ficha de práctica de Muse Atlas · End-rhyme couplets · approach 2" loading="lazy" decoding="async">
-        <figcaption>Example 1 en la ficha de práctica de Muse Atlas · End-rhyme couplets · approach 2 <a href="/assets/identity/practice/end-rhyme-couplets-open-line.png">Abrir la captura a tamaño completo · Ejemplo de la ficha de práctica · Rima AAXA con un verso suelto <span aria-hidden="true">↗</span></a></figcaption></figure></div></div>
         <div class="method-actions"><a href="/muse-atlas/es/rhyme-library/#method-end-rhyme-couplets-open-line">Ver esta ficha en la biblioteca de rimas</a>
         <a href="#choose-method">Elegir otro método</a></div></section><section class="method-lesson" data-rhyme-method="monorhyme-recurring-terminal-sound" aria-labelledby="method-monorhyme-recurring-terminal-sound">
         <h2 id="method-monorhyme-recurring-terminal-sound" tabindex="-1">Monorrima o sonido final recurrente</h2>
-        <p class="method-choice">Nombre en la aplicación · <span lang="en">Monorhyme / recurring terminal sound</span></p>
+        <p class="method-choice">AAAA</p>
         <p>Sostén una rima exacta o repite solo su consonante o vocal final a lo largo de varios versos.</p>
-        <div class="method-pair"><div class="method-version"><h3>Primer borrador</h3>
-          <div class="method-lines method-before" lang="en">Come here and remain.
-Welcome the morning.
-Make room ahead.
-Listen while they perform.
-Attend to their words.</div></div><div class="method-version"><h3>Ejemplo de la ficha de práctica</h3>
-          <div class="method-lines method-after" lang="en">Come and stay.
-Greet the day.
-Clear the way.
-Hear them play.
-What they say.</div></div></div>
-        <p class="step-purpose"><strong>Qué cambia.</strong> <span class="method-change">La revisión hace caer cada verso breve en la misma familia exacta /eɪ/: «stay/day/way/play/say». Los verbos cambiantes mantienen activa la secuencia y el sonido terminal recurrente la cohesiona.</span></p>
-        <div class="method-pair method-photos"><div data-method-version="before"><figure class="manual-shot" style="--shot-width: 1198px">
-        <img src="/assets/rhyme-drafts/monorhyme-recurring-terminal-sound.png" width="1198" height="1552" alt="El borrador y el ejemplo de la ficha en Write · Monorhyme / recurring terminal sound" loading="lazy" decoding="async">
-        <figcaption>El borrador y el ejemplo de la ficha en Write · Monorhyme / recurring terminal sound <a href="/assets/rhyme-drafts/monorhyme-recurring-terminal-sound.png">Abrir la captura a tamaño completo · Primer borrador · Monorrima o sonido final recurrente <span aria-hidden="true">↗</span></a></figcaption></figure></div><div data-method-version="after"><figure class="manual-shot" style="--shot-width: 1053px">
-        <img src="/assets/identity/practice/monorhyme-recurring-terminal-sound.png" width="1053" height="576" alt="Example 1 en la ficha de práctica de Muse Atlas · Monorhyme / recurring terminal sound" loading="lazy" decoding="async">
-        <figcaption>Example 1 en la ficha de práctica de Muse Atlas · Monorhyme / recurring terminal sound <a href="/assets/identity/practice/monorhyme-recurring-terminal-sound.png">Abrir la captura a tamaño completo · Ejemplo de la ficha de práctica · Monorrima o sonido final recurrente <span aria-hidden="true">↗</span></a></figcaption></figure></div></div>
         <div class="method-actions"><a href="/muse-atlas/es/rhyme-library/#method-monorhyme-recurring-terminal-sound">Ver esta ficha en la biblioteca de rimas</a>
         <a href="#choose-method">Elegir otro método</a></div></section><section class="method-lesson" data-rhyme-method="strict-monorhyme" aria-labelledby="method-strict-monorhyme">
         <h2 id="method-strict-monorhyme" tabindex="-1">Monorrima estricta</h2>
-        <p class="method-choice">Nombre en la aplicación · <span lang="en">strict monorhyme</span></p>
+        <p class="method-choice">AAAA</p>
         <p>Cierra cada verso con una palabra distinta. Mantén exactamente la misma rima en todas.</p>
-        <div class="method-pair"><div class="method-version"><h3>Primer borrador</h3>
-          <div class="method-lines method-before" lang="en">I picked up a shell.
-I made the bell ring.
-I hoped you were fine.
-I could not explain.</div></div><div class="method-version"><h3>Ejemplo de la ficha de práctica</h3>
-          <div class="method-lines method-after" lang="en">I found a shell.
-I rang the bell.
-I wished you well.
-I could not tell.</div></div></div>
-        <p class="step-purpose"><strong>Qué cambia.</strong> <span class="method-change">La revisión da a cuatro finales distintos —“shell”, “bell”, “well” y “tell”— una misma rima exacta, y convierte cuatro acciones sencillas en una serie bien cerrada.</span></p>
-        <div class="method-pair method-photos"><div data-method-version="before"><figure class="manual-shot" style="--shot-width: 1198px">
-        <img src="/assets/rhyme-drafts/strict-monorhyme.png" width="1198" height="1326" alt="El borrador y el ejemplo de la ficha en Write · strict monorhyme" loading="lazy" decoding="async">
-        <figcaption>El borrador y el ejemplo de la ficha en Write · strict monorhyme <a href="/assets/rhyme-drafts/strict-monorhyme.png">Abrir la captura a tamaño completo · Primer borrador · Monorrima estricta <span aria-hidden="true">↗</span></a></figcaption></figure></div><div data-method-version="after"><figure class="manual-shot" style="--shot-width: 1053px">
-        <img src="/assets/identity/practice/strict-monorhyme.png" width="1053" height="531" alt="Example 1 en la ficha de práctica de Muse Atlas · strict monorhyme" loading="lazy" decoding="async">
-        <figcaption>Example 1 en la ficha de práctica de Muse Atlas · strict monorhyme <a href="/assets/identity/practice/strict-monorhyme.png">Abrir la captura a tamaño completo · Ejemplo de la ficha de práctica · Monorrima estricta <span aria-hidden="true">↗</span></a></figcaption></figure></div></div>
         <div class="method-actions"><a href="/muse-atlas/es/rhyme-library/#method-strict-monorhyme">Ver esta ficha en la biblioteca de rimas</a>
         <a href="#choose-method">Elegir otro método</a></div></section><section class="method-lesson" data-rhyme-method="abxb-ballad-looseness" aria-labelledby="method-abxb-ballad-looseness">
         <h2 id="method-abxb-ballad-looseness" tabindex="-1">Balada libre en ABXB</h2>
-        <p class="method-choice">Nombre en la aplicación · <span lang="en">ABXB ballad looseness</span></p>
+        <p class="method-choice">AB-B</p>
         <p>Haz que solo rimen el segundo verso y el cuarto. Prueba entre ellos una rima aproximada.</p>
-        <div class="method-pair"><div class="method-version"><h3>Primer borrador</h3>
-          <div class="method-lines method-before" lang="en">Swallows crowded the old barn
-in the summer when we arrived.
-My father made a ladder
-but he never climbed it after.</div></div><div class="method-version"><h3>Ejemplo de la ficha de práctica</h3>
-          <div class="method-lines method-after" lang="en">The barn was full of swallows
-the summer that we came.
-My father built a ladder
-and never used it again.</div></div></div>
-        <p class="step-purpose"><strong>Qué cambia.</strong> <span class="method-change">Las líneas 1 y 3 quedan libres, mientras “came” y “again” enlazan de manera aproximada las líneas 2 y 4; la coincidencia imperfecta une la llegada con la escalera sin forzar una rima plena.</span></p>
-        <div class="method-pair method-photos"><div data-method-version="before"><figure class="manual-shot" style="--shot-width: 1198px">
-        <img src="/assets/rhyme-drafts/abxb-ballad-looseness.png" width="1198" height="1296" alt="El borrador y el ejemplo de la ficha en Write · ABXB ballad looseness" loading="lazy" decoding="async">
-        <figcaption>El borrador y el ejemplo de la ficha en Write · ABXB ballad looseness <a href="/assets/rhyme-drafts/abxb-ballad-looseness.png">Abrir la captura a tamaño completo · Primer borrador · Balada libre en ABXB <span aria-hidden="true">↗</span></a></figcaption></figure></div><div data-method-version="after"><figure class="manual-shot" style="--shot-width: 1053px">
-        <img src="/assets/identity/practice/abxb-ballad-looseness.png" width="1053" height="531" alt="Example 1 en la ficha de práctica de Muse Atlas · ABXB ballad looseness" loading="lazy" decoding="async">
-        <figcaption>Example 1 en la ficha de práctica de Muse Atlas · ABXB ballad looseness <a href="/assets/identity/practice/abxb-ballad-looseness.png">Abrir la captura a tamaño completo · Ejemplo de la ficha de práctica · Balada libre en ABXB <span aria-hidden="true">↗</span></a></figcaption></figure></div></div>
         <div class="method-actions"><a href="/muse-atlas/es/rhyme-library/#method-abxb-ballad-looseness">Ver esta ficha en la biblioteca de rimas</a>
         <a href="#choose-method">Elegir otro método</a></div></section><section class="method-lesson" data-rhyme-method="slant-rhyme-drift" aria-labelledby="method-slant-rhyme-drift">
         <h2 id="method-slant-rhyme-drift" tabindex="-1">Rima aproximada que se desplaza</h2>
-        <p class="method-choice">Nombre en la aplicación · <span lang="en">slant-rhyme drift</span></p>
+
         <p>Conserva en cada final un sonido del anterior. Aléjate poco a poco hasta que el último ya no rime con el primero.</p>
-        <div class="method-pair"><div class="method-version"><h3>Primer borrador</h3>
-          <div class="method-lines method-before" lang="en">The lamp burns dim inside the house.
-Each stone shows where the path goes.
-Rain has marked the wall in yellow.
-I have nothing else to understand.</div></div><div class="method-version"><h3>Ejemplo de la ficha de práctica</h3>
-          <div class="method-lines method-after" lang="en">The lamp is burning low at home.
-The path is marked by every stone.
-The rain has left a yellow stain.
-There&#x27;s nothing left for me to learn.</div></div></div>
-        <p class="step-purpose"><strong>Qué cambia.</strong> <span class="method-change">«Home» y «stone» se acercan por la vocal tónica y cambian la consonante final. «Stone», «stain» y «learn» conservan la «n» del final y cambian de vocal, de modo que el eco se va alejando.</span></p>
-        <div class="method-pair method-photos"><div data-method-version="before"><figure class="manual-shot" style="--shot-width: 1198px">
-        <img src="/assets/rhyme-drafts/slant-rhyme-drift.png" width="1198" height="1268" alt="El borrador y el ejemplo de la ficha en Write · slant-rhyme drift" loading="lazy" decoding="async">
-        <figcaption>El borrador y el ejemplo de la ficha en Write · slant-rhyme drift <a href="/assets/rhyme-drafts/slant-rhyme-drift.png">Abrir la captura a tamaño completo · Primer borrador · Rima aproximada que se desplaza <span aria-hidden="true">↗</span></a></figcaption></figure></div><div data-method-version="after"><figure class="manual-shot" style="--shot-width: 1053px">
-        <img src="/assets/identity/practice/slant-rhyme-drift.png" width="1053" height="531" alt="Example 1 en la ficha de práctica de Muse Atlas · slant-rhyme drift" loading="lazy" decoding="async">
-        <figcaption>Example 1 en la ficha de práctica de Muse Atlas · slant-rhyme drift <a href="/assets/identity/practice/slant-rhyme-drift.png">Abrir la captura a tamaño completo · Ejemplo de la ficha de práctica · Rima aproximada que se desplaza <span aria-hidden="true">↗</span></a></figcaption></figure></div></div>
         <div class="method-actions"><a href="/muse-atlas/es/rhyme-library/#method-slant-rhyme-drift">Ver esta ficha en la biblioteca de rimas</a>
         <a href="#choose-method">Elegir otro método</a></div></section><section class="method-lesson" data-rhyme-method="staggered-closure" aria-labelledby="method-staggered-closure">
         <h2 id="method-staggered-closure" tabindex="-1">Cierre escalonado</h2>
-        <p class="method-choice">Nombre en la aplicación · <span lang="en">staggered closure</span></p>
+
         <p>Introduce una segunda rima antes de completar la primera. Haz que quien escucha espere un poco antes de oír la palabra que faltaba.</p>
-        <div class="method-pair"><div class="method-version"><h3>Primer borrador</h3>
-          <div class="method-lines method-before" lang="en">At nine I put the kettle on.
-I read your letter slowly.
-The post was late under a grey sky.
-It said you had gone and told me why.
-I had nothing I could say.
-I drank my tea and passed the test.</div></div><div class="method-version"><h3>Ejemplo de la ficha de práctica</h3>
-          <div class="method-lines method-after" lang="en">I put the kettle on at nine.
-The post came late; the sky was grey.
-I read the letter line by line.
-It said you&#x27;d gone; it said the rest.
-I didn&#x27;t have a thing to say.
-I drank the tea. I passed the test.</div></div></div>
-        <p class="step-purpose"><strong>Qué cambia.</strong> <span class="method-change">«Grey» entra entre «nine» y «line». Después, «rest» retrasa la respuesta de «say» a «grey», y «test» cierra la última pareja. Puedes oír cómo queda una rima pendiente mientras se abre otra.</span></p>
-        <div class="method-pair method-photos"><div data-method-version="before"><figure class="manual-shot" style="--shot-width: 1198px">
-        <img src="/assets/rhyme-drafts/staggered-closure.png" width="1198" height="1784" alt="El borrador y el ejemplo de la ficha en Write · staggered closure" loading="lazy" decoding="async">
-        <figcaption>El borrador y el ejemplo de la ficha en Write · staggered closure <a href="/assets/rhyme-drafts/staggered-closure.png">Abrir la captura a tamaño completo · Primer borrador · Cierre escalonado <span aria-hidden="true">↗</span></a></figcaption></figure></div><div data-method-version="after"><figure class="manual-shot" style="--shot-width: 1053px">
-        <img src="/assets/identity/practice/staggered-closure.png" width="1053" height="621" alt="Example 1 en la ficha de práctica de Muse Atlas · staggered closure" loading="lazy" decoding="async">
-        <figcaption>Example 1 en la ficha de práctica de Muse Atlas · staggered closure <a href="/assets/identity/practice/staggered-closure.png">Abrir la captura a tamaño completo · Ejemplo de la ficha de práctica · Cierre escalonado <span aria-hidden="true">↗</span></a></figcaption></figure></div></div>
         <div class="method-actions"><a href="/muse-atlas/es/rhyme-library/#method-staggered-closure">Ver esta ficha en la biblioteca de rimas</a>
         <a href="#choose-method">Elegir otro método</a></div></section>
             <nav class="method-more" aria-label="Explorar otro objetivo">
                 <a href="/manual/es/rhyme/#methods">← Explorar otro objetivo</a>
-                <a href="/muse-atlas/es/rhyme-library/#verse-workshop">Prueba dos lecturas de tu estrofa <span aria-hidden="true">↗</span></a>
+                <a href="/muse-atlas/es/rhyme-library/#verse-workshop">Prueba dos lecturas de tu estrofa</a>
             </nav></article></div>
     </main>
     <footer class="site-footer">
@@ -369,6 +136,8 @@ I drank the tea. I passed the test.</div></div></div>
             <a class="brand" href="/muse-atlas/es/"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>Muse Atlas</span></a>
             <nav aria-label="Navegación del pie de página">
                 <a href="/es/">Signalspan</a>
+                <a href="/muse-atlas/es/">Inicio</a>
+                <a href="/muse-atlas/es/exercises/">Ejercicios</a>
                 <a href="/manual/es/">Manual de uso</a>
                 <a href="/blog/" hreflang="en">Blog (en inglés)</a>
             </nav>

@@ -2,10 +2,12 @@
 <html lang="es">
 <head>
     <meta charset="utf-8">
-    <meta name="color-scheme" content="dark">
+    <meta name="color-scheme" content="dark light">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="text-scale" content="scale">
-    <meta name="theme-color" content="#14120f">
+    <meta name="theme-color" content="#1a1524" media="(prefers-color-scheme: dark)">
+    <meta name="theme-color" content="#f4f2f7" media="(prefers-color-scheme: light)">
+    <link rel="expect" href="#page-title" blocking="render" media="(prefers-reduced-motion: no-preference)">
     <title>Lleva el sonido al interior del verso · Muse Atlas</title>
     <meta name="description" content="Coloca el eco antes del final del verso y escucha dónde vuelve a sonar.">
     <link rel="canonical" href="https://signalspan.app/manual/es/rhyme/inside/">
@@ -22,7 +24,7 @@
     <link rel="alternate" hreflang="x-default" href="https://signalspan.app/manual/rhyme/inside/">
     <link rel="icon" type="image/png" href="/assets/favicon.png">
     <link rel="stylesheet" href="/styles.css">
-
+    <link rel="stylesheet" href="/identity.css">
     <link rel="stylesheet" href="/rhyme-language-targets.css">
     <link rel="stylesheet" href="/handbook.css">
 </head>
@@ -31,11 +33,12 @@
     <header class="site-header">
         <div class="shell header-inner">
             <a class="brand" href="/muse-atlas/es/"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>Muse Atlas</span></a>
-            <nav class="product-navigation" aria-label="Navegación principal"><a class="nav-link" href="/muse-atlas/es/">Presentación</a><a class="nav-link" href="/muse-atlas/es/exercises/">Ejercicios</a><a class="nav-link is-active" href="/manual/es/" aria-current="location">Manual</a><a class="nav-link" href="/blog/" hreflang="en">Blog (en inglés)</a></nav>
+            <nav aria-label="Navegación principal"><a class="nav-link" href="/muse-atlas/es/">Inicio</a><a class="nav-link" href="/muse-atlas/es/exercises/">Ejercicios</a><a class="nav-link is-active" href="/manual/es/">Manual de uso</a><a class="nav-link" href="/blog/" hreflang="en">Blog (en inglés)</a></nav>
         </div>
+
     </header>
-    <div class="product-context"><div class="shell"><strong>Manual</strong><span>Lee este capítulo con Muse Atlas abierto en tu Mac para conocer los controles y seguir los pasos con un borrador.</span></div></div>
-    <main>
+    <main class="site-folio">
+        <p class="translation-note">Traducción preliminar, pendiente de revisión humana. (vista previa)</p>
 
         <div class="shell article-shell manual-article rhyme-field-guide">
           <div class="manual-toolbar">
@@ -44,198 +47,63 @@
           <article aria-labelledby="page-title">
             <header class="article-head"><h1 id="page-title" tabindex="-1">Lleva el sonido al interior del verso</h1>
                 <p class="deck">Coloca el eco antes del final del verso y escucha dónde vuelve a sonar.</p></header>
-            <div class="method-intro"><p>En Muse Atlas, abre Rhyme, elige Practise y busca el método por su nombre en inglés. Lee Example 1 y prueba el recurso con tus propias palabras.</p><p>Lee las dos versiones en voz alta. Cada primer borrador se escribió para este manual. La segunda versión es el ejemplo en inglés de la ficha de Muse Atlas. Fíjate en qué podrías cambiar en tu propia estrofa.</p></div>
-            <nav class="method-menu method-cues" aria-labelledby="choose-method">
+            <nav class="method-menu" aria-labelledby="choose-method">
                 <h2 id="choose-method" tabindex="-1">Elige un método</h2>
-                <ul role="list"><li><a href="#method-internal-rhyme"><span class="cue-title">Rima interna</span>
-        <span class="cue-purpose">Dos palabras riman dentro de un verso</span>
-        <span class="cue-excerpt"><q lang="en">awake and take</q></span></a></li><li><a href="#method-internal-echoing"><span class="cue-title">Ecos internos</span>
-        <span class="cue-purpose">Una vocal recorre varias palabras</span>
-        <span class="cue-excerpt"><q lang="en">green fields sleeping</q></span></a></li><li><a href="#method-internal-rhyme-sound-echo"><span class="cue-title">Rima interna o eco sonoro</span>
-        <span class="cue-purpose">Repite un sonido como un golpe de tambor</span>
-        <span class="cue-excerpt"><q lang="en">drum, come, drum</q></span></a></li><li><a href="#method-clustered-internal-rhyme"><span class="cue-title">Grupo de rimas internas</span>
-        <span class="cue-purpose">Tres verbos riman uno tras otro</span>
-        <span class="cue-excerpt"><q lang="en">I slip, I trip, I grip</q></span></a></li><li><a href="#method-chain-internal-rhyme"><span class="cue-title">Cadena de rimas internas</span>
-        <span class="cue-purpose">Lleva la rima final al verso siguiente y repite el recurso</span>
-        <span class="cue-excerpt"><q lang="en">yard</q> · <q lang="en">guard has hard</q></span></a></li><li><a href="#method-cross-line-internal-rhyme"><span class="cue-title">Rima interna entre versos</span>
-        <span class="cue-purpose">Haz eco del principio del verso anterior</span>
-        <span class="cue-excerpt"><q lang="en">small bell</q> · <q lang="en">tall shelves</q></span></a></li><li><a href="#method-end-internal-hybrid-rhyme"><span class="cue-title">Rima entre el final de un verso y el interior de otro</span>
-        <span class="cue-purpose">Responde a la rima final al principio del verso siguiente</span>
-        <span class="cue-excerpt"><q lang="en">gate</q> · <q lang="en">Too late</q></span></a></li><li><a href="#method-multisyllabic-clustering"><span class="cue-title">Grupo de rimas multisilábicas</span>
-        <span class="cue-purpose">Haz sonar el eco de dos sílabas a la vez</span>
-        <span class="cue-excerpt"><q lang="en">Picking at the paper</q> · <q lang="en">sticking to the taper</q></span></a></li><li><a href="#method-internal-echo-closure"><span class="cue-title">Cierre con eco interno</span>
-        <span class="cue-purpose">Responde a una rima interior al final del verso</span>
-        <span class="cue-excerpt"><q lang="en">slow, I know</q></span></a></li><li><a href="#method-internal-sound-echo"><span class="cue-title">Eco sonoro interno</span>
-        <span class="cue-purpose">Escucha la vocal breve que rodea las dos palabras que riman</span>
-        <span class="cue-excerpt"><q lang="en">ditch and pitch it quick</q></span></a></li></ul></nav>
+                <ul role="list"><li><a href="#method-internal-rhyme">Rima interna</a></li><li><a href="#method-internal-echoing">Ecos internos</a></li><li><a href="#method-internal-rhyme-sound-echo">Rima interna o eco sonoro</a></li><li><a href="#method-clustered-internal-rhyme">Grupo de rimas internas</a></li><li><a href="#method-chain-internal-rhyme">Cadena de rimas internas</a></li><li><a href="#method-cross-line-internal-rhyme">Rima interna entre versos</a></li><li><a href="#method-end-internal-hybrid-rhyme">Rima entre el final de un verso y el interior de otro</a></li><li><a href="#method-multisyllabic-clustering">Grupo de rimas multisilábicas</a></li><li><a href="#method-internal-echo-closure">Cierre con eco interno</a></li><li><a href="#method-internal-sound-echo">Eco sonoro interno</a></li></ul></nav>
             <section class="method-lesson" data-rhyme-method="internal-rhyme" aria-labelledby="method-internal-rhyme">
         <h2 id="method-internal-rhyme" tabindex="-1">Rima interna</h2>
-        <p class="method-choice">Nombre en la aplicación · <span lang="en">Internal rhyme</span></p>
+
         <p>Coloca dos palabras que rimen dentro de un verso. Deja sitio después de la segunda.</p>
-        <div class="method-pair"><div class="method-version"><h3>Primer borrador</h3>
-          <div class="method-lines method-before" lang="en">I remain awake and choose the long road home.
-The rain strikes clearly on the glass.</div></div><div class="method-version"><h3>Ejemplo de la ficha de práctica</h3>
-          <div class="method-lines method-after" lang="en">I stay awake and take the slow way home.
-The rain is plain against the glass.</div></div></div>
-        <p class="step-purpose"><strong>Qué cambia.</strong> <span class="method-change">La revisión hace circular «stay/awake/take/way» por el primer verso y «rain/plain» por el segundo, antes de los finales «home» y «glass». Los ecos mueven cada frase desde dentro, sin cargar todo el efecto en el final.</span></p>
-        <div class="method-pair method-photos"><div data-method-version="before"><figure class="manual-shot" style="--shot-width: 1198px">
-        <img src="/assets/rhyme-drafts/internal-rhyme.png" width="1198" height="928" alt="El borrador y el ejemplo de la ficha en Write · Internal rhyme" loading="lazy" decoding="async">
-        <figcaption>El borrador y el ejemplo de la ficha en Write · Internal rhyme <a href="/assets/rhyme-drafts/internal-rhyme.png">Abrir la captura a tamaño completo · Primer borrador · Rima interna <span aria-hidden="true">↗</span></a></figcaption></figure></div><div data-method-version="after"><figure class="manual-shot" style="--shot-width: 1053px">
-        <img src="/assets/identity/practice/internal-rhyme.png" width="1053" height="407" alt="Example 1 en la ficha de práctica de Muse Atlas · Internal rhyme" loading="lazy" decoding="async">
-        <figcaption>Example 1 en la ficha de práctica de Muse Atlas · Internal rhyme <a href="/assets/identity/practice/internal-rhyme.png">Abrir la captura a tamaño completo · Ejemplo de la ficha de práctica · Rima interna <span aria-hidden="true">↗</span></a></figcaption></figure></div></div>
         <div class="method-actions"><a href="/muse-atlas/es/rhyme-library/#method-internal-rhyme">Ver esta ficha en la biblioteca de rimas</a>
         <a href="#choose-method">Elegir otro método</a></div></section><section class="method-lesson" data-rhyme-method="internal-echoing" aria-labelledby="method-internal-echoing">
         <h2 id="method-internal-echoing" tabindex="-1">Ecos internos</h2>
-        <p class="method-choice">Nombre en la aplicación · <span lang="en">Internal echoing</span></p>
+
         <p>Repite una vocal o una consonante dentro de los versos. Los finales pueden quedar libres.</p>
-        <div class="method-pair"><div class="method-version"><h3>Primer borrador</h3>
-          <div class="method-lines method-before" lang="en">We depart while the fields sleep under the hot sun.
-A soft wind at dusk rests against the skin.</div></div><div class="method-version"><h3>Ejemplo de la ficha de práctica</h3>
-          <div class="method-lines method-after" lang="en">We leave the green fields sleeping in the heat.
-The evening breeze is easy on the skin.</div></div></div>
-        <p class="step-purpose"><strong>Qué cambia.</strong> <span class="method-change">La revisión enhebra la vocal larga /iː/ en «leave/green/fields/sleeping/heat» y de nuevo en «evening/breeze/easy». Como «heat» y «skin» no tienen que rimar, la atención queda en el eco vocálico interior.</span></p>
-        <div class="method-pair method-photos"><div data-method-version="before"><figure class="manual-shot" style="--shot-width: 1198px">
-        <img src="/assets/rhyme-drafts/internal-echoing.png" width="1198" height="898" alt="El borrador y el ejemplo de la ficha en Write · Internal echoing" loading="lazy" decoding="async">
-        <figcaption>El borrador y el ejemplo de la ficha en Write · Internal echoing <a href="/assets/rhyme-drafts/internal-echoing.png">Abrir la captura a tamaño completo · Primer borrador · Ecos internos <span aria-hidden="true">↗</span></a></figcaption></figure></div><div data-method-version="after"><figure class="manual-shot" style="--shot-width: 1053px">
-        <img src="/assets/identity/practice/internal-echoing.png" width="1053" height="443" alt="Example 1 en la ficha de práctica de Muse Atlas · Internal echoing" loading="lazy" decoding="async">
-        <figcaption>Example 1 en la ficha de práctica de Muse Atlas · Internal echoing <a href="/assets/identity/practice/internal-echoing.png">Abrir la captura a tamaño completo · Ejemplo de la ficha de práctica · Ecos internos <span aria-hidden="true">↗</span></a></figcaption></figure></div></div>
         <div class="method-actions"><a href="/muse-atlas/es/rhyme-library/#method-internal-echoing">Ver esta ficha en la biblioteca de rimas</a>
         <a href="#choose-method">Elegir otro método</a></div></section><section class="method-lesson" data-rhyme-method="internal-rhyme-sound-echo" aria-labelledby="method-internal-rhyme-sound-echo">
         <h2 id="method-internal-rhyme-sound-echo" tabindex="-1">Rima interna o eco sonoro</h2>
-        <p class="method-choice">Nombre en la aplicación · <span lang="en">Internal rhyme / sound echo</span></p>
+
         <p>Dale pulso al interior del verso con un sonido repetido. Deja libre la última palabra.</p>
-        <div class="method-pair"><div class="method-version"><h3>Primer borrador</h3>
-          <div class="method-lines method-before" lang="en">Strike the drum until the earth vibrates.
-Hands hit the hide while the metal rattles.</div></div><div class="method-version"><h3>Ejemplo de la ficha de práctica</h3>
-          <div class="method-lines method-after" lang="en">Beat the drum, come, drum it till the ground is humming.
-Hands on the skin, the thin tin rattling.</div></div></div>
-        <p class="step-purpose"><strong>Qué cambia.</strong> <span class="method-change">La revisión pulsa con «drum/come/drum» antes de caer libremente en «humming», y agrupa «skin/thin/tin» dentro del verso siguiente antes de «rattling». Los ecos interiores sostienen la percusión aunque las dos palabras finales no rimen.</span></p>
-        <div class="method-pair method-photos"><div data-method-version="before"><figure class="manual-shot" style="--shot-width: 1198px">
-        <img src="/assets/rhyme-drafts/internal-rhyme-sound-echo.png" width="1198" height="928" alt="El borrador y el ejemplo de la ficha en Write · Internal rhyme / sound echo" loading="lazy" decoding="async">
-        <figcaption>El borrador y el ejemplo de la ficha en Write · Internal rhyme / sound echo <a href="/assets/rhyme-drafts/internal-rhyme-sound-echo.png">Abrir la captura a tamaño completo · Primer borrador · Rima interna o eco sonoro <span aria-hidden="true">↗</span></a></figcaption></figure></div><div data-method-version="after"><figure class="manual-shot" style="--shot-width: 1053px">
-        <img src="/assets/identity/practice/internal-rhyme-sound-echo.png" width="1053" height="443" alt="Example 1 en la ficha de práctica de Muse Atlas · Internal rhyme / sound echo" loading="lazy" decoding="async">
-        <figcaption>Example 1 en la ficha de práctica de Muse Atlas · Internal rhyme / sound echo <a href="/assets/identity/practice/internal-rhyme-sound-echo.png">Abrir la captura a tamaño completo · Ejemplo de la ficha de práctica · Rima interna o eco sonoro <span aria-hidden="true">↗</span></a></figcaption></figure></div></div>
         <div class="method-actions"><a href="/muse-atlas/es/rhyme-library/#method-internal-rhyme-sound-echo">Ver esta ficha en la biblioteca de rimas</a>
         <a href="#choose-method">Elegir otro método</a></div></section><section class="method-lesson" data-rhyme-method="clustered-internal-rhyme" aria-labelledby="method-clustered-internal-rhyme">
         <h2 id="method-clustered-internal-rhyme" tabindex="-1">Grupo de rimas internas</h2>
-        <p class="method-choice">Nombre en la aplicación · <span lang="en">clustered internal rhyme</span></p>
+
         <p>Acerca tres palabras que rimen dentro de un verso. Comprueba dónde necesitas respirar.</p>
-        <div class="method-pair"><div class="method-version"><h3>Primer borrador</h3>
-          <div class="method-lines method-before" lang="en">I lose my footing, stumble, catch the rail, and swing.
-The stair is wet, and there is no light.</div></div><div class="method-version"><h3>Ejemplo de la ficha de práctica</h3>
-          <div class="method-lines method-after" lang="en">I slip, I trip, I grip the rail and swing.
-The step is wet; the light is gone.</div></div></div>
-        <p class="step-purpose"><strong>Qué cambia.</strong> <span class="method-change">«Slip», «trip» y «grip» riman y llegan casi seguidas al comienzo del verso. Lee la serie de un tirón y prueba a tomar aire después del último tropiezo.</span></p>
-        <div class="method-pair method-photos"><div data-method-version="before"><figure class="manual-shot" style="--shot-width: 1198px">
-        <img src="/assets/rhyme-drafts/clustered-internal-rhyme.png" width="1198" height="912" alt="El borrador y el ejemplo de la ficha en Write · clustered internal rhyme" loading="lazy" decoding="async">
-        <figcaption>El borrador y el ejemplo de la ficha en Write · clustered internal rhyme <a href="/assets/rhyme-drafts/clustered-internal-rhyme.png">Abrir la captura a tamaño completo · Primer borrador · Grupo de rimas internas <span aria-hidden="true">↗</span></a></figcaption></figure></div><div data-method-version="after"><figure class="manual-shot" style="--shot-width: 1053px">
-        <img src="/assets/identity/practice/clustered-internal-rhyme.png" width="1053" height="443" alt="Example 1 en la ficha de práctica de Muse Atlas · clustered internal rhyme" loading="lazy" decoding="async">
-        <figcaption>Example 1 en la ficha de práctica de Muse Atlas · clustered internal rhyme <a href="/assets/identity/practice/clustered-internal-rhyme.png">Abrir la captura a tamaño completo · Ejemplo de la ficha de práctica · Grupo de rimas internas <span aria-hidden="true">↗</span></a></figcaption></figure></div></div>
         <div class="method-actions"><a href="/muse-atlas/es/rhyme-library/#method-clustered-internal-rhyme">Ver esta ficha en la biblioteca de rimas</a>
         <a href="#choose-method">Elegir otro método</a></div></section><section class="method-lesson" data-rhyme-method="chain-internal-rhyme" aria-labelledby="method-chain-internal-rhyme">
         <h2 id="method-chain-internal-rhyme" tabindex="-1">Cadena de rimas internas</h2>
-        <p class="method-choice">Nombre en la aplicación · <span lang="en">chain internal rhyme</span></p>
+
         <p>Lleva un sonido interno al verso siguiente. Introduce allí otro sonido que pase al próximo.</p>
-        <div class="method-pair"><div class="method-version"><h3>Primer borrador</h3>
-          <div class="method-lines method-before" lang="en">The delayed train stands next to the yard.
-A guard brings difficult news beside the track.
-Pale smoke hangs like a sail over the sheds.</div></div><div class="method-version"><h3>Ejemplo de la ficha de práctica</h3>
-          <div class="method-lines method-after" lang="en">The late train waits beside the yard.
-The guard has hard news at the rail.
-A pale sail of smoke above the sheds.</div></div></div>
-        <p class="step-purpose"><strong>Qué cambia.</strong> <span class="method-change">«Late», «train» y «waits» comparten una vocal. «Rail» la retoma al final del segundo verso y «pale/sail» la repiten al comienzo del tercero. El segundo también recoge la rima de «yard» en «guard/hard».</span></p>
-        <div class="method-pair method-photos"><div data-method-version="before"><figure class="manual-shot" style="--shot-width: 1198px">
-        <img src="/assets/rhyme-drafts/chain-internal-rhyme.png" width="1198" height="1120" alt="El borrador y el ejemplo de la ficha en Write · chain internal rhyme" loading="lazy" decoding="async">
-        <figcaption>El borrador y el ejemplo de la ficha en Write · chain internal rhyme <a href="/assets/rhyme-drafts/chain-internal-rhyme.png">Abrir la captura a tamaño completo · Primer borrador · Cadena de rimas internas <span aria-hidden="true">↗</span></a></figcaption></figure></div><div data-method-version="after"><figure class="manual-shot" style="--shot-width: 1053px">
-        <img src="/assets/identity/practice/chain-internal-rhyme.png" width="1053" height="488" alt="Example 1 en la ficha de práctica de Muse Atlas · chain internal rhyme" loading="lazy" decoding="async">
-        <figcaption>Example 1 en la ficha de práctica de Muse Atlas · chain internal rhyme <a href="/assets/identity/practice/chain-internal-rhyme.png">Abrir la captura a tamaño completo · Ejemplo de la ficha de práctica · Cadena de rimas internas <span aria-hidden="true">↗</span></a></figcaption></figure></div></div>
         <div class="method-actions"><a href="/muse-atlas/es/rhyme-library/#method-chain-internal-rhyme">Ver esta ficha en la biblioteca de rimas</a>
         <a href="#choose-method">Elegir otro método</a></div></section><section class="method-lesson" data-rhyme-method="cross-line-internal-rhyme" aria-labelledby="method-cross-line-internal-rhyme">
         <h2 id="method-cross-line-internal-rhyme" tabindex="-1">Rima interna entre versos</h2>
-        <p class="method-choice">Nombre en la aplicación · <span lang="en">cross-line internal rhyme</span></p>
+
         <p>Coloca las palabras que riman en una posición parecida dentro de dos versos seguidos.</p>
-        <div class="method-pair"><div class="method-version"><h3>Primer borrador</h3>
-          <div class="method-lines method-before" lang="en">A little bell rang inside the shop door.
-The high shelves moved as the lorry went by.</div></div><div class="method-version"><h3>Ejemplo de la ficha de práctica</h3>
-          <div class="method-lines method-after" lang="en">A small bell in the shop door rang.
-The tall shelves shook when the lorry passed.</div></div></div>
-        <p class="step-purpose"><strong>Qué cambia.</strong> <span class="method-change">La revisión coloca “small” y “tall” en posiciones iniciales equivalentes de líneas contiguas; así la rima cruza el interior del par sin perder la campana, los estantes ni el camión.</span></p>
-        <div class="method-pair method-photos"><div data-method-version="before"><figure class="manual-shot" style="--shot-width: 1198px">
-        <img src="/assets/rhyme-drafts/cross-line-internal-rhyme.png" width="1198" height="884" alt="El borrador y el ejemplo de la ficha en Write · cross-line internal rhyme" loading="lazy" decoding="async">
-        <figcaption>El borrador y el ejemplo de la ficha en Write · cross-line internal rhyme <a href="/assets/rhyme-drafts/cross-line-internal-rhyme.png">Abrir la captura a tamaño completo · Primer borrador · Rima interna entre versos <span aria-hidden="true">↗</span></a></figcaption></figure></div><div data-method-version="after"><figure class="manual-shot" style="--shot-width: 1053px">
-        <img src="/assets/identity/practice/cross-line-internal-rhyme.png" width="1053" height="443" alt="Example 1 en la ficha de práctica de Muse Atlas · cross-line internal rhyme" loading="lazy" decoding="async">
-        <figcaption>Example 1 en la ficha de práctica de Muse Atlas · cross-line internal rhyme <a href="/assets/identity/practice/cross-line-internal-rhyme.png">Abrir la captura a tamaño completo · Ejemplo de la ficha de práctica · Rima interna entre versos <span aria-hidden="true">↗</span></a></figcaption></figure></div></div>
         <div class="method-actions"><a href="/muse-atlas/es/rhyme-library/#method-cross-line-internal-rhyme">Ver esta ficha en la biblioteca de rimas</a>
         <a href="#choose-method">Elegir otro método</a></div></section><section class="method-lesson" data-rhyme-method="end-internal-hybrid-rhyme" aria-labelledby="method-end-internal-hybrid-rhyme">
         <h2 id="method-end-internal-hybrid-rhyme" tabindex="-1">Rima entre el final de un verso y el interior de otro</h2>
-        <p class="method-choice">Nombre en la aplicación · <span lang="en">end-internal hybrid rhyme</span></p>
+
         <p>Haz que el final de un verso encuentre su rima dentro del siguiente. Prueba también el recorrido inverso.</p>
-        <div class="method-pair"><div class="method-version"><h3>Primer borrador</h3>
-          <div class="method-lines method-before" lang="en">I left the keys, then fastened the gate.
-On the step I knew I had waited too long.</div></div><div class="method-version"><h3>Ejemplo de la ficha de práctica</h3>
-          <div class="method-lines method-after" lang="en">I left the keys and locked the gate.
-Too late, I knew it on the step.</div></div></div>
-        <p class="step-purpose"><strong>Qué cambia.</strong> <span class="method-change">«Gate» cierra el primer verso. «Late» recoge esa rima cerca del comienzo del segundo, mucho antes de que llegue a «step».</span></p>
-        <div class="method-pair method-photos"><div data-method-version="before"><figure class="manual-shot" style="--shot-width: 1198px">
-        <img src="/assets/rhyme-drafts/end-internal-hybrid-rhyme.png" width="1198" height="912" alt="El borrador y el ejemplo de la ficha en Write · end-internal hybrid rhyme" loading="lazy" decoding="async">
-        <figcaption>El borrador y el ejemplo de la ficha en Write · end-internal hybrid rhyme <a href="/assets/rhyme-drafts/end-internal-hybrid-rhyme.png">Abrir la captura a tamaño completo · Primer borrador · Rima entre el final de un verso y el interior de otro <span aria-hidden="true">↗</span></a></figcaption></figure></div><div data-method-version="after"><figure class="manual-shot" style="--shot-width: 1053px">
-        <img src="/assets/identity/practice/end-internal-hybrid-rhyme.png" width="1053" height="443" alt="Example 1 en la ficha de práctica de Muse Atlas · end-internal hybrid rhyme" loading="lazy" decoding="async">
-        <figcaption>Example 1 en la ficha de práctica de Muse Atlas · end-internal hybrid rhyme <a href="/assets/identity/practice/end-internal-hybrid-rhyme.png">Abrir la captura a tamaño completo · Ejemplo de la ficha de práctica · Rima entre el final de un verso y el interior de otro <span aria-hidden="true">↗</span></a></figcaption></figure></div></div>
         <div class="method-actions"><a href="/muse-atlas/es/rhyme-library/#method-end-internal-hybrid-rhyme">Ver esta ficha en la biblioteca de rimas</a>
         <a href="#choose-method">Elegir otro método</a></div></section><section class="method-lesson" data-rhyme-method="multisyllabic-clustering" aria-labelledby="method-multisyllabic-clustering">
         <h2 id="method-multisyllabic-clustering" tabindex="-1">Grupo de rimas multisilábicas</h2>
-        <p class="method-choice">Nombre en la aplicación · <span lang="en">multisyllabic clustering</span></p>
+
         <p>Acerca varias rimas de dos o más sílabas. Pruébalas en tres versos seguidos.</p>
-        <div class="method-pair"><div class="method-version"><h3>Primer borrador</h3>
-          <div class="method-lines method-before" lang="en">I pick at the sheet,
-I cling to the candle,
-I kick through the mist.</div></div><div class="method-version"><h3>Ejemplo de la ficha de práctica</h3>
-          <div class="method-lines method-after" lang="en">Picking at the paper,
-sticking to the taper,
-kicking at the vapour.</div></div></div>
-        <p class="step-purpose"><strong>Qué cambia.</strong> <span class="method-change">La revisión agrupa “Picking/sticking/kicking” con “paper/taper/vapour” a lo largo de tres líneas seguidas; así dos familias sonoras repetidas aparecen muy juntas y no solo al final.</span></p>
-        <div class="method-pair method-photos"><div data-method-version="before"><figure class="manual-shot" style="--shot-width: 1198px">
-        <img src="/assets/rhyme-drafts/multisyllabic-clustering.png" width="1198" height="1104" alt="El borrador y el ejemplo de la ficha en Write · multisyllabic clustering" loading="lazy" decoding="async">
-        <figcaption>El borrador y el ejemplo de la ficha en Write · multisyllabic clustering <a href="/assets/rhyme-drafts/multisyllabic-clustering.png">Abrir la captura a tamaño completo · Primer borrador · Grupo de rimas multisilábicas <span aria-hidden="true">↗</span></a></figcaption></figure></div><div data-method-version="after"><figure class="manual-shot" style="--shot-width: 1053px">
-        <img src="/assets/identity/practice/multisyllabic-clustering.png" width="1053" height="488" alt="Example 1 en la ficha de práctica de Muse Atlas · multisyllabic clustering" loading="lazy" decoding="async">
-        <figcaption>Example 1 en la ficha de práctica de Muse Atlas · multisyllabic clustering <a href="/assets/identity/practice/multisyllabic-clustering.png">Abrir la captura a tamaño completo · Ejemplo de la ficha de práctica · Grupo de rimas multisilábicas <span aria-hidden="true">↗</span></a></figcaption></figure></div></div>
         <div class="method-actions"><a href="/muse-atlas/es/rhyme-library/#method-multisyllabic-clustering">Ver esta ficha en la biblioteca de rimas</a>
         <a href="#choose-method">Elegir otro método</a></div></section><section class="method-lesson" data-rhyme-method="internal-echo-closure" aria-labelledby="method-internal-echo-closure">
         <h2 id="method-internal-echo-closure" tabindex="-1">Cierre con eco interno</h2>
-        <p class="method-choice">Nombre en la aplicación · <span lang="en">internal echo closure</span></p>
+
         <p>Haz que la última palabra del verso responda a un sonido que ya apareció dentro de ese verso.</p>
-        <div class="method-pair"><div class="method-version"><h3>Primer borrador</h3>
-          <div class="method-lines method-before" lang="en">I know that the boat moves slowly.
-They tell me the wind feels cold.</div></div><div class="method-version"><h3>Ejemplo de la ficha de práctica</h3>
-          <div class="method-lines method-after" lang="en">The boat is slow, I know.
-The wind is cold; I&#x27;m told.</div></div></div>
-        <p class="step-purpose"><strong>Qué cambia.</strong> <span class="method-change">La revisión coloca la señal sonora antes de cada final —“slow” antes de “know”, “cold” antes de “told”—; así cada línea se responde a sí misma al cerrar, sin depender de la contigua.</span></p>
-        <div class="method-pair method-photos"><div data-method-version="before"><figure class="manual-shot" style="--shot-width: 1198px">
-        <img src="/assets/rhyme-drafts/internal-echo-closure.png" width="1198" height="898" alt="El borrador y el ejemplo de la ficha en Write · internal echo closure" loading="lazy" decoding="async">
-        <figcaption>El borrador y el ejemplo de la ficha en Write · internal echo closure <a href="/assets/rhyme-drafts/internal-echo-closure.png">Abrir la captura a tamaño completo · Primer borrador · Cierre con eco interno <span aria-hidden="true">↗</span></a></figcaption></figure></div><div data-method-version="after"><figure class="manual-shot" style="--shot-width: 1053px">
-        <img src="/assets/identity/practice/internal-echo-closure.png" width="1053" height="443" alt="Example 1 en la ficha de práctica de Muse Atlas · internal echo closure" loading="lazy" decoding="async">
-        <figcaption>Example 1 en la ficha de práctica de Muse Atlas · internal echo closure <a href="/assets/identity/practice/internal-echo-closure.png">Abrir la captura a tamaño completo · Ejemplo de la ficha de práctica · Cierre con eco interno <span aria-hidden="true">↗</span></a></figcaption></figure></div></div>
         <div class="method-actions"><a href="/muse-atlas/es/rhyme-library/#method-internal-echo-closure">Ver esta ficha en la biblioteca de rimas</a>
         <a href="#choose-method">Elegir otro método</a></div></section><section class="method-lesson" data-rhyme-method="internal-sound-echo" aria-labelledby="method-internal-sound-echo">
         <h2 id="method-internal-sound-echo" tabindex="-1">Eco sonoro interno</h2>
-        <p class="method-choice">Nombre en la aplicación · <span lang="en">internal sound echo</span></p>
+
         <p>Reparte una vocal, una consonante o una rima breve dentro del verso para darle pulso.</p>
-        <div class="method-pair"><div class="method-version"><h3>Primer borrador</h3>
-          <div class="method-lines method-before" lang="en">Cut the trench and line it fast.
-Carry the water higher each time.</div></div><div class="method-version"><h3>Ejemplo de la ficha de práctica</h3>
-          <div class="method-lines method-after" lang="en">Dig the ditch and pitch it quick.
-Haul the water, taller, taller.</div></div></div>
-        <p class="step-purpose"><strong>Qué cambia.</strong> <span class="method-change">La revisión concentra en la primera línea la i breve y los finales secos de «Dig», «ditch», «pitch» y «quick», y después enlaza el sonido abierto de «water» con «taller» repetido. Los ecos crean pulso dentro de las líneas, no solo en la rima final.</span></p>
-        <div class="method-pair method-photos"><div data-method-version="before"><figure class="manual-shot" style="--shot-width: 1198px">
-        <img src="/assets/rhyme-drafts/internal-sound-echo.png" width="1198" height="884" alt="El borrador y el ejemplo de la ficha en Write · internal sound echo" loading="lazy" decoding="async">
-        <figcaption>El borrador y el ejemplo de la ficha en Write · internal sound echo <a href="/assets/rhyme-drafts/internal-sound-echo.png">Abrir la captura a tamaño completo · Primer borrador · Eco sonoro interno <span aria-hidden="true">↗</span></a></figcaption></figure></div><div data-method-version="after"><figure class="manual-shot" style="--shot-width: 1053px">
-        <img src="/assets/identity/practice/internal-sound-echo.png" width="1053" height="443" alt="Example 1 en la ficha de práctica de Muse Atlas · internal sound echo" loading="lazy" decoding="async">
-        <figcaption>Example 1 en la ficha de práctica de Muse Atlas · internal sound echo <a href="/assets/identity/practice/internal-sound-echo.png">Abrir la captura a tamaño completo · Ejemplo de la ficha de práctica · Eco sonoro interno <span aria-hidden="true">↗</span></a></figcaption></figure></div></div>
         <div class="method-actions"><a href="/muse-atlas/es/rhyme-library/#method-internal-sound-echo">Ver esta ficha en la biblioteca de rimas</a>
         <a href="#choose-method">Elegir otro método</a></div></section>
             <nav class="method-more" aria-label="Explorar otro objetivo">
                 <a href="/manual/es/rhyme/#methods">← Explorar otro objetivo</a>
-                <a href="/muse-atlas/es/rhyme-library/#verse-workshop">Prueba dos lecturas de tu estrofa <span aria-hidden="true">↗</span></a>
+                <a href="/muse-atlas/es/rhyme-library/#verse-workshop">Prueba dos lecturas de tu estrofa</a>
             </nav></article></div>
     </main>
     <footer class="site-footer">
@@ -243,6 +111,8 @@ Haul the water, taller, taller.</div></div></div>
             <a class="brand" href="/muse-atlas/es/"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>Muse Atlas</span></a>
             <nav aria-label="Navegación del pie de página">
                 <a href="/es/">Signalspan</a>
+                <a href="/muse-atlas/es/">Inicio</a>
+                <a href="/muse-atlas/es/exercises/">Ejercicios</a>
                 <a href="/manual/es/">Manual de uso</a>
                 <a href="/blog/" hreflang="en">Blog (en inglés)</a>
             </nav>

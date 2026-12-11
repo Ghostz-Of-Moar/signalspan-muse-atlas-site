@@ -2,17 +2,19 @@
 <html lang="es">
 <head>
     <meta charset="utf-8">
-    <meta name="color-scheme" content="dark">
+    <meta name="color-scheme" content="dark light">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="text-scale" content="scale">
-    <meta name="theme-color" content="#14120f">
+    <meta name="theme-color" content="#1a1524" media="(prefers-color-scheme: dark)">
+    <meta name="theme-color" content="#f4f2f7" media="(prefers-color-scheme: light)">
+    <link rel="expect" href="#page-title" blocking="render" media="(prefers-reduced-motion: no-preference)">
     <title>Encuentra un punto de partida en las bibliotecas · Muse Atlas</title>
-    <meta name="description" content="Busca la fuente de un fragmento y escribe una imagen de tu propia escena. Prueba con un dicho cuando una pregunta te dé más juego que una cita. En los dos últimos pasos, una lección sobre estribillos y una progresión de acordes te ayudan a decidir dónde darle más peso al verso.">
+    <meta name="description" content="Busca la fuente de un fragmento y escribe una imagen de tu propia escena. Prueba una lección sobre estribillos cuando quieras que vuelva un verso.">
     <link rel="canonical" href="https://signalspan.app/manual/es/libraries/">
     <meta property="og:site_name" content="Muse Atlas">
     <meta property="og:type" content="article">
     <meta property="og:title" content="Encuentra un punto de partida en las bibliotecas · Muse Atlas">
-    <meta property="og:description" content="Busca la fuente de un fragmento y escribe una imagen de tu propia escena. Prueba con un dicho cuando una pregunta te dé más juego que una cita. En los dos últimos pasos, una lección sobre estribillos y una progresión de acordes te ayudan a decidir dónde darle más peso al verso.">
+    <meta property="og:description" content="Busca la fuente de un fragmento y escribe una imagen de tu propia escena. Prueba una lección sobre estribillos cuando quieras que vuelva un verso.">
     <meta property="og:url" content="https://signalspan.app/manual/es/libraries/">
     <meta property="og:image" content="https://signalspan.app/assets/recording-desk.webp">
     <meta property="og:image:alt" content="A cassette and loose magnetic tape on a dark recording desk">
@@ -22,7 +24,7 @@
     <link rel="alternate" hreflang="x-default" href="https://signalspan.app/manual/libraries/">
     <link rel="icon" type="image/png" href="/assets/favicon.png">
     <link rel="stylesheet" href="/styles.css">
-
+    <link rel="stylesheet" href="/identity.css">
     <link rel="stylesheet" href="/handbook.css">
 </head>
 <body>
@@ -30,11 +32,12 @@
     <header class="site-header">
         <div class="shell header-inner">
             <a class="brand" href="/muse-atlas/es/"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>Muse Atlas</span></a>
-            <nav class="product-navigation" aria-label="Navegación principal"><a class="nav-link" href="/muse-atlas/es/">Presentación</a><a class="nav-link" href="/muse-atlas/es/exercises/">Ejercicios</a><a class="nav-link is-active" href="/manual/es/" aria-current="location">Manual</a><a class="nav-link" href="/blog/" hreflang="en">Blog (en inglés)</a></nav>
+            <nav aria-label="Navegación principal"><a class="nav-link" href="/muse-atlas/es/">Inicio</a><a class="nav-link" href="/muse-atlas/es/exercises/">Ejercicios</a><a class="nav-link is-active" href="/manual/es/">Manual de uso</a><a class="nav-link" href="/blog/" hreflang="en">Blog (en inglés)</a></nav>
         </div>
+
     </header>
-    <div class="product-context"><div class="shell"><strong>Manual</strong><span>Lee este capítulo con Muse Atlas abierto en tu Mac para conocer los controles y seguir los pasos con un borrador.</span></div></div>
-    <main>
+    <main class="site-folio">
+
 
         <div class="shell article-shell manual-article">
             <div class="manual-toolbar">
@@ -43,11 +46,12 @@
             <article data-manual-chapter="libraries" aria-labelledby="page-title">
                 <header class="article-head">
                     <h1 id="page-title" tabindex="-1">Encuentra un punto de partida en las bibliotecas</h1>
-                    <p class="deck">Busca la fuente de un fragmento y escribe una imagen de tu propia escena. Prueba con un dicho cuando una pregunta te dé más juego que una cita. En los dos últimos pasos, una lección sobre estribillos y una progresión de acordes te ayudan a decidir dónde darle más peso al verso.</p>
+                    <p class="deck">Busca la fuente de un fragmento y escribe una imagen de tu propia escena. Prueba una lección sobre estribillos cuando quieras que vuelva un verso.</p>
                     <p class="manual-scope">Las capturas muestran la aplicación para Mac en inglés. Las instrucciones conservan los nombres de los controles que verás en pantalla.</p>
-                    <p class="translation-note">Traducción preliminar, pendiente de revisión humana.</p></header>
+                    <p class="translation-note">Traducción preliminar, pendiente de revisión humana. (vista previa)</p></header>
+
                 <div class="article-layout"><nav class="toc" aria-label="En esta página">
-        <p class="eyebrow">En esta página</p><ul><li><a href="#locate-the-fragment">Busca un verso y su fuente</a></li><li><a href="#write-beside-the-source">Escribe tu propia imagen junto al fragmento</a></li><li><a href="#start-with-a-question">Busca una pregunta para quien habla</a></li><li><a href="#keep-a-writing-plan">Lleva la pregunta a una sección</a></li><li><a href="#build-a-scene-from-two-ideas">Reúne dos ideas en una escena</a></li><li><a href="#consult-an-almanac-lesson">Usa una lección del almanaque para proteger un estribillo</a></li><li><a href="#read-a-chord-progression">Prueba una secuencia de acordes con tu verso</a></li><li><a href="#exercise">Pruébalo con tus propias palabras</a></li></ul>
+        <p class="eyebrow">En esta página</p><ul><li><a href="#locate-the-fragment">Busca un verso y su fuente</a></li><li><a href="#write-beside-the-source">Escribe tu propia imagen junto al fragmento</a></li><li><a href="#consult-an-almanac-lesson">Usa una lección del almanaque para proteger un estribillo</a></li><li><a href="#exercise">Pruébalo con tus propias palabras</a></li></ul>
     </nav>
                     <div class="prose"><section data-manual-step="locate-the-fragment" aria-labelledby="locate-the-fragment">
             <h2 id="locate-the-fragment" tabindex="-1">Busca un verso y su fuente</h2>
@@ -55,52 +59,24 @@
             <p class="step-purpose"><strong>Por qué te ayuda.</strong> Fíjate en el verbo. El viento sacude algo tan pequeño que podría dañarlo. Busca en tu día un gesto o un objeto que corra un riesgo parecido.</p>
             <figure class="manual-shot" style="--shot-width: 1054px">
         <img src="/assets/identity/entry-sonnet-source.png" width="1054" height="109" alt="Un resultado de Books muestra el verso sobre los brotes de mayo y su referencia, Sonnet 18.3." loading="lazy" decoding="async">
-        <figcaption><span aria-hidden="true">Un resultado de Books muestra el verso sobre los brotes de mayo y su referencia, Sonnet 18.3.</span> <a href="/assets/identity/entry-sonnet-source.png">Abrir la captura a tamaño completo <span aria-hidden="true">↗</span></a></figcaption></figure>
+        <figcaption><span aria-hidden="true">Un resultado de Books muestra el verso sobre los brotes de mayo y su referencia, Sonnet 18.3.</span> <a href="/assets/identity/entry-sonnet-source.png">Abrir la captura a tamaño completo<span class="sr-only"> · Un resultado de Books muestra el verso sobre los brotes de mayo y su referencia, Sonnet 18.3.</span></a></figcaption></figure>
             </section><section data-manual-step="write-beside-the-source" aria-labelledby="write-beside-the-source">
             <h2 id="write-beside-the-source" tabindex="-1">Escribe tu propia imagen junto al fragmento</h2>
             <p class="chapter-action">Elige <strong lang="en">Read around this line</strong> para leer el contexto. Pulsa <strong lang="en">Review for my draft</strong>. Escribe tu verso en <strong lang="en">Proposed words</strong>. En el ejemplo, quien escribe pone «A pink petal sticks to your bus ticket». La referencia sigue visible debajo.</p>
             <p class="step-purpose"><strong>Por qué te ayuda.</strong> El pétalo sigue viniendo de una flor. El billete de autobús lo pone en la mano de alguien. ¿Qué objeto situaría tu imagen en un viaje concreto?</p>
             <figure class="manual-shot" style="--shot-width: 1118px">
         <img src="/assets/identity/sonnet-to-lyric.png" width="1118" height="285" alt="Proposed words contiene el verso sobre un pétalo pegado a un billete de autobús. Debajo aparece la referencia Sonnet 18.3." loading="lazy" decoding="async">
-        <figcaption><span aria-hidden="true">Proposed words contiene el verso sobre un pétalo pegado a un billete de autobús. Debajo aparece la referencia Sonnet 18.3.</span> <a href="/assets/identity/sonnet-to-lyric.png">Abrir la captura a tamaño completo <span aria-hidden="true">↗</span></a></figcaption></figure>
-            </section><section data-manual-step="start-with-a-question" aria-labelledby="start-with-a-question">
-            <h2 id="start-with-a-question" tabindex="-1">Busca una pregunta para quien habla</h2>
-            <p class="chapter-action">En <strong lang="en">Sayings</strong>, busca «grief» y abre «Don&#x27;t explain my grief to me». Lee la fuente y la pregunta de abajo. Esta paráfrasis editorial se inspira en el libro de Job. Pregunta si quien habla puede acompañar a una persona en duelo sin intentar arreglar nada.</p>
-            <p class="step-purpose"><strong>Por qué te ayuda.</strong> Dale a la visita algo que hacer con las manos. Secar dos veces el mismo plato puede mostrar lo difícil que le resulta quedarse en silencio.</p>
-            <figure class="manual-shot" style="--shot-width: 1334px">
-        <img src="/assets/identity/sayings-job-card.png" width="1334" height="330" alt="La ficha de Sayings habla de los amigos que intentaron consolar a Job. Identifica el texto como paráfrasis editorial y pregunta si quien habla puede acompañar a alguien en duelo sin intentar arreglar nada." loading="lazy" decoding="async">
-        <figcaption><span aria-hidden="true">La ficha de Sayings habla de los amigos que intentaron consolar a Job. Identifica el texto como paráfrasis editorial y pregunta si quien habla puede acompañar a alguien en duelo sin intentar arreglar nada.</span> <a href="/assets/identity/sayings-job-card.png">Abrir la captura a tamaño completo <span aria-hidden="true">↗</span></a></figcaption></figure>
-            </section><section data-manual-step="keep-a-writing-plan" aria-labelledby="keep-a-writing-plan">
-            <h2 id="keep-a-writing-plan" tabindex="-1">Lleva la pregunta a una sección</h2>
-            <p class="chapter-action">Pulsa <strong lang="en">Start from this idea</strong>. Lee la pregunta en el plan pendiente. Elige <strong lang="en">Review full plan</strong> para leer el resto y luego <strong lang="en">Keep writing plan</strong>. Abre <strong lang="en">Write</strong> y dale a la visita un verso propio.</p>
-            <p class="step-purpose"><strong>Por qué te ayuda.</strong> Lee el verso en voz alta como si estuvieras ante el fregadero. Si suena a consejo, prueba a nombrar lo que aún tienes en las manos.</p>
-            <figure class="manual-shot" style="--shot-width: 2092px">
-        <img src="/assets/identity/sayings-job-pending-plan.png" width="2092" height="504" alt="El plan pendiente de la idea de Job muestra la pregunta y los controles Keep writing plan y Review full plan." loading="lazy" decoding="async">
-        <figcaption><span aria-hidden="true">El plan pendiente de la idea de Job muestra la pregunta y los controles Keep writing plan y Review full plan.</span> <a href="/assets/identity/sayings-job-pending-plan.png">Abrir la captura a tamaño completo <span aria-hidden="true">↗</span></a></figcaption></figure>
-            </section><section data-manual-step="build-a-scene-from-two-ideas" aria-labelledby="build-a-scene-from-two-ideas">
-            <h2 id="build-a-scene-from-two-ideas" tabindex="-1">Reúne dos ideas en una escena</h2>
-            <p class="chapter-action">En <strong lang="en">Sayings</strong>, elige <strong lang="en">Combine ideas</strong>. Añade «What is mine to choose» y «The story I give it». Pulsa <strong lang="en">Build an arc</strong>. Completa <strong lang="en">Belief</strong>, <strong lang="en">Contradiction</strong>, <strong lang="en">Concrete scene</strong> y <strong lang="en">Speaker’s response</strong>. Lee las cuatro entradas juntas antes de pulsar <strong lang="en">Add completed arc to writing plan</strong>.</p>
-            <p class="step-purpose"><strong>Por qué te ayuda.</strong> En una parada de autobús, la espera puede parecerte una decisión que alguien tomó sobre ti. ¿Qué ve allí quien habla que podría hacerle cambiar de idea? Pon ese detalle en la escena.</p>
-            <figure class="manual-shot" style="--shot-width: 1569px">
-        <img src="/assets/identity/adage-completed-arc.png" width="1569" height="924" alt="Build an arc muestra dos ideas, cuatro campos completos para una escena en una parada de autobús y el botón Add completed arc to writing plan." loading="lazy" decoding="async">
-        <figcaption><span aria-hidden="true">Build an arc muestra dos ideas, cuatro campos completos para una escena en una parada de autobús y el botón Add completed arc to writing plan.</span> <a href="/assets/identity/adage-completed-arc.png">Abrir la captura a tamaño completo <span aria-hidden="true">↗</span></a></figcaption></figure>
+        <figcaption><span aria-hidden="true">Proposed words contiene el verso sobre un pétalo pegado a un billete de autobús. Debajo aparece la referencia Sonnet 18.3.</span> <a href="/assets/identity/sonnet-to-lyric.png">Abrir la captura a tamaño completo<span class="sr-only"> · Proposed words contiene el verso sobre un pétalo pegado a un billete de autobús. Debajo aparece la referencia Sonnet 18.3.</span></a></figcaption></figure>
             </section><section data-manual-step="consult-an-almanac-lesson" aria-labelledby="consult-an-almanac-lesson">
             <h2 id="consult-an-almanac-lesson" tabindex="-1">Usa una lección del almanaque para proteger un estribillo</h2>
             <p class="chapter-action">Con una canción terminada abierta, usa <strong lang="en">Search everything</strong> y elige <strong lang="en">Go to Help</strong>. Abre <strong lang="en">Worked examples</strong> y busca «Protect a refrain». Lee qué te pide conservar la lección. Pulsa <strong lang="en">Start lesson</strong> para empezar la reescritura.</p>
             <p class="step-purpose"><strong>Por qué te ayuda.</strong> Conserva el último verso de una estrofa de cuatro. Prueba otro tercer verso. Lee juntos los dos últimos y escucha qué ha cambiado en el estribillo.</p>
             <figure class="manual-shot" style="--shot-width: 981px">
         <img src="/assets/identity/entry-almanac-refrain.png" width="981" height="606" alt="La lección «Protect a refrain, then propose a rewrite around it» muestra Start lesson. El objetivo indicado es reescribir una sección manteniendo el estribillo en su sitio." loading="lazy" decoding="async">
-        <figcaption><span aria-hidden="true">La lección «Protect a refrain, then propose a rewrite around it» muestra Start lesson. El objetivo indicado es reescribir una sección manteniendo el estribillo en su sitio.</span> <a href="/assets/identity/entry-almanac-refrain.png">Abrir la captura a tamaño completo <span aria-hidden="true">↗</span></a></figcaption></figure>
-            </section><section data-manual-step="read-a-chord-progression" aria-labelledby="read-a-chord-progression">
-            <h2 id="read-a-chord-progression" tabindex="-1">Prueba una secuencia de acordes con tu verso</h2>
-            <p class="chapter-action">Abre <strong lang="en">Harmonic Flow</strong>. En <strong lang="en">More chord choices</strong>, abre <strong lang="en">Chord patterns by style</strong>. Busca <strong lang="en">Fifth-root horizon</strong>. Lee los cuatro acordes en orden, C, Gsus4, Fadd9 y C. Para probar la secuencia en una sección, pulsa <strong lang="en">Use this progression</strong>.</p>
-            <p class="step-purpose"><strong>Por qué te ayuda.</strong> El último acorde vuelve a C. Recita un verso mientras señalas cada acorde. ¿Qué palabra quieres hacer coincidir con esa vuelta? Márcala para el ensayo.</p>
-            <figure class="manual-shot" style="--shot-width: 1820px">
-        <img src="/assets/identity/entry-progression-choice.png" width="1820" height="136" alt="La fila Fifth-root horizon de Ambient spaces muestra C, Gsus4, Fadd9 y C junto a Play y Use this progression." loading="lazy" decoding="async">
-        <figcaption><span aria-hidden="true">La fila Fifth-root horizon de Ambient spaces muestra C, Gsus4, Fadd9 y C junto a Play y Use this progression.</span> <a href="/assets/identity/entry-progression-choice.png">Abrir la captura a tamaño completo <span aria-hidden="true">↗</span></a></figcaption></figure>
+        <figcaption><span aria-hidden="true">La lección «Protect a refrain, then propose a rewrite around it» muestra Start lesson. El objetivo indicado es reescribir una sección manteniendo el estribillo en su sitio.</span> <a href="/assets/identity/entry-almanac-refrain.png">Abrir la captura a tamaño completo<span class="sr-only"> · La lección «Protect a refrain, then propose a rewrite around it» muestra Start lesson. El objetivo indicado es reescribir una sección manteniendo el estribillo en su sitio.</span></a></figcaption></figure>
             </section><section class="chapter-practice" aria-labelledby="exercise">
         <h2 id="exercise">Pruébalo con tus propias palabras</h2>
-        <p>Elige un detalle concreto de una referencia, como una taza agrietada o una manga mojada. Úsalo en un verso tuyo y léelo en voz alta. ¿Qué palabra te ayuda más a ver la imagen?</p><a class="section-link" href="/muse-atlas/es/creative-tools/#libraries">Prueba el ejercicio en la web <span aria-hidden="true">↗</span></a></section><ul class="guide-adjacent"><li><a href="/manual/es/chants/"><span>Guía anterior</span>Crea un canto a partir de un verso del estribillo <span aria-hidden="true">↗</span></a></li><li><a href="/manual/es/ar/"><span>Guía siguiente</span>Elige qué estribillo llevar al ensayo <span aria-hidden="true">↗</span></a></li></ul></div>
+        <p>Elige un detalle concreto de una referencia, como una taza agrietada o una manga mojada. Úsalo en un verso tuyo y léelo en voz alta. ¿Qué palabra te ayuda más a ver la imagen?</p><a class="section-link" href="/muse-atlas/es/creative-tools/#libraries">Prueba el ejercicio en la web</a></section><ul class="guide-adjacent"><li><a href="/manual/es/chants/"><span>Guía anterior:</span>Crea un canto a partir de un verso del estribillo</a></li><li><a href="/manual/es/ar/"><span>Guía siguiente:</span>Elige qué estribillo llevar al ensayo</a></li></ul></div>
                 </div></article></div>
     </main>
     <footer class="site-footer">
@@ -108,6 +84,8 @@
             <a class="brand" href="/muse-atlas/es/"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>Muse Atlas</span></a>
             <nav aria-label="Navegación del pie de página">
                 <a href="/es/">Signalspan</a>
+                <a href="/muse-atlas/es/">Inicio</a>
+                <a href="/muse-atlas/es/exercises/">Ejercicios</a>
                 <a href="/manual/es/">Manual de uso</a>
                 <a href="/blog/" hreflang="en">Blog (en inglés)</a>
             </nav>

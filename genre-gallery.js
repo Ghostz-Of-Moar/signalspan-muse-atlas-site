@@ -9,14 +9,15 @@
     const exactHint = exactResult.querySelector(".genre-exact-hint");
     const exactProof = exactResult.querySelector(".genre-exact-proof");
     const gallery = document.querySelector("#genre-cards");
+    const source = document.querySelector("#genre-search-results").content;
     const normalize = value => value.normalize("NFD").replace(/\p{M}/gu, "")
         .toLowerCase().replace(/[^\p{L}\p{N}]+/gu, " ").trim();
-    const cards = Array.from(gallery.querySelectorAll("[data-genre-card]"), card => {
+    const cards = Array.from(source.querySelectorAll("[data-genre-card]"), card => {
         const family = normalize(card.querySelector("h2").textContent);
         const disclosure = card.querySelector(".genre-options");
         const summary = disclosure.querySelector("summary");
         const options = Array.from(disclosure.querySelectorAll("[data-option]"), item => {
-            const label = item.querySelector("summary").textContent;
+            const label = item.querySelector("summary, span[lang=en]").textContent;
             const names = [label, ...(item.dataset.aliases?.split("|") ?? [])].map(normalize);
             return {item, label, names, source: [family, ...names].join(" ")};
         });
@@ -32,8 +33,11 @@
         gallery.classList.toggle("genre-cards-exact", Boolean(match));
         if (match) {
             exactName.textContent = match.label;
-            exactHint.textContent = match.item.querySelector("p").textContent;
-            exactProof.replaceChildren(match.item.querySelector("figure").cloneNode(true));
+            exactHint.textContent = match.item.querySelector(".genre-option-hint")?.textContent ?? "";
+            exactHint.hidden = !exactHint.textContent;
+            const figure = match.item.querySelector("figure");
+            exactProof.replaceChildren();
+            if (figure) exactProof.append(figure.cloneNode(true));
         } else {
             exactName.textContent = "";
             exactHint.textContent = "";
@@ -42,9 +46,11 @@
         exactMatch = match;
     }
 
-    function update() {
+    function update(announce) {
         const query = normalize(field.value);
         const words = query ? query.split(" ") : [];
+        if (query && source.childElementCount) gallery.append(source);
+        gallery.hidden = !query;
         const exactOptions = query ? options.filter(option => option.names.includes(query)) : [];
         const match = exactOptions.length === 1 ? exactOptions[0] : null;
         showExact(match);
@@ -66,28 +72,31 @@
             else if (filtering) entry.disclosure.open = entry.openBeforeSearch;
             count += matches;
         }
+        const cleared = filtering && !query;
         filtering = Boolean(query);
         clear.hidden = !field.value;
         jump.hidden = filtering;
-        const message = !filtering ? "" : count ? status.dataset.matches + " · " + count : status.dataset.none;
-        if (status.textContent !== message) status.textContent = message;
+        if (announce) {
+            const message = count ? status.dataset.matches + " " + count : status.dataset.none;
+            if (cleared || status.textContent !== message) status.textContent = message;
+        }
     }
 
     clear.addEventListener("click", () => {
         field.value = "";
-        update();
+        update(true);
         field.focus();
     });
-    field.addEventListener("input", update);
-    // Fragments sent from another page must still reach the family after a filtered visit.
+    field.addEventListener("input", () => update(true));
+    // An old family bookmark still reaches its link when a search is active.
     window.addEventListener("hashchange", () => {
-        const family = cards.find(entry => "#" + entry.card.id === location.hash);
-        if (family?.card.hidden) {
+        const family = document.getElementById(location.hash.slice(1));
+        if (family?.closest(".genre-jump") && filtering) {
             field.value = "";
-            update();
-            family.card.scrollIntoView();
+            update(true);
+            family.scrollIntoView();
         }
     });
     field.closest(".genre-filter").hidden = false;
-    update();
+    update(false);
 })();

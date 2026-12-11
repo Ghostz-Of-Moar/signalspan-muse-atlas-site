@@ -2,10 +2,12 @@
 <html lang="en">
 <head>
     <meta charset="utf-8">
-    <meta name="color-scheme" content="dark">
+    <meta name="color-scheme" content="dark light">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="text-scale" content="scale">
-    <meta name="theme-color" content="#14120f">
+    <meta name="theme-color" content="#1a1524" media="(prefers-color-scheme: dark)">
+    <meta name="theme-color" content="#f4f2f7" media="(prefers-color-scheme: light)">
+    <link rel="expect" href="#page-title" blocking="render" media="(prefers-reduced-motion: no-preference)">
     <title>Put the object first · Muse Atlas</title>
     <meta name="description" content="Start a verse with something a listener can see, touch, or hear.">
     <link rel="canonical" href="https://signalspan.app/blog/objects-before-feelings/">
@@ -19,18 +21,20 @@
 
     <link rel="icon" type="image/png" href="/assets/favicon.png">
     <link rel="stylesheet" href="/styles.css">
-
+    <link rel="stylesheet" href="/identity.css">
+    <link rel="stylesheet" href="/blog/writer-decides.css">
 </head>
 <body>
     <a class="skip-link" href="#page-title">Skip to content</a>
     <header class="site-header">
         <div class="shell header-inner">
             <a class="brand" href="/muse-atlas/"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>Muse Atlas</span></a>
-            <nav class="product-navigation" aria-label="Main navigation"><a class="nav-link" href="/muse-atlas/">Overview</a><a class="nav-link" href="/muse-atlas/exercises/">Exercises</a><a class="nav-link" href="/manual/">Manual</a><a class="nav-link is-active" href="/blog/" aria-current="location">Blog</a></nav>
+            <nav aria-label="Main navigation"><a class="nav-link" href="/muse-atlas/">Overview</a><a class="nav-link" href="/muse-atlas/exercises/">Exercises</a><a class="nav-link" href="/manual/">Manual</a><a class="nav-link is-active" href="/blog/">Blog</a></nav>
         </div>
+
     </header>
-    <div class="product-context"><div class="shell"><strong>Blog</strong><span>Read the writing example, then try the exercise on a line or chorus of your own.</span></div></div>
-    <main>
+    <main class="site-folio">
+
 
         <div class="shell article-shell">
             <a class="back-link" href="/blog/"><span aria-hidden="true">←</span> Blog</a>
@@ -51,7 +55,8 @@
 <p>Read the two lines. The receipt shows that someone traveled. Keeping it in the tray shows that the speaker kept a small part of that day. You can write about a different object if those are the wrong facts for your song.</p></section><section aria-labelledby="change"><h2 id="change" tabindex="-1">Bring the object back after a choice</h2>
 <p>Write one later action that changes the object. The speaker could put the receipt in a coat pocket, flatten it against the counter, or throw it away. Pick the action that fits what happened in the intervening verse.</p>
 <p>Now put the early and late lines side by side. If the action explains more than a feeling word did, try leaving that feeling word out of the verse. Read the whole song before you decide. Sometimes the chorus is where the singer needs to name the feeling.</p></section>
-                        <p class="related"><a href="/manual/first-draft/">Use Muse Atlas · Write and save your first draft <span aria-hidden="true">↗</span></a></p>
+                        <p><a href="/muse-atlas/creative-tools/#libraries">Try giving an object a different job</a></p>
+                        <p class="related"><a href="/manual/first-draft/">Use Muse Atlas · Write and save your first draft</a></p>
                     </div>
                 </div>
             </article>
@@ -62,6 +67,8 @@
             <a class="brand" href="/muse-atlas/"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>Muse Atlas</span></a>
             <nav aria-label="Footer navigation">
                 <a href="/">Signalspan</a>
+                <a href="/muse-atlas/">Overview</a>
+                <a href="/muse-atlas/exercises/">Exercises</a>
                 <a href="/manual/">Manual</a>
                 <a href="/blog/">Blog</a>
             </nav>

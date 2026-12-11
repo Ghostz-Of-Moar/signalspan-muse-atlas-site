@@ -2,40 +2,43 @@
 <html lang="fr">
 <head>
     <meta charset="utf-8">
-    <meta name="color-scheme" content="dark">
+    <meta name="color-scheme" content="dark light">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="text-scale" content="scale">
-    <meta name="theme-color" content="#14120f">
-    <title>Exercices d’écriture dans le navigateur · Muse Atlas</title>
+    <meta name="theme-color" content="#1a1524" media="(prefers-color-scheme: dark)">
+    <meta name="theme-color" content="#f4f2f7" media="(prefers-color-scheme: light)">
+    <link rel="expect" href="#page-title" blocking="render" media="(prefers-reduced-motion: no-preference)">
+    <title>Exercices d’écriture · Muse Atlas</title>
     <meta name="description" content="Essaie une modification dans des paroles, un poème ou un arrangement. Pars de quelques-uns de tes vers ou choisis un exemple.">
     <link rel="canonical" href="https://signalspan.app/muse-atlas/fr/exercises/">
     <meta property="og:site_name" content="Muse Atlas">
     <meta property="og:type" content="website">
-    <meta property="og:title" content="Exercices d’écriture dans le navigateur · Muse Atlas">
+    <meta property="og:title" content="Exercices d’écriture · Muse Atlas">
     <meta property="og:description" content="Essaie une modification dans des paroles, un poème ou un arrangement. Pars de quelques-uns de tes vers ou choisis un exemple.">
     <meta property="og:url" content="https://signalspan.app/muse-atlas/fr/exercises/">
+    <meta property="og:image" content="https://signalspan.app/assets/recording-desk.webp">
+    <meta property="og:image:alt" content="A cassette and loose magnetic tape on a dark recording desk">
     <link rel="alternate" hreflang="en" href="https://signalspan.app/muse-atlas/exercises/">
     <link rel="alternate" hreflang="es" href="https://signalspan.app/muse-atlas/es/exercises/">
     <link rel="alternate" hreflang="fr" href="https://signalspan.app/muse-atlas/fr/exercises/">
     <link rel="alternate" hreflang="x-default" href="https://signalspan.app/muse-atlas/exercises/">
     <link rel="icon" type="image/png" href="/assets/favicon.png">
     <link rel="stylesheet" href="/styles.css">
+    <link rel="stylesheet" href="/identity.css">
     <link rel="stylesheet" href="/exercise-index.css">
 </head>
-<body class="exercise-index">
+<body class="identity-exercises">
     <a class="skip-link" href="#page-title">Aller au contenu</a>
     <header class="site-header">
         <div class="shell header-inner">
             <a class="brand" href="/muse-atlas/fr/"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>Muse Atlas</span></a>
-            <nav class="product-navigation" aria-label="Navigation de Muse Atlas">
-                <a class="nav-link" href="/muse-atlas/fr/">Présentation</a>
-                <a class="nav-link is-active" href="/muse-atlas/fr/exercises/" aria-current="page">Exercices</a>
-                <a class="nav-link" href="/manual/fr/">Manuel</a>
-                <a class="nav-link" href="/blog/" hreflang="en">Blog (en anglais)</a>
-            </nav>
+            <nav aria-label="Navigation principale"><a class="nav-link" href="/muse-atlas/fr/">Présentation</a><a class="nav-link is-active" href="/muse-atlas/fr/exercises/" aria-current="page">Exercices</a><a class="nav-link" href="/manual/fr/">Mode d’emploi</a><a class="nav-link" href="/blog/" hreflang="en">Blog (en anglais)</a></nav>
         </div>
+
     </header>
-    <main class="shell">
+    <main class="site-folio">
+        <p class="translation-note">Traduction provisoire, en attente d’une relecture humaine. (version préliminaire)</p>
+<div class="shell">
         <div class="exercise-intro">
             <nav class="language-nav" aria-label="Langue de la page">
                 <ul>
@@ -44,7 +47,7 @@
                     <li><a href="/muse-atlas/fr/exercises/" lang="fr" hreflang="fr" aria-current="page">Français</a></li>
                 </ul>
             </nav>
-            <h1 id="page-title" tabindex="-1">Exercices d’écriture dans le navigateur</h1>
+            <h1 id="page-title" tabindex="-1">Exercices d’écriture</h1>
             <p>Essaie une modification dans des paroles, un poème ou un arrangement. Pars de quelques-uns de tes vers ou choisis un exemple.</p>
         </div>
         <div class="exercise-directory">
@@ -100,14 +103,18 @@
             <p>Chaque exercice s’ouvre dans le navigateur. Avec l’application Muse Atlas pour Mac, tu peux travailler sur un brouillon entier, agencer les sections et exporter une feuille de paroles. <a href="/muse-atlas/fr/tour/">Découvre Muse Atlas pour Mac</a>.</p>
             <p><a href="/fr/">Signalspan</a> crée Muse Atlas, l’Almanach de la chanson.</p>
         </section>
+    </div>
+
     </main>
     <footer class="site-footer">
         <div class="shell footer-inner">
             <a class="brand" href="/muse-atlas/fr/"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>Muse Atlas</span></a>
             <nav aria-label="Navigation de pied de page">
                 <a href="/fr/">Signalspan</a>
-                <a href="/manual/fr/">Manuel</a>
-                <a href="/blog/">Blog</a>
+                <a href="/muse-atlas/fr/">Présentation</a>
+                <a href="/muse-atlas/fr/exercises/">Exercices</a>
+                <a href="/manual/fr/">Mode d’emploi</a>
+                <a href="/blog/" hreflang="en">Blog (en anglais)</a>
             </nav>
         </div>
     </footer>

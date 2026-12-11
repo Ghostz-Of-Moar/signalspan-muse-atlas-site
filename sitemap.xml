@@ -2,7 +2,38 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <url><loc>https://signalspan.app/</loc></url>
     <url><loc>https://signalspan.app/muse-atlas/</loc></url>
+    <url><loc>https://signalspan.app/muse-atlas/exercises/</loc></url>
+    <url><loc>https://signalspan.app/muse-atlas/verse-workshop/</loc></url>
     <url><loc>https://signalspan.app/muse-atlas/genres/</loc></url>
+    <url><loc>https://signalspan.app/muse-atlas/genres/families/pop/</loc></url>
+    <url><loc>https://signalspan.app/muse-atlas/genres/families/rock/</loc></url>
+    <url><loc>https://signalspan.app/muse-atlas/genres/families/metal/</loc></url>
+    <url><loc>https://signalspan.app/muse-atlas/genres/families/rap/</loc></url>
+    <url><loc>https://signalspan.app/muse-atlas/genres/families/soul/</loc></url>
+    <url><loc>https://signalspan.app/muse-atlas/genres/families/electronic/</loc></url>
+    <url><loc>https://signalspan.app/muse-atlas/genres/families/jazz/</loc></url>
+    <url><loc>https://signalspan.app/muse-atlas/genres/families/folk/</loc></url>
+    <url><loc>https://signalspan.app/muse-atlas/genres/families/latin/</loc></url>
+    <url><loc>https://signalspan.app/muse-atlas/genres/families/africa/</loc></url>
+    <url><loc>https://signalspan.app/muse-atlas/genres/families/regional/</loc></url>
+    <url><loc>https://signalspan.app/muse-atlas/genres/families/stage/</loc></url>
+    <url><loc>https://signalspan.app/muse-atlas/genres/families/ambient/</loc></url>
+    <url><loc>https://signalspan.app/muse-atlas/genres/salsa/</loc></url>
+    <url><loc>https://signalspan.app/muse-atlas/genres/highlife/</loc></url>
+    <url><loc>https://signalspan.app/muse-atlas/genres/arabic-pop/</loc></url>
+    <url><loc>https://signalspan.app/muse-atlas/genres/musical-theatre/</loc></url>
+    <url><loc>https://signalspan.app/muse-atlas/genres/k-pop-dance/</loc></url>
+    <url><loc>https://signalspan.app/muse-atlas/genres/indie-rock/</loc></url>
+    <url><loc>https://signalspan.app/muse-atlas/genres/doom-metal/</loc></url>
+    <url><loc>https://signalspan.app/muse-atlas/genres/spoken-word/</loc></url>
+    <url><loc>https://signalspan.app/muse-atlas/genres/neo-soul/</loc></url>
+    <url><loc>https://signalspan.app/muse-atlas/genres/house/</loc></url>
+    <url><loc>https://signalspan.app/muse-atlas/genres/vocal-jazz/</loc></url>
+    <url><loc>https://signalspan.app/muse-atlas/genres/folk/</loc></url>
+    <url><loc>https://signalspan.app/muse-atlas/genres/ambient/</loc></url>
+    <url><loc>https://signalspan.app/muse-atlas/genres/workshops/duet/</loc></url>
+    <url><loc>https://signalspan.app/muse-atlas/genres/workshops/line-breaks/</loc></url>
+    <url><loc>https://signalspan.app/muse-atlas/genres/workshops/mouthfeel/</loc></url>
     <url><loc>https://signalspan.app/muse-atlas/labels/</loc></url>
     <url><loc>https://signalspan.app/muse-atlas/revision-desk/</loc></url>
     <url><loc>https://signalspan.app/muse-atlas/compare/</loc></url>
@@ -10,9 +41,45 @@
     <url><loc>https://signalspan.app/muse-atlas/creative-tools/</loc></url>
     <url><loc>https://signalspan.app/muse-atlas/tour/</loc></url>
     <url><loc>https://signalspan.app/muse-atlas/rhyme-library/</loc></url>
+    <url><loc>https://signalspan.app/muse-atlas/rhyme-library/scheme/</loc></url>
+    <url><loc>https://signalspan.app/muse-atlas/rhyme-library/sound-relationship/</loc></url>
+    <url><loc>https://signalspan.app/muse-atlas/rhyme-library/form/</loc></url>
+    <url><loc>https://signalspan.app/muse-atlas/rhyme-library/writing-practice/</loc></url>
+    <url><loc>https://signalspan.app/muse-atlas/rhyme-library/hybrid/</loc></url>
     <url><loc>https://signalspan.app/es/</loc></url>
     <url><loc>https://signalspan.app/muse-atlas/es/</loc></url>
+    <url><loc>https://signalspan.app/muse-atlas/es/exercises/</loc></url>
+    <url><loc>https://signalspan.app/muse-atlas/es/verse-workshop/</loc></url>
     <url><loc>https://signalspan.app/muse-atlas/es/genres/</loc></url>
+    <url><loc>https://signalspan.app/muse-atlas/es/genres/families/pop/</loc></url>
+    <url><loc>https://signalspan.app/muse-atlas/es/genres/families/rock/</loc></url>
+    <url><loc>https://signalspan.app/muse-atlas/es/genres/families/metal/</loc></url>
+    <url><loc>https://signalspan.app/muse-atlas/es/genres/families/rap/</loc></url>
+    <url><loc>https://signalspan.app/muse-atlas/es/genres/families/soul/</loc></url>
+    <url><loc>https://signalspan.app/muse-atlas/es/genres/families/electronic/</loc></url>
+    <url><loc>https://signalspan.app/muse-atlas/es/genres/families/jazz/</loc></url>
+    <url><loc>https://signalspan.app/muse-atlas/es/genres/families/folk/</loc></url>
+    <url><loc>https://signalspan.app/muse-atlas/es/genres/families/latin/</loc></url>
+    <url><loc>https://signalspan.app/muse-atlas/es/genres/families/africa/</loc></url>
+    <url><loc>https://signalspan.app/muse-atlas/es/genres/families/regional/</loc></url>
+    <url><loc>https://signalspan.app/muse-atlas/es/genres/families/stage/</loc></url>
+    <url><loc>https://signalspan.app/muse-atlas/es/genres/families/ambient/</loc></url>
+    <url><loc>https://signalspan.app/muse-atlas/es/genres/salsa/</loc></url>
+    <url><loc>https://signalspan.app/muse-atlas/es/genres/highlife/</loc></url>
+    <url><loc>https://signalspan.app/muse-atlas/es/genres/arabic-pop/</loc></url>
+    <url><loc>https://signalspan.app/muse-atlas/es/genres/musical-theatre/</loc></url>
+    <url><loc>https://signalspan.app/muse-atlas/es/genres/k-pop-dance/</loc></url>
+    <url><loc>https://signalspan.app/muse-atlas/es/genres/indie-rock/</loc></url>
+    <url><loc>https://signalspan.app/muse-atlas/es/genres/doom-metal/</loc></url>
+    <url><loc>https://signalspan.app/muse-atlas/es/genres/spoken-word/</loc></url>
+    <url><loc>https://signalspan.app/muse-atlas/es/genres/neo-soul/</loc></url>
+    <url><loc>https://signalspan.app/muse-atlas/es/genres/house/</loc></url>
+    <url><loc>https://signalspan.app/muse-atlas/es/genres/vocal-jazz/</loc></url>
+    <url><loc>https://signalspan.app/muse-atlas/es/genres/folk/</loc></url>
+    <url><loc>https://signalspan.app/muse-atlas/es/genres/ambient/</loc></url>
+    <url><loc>https://signalspan.app/muse-atlas/es/genres/workshops/duet/</loc></url>
+    <url><loc>https://signalspan.app/muse-atlas/es/genres/workshops/line-breaks/</loc></url>
+    <url><loc>https://signalspan.app/muse-atlas/es/genres/workshops/mouthfeel/</loc></url>
     <url><loc>https://signalspan.app/muse-atlas/es/labels/</loc></url>
     <url><loc>https://signalspan.app/muse-atlas/es/revision-desk/</loc></url>
     <url><loc>https://signalspan.app/muse-atlas/es/compare/</loc></url>
@@ -20,9 +87,45 @@
     <url><loc>https://signalspan.app/muse-atlas/es/creative-tools/</loc></url>
     <url><loc>https://signalspan.app/muse-atlas/es/tour/</loc></url>
     <url><loc>https://signalspan.app/muse-atlas/es/rhyme-library/</loc></url>
+    <url><loc>https://signalspan.app/muse-atlas/es/rhyme-library/scheme/</loc></url>
+    <url><loc>https://signalspan.app/muse-atlas/es/rhyme-library/sound-relationship/</loc></url>
+    <url><loc>https://signalspan.app/muse-atlas/es/rhyme-library/form/</loc></url>
+    <url><loc>https://signalspan.app/muse-atlas/es/rhyme-library/writing-practice/</loc></url>
+    <url><loc>https://signalspan.app/muse-atlas/es/rhyme-library/hybrid/</loc></url>
     <url><loc>https://signalspan.app/fr/</loc></url>
     <url><loc>https://signalspan.app/muse-atlas/fr/</loc></url>
+    <url><loc>https://signalspan.app/muse-atlas/fr/exercises/</loc></url>
+    <url><loc>https://signalspan.app/muse-atlas/fr/verse-workshop/</loc></url>
     <url><loc>https://signalspan.app/muse-atlas/fr/genres/</loc></url>
+    <url><loc>https://signalspan.app/muse-atlas/fr/genres/families/pop/</loc></url>
+    <url><loc>https://signalspan.app/muse-atlas/fr/genres/families/rock/</loc></url>
+    <url><loc>https://signalspan.app/muse-atlas/fr/genres/families/metal/</loc></url>
+    <url><loc>https://signalspan.app/muse-atlas/fr/genres/families/rap/</loc></url>
+    <url><loc>https://signalspan.app/muse-atlas/fr/genres/families/soul/</loc></url>
+    <url><loc>https://signalspan.app/muse-atlas/fr/genres/families/electronic/</loc></url>
+    <url><loc>https://signalspan.app/muse-atlas/fr/genres/families/jazz/</loc></url>
+    <url><loc>https://signalspan.app/muse-atlas/fr/genres/families/folk/</loc></url>
+    <url><loc>https://signalspan.app/muse-atlas/fr/genres/families/latin/</loc></url>
+    <url><loc>https://signalspan.app/muse-atlas/fr/genres/families/africa/</loc></url>
+    <url><loc>https://signalspan.app/muse-atlas/fr/genres/families/regional/</loc></url>
+    <url><loc>https://signalspan.app/muse-atlas/fr/genres/families/stage/</loc></url>
+    <url><loc>https://signalspan.app/muse-atlas/fr/genres/families/ambient/</loc></url>
+    <url><loc>https://signalspan.app/muse-atlas/fr/genres/salsa/</loc></url>
+    <url><loc>https://signalspan.app/muse-atlas/fr/genres/highlife/</loc></url>
+    <url><loc>https://signalspan.app/muse-atlas/fr/genres/arabic-pop/</loc></url>
+    <url><loc>https://signalspan.app/muse-atlas/fr/genres/musical-theatre/</loc></url>
+    <url><loc>https://signalspan.app/muse-atlas/fr/genres/k-pop-dance/</loc></url>
+    <url><loc>https://signalspan.app/muse-atlas/fr/genres/indie-rock/</loc></url>
+    <url><loc>https://signalspan.app/muse-atlas/fr/genres/doom-metal/</loc></url>
+    <url><loc>https://signalspan.app/muse-atlas/fr/genres/spoken-word/</loc></url>
+    <url><loc>https://signalspan.app/muse-atlas/fr/genres/neo-soul/</loc></url>
+    <url><loc>https://signalspan.app/muse-atlas/fr/genres/house/</loc></url>
+    <url><loc>https://signalspan.app/muse-atlas/fr/genres/vocal-jazz/</loc></url>
+    <url><loc>https://signalspan.app/muse-atlas/fr/genres/folk/</loc></url>
+    <url><loc>https://signalspan.app/muse-atlas/fr/genres/ambient/</loc></url>
+    <url><loc>https://signalspan.app/muse-atlas/fr/genres/workshops/duet/</loc></url>
+    <url><loc>https://signalspan.app/muse-atlas/fr/genres/workshops/line-breaks/</loc></url>
+    <url><loc>https://signalspan.app/muse-atlas/fr/genres/workshops/mouthfeel/</loc></url>
     <url><loc>https://signalspan.app/muse-atlas/fr/labels/</loc></url>
     <url><loc>https://signalspan.app/muse-atlas/fr/revision-desk/</loc></url>
     <url><loc>https://signalspan.app/muse-atlas/fr/compare/</loc></url>
@@ -30,6 +133,68 @@
     <url><loc>https://signalspan.app/muse-atlas/fr/creative-tools/</loc></url>
     <url><loc>https://signalspan.app/muse-atlas/fr/tour/</loc></url>
     <url><loc>https://signalspan.app/muse-atlas/fr/rhyme-library/</loc></url>
+    <url><loc>https://signalspan.app/muse-atlas/fr/rhyme-library/scheme/</loc></url>
+    <url><loc>https://signalspan.app/muse-atlas/fr/rhyme-library/sound-relationship/</loc></url>
+    <url><loc>https://signalspan.app/muse-atlas/fr/rhyme-library/form/</loc></url>
+    <url><loc>https://signalspan.app/muse-atlas/fr/rhyme-library/writing-practice/</loc></url>
+    <url><loc>https://signalspan.app/muse-atlas/fr/rhyme-library/hybrid/</loc></url>
+    <url><loc>https://signalspan.app/muse-atlas/rhyme/</loc></url>
+    <url><loc>https://signalspan.app/muse-atlas/line-returns/</loc></url>
+    <url><loc>https://signalspan.app/muse-atlas/song-shapes/</loc></url>
+    <url><loc>https://signalspan.app/muse-atlas/structures/</loc></url>
+    <url><loc>https://signalspan.app/muse-atlas/see-it-work/</loc></url>
+    <url><loc>https://signalspan.app/manual/tutorials/arrange-b/</loc></url>
+    <url><loc>https://signalspan.app/manual/tutorials/arrange-e/</loc></url>
+    <url><loc>https://signalspan.app/manual/tutorials/arrange-i/</loc></url>
+    <url><loc>https://signalspan.app/manual/tutorials/chain-b/</loc></url>
+    <url><loc>https://signalspan.app/manual/tutorials/chain-e/</loc></url>
+    <url><loc>https://signalspan.app/manual/tutorials/chain-i/</loc></url>
+    <url><loc>https://signalspan.app/manual/tutorials/chant-evidence-x/</loc></url>
+    <url><loc>https://signalspan.app/manual/tutorials/chant-first-b/</loc></url>
+    <url><loc>https://signalspan.app/manual/tutorials/chant-shape-i/</loc></url>
+    <url><loc>https://signalspan.app/manual/tutorials/copy-lyrics-b/</loc></url>
+    <url><loc>https://signalspan.app/manual/tutorials/creative-b/</loc></url>
+    <url><loc>https://signalspan.app/manual/tutorials/creative-e/</loc></url>
+    <url><loc>https://signalspan.app/manual/tutorials/creative-i/</loc></url>
+    <url><loc>https://signalspan.app/manual/tutorials/creative-method-architecture-b/</loc></url>
+    <url><loc>https://signalspan.app/manual/tutorials/creative-method-arrangement-b/</loc></url>
+    <url><loc>https://signalspan.app/manual/tutorials/creative-method-compiler-b/</loc></url>
+    <url><loc>https://signalspan.app/manual/tutorials/creative-method-conflicts-b/</loc></url>
+    <url><loc>https://signalspan.app/manual/tutorials/creative-method-narrative-b/</loc></url>
+    <url><loc>https://signalspan.app/manual/tutorials/creative-method-rhetorical-b/</loc></url>
+    <url><loc>https://signalspan.app/manual/tutorials/creative-method-variation-b/</loc></url>
+    <url><loc>https://signalspan.app/manual/tutorials/first-two-lines-b/</loc></url>
+    <url><loc>https://signalspan.app/manual/tutorials/</loc></url>
+    <url><loc>https://signalspan.app/manual/tutorials/library-a/</loc></url>
+    <url><loc>https://signalspan.app/manual/tutorials/operators-chain-bypass/</loc></url>
+    <url><loc>https://signalspan.app/manual/tutorials/phrasing-b/</loc></url>
+    <url><loc>https://signalspan.app/manual/tutorials/rename-song-b/</loc></url>
+    <url><loc>https://signalspan.app/manual/tutorials/rhyme-b/</loc></url>
+    <url><loc>https://signalspan.app/manual/tutorials/rhyme-discovery/</loc></url>
+    <url><loc>https://signalspan.app/manual/tutorials/rhyme-e/</loc></url>
+    <url><loc>https://signalspan.app/manual/tutorials/rhyme-i/</loc></url>
+    <url><loc>https://signalspan.app/manual/tutorials/shape-vowels-b/</loc></url>
+    <url><loc>https://signalspan.app/manual/tutorials/shelf-b/</loc></url>
+    <url><loc>https://signalspan.app/manual/tutorials/shelf-e/</loc></url>
+    <url><loc>https://signalspan.app/manual/tutorials/shelf-i/</loc></url>
+    <url><loc>https://signalspan.app/manual/tutorials/song-order-b/</loc></url>
+    <url><loc>https://signalspan.app/manual/tutorials/song-order-e/</loc></url>
+    <url><loc>https://signalspan.app/manual/tutorials/song-order-i/</loc></url>
+    <url><loc>https://signalspan.app/manual/tutorials/sounds-b/</loc></url>
+    <url><loc>https://signalspan.app/manual/tutorials/sounds-e/</loc></url>
+    <url><loc>https://signalspan.app/manual/tutorials/sounds-i/</loc></url>
+    <url><loc>https://signalspan.app/manual/tutorials/targets-b/</loc></url>
+    <url><loc>https://signalspan.app/manual/tutorials/targets-e/</loc></url>
+    <url><loc>https://signalspan.app/manual/tutorials/targets-i/</loc></url>
+    <url><loc>https://signalspan.app/manual/tutorials/workflow-song-path/</loc></url>
+    <url><loc>https://signalspan.app/manual/tutorials/workflow-tiny-experiment/</loc></url>
+    <url><loc>https://signalspan.app/manual/tutorials/writing-hooks-compass/</loc></url>
+    <url><loc>https://signalspan.app/manual/tutorials/writing-language-intent/</loc></url>
+    <url><loc>https://signalspan.app/blog/who-gets-to-see-your-lyrics/</loc></url>
+    <url><loc>https://signalspan.app/blog/who-gets-the-rain/</loc></url>
+    <url><loc>https://signalspan.app/blog/who-gets-to-write-the-last-line/</loc></url>
+    <url><loc>https://signalspan.app/blog/a-second-reading-on-your-own-mac/</loc></url>
+    <url><loc>https://signalspan.app/blog/taking-a-chorus-to-suno/</loc></url>
     <url><loc>https://signalspan.app/blog/</loc></url>
     <url><loc>https://signalspan.app/blog/the-chorus-test/</loc></url>
     <url><loc>https://signalspan.app/blog/give-a-line-room/</loc></url>
@@ -100,63 +265,4 @@
     <url><loc>https://signalspan.app/manual/fr/rhyme/story/</loc></url>
     <url><loc>https://signalspan.app/manual/fr/rhyme/balance/</loc></url>
     <url><loc>https://signalspan.app/manual/fr/rhyme/combine/</loc></url>
-    <url><loc>https://signalspan.app/muse-atlas/genres/salsa/</loc></url>
-    <url><loc>https://signalspan.app/muse-atlas/genres/highlife/</loc></url>
-    <url><loc>https://signalspan.app/muse-atlas/genres/arabic-pop/</loc></url>
-    <url><loc>https://signalspan.app/muse-atlas/genres/musical-theatre/</loc></url>
-    <url><loc>https://signalspan.app/muse-atlas/genres/k-pop-dance/</loc></url>
-    <url><loc>https://signalspan.app/muse-atlas/genres/indie-rock/</loc></url>
-    <url><loc>https://signalspan.app/muse-atlas/genres/doom-metal/</loc></url>
-    <url><loc>https://signalspan.app/muse-atlas/genres/spoken-word/</loc></url>
-    <url><loc>https://signalspan.app/muse-atlas/genres/neo-soul/</loc></url>
-    <url><loc>https://signalspan.app/muse-atlas/genres/house/</loc></url>
-    <url><loc>https://signalspan.app/muse-atlas/genres/vocal-jazz/</loc></url>
-    <url><loc>https://signalspan.app/muse-atlas/genres/folk/</loc></url>
-    <url><loc>https://signalspan.app/muse-atlas/genres/ambient/</loc></url>
-    <url><loc>https://signalspan.app/muse-atlas/es/genres/salsa/</loc></url>
-    <url><loc>https://signalspan.app/muse-atlas/es/genres/highlife/</loc></url>
-    <url><loc>https://signalspan.app/muse-atlas/es/genres/arabic-pop/</loc></url>
-    <url><loc>https://signalspan.app/muse-atlas/es/genres/musical-theatre/</loc></url>
-    <url><loc>https://signalspan.app/muse-atlas/es/genres/k-pop-dance/</loc></url>
-    <url><loc>https://signalspan.app/muse-atlas/es/genres/indie-rock/</loc></url>
-    <url><loc>https://signalspan.app/muse-atlas/es/genres/doom-metal/</loc></url>
-    <url><loc>https://signalspan.app/muse-atlas/es/genres/spoken-word/</loc></url>
-    <url><loc>https://signalspan.app/muse-atlas/es/genres/neo-soul/</loc></url>
-    <url><loc>https://signalspan.app/muse-atlas/es/genres/house/</loc></url>
-    <url><loc>https://signalspan.app/muse-atlas/es/genres/vocal-jazz/</loc></url>
-    <url><loc>https://signalspan.app/muse-atlas/es/genres/folk/</loc></url>
-    <url><loc>https://signalspan.app/muse-atlas/es/genres/ambient/</loc></url>
-    <url><loc>https://signalspan.app/muse-atlas/fr/genres/salsa/</loc></url>
-    <url><loc>https://signalspan.app/muse-atlas/fr/genres/highlife/</loc></url>
-    <url><loc>https://signalspan.app/muse-atlas/fr/genres/arabic-pop/</loc></url>
-    <url><loc>https://signalspan.app/muse-atlas/fr/genres/musical-theatre/</loc></url>
-    <url><loc>https://signalspan.app/muse-atlas/fr/genres/k-pop-dance/</loc></url>
-    <url><loc>https://signalspan.app/muse-atlas/fr/genres/indie-rock/</loc></url>
-    <url><loc>https://signalspan.app/muse-atlas/fr/genres/doom-metal/</loc></url>
-    <url><loc>https://signalspan.app/muse-atlas/fr/genres/spoken-word/</loc></url>
-    <url><loc>https://signalspan.app/muse-atlas/fr/genres/neo-soul/</loc></url>
-    <url><loc>https://signalspan.app/muse-atlas/fr/genres/house/</loc></url>
-    <url><loc>https://signalspan.app/muse-atlas/fr/genres/vocal-jazz/</loc></url>
-    <url><loc>https://signalspan.app/muse-atlas/fr/genres/folk/</loc></url>
-    <url><loc>https://signalspan.app/muse-atlas/fr/genres/ambient/</loc></url>
-    <url><loc>https://signalspan.app/muse-atlas/genres/workshops/duet/</loc></url>
-    <url><loc>https://signalspan.app/muse-atlas/genres/workshops/line-breaks/</loc></url>
-    <url><loc>https://signalspan.app/muse-atlas/genres/workshops/mouthfeel/</loc></url>
-    <url><loc>https://signalspan.app/muse-atlas/es/genres/workshops/duet/</loc></url>
-    <url><loc>https://signalspan.app/muse-atlas/es/genres/workshops/line-breaks/</loc></url>
-    <url><loc>https://signalspan.app/muse-atlas/es/genres/workshops/mouthfeel/</loc></url>
-    <url><loc>https://signalspan.app/muse-atlas/fr/genres/workshops/duet/</loc></url>
-    <url><loc>https://signalspan.app/muse-atlas/fr/genres/workshops/line-breaks/</loc></url>
-    <url><loc>https://signalspan.app/muse-atlas/fr/genres/workshops/mouthfeel/</loc></url>
-    <url><loc>https://signalspan.app/muse-atlas/verse-workshop/</loc></url>
-    <url><loc>https://signalspan.app/muse-atlas/es/verse-workshop/</loc></url>
-    <url><loc>https://signalspan.app/muse-atlas/fr/verse-workshop/</loc></url>
-    <url><loc>https://signalspan.app/muse-atlas/exercises/</loc></url>
-    <url><loc>https://signalspan.app/muse-atlas/es/exercises/</loc></url>
-    <url><loc>https://signalspan.app/muse-atlas/fr/exercises/</loc></url>
-    <url><loc>https://signalspan.app/blog/who-gets-to-see-your-lyrics/</loc></url>
-    <url><loc>https://signalspan.app/blog/who-gets-the-rain/</loc></url>
-    <url><loc>https://signalspan.app/blog/who-gets-to-write-the-last-line/</loc></url>
-    <url><loc>https://signalspan.app/blog/a-second-reading-on-your-own-mac/</loc></url>
-    <url><loc>https://signalspan.app/blog/taking-a-chorus-to-suno/</loc></url>
 </urlset>

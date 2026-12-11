@@ -2,17 +2,19 @@
 <html lang="es">
 <head>
     <meta charset="utf-8">
-    <meta name="color-scheme" content="dark">
+    <meta name="color-scheme" content="dark light">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="text-scale" content="scale">
-    <meta name="theme-color" content="#14120f">
-    <title>Para sellos y equipos de A&amp;R · Muse Atlas</title>
-    <meta name="description" content="Para sellos y equipos de A&amp;R · Muse Atlas">
+    <meta name="theme-color" content="#1a1524" media="(prefers-color-scheme: dark)">
+    <meta name="theme-color" content="#f4f2f7" media="(prefers-color-scheme: light)">
+    <link rel="expect" href="#page-title" blocking="render" media="(prefers-reduced-motion: no-preference)">
+    <title>Lleva una canción al ensayo · Muse Atlas</title>
+    <meta name="description" content="Lleva una canción al ensayo · Muse Atlas">
     <link rel="canonical" href="https://signalspan.app/muse-atlas/es/labels/">
     <meta property="og:site_name" content="Muse Atlas">
     <meta property="og:type" content="website">
-    <meta property="og:title" content="Para sellos y equipos de A&amp;R · Muse Atlas">
-    <meta property="og:description" content="Para sellos y equipos de A&amp;R · Muse Atlas">
+    <meta property="og:title" content="Lleva una canción al ensayo · Muse Atlas">
+    <meta property="og:description" content="Lleva una canción al ensayo · Muse Atlas">
     <meta property="og:url" content="https://signalspan.app/muse-atlas/es/labels/">
     <meta property="og:image" content="https://signalspan.app/assets/recording-desk.webp">
     <meta property="og:image:alt" content="A cassette and loose magnetic tape on a dark recording desk">
@@ -25,29 +27,205 @@
     <link rel="stylesheet" href="/identity.css">
     <link rel="stylesheet" href="/photography.css">
     <link rel="stylesheet" href="/ar-session.css">
-    <link rel="stylesheet" href="/assets/ar-commission/commission.css">
-    <script src="/assets/ar-commission/commission.js" defer></script>
     <script src="/ar-session.js" defer></script>
     <script type="module" src="/ar-builder.js"></script>
+    <link rel="stylesheet" href="/assets/ar-commission/commission.css">
+    <script src="/assets/ar-commission/commission.js" defer></script>
 </head>
 <body class="identity-labels">
     <a class="skip-link" href="#page-title">Ir al contenido</a>
     <header class="site-header">
         <div class="shell header-inner">
             <a class="brand" href="/muse-atlas/es/"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>Muse Atlas</span></a>
-            <nav class="product-navigation" aria-label="Navegación principal"><a class="nav-link" href="/muse-atlas/es/">Presentación</a><a class="nav-link is-active" href="/muse-atlas/es/exercises/" aria-current="location">Ejercicios</a><a class="nav-link" href="/manual/es/">Manual</a><a class="nav-link" href="/blog/" hreflang="en">Blog (en inglés)</a></nav>
+            <nav aria-label="Navegación principal"><a class="nav-link is-active" href="/muse-atlas/es/">Inicio</a><a class="nav-link" href="/muse-atlas/es/exercises/">Ejercicios</a><a class="nav-link" href="/manual/es/">Manual de uso</a><a class="nav-link" href="/blog/" hreflang="en">Blog (en inglés)</a></nav>
         </div>
+
     </header>
-    <div class="product-context"><div class="shell"><strong>Ejercicios</strong><span>Prepara un encargo de composición y compara en el navegador dos versiones de un estribillo para el ensayo.</span></div></div>
-    <main>
+    <main class="site-folio">
+        <p class="translation-note">Traducción preliminar, pendiente de revisión humana. (vista previa)</p>
 <section class="shell index-head identity-head room-head" aria-labelledby="page-title">
         <nav class="language-nav" aria-label="Idioma de la página"><ul><li><a href="/muse-atlas/labels/" lang="en" hreflang="en">English</a></li><li><a href="/muse-atlas/es/labels/" lang="es" hreflang="es" aria-current="page">Español</a></li><li><a href="/muse-atlas/fr/labels/" lang="fr" hreflang="fr">Français</a></li></ul></nav>
-        <h1 id="page-title" tabindex="-1">Para sellos y equipos de A&amp;R</h1>
-        <p class="deck">Te llega una canción. De ella podrían salir cuatro discos distintos.</p>
-        <p class="identity-detail">Ponte al frente del sello. Decide qué hacer, a quién encargárselo y qué tiene que escuchar el equipo en el ensayo.</p>
-        <div class="actions"><a class="button primary" href="#session">Abrir la mesa de encargos</a> <a class="button" href="/manual/es/ar/">Capítulo sobre A&amp;R</a> <a class="button" href="#chorus-rehearsal">Probar el estribillo de la luz del porche</a></div>
-    </section>
-    <section class="shell ar-commission" id="session" tabindex="-1" aria-labelledby="commission-title">
+        <h1 id="page-title" tabindex="-1">Lleva una canción al ensayo</h1>
+        <p class="deck">¿Qué estribillo llevamos al ensayo?</p>
+        <p class="identity-detail">Canta el verso y pide a otra persona que te diga qué ha oído. Si escribes a solas, prueba las dos versiones. Lleva al ensayo la letra y la indicación para cantarla.</p>
+        <div class="actions"><a class="button primary" href="#chorus-rehearsal">Empezar una sesión de A&amp;R</a>
+            <a class="button" href="#session">Escribe un encargo para el sello</a>
+            <a class="button" href="/manual/es/ar/">Capítulo sobre A&amp;R</a></div>
+    </section><section class="shell ar-session" id="chorus-rehearsal" tabindex="-1" aria-labelledby="ar-heading">
+        <div data-ar-studio><header class="ar-heading"><h2 id="ar-heading" tabindex="-1">Lleva tu estribillo al ensayo</h2>
+            <div class="ar-example-actions" data-ar-enhanced hidden>
+                <button class="ar-action" type="button" data-ar-start-one>Cargar solo el estribillo A del ejemplo</button>
+                <button class="ar-action" type="button" data-ar-sample>Cargar otro ejemplo con las dos versiones</button>
+                <button class="ar-action" type="button" data-ar-own hidden>Empezar con mi estribillo</button>
+                <span class="ar-feedback" role="status" aria-atomic="true" data-ar-feedback></span></div>
+            <figure class="ar-entry-preview">
+                <figcaption>Ejemplo de hoja de ensayo</figcaption>
+                <dl>
+                    <dt>Estribillo B</dt><dd lang="en">Leave the porch light on
+I’ll leave you room to roam</dd>
+                    <dt>Indicación vocal</dt><dd lang="en">yuh OO leave you
+you</dd>
+                </dl>
+            </figure>
+            <p>Trae un estribillo que estés escribiendo o prueba el ejemplo en inglés de la luz del porche. Una persona canta el verso y la otra cuenta qué ha entendido al oírlo. Si escribes a solas, prueba las dos versiones en voz alta.</p><p class="ar-hint">Lo que escribas se queda en esta pestaña. Copia la hoja de ensayo antes de salir.</p>
+            <nav class="room-jumps" aria-label="Pasos de la sesión"><a href="#ar-original">Trae el original</a><a href="#ar-builder">Crea la versión B</a><a href="#ar-compare">Lee las dos versiones</a><a href="#ar-handoff">Elige la versión para el ensayo</a></nav>
+            <img class="editorial-photo" src="/assets/photography/rehearsal-800.webp" srcset="/assets/photography/rehearsal-448.webp 448w, /assets/photography/rehearsal-800.webp 800w, /assets/photography/rehearsal-1280.webp 1280w" sizes="auto, (min-width: 55em) min(45vw, 39rem), min(92vw, 39rem)" width="800" height="533" loading="lazy" decoding="async" alt="Una compositora prueba un verso en voz alta. Su compañera la escucha con el lápiz en la mano y la letra delante."></header>
+            <noscript><p>Aquí puedes escribir y leer los dos estribillos. Activa JavaScript para comparar palabras y preparar la hoja de ensayo.</p></noscript>
+            <section class="ar-step" id="ar-original" aria-labelledby="ar-original-heading">
+            <div class="ar-step-work"><h3 id="ar-original-heading">Trae el original</h3>
+                <p class="ar-direction">Si escribiste la canción, anota el estribillo tal como lo cantas. Si representas al sello, haz una pregunta sobre una palabra que el público recordará.</p><div class="ar-field"><label for="ar-a">Estribillo A</label>
+            <textarea id="ar-a" rows="4" dir="auto" autocomplete="off" spellcheck="false"
+                placeholder="Leave the porch light on
+I’ll bring you home"></textarea></div><div class="ar-field"><label for="ar-note">Pregunta del sello (opcional)</label>
+            <textarea id="ar-note" rows="2" dir="auto" autocomplete="off" spellcheck="false"
+                placeholder="¿Quién se encarga de encontrar el camino a casa?"></textarea></div></div>
+            <div class="app-walk" data-walk="session-original">
+        <strong class="app-walk-title">En Muse Atlas</strong>
+        <p class="craft-purpose">El sello puede preguntar por una palabra del estribillo original y dejar la decisión en manos del artista.</p><ol><li>Abre <span lang="en">Write</span>. En la hoja, escribe <span lang="en">Chorus</span> en <span lang="en">Section name</span>.</li><li>En <span lang="en">New lyric line</span>, escribe «<span lang="en">Leave the porch light on</span>» y pulsa Intro. Añade «<span lang="en">I’ll bring you home</span>» del mismo modo y guarda con <span lang="en">Save</span>.</li><li>En <span lang="en">Export</span>, abre <span lang="en">Lyrics</span>. En <span lang="en">Destination</span>, elige <span lang="en">Suno Custom mode</span> para ver el campo <span lang="en">Style</span>.</li><li>Abre <span lang="en">Edit Style and Exclude</span>. En <span lang="en">Style</span>, escribe «<span lang="en">Take a breath after “on.”</span>» y pulsa <span lang="en">Apply Style and Exclude</span>.</li><li>Antes de reescribir, abre <span lang="en">Export</span> → <span lang="en">Project</span> → <span lang="en">Result references and listening notes</span>. Llama a la versión «<span lang="en">A — Home</span>». Anota lo que oyes y escribe la indicación en <span lang="en">Your preference</span>. Pulsa <span lang="en">Keep listening note with this revision</span> y guarda.</li></ol><div class="app-walk-figures"><figure class="manual-shot" style="--shot-width:1064px">
+        <img src="/assets/identity/porch-light-original.png" width="1064" height="404" alt="La sección Chorus muestra «Leave the porch light on» en el primer verso y «I’ll bring you home» en el segundo." loading="lazy" decoding="async">
+        <figcaption>Versión para Mac en inglés · En esta primera versión, quien canta promete llevar a la otra persona a casa.
+        <a href="/assets/identity/porch-light-original.png">Abrir la captura a tamaño completo<span class="sr-only"> · La sección Chorus muestra «Leave the porch light on» en el primer verso y «I’ll bring you home» en el segundo.</span></a></figcaption></figure></div></div></section><section id="ar-builder" aria-labelledby="ar-builder-title">
+        <header class="ar-builder-heading"><h3 tabindex="-1" id="ar-builder-title">Crea la versión B de un estribillo</h3>
+            <p>¿Qué cambiarías primero, las palabras o la manera de cantarlas? Elige un verso de A y prueba una de las dos opciones.</p><p class="ar-hint">Esta página usa un diccionario de pronunciación del inglés para las rimas y los cantos. La aplicación para Mac busca en sus propias listas de palabras. Puedes escribir la letra y la indicación vocal en cualquier idioma. <a href="/assets/identity/cmudict-license.txt">Diccionario de pronunciación y licencia</a></p>
+            <div class="ar-source-line" data-b-enhanced hidden>
+                <a href="#ar-original">Escribir o retocar el estribillo A</a>
+                <div class="ar-field"><label for="ar-line">Verso del estribillo que quieres probar</label>
+            <select id="ar-line" aria-describedby="ar-builder-source"></select></div>
+                <p class="ar-hint" id="ar-builder-source" data-ar-source></p>
+                <div class="ar-builder-actions"><a href="#builder-rhyme">Busca otro sonido</a>
+                    <a href="#builder-chant">Da una indicación a quien canta</a></div></div>
+            <noscript><p>Sigue los pasos de la aplicación que aparecen abajo y escribe tu segunda versión en «Estribillo B». Activa JavaScript para probar palabras e indicaciones aquí.</p></noscript></header>
+        <section class="ar-builder-tool" id="builder-rhyme" aria-labelledby="builder-rhyme-title">
+            <div class="ar-builder-work"><h4 id="builder-rhyme-title">Busca otro sonido</h4>
+        <div data-b-enhanced hidden>
+            <div class="ar-builder-pair">
+                <div class="ar-field"><label for="ar-rhyme-word">Palabra que quieres cambiar</label>
+            <select id="ar-rhyme-word"></select></div>
+                <div class="ar-field"><label for="ar-anchor">Palabra con la que debe rimar</label>
+                    <input type="text" id="ar-anchor" aria-describedby="ar-anchor-hint" autocomplete="off" dir="auto" spellcheck="false"></div>
+            </div>
+            <p class="ar-hint" id="ar-anchor-hint">Escribe la palabra en inglés con la que quieres rimar. Puede ser de este verso o de otro.</p>
+            <details class="ar-worked-detail"><summary>Prueba la rima de la luz del porche</summary><p>En el segundo verso, busca una rima exacta para «home». Prueba «roam» y escribe «I’ll leave you room to roam». ¿Qué cambia cuando quien canta le da a la otra persona la libertad de elegir?</p></details>
+            <div class="ar-field"><label for="ar-method">Método de rima</label>
+            <select id="ar-method" aria-describedby="ar-method-note"><option value="exact">Rima exacta</option><option value="near">Rima aproximada</option><option value="multi">Rima de varias sílabas</option><option value="vowel">Vocal compartida</option></select></div>
+            <p class="ar-hint" id="ar-method-note" data-ar-method-note>Di las dos palabras en voz alta. ¿La rima hace que la promesa suene más firme?</p>
+            <button type="button" class="ar-action" data-ar-find-rhymes>Buscar rimas en inglés</button>
+            <p class="ar-feedback" data-ar-rhyme-status role="status" aria-atomic="true"></p>
+            <div class="ar-words" data-ar-candidates></div>
+            <div class="ar-field"><label for="ar-trial-line">Verso de prueba</label>
+                <input type="text" id="ar-trial-line" dir="auto" autocomplete="off" spellcheck="false" aria-describedby="ar-reshape"></div>
+            <div class="ar-line-reading ar-trial-full" data-ar-full-line aria-hidden="true" dir="auto"></div>
+            <p class="ar-hint" id="ar-reshape">Cada sugerencia cambia una palabra. Retoca el resto del verso hasta que diga lo que quieres decir.</p>
+            <div class="ar-builder-actions"><a href="#builder-chant">Da una indicación a quien canta</a>
+                <a href="#builder-keep">Pasa el cambio a B</a></div>
+        </div></div>
+            <div class="app-walk" data-walk="builder-rhyme">
+        <strong class="app-walk-title">En Muse Atlas</strong>
+        <p class="craft-purpose">Al pasar de «home» a «roam», ¿la voz promete ir a buscar a alguien o le da libertad para marcharse?</p><ol><li>En <span lang="en">Rhyme</span>, abre <span lang="en">Find</span>. Escribe <span lang="en">home</span> en <span lang="en">Word or phrase</span>.</li><li>Abre <span lang="en">Search type and filters</span> y elige <span lang="en">Rhymes</span>. En <span lang="en">How close</span>, elige <span lang="en">Exact rhyme</span>. Selecciona <span lang="en">Single words</span> en <span lang="en">Look in</span> y pulsa <span lang="en">Search</span>. La primera palabra es <span lang="en">roam</span>.</li><li>Prueba <span lang="en">Near rhyme</span> y repite la búsqueda. Di <span lang="en">go</span> o <span lang="en">road</span> junto a <span lang="en">home</span>. En <span lang="en">Write</span>, escribe tu propio verso para B. Una opción es «I’ll leave you room to roam».</li><li>Las dos últimas capturas usan <span lang="en">letter</span> en la sección de práctica de 24 palabras. En <span lang="en">Look in</span>, elige <span lang="en">Words in this section</span>. Busca primero con <span lang="en">Shared vowel sounds</span> y luego con <span lang="en">Rhyme across syllables</span>.</li></ol><div class="app-walk-figures"><figure class="manual-shot" style="--shot-width:1005px">
+        <img src="/assets/identity/builder-home-exact.png" width="1005" height="1044" alt="Find muestra 76 rimas exactas de home. Roam y foam aparecen primero. El verso de destino es el segundo, I’ll bring you home." loading="lazy" decoding="async">
+        <figcaption>Versión para Mac en inglés · En el estribillo de la luz del porche, Find propone roam como rima exacta de home.
+        <a href="/assets/identity/builder-home-exact.png">Abrir la captura a tamaño completo<span class="sr-only"> · Find muestra 76 rimas exactas de home. Roam y foam aparecen primero. El verso de destino es el segundo, I’ll bring you home.</span></a></figcaption></figure><figure class="manual-shot" style="--shot-width:1005px">
+        <img src="/assets/identity/builder-home-near.png" width="1005" height="1056" alt="Find muestra Near rhyme para home. En la primera página aparecen go, road y hope sobre una nota acerca de sus distintos finales." loading="lazy" decoding="async">
+        <figcaption>Versión para Mac en inglés · Al elegir Near rhyme en How close, aparecen palabras como go, road y hope.
+        <a href="/assets/identity/builder-home-near.png">Abrir la captura a tamaño completo<span class="sr-only"> · Find muestra Near rhyme para home. En la primera página aparecen go, road y hope sobre una nota acerca de sus distintos finales.</span></a></figcaption></figure><figure class="manual-shot" style="--shot-width:1005px">
+        <img src="/assets/identity/find-letter-vowel.png" width="1005" height="941" alt="Find muestra 16 resultados para letter con Shared vowel sounds y Words in this section seleccionados." loading="lazy" decoding="async">
+        <figcaption>Versión para Mac en inglés · Paper aparece entre las palabras que comparten una vocal con letter.
+        <a href="/assets/identity/find-letter-vowel.png">Abrir la captura a tamaño completo<span class="sr-only"> · Find muestra 16 resultados para letter con Shared vowel sounds y Words in this section seleccionados.</span></a></figcaption></figure><figure class="manual-shot" style="--shot-width:1005px">
+        <img src="/assets/identity/find-letter-multi.png" width="1005" height="953" alt="Find muestra 15 resultados para letter con Rhyme across syllables y Words in this section seleccionados." loading="lazy" decoding="async">
+        <figcaption>Versión para Mac en inglés · Better aparece al principio de la lista y ladder más abajo.
+        <a href="/assets/identity/find-letter-multi.png">Abrir la captura a tamaño completo<span class="sr-only"> · Find muestra 15 resultados para letter con Rhyme across syllables y Words in this section seleccionados.</span></a></figcaption></figure></div></div></section><section class="ar-builder-tool" id="builder-chant" aria-labelledby="builder-chant-title">
+            <div class="ar-builder-work"><h4 id="builder-chant-title">Da una indicación a quien canta</h4>
+        <p class="ar-direction">Lee el canto en voz alta. Puedes conservar la letra y escribir una indicación vocal breve para cantarla de otra manera.</p>
+        <div data-b-enhanced hidden>
+            <div class="ar-line-reading" data-ar-chant-line dir="auto"></div>
+            <div class="ar-field"><label for="ar-chant-mode">Tipo de canto</label>
+            <select id="ar-chant-mode" aria-describedby="ar-mode-note"><option value="pulse">Sonidos cantados</option><option value="whole">Conservar hasta dos palabras enteras</option><option value="echo">Repetir el final como eco</option></select></div>
+            <p class="ar-hint" id="ar-mode-note" data-ar-mode-note>Di las sílabas siguiendo el pulso. ¿En qué momento entraría el público?</p>
+            <button type="button" class="ar-action" data-ar-chant>Previsualizar el canto escrito</button>
+            <div class="ar-line-reading" data-ar-chant-preview lang="en" dir="auto"></div>
+            <p class="ar-feedback" role="status" aria-atomic="true" data-ar-chant-status></p>
+            <button type="button" class="ar-action" data-ar-use-chant disabled>Usar esta escritura en la indicación de prueba</button>
+            <div class="ar-field"><label for="ar-trial-cue">Indicación vocal de prueba</label>
+                <textarea id="ar-trial-cue" rows="2" dir="auto" autocomplete="off" spellcheck="false"></textarea></div>
+            <a class="section-link" href="#builder-keep">Pasa el cambio a B</a>
+        </div></div>
+            <div class="app-walk" data-walk="builder-chant">
+        <strong class="app-walk-title">En Muse Atlas</strong>
+        <p class="craft-purpose">El verso escrito termina en «roam». Con dos palabras enteras, el público puede responder «you», «tú». Prueba las dos lecturas en voz alta para oír a quién va dirigido el estribillo.</p><ol><li>En <span lang="en">Write</span>, selecciona el verso revisado «<span lang="en">I’ll leave you room to roam</span>». Abre <span lang="en">More line actions</span> y elige <span lang="en">Make a chant from this</span>.</li><li>Abre <span lang="en">Advanced settings</span>. En <span lang="en">Words kept whole</span>, elige <span lang="en">None</span>. Lee en voz alta lo que aparece en <span lang="en">Sung spelling</span>.</li><li>Cambia <span lang="en">Words kept whole</span> a 2. Abre <span lang="en">Steps</span>, selecciona <span lang="en">Echo</span> en <span lang="en">Next step</span> y pulsa <span lang="en">Add step</span>. Deja <span lang="en">Amount</span> en 1.</li><li>Canta «<span lang="en">yuh OO leave you</span>» y deja que otra voz conteste «<span lang="en">you</span>».</li></ol><div class="app-walk-figures"><figure class="manual-shot" style="--shot-width:542px">
+        <img src="/assets/identity/builder-chant-sounds.png" width="542" height="209" alt="Make a chant muestra «I’ll leave you room to roam» y, debajo, «yuh OO rr OO mm tuh OO»." loading="lazy" decoding="async">
+        <figcaption>Versión para Mac en inglés · Con Words kept whole en None, el sonido «OO» se repite y se puede sostener al cantar.
+        <a href="/assets/identity/builder-chant-sounds.png">Abrir la captura a tamaño completo<span class="sr-only"> · Make a chant muestra «I’ll leave you room to roam» y, debajo, «yuh OO rr OO mm tuh OO».</span></a></figcaption></figure><figure class="manual-shot" style="--shot-width:542px">
+        <img src="/assets/identity/builder-chant-whole.png" width="542" height="209" alt="Sung spelling muestra una sola línea, «yuh OO leave you», debajo del verso «I’ll leave you room to roam»." loading="lazy" decoding="async">
+        <figcaption>Versión para Mac en inglés · Al conservar dos palabras enteras, se oye «leave you» desde la primera pasada. Ahí acaba esta versión.
+        <a href="/assets/identity/builder-chant-whole.png">Abrir la captura a tamaño completo<span class="sr-only"> · Sung spelling muestra una sola línea, «yuh OO leave you», debajo del verso «I’ll leave you room to roam».</span></a></figcaption></figure><figure class="manual-shot" style="--shot-width:545px">
+        <img src="/assets/identity/builder-chant-step.png" width="545" height="308" alt="La lista Steps de la aplicación para Mac muestra Chant primero y Echo después. Echo está activado y Amount vale 1." loading="lazy" decoding="async">
+        <figcaption>Versión para Mac en inglés · Echo toma la última palabra de la versión cantada y la coloca en un verso aparte.
+        <a href="/assets/identity/builder-chant-step.png">Abrir la captura a tamaño completo<span class="sr-only"> · La lista Steps de la aplicación para Mac muestra Chant primero y Echo después. Echo está activado y Amount vale 1.</span></a></figcaption></figure><figure class="manual-shot" style="--shot-width:542px">
+        <img src="/assets/identity/builder-chant-echo.png" width="542" height="230" alt="El verso original sigue siendo «I’ll leave you room to roam». Bajo Sung spelling se lee «yuh OO leave you» y, en la línea siguiente, «you»." loading="lazy" decoding="async">
+        <figcaption>Versión para Mac en inglés · El canto conserva enteras las palabras «leave» y «you». Otra voz puede cantar el último «you».
+        <a href="/assets/identity/builder-chant-echo.png">Abrir la captura a tamaño completo<span class="sr-only"> · El verso original sigue siendo «I’ll leave you room to roam». Bajo Sung spelling se lee «yuh OO leave you» y, en la línea siguiente, «you».</span></a></figcaption></figure></div></div></section><section class="ar-builder-tool" id="builder-keep" aria-labelledby="builder-keep-title">
+            <div class="ar-builder-work"><h4 id="builder-keep-title">Pasa el cambio a B</h4>
+        <p class="ar-direction">Canta el estribillo entero con el cambio. Pregunta a quien representa al sello qué palabra se le quedó grabada. ¿Es la que quieres que el público recuerde?</p>
+        <div data-b-enhanced hidden>
+            <div class="ar-take-preview"><h5>Vista previa del estribillo B</h5>
+                <div data-ar-b-preview dir="auto"></div>
+                <div data-ar-b-cue-preview dir="auto"></div></div>
+            <p class="ar-hint" data-ar-apply-help id="ar-apply-help"></p>
+            <div class="ar-builder-actions">
+                <button type="button" class="button primary" data-ar-apply disabled aria-describedby="ar-apply-help">Pasar esta prueba a B</button>
+                <button type="button" class="ar-action" data-ar-discard disabled>Descartar la prueba y volver al verso actual</button></div>
+            <p class="ar-feedback" data-ar-trial-status role="status" aria-atomic="true"></p>
+        </div><a class="section-link" href="#ar-compare">Leer A y B en paralelo</a></div>
+            <div class="app-walk" data-walk="builder-keep">
+        <strong class="app-walk-title">En Muse Atlas</strong>
+        <p class="craft-purpose">En el ensayo, quien canta necesita el verso que rima con «home» y la palabra que repetirá el público. Guardar la indicación con el estribillo permite encontrar las dos cosas.</p><ol><li>En esta página, el botón para guardar en B reúne en la versión B el verso elegido y la indicación para cantarlo.</li><li>En la aplicación para Mac, abre <span lang="en">Write</span>. Conserva «<span lang="en">Leave the porch light on</span>» en el primer verso. Sustituye el segundo por «<span lang="en">I’ll leave you room to roam</span>».</li><li>Prepara el canto a partir del segundo verso. En la vista previa, pulsa <span lang="en">Keep in Chorus</span> y después <span lang="en">Save</span>. Abre la canción guardada para leer los dos versos.</li><li>En <span lang="en">Arrange</span>, abre <span lang="en">Song Map</span>. Selecciona la tarjeta <span lang="en">Performance</span> y ábrela. <span lang="en">Bracket text</span> contiene la indicación vocal. <span lang="en">Words for this section</span> contiene la letra del estribillo.</li></ol><div class="app-walk-figures"><figure class="manual-shot" style="--shot-width:665px">
+        <img src="/assets/identity/builder-keep-sheet.png" width="665" height="156" alt="El estribillo de la hoja de escritura contiene «Leave the porch light on» y «I’ll leave you room to roam»." loading="lazy" decoding="async">
+        <figcaption>Versión para Mac en inglés · La luz del porche sigue encendida. El nuevo segundo verso deja que la otra persona elija adónde ir.
+        <a href="/assets/identity/builder-keep-sheet.png">Abrir la captura a tamaño completo<span class="sr-only"> · El estribillo de la hoja de escritura contiene «Leave the porch light on» y «I’ll leave you room to roam».</span></a></figcaption></figure><figure class="manual-shot" style="--shot-width:741px">
+        <img src="/assets/identity/builder-keep-fields.png" width="741" height="538" alt="Bracket text contiene «Chant motif: Y UW1 leave you / (you)». Words for this section muestra los dos versos del estribillo." loading="lazy" decoding="async">
+        <figcaption>Versión para Mac en inglés · En la indicación Performance guardada, la repetición de «you» aparece entre paréntesis. Debajo se puede leer la letra del estribillo.
+        <a href="/assets/identity/builder-keep-fields.png">Abrir la captura a tamaño completo<span class="sr-only"> · Bracket text contiene «Chant motif: Y UW1 leave you / (you)». Words for this section muestra los dos versos del estribillo.</span></a></figcaption></figure></div></div></section><script type="application/json" data-b-ui>{"title": "Crea la versión B de un estribillo", "jump": "Crea la versión B", "starter": "Cargar solo el estribillo A del ejemplo", "finished": "Cargar otro ejemplo con las dos versiones", "startFeedback": "El estribillo original está listo. Elige un verso para probar un cambio.", "manual": "Sigue los pasos de la aplicación que aparecen abajo y escribe tu segunda versión en «Estribillo B». Activa JavaScript para probar palabras e indicaciones aquí.", "rhymeTitle": "Busca otro sonido", "chantTitle": "Da una indicación a quien canta", "keepTitle": "Pasa el cambio a B", "line": "Verso del estribillo que quieres probar", "word": "Palabra que quieres cambiar", "anchor": "Palabra con la que debe rimar", "method": "Método de rima", "find": "Buscar rimas en inglés", "trial": "Verso de prueba", "mode": "Tipo de canto", "makeChant": "Previsualizar el canto escrito", "useChant": "Usar esta escritura en la indicación de prueba", "cue": "Indicación vocal de prueba", "apply": "Pasar esta prueba a B", "discard": "Descartar la prueba y volver al verso actual", "compareLink": "Leer A y B en paralelo", "scope": "Esta página usa un diccionario de pronunciación del inglés para las rimas y los cantos. La aplicación para Mac busca en sus propias listas de palabras. Puedes escribir la letra y la indicación vocal en cualquier idioma.", "chantHelp": "Lee el canto en voz alta. Puedes conservar la letra y escribir una indicación vocal breve para cantarla de otra manera.", "credit": "Diccionario de pronunciación y licencia", "methodLabels": {"exact": "Rima exacta", "near": "Rima aproximada", "multi": "Rima de varias sílabas", "vowel": "Vocal compartida"}, "modeLabels": {"pulse": "Sonidos cantados", "whole": "Conservar hasta dos palabras enteras", "echo": "Repetir el final como eco"}, "sourceA": "Esta prueba parte de A. Elige un verso y prueba otra palabra o una indicación vocal.", "sourceB": "Esta prueba parte de la versión B actual. Elige otro verso para seguir trabajando en ella.", "needA": "Escribe el estribillo A para iniciar una prueba.", "applyIdle": "Cambia el verso o su indicación vocal para iniciar una prueba.", "applyReady": "Pasa esta prueba a B o descártala antes de elegir otro verso.", "stale": "El estribillo o la indicación vocal de B ha cambiado. Descarta esta prueba para recuperar el verso y la indicación actuales.", "applied": "El cambio ya está en B. Prueba con otro verso o compara las dos versiones.", "discarded": "Has descartado la prueba. El verso y la indicación vocal actuales están listos.", "lineOption": "{n} · {line}", "wordOption": "{n} · {word}", "needWord": "Elige una palabra para cambiarla o escribe abajo tu verso de prueba.", "needAnchor": "Escribe una sola palabra en inglés para buscar rimas.", "loading": "Abriendo el diccionario de pronunciación…", "unavailable": "No se pudo abrir el diccionario. Vuelve a intentarlo o escribe tu propio verso y su indicación vocal.", "unknownAnchor": "El diccionario no tiene registrada la pronunciación de «{word}». Prueba con otra palabra o escribe la tuya.", "noMatches": "No hay coincidencias con este método. Prueba con otro sonido o escribe tu propia palabra.", "found": "Coincidencias para probar · {n}", "chantEmpty": "Escribe un verso antes de probar el canto.", "chantBounds": "Prueba con un verso más corto o escribe tu propia indicación vocal.", "chantUnknown": "El diccionario no tiene registrada la pronunciación de «{word}». Puedes escribir la indicación vocal.", "chantUnstressed": "El canto necesita una sílaba tónica. Prueba con otro verso o escribe la indicación vocal.", "chantReady": "Lee la vista previa en voz alta. Para sustituir la indicación de prueba actual, usa esta escritura cantada.", "chantUsed": "La escritura cantada ya está en la indicación de prueba. Ajústala para el ensayo.", "needTwo": "Para esta búsqueda, elige una palabra en inglés de al menos dos sílabas.", "intro": "¿Qué cambiarías primero, las palabras o la manera de cantarlas? Elige un verso de A y prueba una de las dos opciones.", "reshape": "Cada sugerencia cambia una palabra. Retoca el resto del verso hasta que diga lo que quieres decir.", "keep": "Canta el estribillo entero con el cambio. Pregunta a quien representa al sello qué palabra se le quedó grabada. ¿Es la que quieres que el público recuerde?", "previewB": "Vista previa del estribillo B", "anchorHint": "Escribe la palabra en inglés con la que quieres rimar. Puede ser de este verso o de otro.", "exampleTitle": "Prueba la rima de la luz del porche", "exampleText": "En el segundo verso, busca una rima exacta para «home». Prueba «roam» y escribe «I’ll leave you room to roam». ¿Qué cambia cuando quien canta le da a la otra persona la libertad de elegir?", "methods": {"exact": "Di las dos palabras en voz alta. ¿La rima hace que la promesa suene más firme?", "near": "Prueba dos sonidos que se parecen sin coincidir del todo. ¿Queda algo en el aire al terminar el verso?", "multi": "Marca el pulso al decir las dos palabras. ¿Qué sílabas te llevan al verso siguiente?", "vowel": "Alarga la vocal de cada palabra. ¿Oyes un vínculo entre dos imágenes distintas?"}, "modes": {"pulse": "Di las sílabas siguiendo el pulso. ¿En qué momento entraría el público?", "whole": "Conserva dos palabras enteras si el verso lo permite. ¿Las entendería alguien al fondo de la sala a la primera?", "echo": "Repite el final como respuesta. ¿A quién le darías ese eco?"}, "editOriginal": "Escribir o retocar el estribillo A"}</script></section><section class="ar-step" id="ar-compare" aria-labelledby="ar-compare-heading">
+            <div class="ar-step-work"><h3 id="ar-compare-heading">Lee las dos versiones</h3>
+                <p class="ar-direction">Lee A y B en voz alta con el mismo pulso. Aquí puedes retocar B o pegar otra versión. ¿Qué verso te sigue sonando sincero la segunda vez que lo cantas?</p><div class="ar-field"><label for="ar-b">Estribillo B</label>
+            <textarea id="ar-b" rows="4" dir="auto" autocomplete="off" spellcheck="false"
+                placeholder="Escribe o pega la otra versión."></textarea></div><div class="ar-duplicate" data-ar-enhanced hidden>
+        <button type="button" class="ar-action" data-ar-duplicate aria-describedby="ar-duplicate-help" disabled>Empezar B con la letra de A</button>
+        <span class="ar-hint" id="ar-duplicate-help">Puedes copiar A aquí si B está vacío.</span></div></div>
+            <div class="app-walk" data-walk="session-compare">
+        <strong class="app-walk-title">En Muse Atlas</strong>
+        <p class="craft-purpose">Lee las dos versiones al mismo pulso para que el artista decida qué promesa encaja con su voz.</p><ol><li>Con la letra revisada en la hoja, abre <span lang="en">Export</span> → <span lang="en">Project</span> → <span lang="en">Result references and listening notes</span>.</li><li>Llama a la segunda versión «<span lang="en">B — Roam</span>». Anota lo que oyes y escribe la indicación vocal en <span lang="en">Your preference</span>. Pulsa <span lang="en">Keep listening note with this revision</span> y luego <span lang="en">Save</span>.</li><li>En <span lang="en">Compare two listening experiments</span>, elige primero <span lang="en">A — Home</span> y después <span lang="en">B — Roam</span>. Escribe la pregunta y tu conclusión. Pulsa <span lang="en">Keep comparison</span> y abre <span lang="en">Captured source notes and words</span> para leer los dos estribillos.</li></ol><div class="app-walk-figures"><figure class="manual-shot" style="--shot-width:575px">
+        <img src="/assets/identity/builder-worked-compare.png" width="575" height="607" alt="Las dos notas guardadas muestran el mismo primer verso. A termina con «bring you home». B termina con «room to roam» e incluye el eco." loading="lazy" decoding="async">
+        <figcaption>Versión para Mac en inglés · Lee el mismo comienzo con dos finales. En A, quien canta se ofrece a llevar a la otra persona a casa. En B, le da libertad para marcharse.
+        <a href="/assets/identity/builder-worked-compare.png">Abrir la captura a tamaño completo<span class="sr-only"> · Las dos notas guardadas muestran el mismo primer verso. A termina con «bring you home». B termina con «room to roam» e incluye el eco.</span></a></figcaption></figure></div></div><div class="ar-comparison" data-ar-enhanced hidden><h4>Lee las dos versiones en paralelo</h4>
+                       <p class="ar-hint" data-ar-compare-hint>Escribe las dos versiones para ver qué cambia.</p>
+                       <div class="ar-readings" data-ar-readings hidden><div class="ar-reading"><h4>Estribillo A</h4><div class="ar-verse" dir="auto"
+        data-ar-reading="a"></div></div><div class="ar-reading"><h4>Estribillo B</h4><div class="ar-verse" dir="auto"
+        data-ar-reading="b"></div></div></div></div></section><section class="ar-step" id="ar-handoff" aria-labelledby="ar-handoff-heading">
+            <div class="ar-step-work"><h3 id="ar-handoff-heading">Elige la versión para el ensayo</h3>
+                <p class="ar-direction">Elige la versión que quieres cantar. Dale a quien vaya a interpretarla una indicación concreta para la siguiente pasada.</p><fieldset data-ar-choices data-ar-enhanced hidden disabled aria-describedby="ar-choice-help">
+        <legend>¿Qué versión llevas al ensayo?</legend><div class="ar-options"><label class="ar-option"><input type="radio" name="ar-take" value="a">
+        Estribillo A</label><label class="ar-option"><input type="radio" name="ar-take" value="b">
+        Estribillo B</label></div>
+        <p class="ar-hint" id="ar-choice-help" data-ar-choice-help>Escribe los dos estribillos antes de elegir una versión.</p></fieldset><div data-ar-cue-for="a"><div class="ar-field"><label for="ar-cue-a">Indicación vocal para A</label>
+            <textarea id="ar-cue-a" rows="2" dir="auto" autocomplete="off" spellcheck="false"
+                placeholder="Elige una palabra e indica dónde respirar, hacer una pausa o poner el acento."></textarea></div></div><div data-ar-cue-for="b"><div class="ar-field"><label for="ar-cue-b">Indicación vocal para B</label>
+            <textarea id="ar-cue-b" rows="2" dir="auto" autocomplete="off" spellcheck="false"
+                placeholder="Elige una palabra e indica dónde respirar, hacer una pausa o poner el acento."></textarea></div></div>
+        <div class="ar-handoff" data-ar-enhanced hidden><label for="ar-ticket">Hoja de ensayo</label>
+            <textarea id="ar-ticket" data-ar-ticket readonly rows="6" dir="auto" aria-describedby="ar-ticket-help"></textarea>
+            <p class="ar-hint" id="ar-ticket-help" data-ar-help>Escribe los dos estribillos antes de elegir una versión.</p>
+            <button type="button" class="button primary ar-copy" data-ar-copy aria-describedby="ar-ticket-help" disabled>Copiar la letra y la indicación vocal</button>
+            <p class="ar-feedback" data-ar-status role="status" aria-atomic="true"></p></div></div>
+            <div class="app-walk" data-walk="session-handoff">
+        <strong class="app-walk-title">En Muse Atlas</strong>
+        <p class="craft-purpose">Entrega a quien canta la letra exacta y una indicación concreta para que pueda probar el giro que buscas.</p><ol><li>En <span lang="en">Write</span>, revisa la letra de B. En <span lang="en">Make a chant</span>, pulsa <span lang="en">Keep in Chorus</span> para guardar el eco que quieras probar al cantar. Pulsa <span lang="en">Save</span>.</li><li>En <span lang="en">Export</span> → <span lang="en">Lyrics</span>, elige <span lang="en">Suno Custom mode</span> en <span lang="en">Destination</span>. Abre <span lang="en">Text to copy for your music service</span>. Lee la letra y el eco en <span lang="en">Lyrics</span> y pulsa <span lang="en">Copy Lyrics box</span>.</li><li>Para copiar solo la letra, elige <span lang="en">Writing only</span> en <span lang="en">Destination</span> y pulsa <span lang="en">Copy lyrics</span>. En esta página, elige A o B y copia esa versión con su indicación para el ensayo.</li></ol><div class="app-walk-figures"><figure class="manual-shot" style="--shot-width:531px">
+        <img src="/assets/identity/builder-worked-export.png" width="531" height="293" alt="El campo Lyrics contiene el estribillo revisado seguido de «yuh OO leave you» y de la respuesta «you». El botón Copy Lyrics box aparece sobre el texto." loading="lazy" decoding="async">
+        <figcaption>Versión para Mac en inglés · Esta exportación incluye B y el canto guardado. El último «you» ocupa un verso aparte para la voz que responde. Esta versión para Mac repite el encabezado [Chorus].
+        <a href="/assets/identity/builder-worked-export.png">Abrir la captura a tamaño completo<span class="sr-only"> · El campo Lyrics contiene el estribillo revisado seguido de «yuh OO leave you» y de la respuesta «you». El botón Copy Lyrics box aparece sobre el texto.</span></a></figcaption></figure><figure class="manual-shot" style="--shot-width:551px">
+        <img src="/assets/identity/builder-worked-plain.png" width="551" height="341" alt="Writing only muestra el encabezado Chorus y los dos versos de B en el campo de letra revisada." loading="lazy" decoding="async">
+        <figcaption>Versión para Mac en inglés · Copia solo la letra si prefieres llevar al ensayo una hoja con las palabras de la canción.
+        <a href="/assets/identity/builder-worked-plain.png">Abrir la captura a tamaño completo<span class="sr-only"> · Writing only muestra el encabezado Chorus y los dos versos de B en el campo de letra revisada.</span></a></figcaption></figure></div></div></section>
+            <script type="application/json" data-ar-config>{"labels": {"original": "Estribillo A", "revision": "Estribillo B", "ticketCue": "Indicación vocal", "marks": "El subrayado señala las palabras y los signos de puntuación que cambian.", "same": "La letra coincide. Prueba a respirar o acentuar las palabras de otra manera en cada versión.", "long": "Lee las versiones completas en paralelo. En pasajes largos se omite el subrayado.", "needCompare": "Escribe las dos versiones para ver qué cambia.", "needBoth": "Escribe los dos estribillos antes de elegir una versión.", "needTake": "Elige la versión que quieres ensayar.", "needCue": "Añade una indicación vocal para completar la hoja de la versión elegida.", "occupied": "B ya tiene texto. Puedes editarlo arriba.", "dupHelp": "Puedes copiar A aquí si B está vacío.", "needOriginal": "Escribe el estribillo A para poder copiar su letra en B.", "ready": "La hoja contiene el estribillo elegido y su indicación vocal.", "copied": "Se han copiado la letra y la indicación vocal.", "manual": "La hoja de ensayo está seleccionada. Usa la opción Copiar de tu dispositivo.", "loaded": "El ejemplo está listo.", "cleared": "Ya puedes escribir tu estribillo.", "duplicated": "La letra de A ya está en B. Edita B para probar otra lectura.", "startFeedback": "El estribillo original está listo. Elige un verso para probar un cambio."}, "sample": {"a": "Leave the porch light on\nI’ll bring you home", "b": "Leave the porch light on\nYou can find your way home", "cue-a": "Take a breath after “on.”", "cue-b": "Hold “way,” then sing “home” softly.", "note": "¿Promete ir a buscar a esa persona o le deja una luz para que encuentre el camino?"}}</script></div></section><section class="shell ar-commission" id="session" tabindex="-1" aria-labelledby="commission-title">
         <header class="commission-header">
             <h2 id="commission-title">La mesa de encargos del sello</h2>
             <p>La artista trae cuatro versos de una maqueta que había dejado en el cajón. Queda una sesión. Lee los versos en voz alta. Luego encarga al equipo una tarea que pueda empezar.</p>
@@ -169,182 +347,8 @@ Cuando se alza la muñeca en el mostrador, ¿hace falta otro verso para saber a 
             </section>
         </form>
         <script type="application/json" data-commission-config>{"labels": {"source": "Canción de partida", "branch": "Opción", "anchor": "Punto de partida", "owner": "Responsable del encargo", "recipient": "Para quién es el encargo", "deliverable": "Letra o música que debe entregar el equipo", "question": "Pregunta para el ensayo"}, "drafts": {"keep": {"anchor": "Your key still sticks when it rains.", "owner": "Quien dirige el sello de folk", "recipient": "Quienes escribieron e interpretan la canción original", "deliverable": "Conservad ambos versos del estribillo y proteged el primero en una copia de trabajo. Añadid a la estrofa «I set it down. The teeth point home.» y «I lift my wrist. There is no door.». Guardad la estrofa de cuatro versos y dejad el original en el catálogo.", "question": "Cuando se alza la muñeca en el mostrador, ¿hace falta otro verso para saber a quién echa de menos quien canta?"}, "guest": {"anchor": "The locksmith keeps a jar of teeth.", "owner": "Responsable de A&R del colectivo de soul", "recipient": "Quienes escriben la estrofa invitada y cantan el original", "deliverable": "Escribid dos versos desde detrás del mostrador. Probad «I filed six teeth and left one high.» y «She tried it twice and paid me double.». Colocad esos versos entre la estrofa original y el estribillo. Guardad la nueva estrofa y la indicación de escritura en la copia de trabajo.", "question": "Después de oír al cerrajero, ¿quién crees que quería que la llave se atascara? ¿Qué palabra te hizo decidir?"}, "remix": {"anchor": "I lift the handle like you showed me.", "owner": "DJ que encarga la remezcla para el sello", "recipient": "Producción, voz principal y dos voces de respuesta", "deliverable": "Traed la letra y las indicaciones de producción para The Key That Sticks (Room Mix). Dad a la estrofa cuatro compases, con una sola voz cercana, sin efectos, y el cuarto pulso vacío después de «Mercer Street». En los cuatro compases del estribillo, la voz principal canta el primer verso. Las otras dos entran juntas en «I». El bajo entra en «handle».", "question": "Probad la entrada del bajo en «I» y luego en «handle». ¿En cuál parece que las otras dos voces recuerdan la misma puerta?"}, "new-song": {"anchor": "The locksmith keeps a jar of teeth.\nI brought him yours on Mercer Street.", "owner": "Artista al frente del sello de folk-soul", "recipient": "Una persona que coescriba, una voz y un grupo pequeño", "deliverable": "Guardad One for the Night Shift como canción aparte. Abrid con los dos versos del cerrajero. Haced que la limpiadora entre en la segunda estrofa y dad al estribillo una frase nueva, «Cut one for the night shift». Entregad dos estrofas, un estribillo y un final de dos versos que marque el ritmo con el reloj de fichar, la llave, la tetera y las cucharas.", "question": "Cantad el último verso a solas y luego a dos voces. ¿Con qué final parece que hay seis personas en la cocina?"}}, "copied": "Encargo copiado.", "needsText": "Escribe algo en este campo.", "manualCopy": "El encargo está seleccionado. Usa la opción de copiar de tu dispositivo."}</script>
-    </section>
-    <section class="shell ar-session" id="chorus-rehearsal" tabindex="-1" aria-labelledby="ar-heading">
-        <div data-ar-studio><header class="ar-heading"><h2 id="ar-heading" tabindex="-1">Lleva tu estribillo al ensayo</h2>
-            <div class="ar-example-actions" data-ar-enhanced hidden>
-                <button class="ar-action" type="button" data-ar-start-one>Cargar solo el estribillo A del ejemplo</button>
-                <button class="ar-action" type="button" data-ar-sample>Cargar otro ejemplo con las dos versiones</button>
-                <button class="ar-action" type="button" data-ar-own hidden>Empezar con mi estribillo</button>
-                <span class="ar-feedback" role="status" aria-atomic="true" data-ar-feedback></span></div>
-            <figure class="ar-entry-preview">
-                <figcaption>Ejemplo de hoja de ensayo</figcaption>
-                <dl>
-                    <dt>Estribillo B</dt><dd lang="en">Leave the porch light on
-I’ll leave you room to roam</dd>
-                    <dt>Indicación vocal</dt><dd lang="en">yuh OO leave you
-you</dd>
-                </dl>
-            </figure>
-            <p>Trae un estribillo que estés escribiendo o prueba el ejemplo en inglés de la luz del porche. Una persona canta el verso y la otra cuenta qué ha entendido al oírlo. Si escribes a solas, prueba las dos versiones en voz alta.</p><p class="ar-hint">Lo que escribas se queda en esta pestaña. Copia la hoja de ensayo antes de salir.</p>
-            <nav class="room-jumps" aria-label="Pasos de la sesión"><a href="#ar-original">Trae el original</a><a href="#ar-builder">Crea la versión B</a><a href="#ar-compare">Lee las dos versiones</a><a href="#ar-handoff">Elige la versión para el ensayo</a></nav>
-            <img class="editorial-photo" src="/assets/photography/rehearsal-800.webp" srcset="/assets/photography/rehearsal-448.webp 448w, /assets/photography/rehearsal-800.webp 800w, /assets/photography/rehearsal-1280.webp 1280w" sizes="auto, (min-width: 55em) min(45vw, 39rem), min(92vw, 39rem)" width="800" height="533" loading="lazy" decoding="async" alt="Una compositora prueba un verso en voz alta. Su compañera la escucha con el lápiz en la mano y la letra delante."></header>
-            <noscript><p>Aquí puedes escribir y leer los dos estribillos. Activa JavaScript para comparar palabras y preparar la hoja de ensayo.</p></noscript>
-            <section class="ar-step" id="ar-original" aria-labelledby="ar-original-heading">
-            <div class="ar-step-work"><h3 id="ar-original-heading">Trae el original</h3>
-                <p class="ar-direction">Si escribiste la canción, anota el estribillo tal como lo cantas. Si representas al sello, haz una pregunta sobre una palabra que el público recordará.</p><div class="ar-field"><label for="ar-a">Estribillo A</label>
-            <textarea id="ar-a" rows="4" dir="auto" autocomplete="off" spellcheck="false"
-                placeholder="Leave the porch light on
-I’ll bring you home"></textarea></div><div class="ar-field"><label for="ar-note">Pregunta del sello (opcional)</label>
-            <textarea id="ar-note" rows="2" dir="auto" autocomplete="off" spellcheck="false"
-                placeholder="¿Quién se encarga de encontrar el camino a casa?"></textarea></div></div>
-            <div class="app-walk" data-walk="session-original">
-        <strong class="app-walk-title">En Muse Atlas</strong>
-        <p class="craft-purpose">El sello puede preguntar por una palabra del estribillo original y dejar la decisión en manos del artista.</p><ol><li>Abre <span lang="en">Write</span>. En la hoja, escribe <span lang="en">Chorus</span> en <span lang="en">Section name</span>.</li><li>En <span lang="en">New lyric line</span>, escribe «<span lang="en">Leave the porch light on</span>» y pulsa Intro. Añade «<span lang="en">I’ll bring you home</span>» del mismo modo y guarda con <span lang="en">Save</span>.</li><li>En <span lang="en">Export</span>, abre <span lang="en">Lyrics</span>. En <span lang="en">Destination</span>, elige <span lang="en">Suno Custom mode</span> para ver el campo <span lang="en">Style</span>.</li><li>Abre <span lang="en">Edit Style and Exclude</span>. En <span lang="en">Style</span>, escribe «<span lang="en">Take a breath after “on.”</span>» y pulsa <span lang="en">Apply Style and Exclude</span>.</li><li>Antes de reescribir, abre <span lang="en">Export</span> → <span lang="en">Project</span> → <span lang="en">Result references and listening notes</span>. Llama a la versión «<span lang="en">A — Home</span>». Anota lo que oyes y escribe la indicación en <span lang="en">Your preference</span>. Pulsa <span lang="en">Keep listening note with this revision</span> y guarda.</li></ol><div class="app-walk-figures"><figure class="manual-shot" style="--shot-width:1064px">
-        <img src="/assets/identity/porch-light-original.png" width="1064" height="404" alt="La sección Chorus muestra «Leave the porch light on» en el primer verso y «I’ll bring you home» en el segundo." loading="lazy" decoding="async">
-        <figcaption>Versión para Mac en inglés · En esta primera versión, quien canta promete llevar a la otra persona a casa.
-        <a href="/assets/identity/porch-light-original.png">Abrir la captura a tamaño completo</a></figcaption></figure></div></div></section><section id="ar-builder" aria-labelledby="ar-builder-title">
-        <header class="ar-builder-heading"><h3 tabindex="-1" id="ar-builder-title">Crea la versión B de un estribillo</h3>
-            <p>¿Qué cambiarías primero, las palabras o la manera de cantarlas? Elige un verso de A y prueba una de las dos opciones.</p><p class="ar-hint">Esta página usa un diccionario de pronunciación del inglés para las rimas y los cantos. La aplicación para Mac busca en sus propias listas de palabras. Puedes escribir la letra y la indicación vocal en cualquier idioma. <a href="/assets/identity/cmudict-license.txt">Diccionario de pronunciación y licencia</a></p>
-            <div class="ar-source-line" data-b-enhanced hidden>
-                <a href="#ar-original">Escribir o retocar el estribillo A</a>
-                <div class="ar-field"><label for="ar-line">Verso del estribillo que quieres probar</label>
-            <select id="ar-line" aria-describedby="ar-builder-source"></select></div>
-                <p class="ar-hint" id="ar-builder-source" data-ar-source></p>
-                <div class="ar-builder-actions"><a href="#builder-rhyme">Busca otro sonido</a>
-                    <a href="#builder-chant">Da una indicación a quien canta</a></div></div>
-            <noscript><p>Sigue los pasos de la aplicación que aparecen abajo y escribe tu segunda versión en «Estribillo B». Activa JavaScript para probar palabras e indicaciones aquí.</p></noscript></header>
-        <section class="ar-builder-tool" id="builder-rhyme" aria-labelledby="builder-rhyme-title">
-            <div class="ar-builder-work"><h4 id="builder-rhyme-title">Busca otro sonido</h4>
-        <div data-b-enhanced hidden>
-            <div class="ar-builder-pair">
-                <div class="ar-field"><label for="ar-rhyme-word">Palabra que quieres cambiar</label>
-            <select id="ar-rhyme-word"></select></div>
-                <div class="ar-field"><label for="ar-anchor">Palabra con la que debe rimar</label>
-                    <input type="text" id="ar-anchor" aria-describedby="ar-anchor-hint" autocomplete="off" dir="auto" spellcheck="false"></div>
-            </div>
-            <p class="ar-hint" id="ar-anchor-hint">Escribe la palabra en inglés con la que quieres rimar. Puede ser de este verso o de otro.</p>
-            <details class="ar-worked-detail"><summary>Prueba la rima de la luz del porche</summary><p>En el segundo verso, busca una rima exacta para «home». Prueba «roam» y escribe «I’ll leave you room to roam». ¿Qué cambia cuando quien canta le da a la otra persona la libertad de elegir?</p></details>
-            <div class="ar-field"><label for="ar-method">Método de rima</label>
-            <select id="ar-method" aria-describedby="ar-method-note"><option value="exact">Rima exacta</option><option value="near">Rima aproximada</option><option value="multi">Rima de varias sílabas</option><option value="vowel">Vocal compartida</option></select></div>
-            <p class="ar-hint" id="ar-method-note" data-ar-method-note>Di las dos palabras en voz alta. ¿La rima hace que la promesa suene más firme?</p>
-            <button type="button" class="ar-action" data-ar-find-rhymes>Buscar rimas en inglés</button>
-            <p class="ar-feedback" data-ar-rhyme-status role="status" aria-atomic="true"></p>
-            <div class="ar-words" data-ar-candidates></div>
-            <div class="ar-field"><label for="ar-trial-line">Verso de prueba</label>
-                <input type="text" id="ar-trial-line" dir="auto" autocomplete="off" spellcheck="false" aria-describedby="ar-reshape"></div>
-            <div class="ar-line-reading ar-trial-full" data-ar-full-line aria-hidden="true" dir="auto"></div>
-            <p class="ar-hint" id="ar-reshape">Cada sugerencia cambia una palabra. Retoca el resto del verso hasta que diga lo que quieres decir.</p>
-            <div class="ar-builder-actions"><a href="#builder-chant">Da una indicación a quien canta</a>
-                <a href="#builder-keep">Pasa el cambio a B</a></div>
-        </div></div>
-            <div class="app-walk" data-walk="builder-rhyme">
-        <strong class="app-walk-title">En Muse Atlas</strong>
-        <p class="craft-purpose">Al pasar de «home» a «roam», ¿la voz promete ir a buscar a alguien o le da libertad para marcharse?</p><ol><li>En <span lang="en">Rhyme</span>, abre <span lang="en">Find</span>. Escribe <span lang="en">home</span> en <span lang="en">Word or phrase</span>.</li><li>Abre <span lang="en">Search type and filters</span> y elige <span lang="en">Rhymes</span>. En <span lang="en">How close</span>, elige <span lang="en">Exact rhyme</span>. Selecciona <span lang="en">Single words</span> en <span lang="en">Look in</span> y pulsa <span lang="en">Search</span>. La primera palabra es <span lang="en">roam</span>.</li><li>Prueba <span lang="en">Near rhyme</span> y repite la búsqueda. Di <span lang="en">go</span> o <span lang="en">road</span> junto a <span lang="en">home</span>. En <span lang="en">Write</span>, escribe tu propio verso para B. Una opción es «I’ll leave you room to roam».</li><li>Las dos últimas capturas usan <span lang="en">letter</span> en la sección de práctica de 24 palabras. En <span lang="en">Look in</span>, elige <span lang="en">Words in this section</span>. Busca primero con <span lang="en">Shared vowel sounds</span> y luego con <span lang="en">Rhyme across syllables</span>.</li></ol><div class="app-walk-figures"><figure class="manual-shot" style="--shot-width:1005px">
-        <img src="/assets/identity/builder-home-exact.png" width="1005" height="1044" alt="Find muestra 76 rimas exactas de home. Roam y foam aparecen primero. El verso de destino es el segundo, I’ll bring you home." loading="lazy" decoding="async">
-        <figcaption>Versión para Mac en inglés · En el estribillo de la luz del porche, Find propone roam como rima exacta de home.
-        <a href="/assets/identity/builder-home-exact.png">Abrir la captura a tamaño completo</a></figcaption></figure><figure class="manual-shot" style="--shot-width:1005px">
-        <img src="/assets/identity/builder-home-near.png" width="1005" height="1056" alt="Find muestra Near rhyme para home. En la primera página aparecen go, road y hope sobre una nota acerca de sus distintos finales." loading="lazy" decoding="async">
-        <figcaption>Versión para Mac en inglés · Al elegir Near rhyme en How close, aparecen palabras como go, road y hope.
-        <a href="/assets/identity/builder-home-near.png">Abrir la captura a tamaño completo</a></figcaption></figure><figure class="manual-shot" style="--shot-width:1005px">
-        <img src="/assets/identity/find-letter-vowel.png" width="1005" height="941" alt="Find muestra 16 resultados para letter con Shared vowel sounds y Words in this section seleccionados." loading="lazy" decoding="async">
-        <figcaption>Versión para Mac en inglés · Paper aparece entre las palabras que comparten una vocal con letter.
-        <a href="/assets/identity/find-letter-vowel.png">Abrir la captura a tamaño completo</a></figcaption></figure><figure class="manual-shot" style="--shot-width:1005px">
-        <img src="/assets/identity/find-letter-multi.png" width="1005" height="953" alt="Find muestra 15 resultados para letter con Rhyme across syllables y Words in this section seleccionados." loading="lazy" decoding="async">
-        <figcaption>Versión para Mac en inglés · Better aparece al principio de la lista y ladder más abajo.
-        <a href="/assets/identity/find-letter-multi.png">Abrir la captura a tamaño completo</a></figcaption></figure></div></div></section><section class="ar-builder-tool" id="builder-chant" aria-labelledby="builder-chant-title">
-            <div class="ar-builder-work"><h4 id="builder-chant-title">Da una indicación a quien canta</h4>
-        <p class="ar-direction">Lee el canto en voz alta. Puedes conservar la letra y escribir una indicación vocal breve para cantarla de otra manera.</p>
-        <div data-b-enhanced hidden>
-            <div class="ar-line-reading" data-ar-chant-line dir="auto"></div>
-            <div class="ar-field"><label for="ar-chant-mode">Tipo de canto</label>
-            <select id="ar-chant-mode" aria-describedby="ar-mode-note"><option value="pulse">Sonidos cantados</option><option value="whole">Conservar hasta dos palabras enteras</option><option value="echo">Repetir el final como eco</option></select></div>
-            <p class="ar-hint" id="ar-mode-note" data-ar-mode-note>Di las sílabas siguiendo el pulso. ¿En qué momento entraría el público?</p>
-            <button type="button" class="ar-action" data-ar-chant>Previsualizar el canto escrito</button>
-            <div class="ar-line-reading" data-ar-chant-preview lang="en" dir="auto"></div>
-            <p class="ar-feedback" role="status" aria-atomic="true" data-ar-chant-status></p>
-            <button type="button" class="ar-action" data-ar-use-chant disabled>Usar esta escritura en la indicación de prueba</button>
-            <div class="ar-field"><label for="ar-trial-cue">Indicación vocal de prueba</label>
-                <textarea id="ar-trial-cue" rows="2" dir="auto" autocomplete="off" spellcheck="false"></textarea></div>
-            <a class="section-link" href="#builder-keep">Pasa el cambio a B</a>
-        </div></div>
-            <div class="app-walk" data-walk="builder-chant">
-        <strong class="app-walk-title">En Muse Atlas</strong>
-        <p class="craft-purpose">El verso escrito termina en «roam». Con dos palabras enteras, el público puede responder «you», «tú». Prueba las dos lecturas en voz alta para oír a quién va dirigido el estribillo.</p><ol><li>En <span lang="en">Write</span>, selecciona el verso revisado «<span lang="en">I’ll leave you room to roam</span>». Abre <span lang="en">More line actions</span> y elige <span lang="en">Make a chant from this</span>.</li><li>Abre <span lang="en">Advanced settings</span>. En <span lang="en">Words kept whole</span>, elige <span lang="en">None</span>. Lee en voz alta lo que aparece en <span lang="en">Sung spelling</span>.</li><li>Cambia <span lang="en">Words kept whole</span> a 2. Abre <span lang="en">Steps</span>, selecciona <span lang="en">Echo</span> en <span lang="en">Next step</span> y pulsa <span lang="en">Add step</span>. Deja <span lang="en">Amount</span> en 1.</li><li>Canta «<span lang="en">yuh OO leave you</span>» y deja que otra voz conteste «<span lang="en">you</span>».</li></ol><div class="app-walk-figures"><figure class="manual-shot" style="--shot-width:542px">
-        <img src="/assets/identity/builder-chant-sounds.png" width="542" height="209" alt="Make a chant muestra «I’ll leave you room to roam» y, debajo, «yuh OO rr OO mm tuh OO»." loading="lazy" decoding="async">
-        <figcaption>Versión para Mac en inglés · Con Words kept whole en None, el sonido «OO» se repite y se puede sostener al cantar.
-        <a href="/assets/identity/builder-chant-sounds.png">Abrir la captura a tamaño completo</a></figcaption></figure><figure class="manual-shot" style="--shot-width:542px">
-        <img src="/assets/identity/builder-chant-whole.png" width="542" height="209" alt="Sung spelling muestra una sola línea, «yuh OO leave you», debajo del verso «I’ll leave you room to roam»." loading="lazy" decoding="async">
-        <figcaption>Versión para Mac en inglés · Al conservar dos palabras enteras, se oye «leave you» desde la primera pasada. Ahí acaba esta versión.
-        <a href="/assets/identity/builder-chant-whole.png">Abrir la captura a tamaño completo</a></figcaption></figure><figure class="manual-shot" style="--shot-width:545px">
-        <img src="/assets/identity/builder-chant-step.png" width="545" height="308" alt="La lista Steps de la aplicación para Mac muestra Chant primero y Echo después. Echo está activado y Amount vale 1." loading="lazy" decoding="async">
-        <figcaption>Versión para Mac en inglés · Echo toma la última palabra de la versión cantada y la coloca en un verso aparte.
-        <a href="/assets/identity/builder-chant-step.png">Abrir la captura a tamaño completo</a></figcaption></figure><figure class="manual-shot" style="--shot-width:542px">
-        <img src="/assets/identity/builder-chant-echo.png" width="542" height="230" alt="El verso original sigue siendo «I’ll leave you room to roam». Bajo Sung spelling se lee «yuh OO leave you» y, en la línea siguiente, «you»." loading="lazy" decoding="async">
-        <figcaption>Versión para Mac en inglés · El canto conserva enteras las palabras «leave» y «you». Otra voz puede cantar el último «you».
-        <a href="/assets/identity/builder-chant-echo.png">Abrir la captura a tamaño completo</a></figcaption></figure></div></div></section><section class="ar-builder-tool" id="builder-keep" aria-labelledby="builder-keep-title">
-            <div class="ar-builder-work"><h4 id="builder-keep-title">Pasa el cambio a B</h4>
-        <p class="ar-direction">Canta el estribillo entero con el cambio. Pregunta a quien representa al sello qué palabra se le quedó grabada. ¿Es la que quieres que el público recuerde?</p>
-        <div data-b-enhanced hidden>
-            <div class="ar-take-preview"><h5>Vista previa del estribillo B</h5>
-                <div data-ar-b-preview dir="auto"></div>
-                <div data-ar-b-cue-preview dir="auto"></div></div>
-            <p class="ar-hint" data-ar-apply-help id="ar-apply-help"></p>
-            <div class="ar-builder-actions">
-                <button type="button" class="button primary" data-ar-apply disabled aria-describedby="ar-apply-help">Pasar esta prueba a B</button>
-                <button type="button" class="ar-action" data-ar-discard disabled>Descartar la prueba y volver al verso actual</button></div>
-            <p class="ar-feedback" data-ar-trial-status role="status" aria-atomic="true"></p>
-        </div><a class="section-link" href="#ar-compare">Leer A y B en paralelo</a></div>
-            <div class="app-walk" data-walk="builder-keep">
-        <strong class="app-walk-title">En Muse Atlas</strong>
-        <p class="craft-purpose">En el ensayo, quien canta necesita el verso que rima con «home» y la palabra que repetirá el público. Guardar la indicación con el estribillo permite encontrar las dos cosas.</p><ol><li>En esta página, el botón para guardar en B reúne en la versión B el verso elegido y la indicación para cantarlo.</li><li>En la aplicación para Mac, abre <span lang="en">Write</span>. Conserva «<span lang="en">Leave the porch light on</span>» en el primer verso. Sustituye el segundo por «<span lang="en">I’ll leave you room to roam</span>».</li><li>Prepara el canto a partir del segundo verso. En la vista previa, pulsa <span lang="en">Keep in Chorus</span> y después <span lang="en">Save</span>. Abre la canción guardada para leer los dos versos.</li><li>En <span lang="en">Arrange</span>, abre <span lang="en">Song Map</span>. Selecciona la tarjeta <span lang="en">Performance</span> y ábrela. <span lang="en">Bracket text</span> contiene la indicación vocal. <span lang="en">Words for this section</span> contiene la letra del estribillo.</li></ol><div class="app-walk-figures"><figure class="manual-shot" style="--shot-width:665px">
-        <img src="/assets/identity/builder-keep-sheet.png" width="665" height="156" alt="El estribillo de la hoja de escritura contiene «Leave the porch light on» y «I’ll leave you room to roam»." loading="lazy" decoding="async">
-        <figcaption>Versión para Mac en inglés · La luz del porche sigue encendida. El nuevo segundo verso deja que la otra persona elija adónde ir.
-        <a href="/assets/identity/builder-keep-sheet.png">Abrir la captura a tamaño completo</a></figcaption></figure><figure class="manual-shot" style="--shot-width:741px">
-        <img src="/assets/identity/builder-keep-fields.png" width="741" height="538" alt="Bracket text contiene «Chant motif: Y UW1 leave you / (you)». Words for this section muestra los dos versos del estribillo." loading="lazy" decoding="async">
-        <figcaption>Versión para Mac en inglés · En la indicación Performance guardada, la repetición de «you» aparece entre paréntesis. Debajo se puede leer la letra del estribillo.
-        <a href="/assets/identity/builder-keep-fields.png">Abrir la captura a tamaño completo</a></figcaption></figure></div></div></section><script type="application/json" data-b-ui>{"title": "Crea la versión B de un estribillo", "jump": "Crea la versión B", "starter": "Cargar solo el estribillo A del ejemplo", "finished": "Cargar otro ejemplo con las dos versiones", "startFeedback": "El estribillo original está listo. Elige un verso para probar un cambio.", "manual": "Sigue los pasos de la aplicación que aparecen abajo y escribe tu segunda versión en «Estribillo B». Activa JavaScript para probar palabras e indicaciones aquí.", "rhymeTitle": "Busca otro sonido", "chantTitle": "Da una indicación a quien canta", "keepTitle": "Pasa el cambio a B", "line": "Verso del estribillo que quieres probar", "word": "Palabra que quieres cambiar", "anchor": "Palabra con la que debe rimar", "method": "Método de rima", "find": "Buscar rimas en inglés", "trial": "Verso de prueba", "mode": "Tipo de canto", "makeChant": "Previsualizar el canto escrito", "useChant": "Usar esta escritura en la indicación de prueba", "cue": "Indicación vocal de prueba", "apply": "Pasar esta prueba a B", "discard": "Descartar la prueba y volver al verso actual", "compareLink": "Leer A y B en paralelo", "scope": "Esta página usa un diccionario de pronunciación del inglés para las rimas y los cantos. La aplicación para Mac busca en sus propias listas de palabras. Puedes escribir la letra y la indicación vocal en cualquier idioma.", "chantHelp": "Lee el canto en voz alta. Puedes conservar la letra y escribir una indicación vocal breve para cantarla de otra manera.", "credit": "Diccionario de pronunciación y licencia", "methodLabels": {"exact": "Rima exacta", "near": "Rima aproximada", "multi": "Rima de varias sílabas", "vowel": "Vocal compartida"}, "modeLabels": {"pulse": "Sonidos cantados", "whole": "Conservar hasta dos palabras enteras", "echo": "Repetir el final como eco"}, "sourceA": "Esta prueba parte de A. Elige un verso y prueba otra palabra o una indicación vocal.", "sourceB": "Esta prueba parte de la versión B actual. Elige otro verso para seguir trabajando en ella.", "needA": "Escribe el estribillo A para iniciar una prueba.", "applyIdle": "Cambia el verso o su indicación vocal para iniciar una prueba.", "applyReady": "Pasa esta prueba a B o descártala antes de elegir otro verso.", "stale": "El estribillo o la indicación vocal de B ha cambiado. Descarta esta prueba para recuperar el verso y la indicación actuales.", "applied": "El cambio ya está en B. Prueba con otro verso o compara las dos versiones.", "discarded": "Has descartado la prueba. El verso y la indicación vocal actuales están listos.", "lineOption": "{n} · {line}", "wordOption": "{n} · {word}", "needWord": "Elige una palabra para cambiarla o escribe abajo tu verso de prueba.", "needAnchor": "Escribe una sola palabra en inglés para buscar rimas.", "loading": "Abriendo el diccionario de pronunciación…", "unavailable": "No se pudo abrir el diccionario. Vuelve a intentarlo o escribe tu propio verso y su indicación vocal.", "unknownAnchor": "El diccionario no tiene registrada la pronunciación de «{word}». Prueba con otra palabra o escribe la tuya.", "noMatches": "No hay coincidencias con este método. Prueba con otro sonido o escribe tu propia palabra.", "found": "Coincidencias para probar · {n}", "chantEmpty": "Escribe un verso antes de probar el canto.", "chantBounds": "Prueba con un verso más corto o escribe tu propia indicación vocal.", "chantUnknown": "El diccionario no tiene registrada la pronunciación de «{word}». Puedes escribir la indicación vocal.", "chantUnstressed": "El canto necesita una sílaba tónica. Prueba con otro verso o escribe la indicación vocal.", "chantReady": "Lee la vista previa en voz alta. Para sustituir la indicación de prueba actual, usa esta escritura cantada.", "chantUsed": "La escritura cantada ya está en la indicación de prueba. Ajústala para el ensayo.", "needTwo": "Para esta búsqueda, elige una palabra en inglés de al menos dos sílabas.", "intro": "¿Qué cambiarías primero, las palabras o la manera de cantarlas? Elige un verso de A y prueba una de las dos opciones.", "reshape": "Cada sugerencia cambia una palabra. Retoca el resto del verso hasta que diga lo que quieres decir.", "keep": "Canta el estribillo entero con el cambio. Pregunta a quien representa al sello qué palabra se le quedó grabada. ¿Es la que quieres que el público recuerde?", "previewB": "Vista previa del estribillo B", "anchorHint": "Escribe la palabra en inglés con la que quieres rimar. Puede ser de este verso o de otro.", "exampleTitle": "Prueba la rima de la luz del porche", "exampleText": "En el segundo verso, busca una rima exacta para «home». Prueba «roam» y escribe «I’ll leave you room to roam». ¿Qué cambia cuando quien canta le da a la otra persona la libertad de elegir?", "methods": {"exact": "Di las dos palabras en voz alta. ¿La rima hace que la promesa suene más firme?", "near": "Prueba dos sonidos que se parecen sin coincidir del todo. ¿Queda algo en el aire al terminar el verso?", "multi": "Marca el pulso al decir las dos palabras. ¿Qué sílabas te llevan al verso siguiente?", "vowel": "Alarga la vocal de cada palabra. ¿Oyes un vínculo entre dos imágenes distintas?"}, "modes": {"pulse": "Di las sílabas siguiendo el pulso. ¿En qué momento entraría el público?", "whole": "Conserva dos palabras enteras si el verso lo permite. ¿Las entendería alguien al fondo de la sala a la primera?", "echo": "Repite el final como respuesta. ¿A quién le darías ese eco?"}, "editOriginal": "Escribir o retocar el estribillo A"}</script></section><section class="ar-step" id="ar-compare" aria-labelledby="ar-compare-heading">
-            <div class="ar-step-work"><h3 id="ar-compare-heading">Lee las dos versiones</h3>
-                <p class="ar-direction">Lee A y B en voz alta con el mismo pulso. Aquí puedes retocar B o pegar otra versión. ¿Qué verso te sigue sonando sincero la segunda vez que lo cantas?</p><div class="ar-field"><label for="ar-b">Estribillo B</label>
-            <textarea id="ar-b" rows="4" dir="auto" autocomplete="off" spellcheck="false"
-                placeholder="Escribe o pega la otra versión."></textarea></div><div class="ar-duplicate" data-ar-enhanced hidden>
-        <button type="button" class="ar-action" data-ar-duplicate aria-describedby="ar-duplicate-help" disabled>Empezar B con la letra de A</button>
-        <span class="ar-hint" id="ar-duplicate-help">Puedes copiar A aquí si B está vacío.</span></div></div>
-            <div class="app-walk" data-walk="session-compare">
-        <strong class="app-walk-title">En Muse Atlas</strong>
-        <p class="craft-purpose">Lee las dos versiones al mismo pulso para que el artista decida qué promesa encaja con su voz.</p><ol><li>Con la letra revisada en la hoja, abre <span lang="en">Export</span> → <span lang="en">Project</span> → <span lang="en">Result references and listening notes</span>.</li><li>Llama a la segunda versión «<span lang="en">B — Roam</span>». Anota lo que oyes y escribe la indicación vocal en <span lang="en">Your preference</span>. Pulsa <span lang="en">Keep listening note with this revision</span> y luego <span lang="en">Save</span>.</li><li>En <span lang="en">Compare two listening experiments</span>, elige primero <span lang="en">A — Home</span> y después <span lang="en">B — Roam</span>. Escribe la pregunta y tu conclusión. Pulsa <span lang="en">Keep comparison</span> y abre <span lang="en">Captured source notes and words</span> para leer los dos estribillos.</li></ol><div class="app-walk-figures"><figure class="manual-shot" style="--shot-width:575px">
-        <img src="/assets/identity/builder-worked-compare.png" width="575" height="607" alt="Las dos notas guardadas muestran el mismo primer verso. A termina con «bring you home». B termina con «room to roam» e incluye el eco." loading="lazy" decoding="async">
-        <figcaption>Versión para Mac en inglés · Lee el mismo comienzo con dos finales. En A, quien canta se ofrece a llevar a la otra persona a casa. En B, le da libertad para marcharse.
-        <a href="/assets/identity/builder-worked-compare.png">Abrir la captura a tamaño completo</a></figcaption></figure></div></div><div class="ar-comparison" data-ar-enhanced hidden><h4>Lee las dos versiones en paralelo</h4>
-                       <p class="ar-hint" data-ar-compare-hint>Escribe las dos versiones para ver qué cambia.</p>
-                       <div class="ar-readings" data-ar-readings hidden><div class="ar-reading"><h4>Estribillo A</h4><div class="ar-verse" dir="auto"
-        data-ar-reading="a"></div></div><div class="ar-reading"><h4>Estribillo B</h4><div class="ar-verse" dir="auto"
-        data-ar-reading="b"></div></div></div></div></section><section class="ar-step" id="ar-handoff" aria-labelledby="ar-handoff-heading">
-            <div class="ar-step-work"><h3 id="ar-handoff-heading">Elige la versión para el ensayo</h3>
-                <p class="ar-direction">Elige la versión que quieres cantar. Dale a quien vaya a interpretarla una indicación concreta para la siguiente pasada.</p><fieldset data-ar-choices data-ar-enhanced hidden disabled aria-describedby="ar-choice-help">
-        <legend>¿Qué versión llevas al ensayo?</legend><div class="ar-options"><label class="ar-option"><input type="radio" name="ar-take" value="a">
-        Estribillo A</label><label class="ar-option"><input type="radio" name="ar-take" value="b">
-        Estribillo B</label></div>
-        <p class="ar-hint" id="ar-choice-help" data-ar-choice-help>Escribe los dos estribillos antes de elegir una versión.</p></fieldset><div data-ar-cue-for="a"><div class="ar-field"><label for="ar-cue-a">Indicación vocal para A</label>
-            <textarea id="ar-cue-a" rows="2" dir="auto" autocomplete="off" spellcheck="false"
-                placeholder="Elige una palabra e indica dónde respirar, hacer una pausa o poner el acento."></textarea></div></div><div data-ar-cue-for="b"><div class="ar-field"><label for="ar-cue-b">Indicación vocal para B</label>
-            <textarea id="ar-cue-b" rows="2" dir="auto" autocomplete="off" spellcheck="false"
-                placeholder="Elige una palabra e indica dónde respirar, hacer una pausa o poner el acento."></textarea></div></div>
-        <div class="ar-handoff" data-ar-enhanced hidden><label for="ar-ticket">Hoja de ensayo</label>
-            <textarea id="ar-ticket" data-ar-ticket readonly rows="6" dir="auto" aria-describedby="ar-ticket-help"></textarea>
-            <p class="ar-hint" id="ar-ticket-help" data-ar-help>Escribe los dos estribillos antes de elegir una versión.</p>
-            <button type="button" class="button primary ar-copy" data-ar-copy aria-describedby="ar-ticket-help" disabled>Copiar la letra y la indicación vocal</button>
-            <p class="ar-feedback" data-ar-status role="status" aria-atomic="true"></p></div></div>
-            <div class="app-walk" data-walk="session-handoff">
-        <strong class="app-walk-title">En Muse Atlas</strong>
-        <p class="craft-purpose">Entrega a quien canta la letra exacta y una indicación concreta para que pueda probar el giro que buscas.</p><ol><li>En <span lang="en">Write</span>, revisa la letra de B. En <span lang="en">Make a chant</span>, pulsa <span lang="en">Keep in Chorus</span> para guardar el eco que quieras probar al cantar. Pulsa <span lang="en">Save</span>.</li><li>En <span lang="en">Export</span> → <span lang="en">Lyrics</span>, elige <span lang="en">Suno Custom mode</span> en <span lang="en">Destination</span>. Abre <span lang="en">Text to copy for your music service</span>. Lee la letra y el eco en <span lang="en">Lyrics</span> y pulsa <span lang="en">Copy Lyrics box</span>.</li><li>Para copiar solo la letra, elige <span lang="en">Writing only</span> en <span lang="en">Destination</span> y pulsa <span lang="en">Copy lyrics</span>. En esta página, elige A o B y copia esa versión con su indicación para el ensayo.</li></ol><div class="app-walk-figures"><figure class="manual-shot" style="--shot-width:531px">
-        <img src="/assets/identity/builder-worked-export.png" width="531" height="293" alt="El campo Lyrics contiene el estribillo revisado seguido de «yuh OO leave you» y de la respuesta «you». El botón Copy Lyrics box aparece sobre el texto." loading="lazy" decoding="async">
-        <figcaption>Versión para Mac en inglés · Esta exportación incluye B y el canto guardado. El último «you» ocupa un verso aparte para la voz que responde. Esta versión para Mac repite el encabezado [Chorus].
-        <a href="/assets/identity/builder-worked-export.png">Abrir la captura a tamaño completo</a></figcaption></figure><figure class="manual-shot" style="--shot-width:551px">
-        <img src="/assets/identity/builder-worked-plain.png" width="551" height="341" alt="Writing only muestra el encabezado Chorus y los dos versos de B en el campo de letra revisada." loading="lazy" decoding="async">
-        <figcaption>Versión para Mac en inglés · Copia solo la letra si prefieres llevar al ensayo una hoja con las palabras de la canción.
-        <a href="/assets/identity/builder-worked-plain.png">Abrir la captura a tamaño completo</a></figcaption></figure></div></div></section>
-            <script type="application/json" data-ar-config>{"labels": {"original": "Estribillo A", "revision": "Estribillo B", "ticketCue": "Indicación vocal", "marks": "El subrayado señala las palabras y los signos de puntuación que cambian.", "same": "La letra coincide. Prueba a respirar o acentuar las palabras de otra manera en cada versión.", "long": "Lee las versiones completas en paralelo. En pasajes largos se omite el subrayado.", "needCompare": "Escribe las dos versiones para ver qué cambia.", "needBoth": "Escribe los dos estribillos antes de elegir una versión.", "needTake": "Elige la versión que quieres ensayar.", "needCue": "Añade una indicación vocal para completar la hoja de la versión elegida.", "occupied": "B ya tiene texto. Puedes editarlo arriba.", "dupHelp": "Puedes copiar A aquí si B está vacío.", "needOriginal": "Escribe el estribillo A para poder copiar su letra en B.", "ready": "La hoja contiene el estribillo elegido y su indicación vocal.", "copied": "Se han copiado la letra y la indicación vocal.", "manual": "La hoja de ensayo está seleccionada. Usa la opción Copiar de tu dispositivo.", "loaded": "El ejemplo está listo.", "cleared": "Ya puedes escribir tu estribillo.", "duplicated": "La letra de A ya está en B. Edita B para probar otra lectura.", "startFeedback": "El estribillo original está listo. Elige un verso para probar un cambio."}, "sample": {"a": "Leave the porch light on\nI’ll bring you home", "b": "Leave the porch light on\nYou can find your way home", "cue-a": "Take a breath after “on.”", "cue-b": "Hold “way,” then sing “home” softly.", "note": "¿Promete ir a buscar a esa persona o le deja una luz para que encuentre el camino?"}}</script></div></section><section class="shell room-exercise" id="chorus" aria-labelledby="chorus-title">
+</section>
+<section class="shell room-exercise" id="chorus" aria-labelledby="chorus-title">
             <div class="room-prompt">
                 <h2 id="chorus-title">¿Qué promete el estribillo?</h2>
                 <p>Al alba suena una campana. Pregúntale al artista si quien canta va a buscar a esa persona o si toca la campana para que encuentre el camino.</p><p class="room-question">En el estribillo original, cambia «traerte a casa» por «guiarte a casa». Lee la repetición vinculada después de que pase el tren. ¿Todavía se puede cumplir esa promesa?</p>
@@ -355,13 +359,13 @@ I’ll bring you home"></textarea></div><div class="ar-field"><label for="ar-not
         <p class="craft-purpose">Cambia un verbo en el estribillo original y lee sus dos apariciones para oír qué promesa llega al público.</p><ol><li>Empieza con dos estrofas y un estribillo. En <span lang="en">Arrange</span>, abre <span lang="en">Song order</span>, elige <span lang="en">Preview another order</span> y selecciona <span lang="en">Verse–chorus</span>.</li><li>Abre <span lang="en">Linked chorus or refrain repeats</span>. Elige <span lang="en">Add linked repeat</span>. Selecciona tu estribillo en <span lang="en">Repeat source</span> y <span lang="en">Verse</span> en <span lang="en">After each</span>. Pon <span lang="en">Every</span> y <span lang="en">Maximum repeats</span> en 1.</li><li>Elige <span lang="en">Preview order</span>. Comprueba que el estribillo vinculado sigue a la segunda estrofa. Elige <span lang="en">Keep order</span> y guarda el borrador.</li><li>Cambia una palabra en el estribillo original. Abre <span lang="en">Export</span>, elige <span lang="en">Lyrics</span> y selecciona <span lang="en">Plain lyrics</span> y <span lang="en">All sections</span>. Comprueba que el cambio aparece en los dos estribillos.</li></ol><div class="app-walk-figures"><figure class="manual-shot" style="--shot-width:880px">
         <img src="/assets/identity/bell-linked-order.png" width="880" height="436" alt="Suggested order identifica la cuarta sección como una repetición vinculada al primer estribillo." loading="lazy" decoding="async">
         <figcaption>Versión para Mac en inglés · Suggested order identifica la cuarta sección como una repetición vinculada al primer estribillo.
-        <a href="/assets/identity/bell-linked-order.png">Abrir la captura a tamaño completo</a></figcaption></figure><figure class="manual-shot" style="--shot-width:910px">
+        <a href="/assets/identity/bell-linked-order.png">Abrir la captura a tamaño completo<span class="sr-only"> · Suggested order identifica la cuarta sección como una repetición vinculada al primer estribillo.</span></a></figcaption></figure><figure class="manual-shot" style="--shot-width:910px">
         <img src="/assets/identity/bell-bring-twice.png" width="910" height="646" alt="En la vista previa, «bring you home» aparece antes del tren y de nuevo después." loading="lazy" decoding="async">
         <figcaption>Versión para Mac en inglés · En la vista previa, «bring you home» aparece antes del tren y de nuevo después.
-        <a href="/assets/identity/bell-bring-twice.png">Abrir la captura a tamaño completo</a></figcaption></figure><figure class="manual-shot" style="--shot-width:910px">
+        <a href="/assets/identity/bell-bring-twice.png">Abrir la captura a tamaño completo<span class="sr-only"> · En la vista previa, «bring you home» aparece antes del tren y de nuevo después.</span></a></figcaption></figure><figure class="manual-shot" style="--shot-width:910px">
         <img src="/assets/identity/bell-guide-twice.png" width="910" height="646" alt="Al cambiar el estribillo original a «guide you home», cambia también la repetición vinculada tras el paso del tren." loading="lazy" decoding="async">
         <figcaption>Versión para Mac en inglés · Al cambiar el estribillo original a «guide you home», cambia también la repetición vinculada tras el paso del tren.
-        <a href="/assets/identity/bell-guide-twice.png">Abrir la captura a tamaño completo</a></figcaption></figure></div></div>
+        <a href="/assets/identity/bell-guide-twice.png">Abrir la captura a tamaño completo<span class="sr-only"> · Al cambiar el estribillo original a «guide you home», cambia también la repetición vinculada tras el paso del tren.</span></a></figcaption></figure></div></div>
         </section><section class="shell room-exercise" id="crowd" aria-labelledby="crowd-title">
             <div class="room-prompt">
                 <h2 id="crowd-title">¿Cuándo se convierte un brindis en un reproche?</h2>
@@ -373,19 +377,14 @@ I’ll bring you home"></textarea></div><div class="ar-field"><label for="ar-not
         <p class="craft-purpose">La misma respuesta puede sonar a brindis o a reproche según dónde pongas el acento o dejes un silencio.</p><ol><li>En el taller <span lang="en">Call and response (chant)</span>, empieza con la plantilla <span lang="en">Work song</span>. Escribe la llamada en su sección y la respuesta fija en la sección de respuesta.</li><li>En <span lang="en">Sheet</span>, selecciona el verso de respuesta en inglés. Abre <span lang="en">More line actions</span> y elige <span lang="en">Make a chant from this</span>.</li><li>Pon <span lang="en">Words kept whole</span> en 2. Lee <span lang="en">Sung spelling</span> en voz alta. Añade <span lang="en">Echo</span> y vuelve a leer.</li><li>Usa el botón de tu sección para conservar la indicación escrita. La captura muestra <span lang="en">Keep in Chorus</span>, dos palabras enteras y el eco de «June».</li></ol><div class="app-walk-figures"><figure class="manual-shot" style="--shot-width:1152px">
         <img src="/assets/identity/june-chant.png" width="1152" height="1592" alt="Con dos palabras enteras y Echo, «June» vuelve en un verso aparte. Keep in Chorus guarda la indicación." loading="lazy" decoding="async">
         <figcaption>Versión para Mac en inglés · Con dos palabras enteras y Echo, «June» vuelve en un verso aparte. Keep in Chorus guarda la indicación.
-        <a href="/assets/identity/june-chant.png">Abrir la captura a tamaño completo</a></figcaption></figure></div></div>
+        <a href="/assets/identity/june-chant.png">Abrir la captura a tamaño completo<span class="sr-only"> · Con dos palabras enteras y Echo, «June» vuelve en un verso aparte. Keep in Chorus guarda la indicación.</span></a></figcaption></figure></div></div>
         </section><section class="shell room-exercise" id="rehearsal" aria-labelledby="rehearsal-title">
             <div class="room-prompt">
                 <h2 id="rehearsal-title">¿Qué verso se lleva al ensayo?</h2>
                 <p>Prueba con otra canción. En «La carta espera junto a la campana», quien canta hace una pausa después de «carta». En «La carta arde junto a la campana», dice el verso de un tirón.</p><p class="room-question">Pídele a quien vaya a cantar que pruebe las dos versiones. ¿Qué verso y qué indicación pondrías juntos en su hoja de ensayo?</p>
                 <a class="section-link" href="/muse-atlas/es/revision-desk/#rehearsal">Compara las dos indicaciones de ensayo</a>
             </div>
-            <div class="app-walk" data-walk="desk-rehearsal">
-        <strong class="app-walk-title">En Muse Atlas</strong>
-        <p class="craft-purpose">Anota una indicación vocal para cada versión y prueba ambas con el artista para oír qué cambia al interpretarlas.</p><ol><li>Escribe la primera versión en <span lang="en">Write</span>. En <span lang="en">Export</span>, añade su indicación en <span lang="en">Style</span> y aplícala.</li><li>En <span lang="en">Export</span>, abre <span lang="en">Muse project</span> y después <span lang="en">Result references and listening notes</span>. Elige <span lang="en">Keep listening note with this revision</span> y guarda el borrador.</li><li>Cambia el verso y su indicación. Conserva una segunda nota con la nueva versión.</li><li>Abre <span lang="en">Compare two listening experiments</span>. Selecciona la primera y la segunda nota. Elige <span lang="en">Keep comparison</span>. Lee <span lang="en">Captured source notes and words</span> para comparar las dos versiones guardadas.</li></ol><div class="app-walk-figures"><figure class="manual-shot" style="--shot-width:840px">
-        <img src="/assets/identity/rehearsal-note-comparison.png" width="840" height="472" alt="Cada una de las dos notas de escucha conserva su letra y la indicación para cantarla." loading="lazy" decoding="async">
-        <figcaption>Versión para Mac en inglés · Cada una de las dos notas de escucha conserva su letra y la indicación para cantarla.
-        <a href="/assets/identity/rehearsal-note-comparison.png">Abrir la captura a tamaño completo</a></figcaption></figure></div></div>
+
         </section>
     </main>
     <footer class="site-footer">
@@ -393,6 +392,8 @@ I’ll bring you home"></textarea></div><div class="ar-field"><label for="ar-not
             <a class="brand" href="/muse-atlas/es/"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>Muse Atlas</span></a>
             <nav aria-label="Navegación del pie de página">
                 <a href="/es/">Signalspan</a>
+                <a href="/muse-atlas/es/">Inicio</a>
+                <a href="/muse-atlas/es/exercises/">Ejercicios</a>
                 <a href="/manual/es/">Manual de uso</a>
                 <a href="/blog/" hreflang="en">Blog (en inglés)</a>
             </nav>

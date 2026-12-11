@@ -7,8 +7,12 @@
   const locale = document.documentElement.lang;
   const language = ["en", "es", "fr"].indexOf(locale);
   const local = labels => labels[language] ?? labels[0];
+  const ticksPerBeat = 24;
+  const beatFields = new Set(["landingTick", "meetingTick", "offbeat", "replyDurationTicks"]);
+  const fieldScale = field => locale === "en" && beatFields.has(field.key) ? ticksPerBeat : 1;
+  const beatText = (ticks, scale = ticksPerBeat) => scale === 1 ? String(ticks) : String(Number((ticks / scale).toFixed(4)));
   const ops = globalThis.VerseChainOps;
-  if (!ops || Object.keys(ops).length !== 30) return;
+  if (!ops || Object.keys(ui.names).some(number => !ops[number])) return;
   const list = document.getElementById("vc-list");
   const select = document.getElementById("vc-method");
   const form = document.getElementById("vc-form");
@@ -39,7 +43,7 @@
     try {
       const saved = JSON.parse(sessionStorage.getItem(storeKey));
       if (Array.isArray(saved) && saved.length <= limit && saved.every(step =>
-        step && Number.isInteger(step.type) && ops[step.type] &&
+        step && Number.isInteger(step.type) && ui.names[step.type] &&
         step.params && typeof step.params === "object" && !Array.isArray(step.params))) {
         return saved.map(step => {
           const params = {};
@@ -61,14 +65,14 @@
     const figure = element("figure",undefined,"vc-figure");
     const link = element("a");
     const img = element("img");
-    [img.width,img.height]=ui.proofSizes[id-1];
+    [img.width,img.height]=ui.proofSizes[id];
     img.loading = "lazy";
     img.decoding = "async";
-    img.alt = ui.names[id-1]+" · "+ui.photocap;
+    img.alt = ui.names[id]+" · "+ui.photocap;
     link.href = "/assets/verse-workshop/treatment-" + String(id).padStart(2,"0") + ".png";
     img.src = link.href;
     link.append(img);
-    const caption = locale === "en" ? ui.photocap : ui.englishNames[id-1]+" · "+ui.photocap;
+    const caption = locale === "en" ? ui.photocap : ui.englishNames[id]+" · "+ui.photocap;
     figure.append(link,element("figcaption",caption));
     container.append(figure);
   }
@@ -97,7 +101,7 @@
     [recipe[index],recipe[dest]] = [recipe[dest],recipe[index]];
     render();
     (focused.disabled ? views.get(key).title : focused).focus();
-    status.textContent = ui.step+" "+(dest+1)+" · "+ui.names[recipe[dest].type-1];
+    status.textContent = ui.step+" "+(dest+1)+" · "+ui.names[recipe[dest].type];
   }
   function remove(key) {
     const index = recipe.findIndex(s => s.key === key);
@@ -164,6 +168,7 @@
     const view = {node,title,tools,up,down,work,orig,output,pair,fact,err,timing,settings,fields,controls:new Map(),feedback,result:null};
     timing.addEventListener("toggle",()=>{if(timing.open && view.result) fillScore(view);});
     for (const field of ops[step.type].fields) {
+      const scale = fieldScale(field);
       const label = element("label",local(field.label));
       const control = element(field.type==="select"?"select":"input");
       control.dataset.vcField = field.key;
@@ -171,16 +176,24 @@
         for (const option of field.options) control.add(new Option(local(option.label),String(option.value)));
       } else {
         control.type = field.type || "text";
-        if (field.min !== undefined) control.min=field.min;
-        if (field.max !== undefined) control.max=field.max;
-        if (field.type === "number") control.step=1;
+        if (field.min !== undefined) control.min=beatText(field.min, scale);
+        if (field.max !== undefined) control.max=beatText(field.max, scale);
+        if (field.type === "number") control.step=scale === 1 ? 1 : "any";
         else control.maxLength=4000;
       }
       control.addEventListener("input",()=>{
-        step.params[field.key] = field.type === "number" && control.value !== "" ? Number(control.value) : control.value;
+        const previousError = view.err.textContent;
+        step.params[field.key] = field.type === "number" && control.value !== ""
+          ? (scale === 1 ? Number(control.value) : Math.round(Number(control.value) * scale)) : control.value;
         render();
+        if (view.err.textContent || (previousError && status.textContent === previousError)) {
+          if (status.textContent !== view.err.textContent) status.textContent = view.err.textContent;
+        }
       });
-      control.addEventListener("change",()=>{status.textContent=view.err.hidden?ui.moved:view.err.textContent;});
+      control.addEventListener("change",()=>{
+        const message = view.err.hidden ? ui.moved : view.err.textContent;
+        if (status.textContent !== message) status.textContent = message;
+      });
       view.controls.set(field.key,control);
       label.append(control); fields.append(label);
     }
@@ -189,13 +202,16 @@
   function fillScore(view) {
     const r=view.result;
     const table=element("table");
-    table.createCaption().textContent=(r.ticksPerBeat || 24)+" "+ui.tb;
+    const scale = locale === "en" ? r.ticksPerBeat || ticksPerBeat : 1;
+    table.createCaption().textContent=locale === "en" ? ui.tb : (r.ticksPerBeat || ticksPerBeat)+" "+ui.tb;
     const head=table.createTHead().insertRow();
     for (const s of [ui.word,ui.voice,ui.tick,ui.duration]) {const th=element("th",s);th.scope="col";head.append(th);}
     const body=table.createTBody();
     for (const e of r.events || []) {
       const row=body.insertRow();
-      for (const value of [r.words[e.tokenIndex],e.voice,e.startTick,e.durationTicks]) row.insertCell().textContent=String(value ?? "");
+      for (const value of [r.words[e.tokenIndex],e.voice,beatText(e.startTick, scale),beatText(e.durationTicks, scale)]) {
+        row.insertCell().textContent=String(value ?? "");
+      }
     }
     view.timing.lastElementChild.replaceChildren(table);
   }
@@ -275,7 +291,7 @@
       let view=views.get(step.key);
       if (!view) { view=createView(step);views.set(step.key,view); }
       if (list.children[index]!==view.node) list.insertBefore(view.node,list.children[index]||null);
-      view.title.textContent=ui.step+" "+(index+1)+" · "+ui.names[step.type-1];
+      view.title.textContent=ui.step+" "+(index+1)+" · "+ui.names[step.type];
       view.up.disabled=index===0;view.down.disabled=index===recipe.length-1;
       view.up.title=view.up.disabled?ui.top:ui.up;
       view.down.title=view.down.disabled?ui.bottom:ui.down;
@@ -283,7 +299,7 @@
       view.work.text.textContent=previous?.lines?.join("\n") || previous?.words.join(" ") || "";
       const ctx={a:previous?.words || a,b,lines,locale,phones,previous,original:a,
         aWitnesses:previous?.witnesses || originalA,bWitnesses:originalB,lineWitnesses};
-      let error="", result=null;
+      let error="", result=null, invalidField;
       if (failed) error=ui.blocked;
       else if (!a.length || !b.length) error=ui.fundamental;
       else if (a.length>128 || b.length>128) error=ui.short;
@@ -292,11 +308,15 @@
         for (const field of ops[step.type].fields) {
           const value=step.params[field.key] ?? defaultValue(field,ctx,step);
           const control=view.controls.get(field.key);
-          if(control.value!==String(value ?? "") && document.activeElement!==control) control.value=value ?? "";
+          const displayValue = typeof value === "number" ? beatText(value, fieldScale(field)) : value ?? "";
+          if(control.value!==displayValue && document.activeElement!==control) control.value=displayValue;
           options[field.key]=value;
         }
         const returned=ops[step.type].run(ctx,options);
-        if(returned.error) error=local(returned.error);
+        if(returned.error) {
+          error=local(returned.error);
+          invalidField=returned.invalidField;
+        }
         else if(!Array.isArray(returned.words) || returned.words.length>512 || returned.words.join(" ").length>16000) error=ui.bounds;
         else {
           result=returned;
@@ -306,9 +326,11 @@
         }
       }
       failed=!!error;
-      for(const control of view.controls.values()) {
-        if(error) control.setAttribute("aria-describedby",view.err.id);
+      for(const [key,control] of view.controls) {
+        if(error && (invalidField === undefined || key === invalidField)) control.setAttribute("aria-describedby",view.err.id);
         else control.removeAttribute("aria-describedby");
+        if(key === invalidField) control.setAttribute("aria-invalid","true");
+        else control.removeAttribute("aria-invalid");
       }
       displayResult(view,error,result);
       previous=result;

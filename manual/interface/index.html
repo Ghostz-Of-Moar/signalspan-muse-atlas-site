@@ -2,10 +2,12 @@
 <html lang="en">
 <head>
     <meta charset="utf-8">
-    <meta name="color-scheme" content="dark">
+    <meta name="color-scheme" content="dark light">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="text-scale" content="scale">
-    <meta name="theme-color" content="#14120f">
+    <meta name="theme-color" content="#1a1524" media="(prefers-color-scheme: dark)">
+    <meta name="theme-color" content="#f4f2f7" media="(prefers-color-scheme: light)">
+    <link rel="expect" href="#page-title" blocking="render" media="(prefers-reduced-motion: no-preference)">
     <title>Find your way around the song window · Muse Atlas</title>
     <meta name="description" content="Start in Write. Find your place on the sheet, open a rhyme lesson, and follow a chorus from the song map to a plain lyric sheet.">
     <link rel="canonical" href="https://signalspan.app/manual/interface/">
@@ -22,7 +24,7 @@
     <link rel="alternate" hreflang="x-default" href="https://signalspan.app/manual/interface/">
     <link rel="icon" type="image/png" href="/assets/favicon.png">
     <link rel="stylesheet" href="/styles.css">
-
+    <link rel="stylesheet" href="/identity.css">
     <link rel="stylesheet" href="/handbook.css">
 </head>
 <body>
@@ -30,11 +32,12 @@
     <header class="site-header">
         <div class="shell header-inner">
             <a class="brand" href="/muse-atlas/"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>Muse Atlas</span></a>
-            <nav class="product-navigation" aria-label="Main navigation"><a class="nav-link" href="/muse-atlas/">Overview</a><a class="nav-link" href="/muse-atlas/exercises/">Exercises</a><a class="nav-link is-active" href="/manual/" aria-current="location">Manual</a><a class="nav-link" href="/blog/">Blog</a></nav>
+            <nav aria-label="Main navigation"><a class="nav-link" href="/muse-atlas/">Overview</a><a class="nav-link" href="/muse-atlas/exercises/">Exercises</a><a class="nav-link is-active" href="/manual/">Manual</a><a class="nav-link" href="/blog/">Blog</a></nav>
         </div>
+
     </header>
-    <div class="product-context"><div class="shell"><strong>Manual</strong><span>Use this chapter alongside Muse Atlas on your Mac to learn the controls and try the steps on a draft.</span></div></div>
-    <main>
+    <main class="site-folio">
+
 
         <div class="shell article-shell manual-article">
             <div class="manual-toolbar">
@@ -46,6 +49,7 @@
                     <p class="deck">Start in Write. Find your place on the sheet, open a rhyme lesson, and follow a chorus from the song map to a plain lyric sheet.</p>
                     <p class="manual-scope">The screenshots show the Mac app in English. The instructions use its on-screen control names.</p>
                     </header>
+
                 <div class="article-layout"><nav class="toc" aria-label="On this page">
         <p class="eyebrow">On this page</p><ul><li><a href="#read-the-writing-sheet">Find your section in Write</a></li><li><a href="#find-the-song-views">Find the song views</a></li><li><a href="#open-the-song-map">Find the chorus on the map</a></li><li><a href="#locate-a-performance-cue">Find a cue on the song map</a></li><li><a href="#open-a-plain-lyric-sheet">Open a plain lyric sheet</a></li><li><a href="#exercise">Try it with your own words</a></li></ul>
     </nav>
@@ -55,38 +59,38 @@
             <p class="step-purpose"><strong>Why it helps.</strong> The top row takes you to other views of the same song. The panel on the right shows its sections. In the example, section 01 is Chorus, and the second lyric line ends in “roam”.</p>
             <figure class="manual-shot" style="--shot-width: 1280px">
         <img src="/assets/manual-chapters/interface-write-workspace.png" width="1280" height="850" alt="Full Mac window with Write selected beside Rhyme, Arrange, Rework and Export. The sheet shows Chorus and two numbered lines. Song order lists Chorus on the right." loading="lazy" decoding="async">
-        <figcaption><span aria-hidden="true">Full Mac window with Write selected beside Rhyme, Arrange, Rework and Export. The sheet shows Chorus and two numbered lines. Song order lists Chorus on the right.</span> <a href="/assets/manual-chapters/interface-write-workspace.png">Open full-size screenshot <span aria-hidden="true">↗</span></a></figcaption></figure>
+        <figcaption><span aria-hidden="true">Full Mac window with Write selected beside Rhyme, Arrange, Rework and Export. The sheet shows Chorus and two numbered lines. Song order lists Chorus on the right.</span> <a href="/assets/manual-chapters/interface-write-workspace.png">Open full-size screenshot<span class="sr-only"> · Full Mac window with Write selected beside Rhyme, Arrange, Rework and Export. The sheet shows Chorus and two numbered lines. Song order lists Chorus on the right.</span></a></figcaption></figure>
             </section><section data-manual-step="find-the-song-views" aria-labelledby="find-the-song-views">
             <h2 id="find-the-song-views" tabindex="-1">Find the song views</h2>
-            <p class="chapter-action">In the top row, choose <strong>Rhyme</strong>. Inside that view, choose <strong>Practise</strong>. Select <strong>Couplets</strong> under <strong>Rhyme method</strong>. Read the two pairs of line endings in Example 1.</p>
-            <p class="step-purpose"><strong>Why it helps.</strong> The top row changes the part of the app you’re using. The row below it changes what you do there. In this example, “dog” rhymes with “fog”, then “till” with “still”.</p>
-            <figure class="manual-shot" style="--shot-width: 1280px">
-        <img src="/assets/identity/native-practice.png" width="1280" height="850" alt="The Mac window has Write, Rhyme, Arrange, Rework and Export across the top. Rhyme and its Practise tab are selected. The Couplets example marks dog, fog, till and still." loading="lazy" decoding="async">
-        <figcaption><span aria-hidden="true">The Mac window has Write, Rhyme, Arrange, Rework and Export across the top. Rhyme and its Practise tab are selected. The Couplets example marks dog, fog, till and still.</span> <a href="/assets/identity/native-practice.png">Open full-size screenshot <span aria-hidden="true">↗</span></a></figcaption></figure>
+            <p class="chapter-action">In the top row, choose <strong>Rhyme</strong>. Choose <strong>Sounds</strong> and read the letters beside the lines.</p>
+            <p class="step-purpose"><strong>Why it helps.</strong> The top row changes the part of the app you’re using. The row below it changes what you do there.</p>
+            <figure class="manual-shot" style="--shot-width: 1488px">
+        <img src="/assets/identity/rhyme-map-verse.png" width="1488" height="587" alt="The four-line verse has an A B B A pattern. Each line has eight syllables." loading="lazy" decoding="async">
+        <figcaption><span aria-hidden="true">The four-line verse has an A B B A pattern. Each line has eight syllables.</span> <a href="/assets/identity/rhyme-map-verse.png">Open full-size screenshot<span class="sr-only"> · The four-line verse has an A B B A pattern. Each line has eight syllables.</span></a></figcaption></figure>
             </section><section data-manual-step="open-the-song-map" aria-labelledby="open-the-song-map">
             <h2 id="open-the-song-map" tabindex="-1">Find the chorus on the map</h2>
             <p class="chapter-action">Choose <strong>Arrange</strong> in the top row, then <strong>Song Map</strong>. Find the <strong>Song</strong> card and the section card with the name of your chorus. Select the section card. In the example, it reads “Section 1”, “Chorus” and “2 lines”.</p>
             <p class="step-purpose"><strong>Why it helps.</strong> The section card tells you which part of the song you are looking at. Lines connect it to its tags. Here, one tag names the chorus and another holds a cue for the singer.</p>
             <figure class="manual-shot" style="--shot-width: 1280px">
         <img src="/assets/manual-chapters/interface-song-map.png" width="1280" height="850" alt="Arrange and Song Map are selected in the full window. Below Song, the outlined Section 1 card shows Chorus and two lines. Structure and Performance connect to its left side." loading="lazy" decoding="async">
-        <figcaption><span aria-hidden="true">Arrange and Song Map are selected in the full window. Below Song, the outlined Section 1 card shows Chorus and two lines. Structure and Performance connect to its left side.</span> <a href="/assets/manual-chapters/interface-song-map.png">Open full-size screenshot <span aria-hidden="true">↗</span></a></figcaption></figure>
+        <figcaption><span aria-hidden="true">Arrange and Song Map are selected in the full window. Below Song, the outlined Section 1 card shows Chorus and two lines. Structure and Performance connect to its left side.</span> <a href="/assets/manual-chapters/interface-song-map.png">Open full-size screenshot<span class="sr-only"> · Arrange and Song Map are selected in the full window. Below Song, the outlined Section 1 card shows Chorus and two lines. Structure and Performance connect to its left side.</span></a></figcaption></figure>
             </section><section data-manual-step="locate-a-performance-cue" aria-labelledby="locate-a-performance-cue">
             <h2 id="locate-a-performance-cue" tabindex="-1">Find a cue on the song map</h2>
             <p class="chapter-action">Choose <strong>Arrange</strong>, then <strong>Song Map</strong>. If you have kept a chant with a chorus, select its <strong>Performance</strong> card and press Return. In the panel that opens, find <strong>Bracket text</strong> above <strong>Words for this section</strong>.</p>
             <p class="step-purpose"><strong>Why it helps.</strong> The top field holds the instruction for the singer. The lower field holds the words they sing. In this chorus, the last “you” in parentheses is a cue for an answering voice.</p>
             <figure class="manual-shot" style="--shot-width: 741px">
         <img src="/assets/identity/builder-keep-fields.png" width="741" height="538" alt="The Performance panel shows the chant ending “/ (you)” in Bracket text. Below it, Words for this section shows the two lyric lines." loading="lazy" decoding="async">
-        <figcaption><span aria-hidden="true">The Performance panel shows the chant ending “/ (you)” in Bracket text. Below it, Words for this section shows the two lyric lines.</span> <a href="/assets/identity/builder-keep-fields.png">Open full-size screenshot <span aria-hidden="true">↗</span></a></figcaption></figure>
+        <figcaption><span aria-hidden="true">The Performance panel shows the chant ending “/ (you)” in Bracket text. Below it, Words for this section shows the two lyric lines.</span> <a href="/assets/identity/builder-keep-fields.png">Open full-size screenshot<span class="sr-only"> · The Performance panel shows the chant ending “/ (you)” in Bracket text. Below it, Words for this section shows the two lyric lines.</span></a></figcaption></figure>
             </section><section data-manual-step="open-a-plain-lyric-sheet" aria-labelledby="open-a-plain-lyric-sheet">
             <h2 id="open-a-plain-lyric-sheet" tabindex="-1">Open a plain lyric sheet</h2>
-            <p class="chapter-action">Choose <strong>Save</strong>. Open <strong>Export</strong>, then <strong>Lyrics</strong>. Expand <strong>Lyrics kind and sections</strong>. Under <strong>Export document</strong>, choose <strong>Plain lyrics — your words and section headings</strong>. Under <strong>Destination</strong>, select <strong>Writing only (no music service)</strong>. Read the section heading and lines in <strong>Reviewed Lyrics export</strong>. Choose <strong>Write</strong> in the top row when you want to edit again.</p>
+            <p class="chapter-action">Choose <strong>Save locally (Ctrl/⌘ S)</strong>. Open <strong>Export</strong>, then <strong>Lyrics</strong>. Expand <strong>Lyrics kind and sections</strong>. Under <strong>Export document</strong>, choose <strong>Plain lyrics — your words and section headings</strong>. Under <strong>Destination</strong>, select <strong>Writing only (no music service)</strong>. Read the section heading and lines in <strong>Reviewed Lyrics export</strong>. Choose <strong>Write</strong> in the top row when you want to edit again.</p>
             <p class="step-purpose"><strong>Why it helps.</strong> This is where you check the words a reader will receive. The example puts the heading “Chorus” above the two saved lines.</p>
             <figure class="manual-shot" style="--shot-width: 551px">
         <img src="/assets/identity/builder-worked-plain.png" width="551" height="341" alt="Destination is set to Writing only (no music service). Reviewed Lyrics export shows Chorus followed by the two porch-light lines." loading="lazy" decoding="async">
-        <figcaption><span aria-hidden="true">Destination is set to Writing only (no music service). Reviewed Lyrics export shows Chorus followed by the two porch-light lines.</span> <a href="/assets/identity/builder-worked-plain.png">Open full-size screenshot <span aria-hidden="true">↗</span></a></figcaption></figure>
+        <figcaption><span aria-hidden="true">Destination is set to Writing only (no music service). Reviewed Lyrics export shows Chorus followed by the two porch-light lines.</span> <a href="/assets/identity/builder-worked-plain.png">Open full-size screenshot<span class="sr-only"> · Destination is set to Writing only (no music service). Reviewed Lyrics export shows Chorus followed by the two porch-light lines.</span></a></figcaption></figure>
             </section><section class="chapter-practice" aria-labelledby="exercise">
         <h2 id="exercise">Try it with your own words</h2>
-        <p>Pick a line in the Sheet. Find it in a second view, then come back to Write. Which detail do you want to change now that you’ve seen it in context?</p></section><ul class="guide-adjacent"><li><a href="/manual/collect-words/"><span>Previous guide</span>Try three verbs and keep one line <span aria-hidden="true">↗</span></a></li><li><a href="/manual/genre-selection/"><span>Next guide</span>Choose a genre for your song <span aria-hidden="true">↗</span></a></li></ul></div>
+        <p>Pick a line in the Sheet. Find it in a second view, then come back to Write. Which detail do you want to change now that you’ve seen it in context?</p></section><ul class="guide-adjacent"><li><a href="/manual/collect-words/"><span>Previous guide:</span>Try three verbs and keep one line</a></li><li><a href="/manual/genre-selection/"><span>Next guide:</span>Choose a genre for your song</a></li></ul></div>
                 </div></article></div>
     </main>
     <footer class="site-footer">
@@ -94,6 +98,8 @@
             <a class="brand" href="/muse-atlas/"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>Muse Atlas</span></a>
             <nav aria-label="Footer navigation">
                 <a href="/">Signalspan</a>
+                <a href="/muse-atlas/">Overview</a>
+                <a href="/muse-atlas/exercises/">Exercises</a>
                 <a href="/manual/">Manual</a>
                 <a href="/blog/">Blog</a>
             </nav>

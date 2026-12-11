@@ -2,10 +2,12 @@
 <html lang="es">
 <head>
     <meta charset="utf-8">
-    <meta name="color-scheme" content="dark">
+    <meta name="color-scheme" content="dark light">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="text-scale" content="scale">
-    <meta name="theme-color" content="#14120f">
+    <meta name="theme-color" content="#1a1524" media="(prefers-color-scheme: dark)">
+    <meta name="theme-color" content="#f4f2f7" media="(prefers-color-scheme: light)">
+    <link rel="expect" href="#page-title" blocking="render" media="(prefers-reduced-motion: no-preference)">
     <title>Revisa una línea · Muse Atlas</title>
     <meta name="description" content="Compara una propuesta de revisión con tu línea original antes de aceptarla.">
     <link rel="canonical" href="https://signalspan.app/manual/es/rework-a-line/">
@@ -22,7 +24,7 @@
     <link rel="alternate" hreflang="x-default" href="https://signalspan.app/manual/rework-a-line/">
     <link rel="icon" type="image/png" href="/assets/favicon.png">
     <link rel="stylesheet" href="/styles.css">
-
+    <link rel="stylesheet" href="/identity.css">
     <link rel="stylesheet" href="/handbook.css">
 </head>
 <body>
@@ -30,11 +32,12 @@
     <header class="site-header">
         <div class="shell header-inner">
             <a class="brand" href="/muse-atlas/es/"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>Muse Atlas</span></a>
-            <nav class="product-navigation" aria-label="Navegación principal"><a class="nav-link" href="/muse-atlas/es/">Presentación</a><a class="nav-link" href="/muse-atlas/es/exercises/">Ejercicios</a><a class="nav-link is-active" href="/manual/es/" aria-current="location">Manual</a><a class="nav-link" href="/blog/" hreflang="en">Blog (en inglés)</a></nav>
+            <nav aria-label="Navegación principal"><a class="nav-link" href="/muse-atlas/es/">Inicio</a><a class="nav-link" href="/muse-atlas/es/exercises/">Ejercicios</a><a class="nav-link is-active" href="/manual/es/">Manual de uso</a><a class="nav-link" href="/blog/" hreflang="en">Blog (en inglés)</a></nav>
         </div>
+
     </header>
-    <div class="product-context"><div class="shell"><strong>Manual</strong><span>Lee este capítulo con Muse Atlas abierto en tu Mac para conocer los controles y seguir los pasos con un borrador.</span></div></div>
-    <main>
+    <main class="site-folio">
+
 
         <div class="shell article-shell manual-article">
             <div class="manual-toolbar">
@@ -47,7 +50,7 @@
                     <p class="deck">Empieza con una línea que ya hayas guardado. Decide dónde te gustaría respirar o qué palabra quieres destacar.</p>
 
                     <p class="manual-scope">Las capturas muestran la interfaz en inglés de la versión preliminar del 3 de diciembre de 2026.</p>
-                    <p class="translation-note">Traducción preliminar, pendiente de revisión humana.</p>
+                    <p class="translation-note">Traducción preliminar, pendiente de revisión humana. (vista previa)</p>
                 </header>
                 <div class="article-layout">
                     <nav class="toc" aria-label="En esta página">
@@ -63,7 +66,7 @@
              alt="Las opciones de revisión muestran Restrained, Offer word alternatives y la línea alternativa escrita." loading="lazy" decoding="async">
         <figcaption>
             Elige cuánto puede cambiar el texto y escribe tu alternativa antes de buscar sugerencias.
-            <a href="/assets/manual/rework-a-line-setup.png">Abrir la captura a tamaño completo <span aria-hidden="true">↗</span></a>
+            <a href="/assets/manual/rework-a-line-setup.png">Abrir la captura a tamaño completo<span class="sr-only"> · Las opciones de revisión muestran Restrained, Offer word alternatives y la línea alternativa escrita.</span></a>
         </figcaption>
     </figure>
             <p class="step-result">Si estás trabajando en un poema, marca la palabra que quieras destacar. Lee ambas versiones en voz alta y comprueba cuál le da más peso.</p><p class="step-purpose"><strong>Por qué te ayuda.</strong> Busca qué parte te cuesta cantar para saber dónde retocar el verso.</p>
@@ -76,7 +79,7 @@
              alt="La vista Rework muestra la línea original y la alternativa que se escribió para compararlas." loading="lazy" decoding="async">
         <figcaption>
             Lee la línea original y la alternativa en Lyrics for export antes de elegir.
-            <a href="/assets/manual/rework-a-line.png">Abrir la captura a tamaño completo <span aria-hidden="true">↗</span></a>
+            <a href="/assets/manual/rework-a-line.png">Abrir la captura a tamaño completo<span class="sr-only"> · La vista Rework muestra la línea original y la alternativa que se escribió para compararlas.</span></a>
         </figcaption>
     </figure>
             <p class="step-result">Pregúntate si la nueva línea evoca la misma imagen y suena como la misma persona.</p><p class="step-purpose"><strong>Por qué te ayuda.</strong> Escucha qué se impone más, el ritmo de la secadora o el recuerdo de las palabras de alguien.</p>
@@ -86,10 +89,11 @@
             <ol><li>Pulsa <strong lang="en">Keep Review your exact word alternative</strong>. Si la aplicación acepta el cambio, pulsa <strong lang="en">Save</strong>.</li><li>Si aparece <strong lang="en">Coach</strong>, elige cómo conservar el cambio. Para seguir en Coach, vuelve a <strong lang="en">Write</strong> y sustituye la línea original a mano. Pulsa <strong lang="en">Tab</strong> y luego <strong lang="en">Save</strong>.</li><li>Si prefieres aceptar la sugerencia desde Rework, sigue estos pasos antes de editar la línea original. Abre <strong lang="en">More actions</strong> y luego <strong lang="en">Settings…</strong>. En <strong lang="en">Assistants</strong>, selecciona <strong lang="en">Lines</strong>.</li><li>Cuando hayas seleccionado Lines, vuelve a <strong lang="en">Rework</strong>. Pulsa <strong lang="en">Find suggestions</strong> y elige <strong lang="en">Review your exact word alternative</strong>. Pulsa <strong lang="en">Keep Review your exact word alternative</strong> y luego <strong lang="en">Save</strong>.</li></ol>
             <figure class="manual-shot" style="--shot-width: 664px">
         <img src="/assets/manual-chapters/starting-rework-lines.png" width="664" height="410" alt="En los ajustes de Assistants aparecen Coach, Word picks y Lines. Lines está seleccionado." loading="lazy" decoding="async">
-        <figcaption>Elige Lines para aceptar una línea en Rework. También puedes dejar Coach y escribir la revisión en Write. <a href="/assets/manual-chapters/starting-rework-lines.png">Abrir la captura a tamaño completo <span aria-hidden="true">↗</span></a></figcaption></figure>
+        <figcaption>Elige Lines para aceptar una línea en Rework. También puedes dejar Coach y escribir la revisión en Write. <a href="/assets/manual-chapters/starting-rework-lines.png">Abrir la captura a tamaño completo<span class="sr-only"> · En los ajustes de Assistants aparecen Coach, Word picks y Lines. Lines está seleccionado.</span></a></figcaption></figure>
             <p class="step-purpose"><strong>Por qué te ayuda.</strong> Lee el verso que conservaste junto con el anterior para oír qué cambia en la estrofa.</p>
         </section>
-                        <ul class="guide-adjacent"><li><a href="/manual/es/first-draft/"><span>Guía anterior</span>Escribe y guarda tu primer borrador <span aria-hidden="true">↗</span></a></li><li><a href="/manual/es/phrase-a-line/"><span>Guía siguiente</span>Coloca las palabras sobre el pulso <span aria-hidden="true">↗</span></a></li></ul>
+
+                        <ul class="guide-adjacent"><li><a href="/manual/es/first-draft/"><span>Guía anterior:</span>Escribe y guarda tu primer borrador</a></li><li><a href="/manual/es/phrase-a-line/"><span>Guía siguiente:</span>Coloca las palabras sobre el pulso</a></li></ul>
                     </div>
                 </div>
             </article>
@@ -100,6 +104,8 @@
             <a class="brand" href="/muse-atlas/es/"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>Muse Atlas</span></a>
             <nav aria-label="Navegación del pie de página">
                 <a href="/es/">Signalspan</a>
+                <a href="/muse-atlas/es/">Inicio</a>
+                <a href="/muse-atlas/es/exercises/">Ejercicios</a>
                 <a href="/manual/es/">Manual de uso</a>
                 <a href="/blog/" hreflang="en">Blog (en inglés)</a>
             </nav>

@@ -2,17 +2,19 @@
 <html lang="en">
 <head>
     <meta charset="utf-8">
-    <meta name="color-scheme" content="dark">
+    <meta name="color-scheme" content="dark light">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="text-scale" content="scale">
-    <meta name="theme-color" content="#14120f">
+    <meta name="theme-color" content="#1a1524" media="(prefers-color-scheme: dark)">
+    <meta name="theme-color" content="#f4f2f7" media="(prefers-color-scheme: light)">
+    <link rel="expect" href="#page-title" blocking="render" media="(prefers-reduced-motion: no-preference)">
     <title>Find a starting point in the libraries · Muse Atlas</title>
-    <meta name="description" content="Follow a fragment back to its source, then write an image from your own scene. Try a saying when a question gives you more to work with than a quotation. The last two steps use a refrain lesson and a chord progression to decide where a line should land.">
+    <meta name="description" content="Follow a fragment back to its source, then write an image from your own scene. Try a refrain lesson when a line needs to return.">
     <link rel="canonical" href="https://signalspan.app/manual/libraries/">
     <meta property="og:site_name" content="Muse Atlas">
     <meta property="og:type" content="article">
     <meta property="og:title" content="Find a starting point in the libraries · Muse Atlas">
-    <meta property="og:description" content="Follow a fragment back to its source, then write an image from your own scene. Try a saying when a question gives you more to work with than a quotation. The last two steps use a refrain lesson and a chord progression to decide where a line should land.">
+    <meta property="og:description" content="Follow a fragment back to its source, then write an image from your own scene. Try a refrain lesson when a line needs to return.">
     <meta property="og:url" content="https://signalspan.app/manual/libraries/">
     <meta property="og:image" content="https://signalspan.app/assets/recording-desk.webp">
     <meta property="og:image:alt" content="A cassette and loose magnetic tape on a dark recording desk">
@@ -22,7 +24,7 @@
     <link rel="alternate" hreflang="x-default" href="https://signalspan.app/manual/libraries/">
     <link rel="icon" type="image/png" href="/assets/favicon.png">
     <link rel="stylesheet" href="/styles.css">
-
+    <link rel="stylesheet" href="/identity.css">
     <link rel="stylesheet" href="/handbook.css">
 </head>
 <body>
@@ -30,11 +32,12 @@
     <header class="site-header">
         <div class="shell header-inner">
             <a class="brand" href="/muse-atlas/"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>Muse Atlas</span></a>
-            <nav class="product-navigation" aria-label="Main navigation"><a class="nav-link" href="/muse-atlas/">Overview</a><a class="nav-link" href="/muse-atlas/exercises/">Exercises</a><a class="nav-link is-active" href="/manual/" aria-current="location">Manual</a><a class="nav-link" href="/blog/">Blog</a></nav>
+            <nav aria-label="Main navigation"><a class="nav-link" href="/muse-atlas/">Overview</a><a class="nav-link" href="/muse-atlas/exercises/">Exercises</a><a class="nav-link is-active" href="/manual/">Manual</a><a class="nav-link" href="/blog/">Blog</a></nav>
         </div>
+
     </header>
-    <div class="product-context"><div class="shell"><strong>Manual</strong><span>Use this chapter alongside Muse Atlas on your Mac to learn the controls and try the steps on a draft.</span></div></div>
-    <main>
+    <main class="site-folio">
+
 
         <div class="shell article-shell manual-article">
             <div class="manual-toolbar">
@@ -43,11 +46,12 @@
             <article data-manual-chapter="libraries" aria-labelledby="page-title">
                 <header class="article-head">
                     <h1 id="page-title" tabindex="-1">Find a starting point in the libraries</h1>
-                    <p class="deck">Follow a fragment back to its source, then write an image from your own scene. Try a saying when a question gives you more to work with than a quotation. The last two steps use a refrain lesson and a chord progression to decide where a line should land.</p>
+                    <p class="deck">Follow a fragment back to its source, then write an image from your own scene. Try a refrain lesson when a line needs to return.</p>
                     <p class="manual-scope">The screenshots show the Mac app in English. The instructions use its on-screen control names.</p>
                     </header>
+
                 <div class="article-layout"><nav class="toc" aria-label="On this page">
-        <p class="eyebrow">On this page</p><ul><li><a href="#locate-the-fragment">Find a line and its source</a></li><li><a href="#write-beside-the-source">Write your own image beside the passage</a></li><li><a href="#start-with-a-question">Find a question for the speaker</a></li><li><a href="#keep-a-writing-plan">Carry the question into a section</a></li><li><a href="#build-a-scene-from-two-ideas">Put two ideas in the same scene</a></li><li><a href="#consult-an-almanac-lesson">Use an Almanac lesson to protect a refrain</a></li><li><a href="#read-a-chord-progression">Read a chord pattern under your words</a></li><li><a href="#exercise">Try it with your own words</a></li></ul>
+        <p class="eyebrow">On this page</p><ul><li><a href="#locate-the-fragment">Find a line and its source</a></li><li><a href="#write-beside-the-source">Write your own image beside the passage</a></li><li><a href="#consult-an-almanac-lesson">Use an Almanac lesson to protect a refrain</a></li><li><a href="#exercise">Try it with your own words</a></li></ul>
     </nav>
                     <div class="prose"><section data-manual-step="locate-the-fragment" aria-labelledby="locate-the-fragment">
             <h2 id="locate-the-fragment" tabindex="-1">Find a line and its source</h2>
@@ -55,52 +59,24 @@
             <p class="step-purpose"><strong>Why it helps.</strong> Look at the verb. The wind shakes something small enough to damage. Find a gesture or object in your own day that carries that same risk.</p>
             <figure class="manual-shot" style="--shot-width: 1054px">
         <img src="/assets/identity/entry-sonnet-source.png" width="1054" height="109" alt="A Books search result displays Shakespeare’s line about the darling buds of May and its source location, Sonnet 18.3." loading="lazy" decoding="async">
-        <figcaption><span aria-hidden="true">A Books search result displays Shakespeare’s line about the darling buds of May and its source location, Sonnet 18.3.</span> <a href="/assets/identity/entry-sonnet-source.png">Open full-size screenshot <span aria-hidden="true">↗</span></a></figcaption></figure>
+        <figcaption><span aria-hidden="true">A Books search result displays Shakespeare’s line about the darling buds of May and its source location, Sonnet 18.3.</span> <a href="/assets/identity/entry-sonnet-source.png">Open full-size screenshot<span class="sr-only"> · A Books search result displays Shakespeare’s line about the darling buds of May and its source location, Sonnet 18.3.</span></a></figcaption></figure>
             </section><section data-manual-step="write-beside-the-source" aria-labelledby="write-beside-the-source">
             <h2 id="write-beside-the-source" tabindex="-1">Write your own image beside the passage</h2>
             <p class="chapter-action">Choose <strong>Read around this line</strong> to see the context. Choose <strong>Review for my draft</strong>. In <strong>Proposed words</strong>, write your own line. In the example, the writer enters “A pink petal sticks to your bus ticket.” The source stays visible below.</p>
             <p class="step-purpose"><strong>Why it helps.</strong> The petal still comes from a flower. The bus ticket puts it in somebody’s hand. What object could place your image on one particular journey?</p>
             <figure class="manual-shot" style="--shot-width: 1118px">
         <img src="/assets/identity/sonnet-to-lyric.png" width="1118" height="285" alt="Proposed words contains the writer’s line about a petal on a bus ticket. The Sonnet 18.3 reference appears underneath." loading="lazy" decoding="async">
-        <figcaption><span aria-hidden="true">Proposed words contains the writer’s line about a petal on a bus ticket. The Sonnet 18.3 reference appears underneath.</span> <a href="/assets/identity/sonnet-to-lyric.png">Open full-size screenshot <span aria-hidden="true">↗</span></a></figcaption></figure>
-            </section><section data-manual-step="start-with-a-question" aria-labelledby="start-with-a-question">
-            <h2 id="start-with-a-question" tabindex="-1">Find a question for the speaker</h2>
-            <p class="chapter-action">In <strong>Sayings</strong>, search for “grief” and open “Don&#x27;t explain my grief to me.” Read the source and the question below it. This editorial paraphrase draws on the Book of Job. It asks whether the speaker can stay with a grieving person without trying to fix anything.</p>
-            <p class="step-purpose"><strong>Why it helps.</strong> Give the visitor something to do with their hands. Drying the same dish twice can tell us how hard it is to sit with that silence.</p>
-            <figure class="manual-shot" style="--shot-width: 1334px">
-        <img src="/assets/identity/sayings-job-card.png" width="1334" height="330" alt="The Sayings card describes Job’s comforters, labels the text an editorial paraphrase and asks whether the speaker can stay without fixing anything." loading="lazy" decoding="async">
-        <figcaption><span aria-hidden="true">The Sayings card describes Job’s comforters, labels the text an editorial paraphrase and asks whether the speaker can stay without fixing anything.</span> <a href="/assets/identity/sayings-job-card.png">Open full-size screenshot <span aria-hidden="true">↗</span></a></figcaption></figure>
-            </section><section data-manual-step="keep-a-writing-plan" aria-labelledby="keep-a-writing-plan">
-            <h2 id="keep-a-writing-plan" tabindex="-1">Carry the question into a section</h2>
-            <p class="chapter-action">Choose <strong>Start from this idea</strong>. Read the question in the pending plan. Choose <strong>Review full plan</strong> to read the rest, then <strong>Keep writing plan</strong>. Open <strong>Write</strong> and give the visitor one line of their own.</p>
-            <p class="step-purpose"><strong>Why it helps.</strong> Read the line aloud as someone standing at the sink. If it sounds like advice, try naming the thing they are still holding.</p>
-            <figure class="manual-shot" style="--shot-width: 2092px">
-        <img src="/assets/identity/sayings-job-pending-plan.png" width="2092" height="504" alt="The pending writing plan for the Job idea displays its question and the Keep writing plan and Review full plan controls." loading="lazy" decoding="async">
-        <figcaption><span aria-hidden="true">The pending writing plan for the Job idea displays its question and the Keep writing plan and Review full plan controls.</span> <a href="/assets/identity/sayings-job-pending-plan.png">Open full-size screenshot <span aria-hidden="true">↗</span></a></figcaption></figure>
-            </section><section data-manual-step="build-a-scene-from-two-ideas" aria-labelledby="build-a-scene-from-two-ideas">
-            <h2 id="build-a-scene-from-two-ideas" tabindex="-1">Put two ideas in the same scene</h2>
-            <p class="chapter-action">In <strong>Sayings</strong>, choose <strong>Combine ideas</strong>. Add “What is mine to choose” and “The story I give it.” Choose <strong>Build an arc</strong>. Fill in <strong>Belief</strong>, <strong>Contradiction</strong>, <strong>Concrete scene</strong> and <strong>Speaker’s response</strong>. Read the four entries together before you choose <strong>Add completed arc to writing plan</strong>.</p>
-            <p class="step-purpose"><strong>Why it helps.</strong> At a bus stop, a wait can feel like a decision someone made about you. What does your speaker see there that could change their mind? Put that detail in the scene.</p>
-            <figure class="manual-shot" style="--shot-width: 1569px">
-        <img src="/assets/identity/adage-completed-arc.png" width="1569" height="924" alt="Build an arc shows two selected ideas, four completed fields for a bus-stop scene and the Add completed arc to writing plan button." loading="lazy" decoding="async">
-        <figcaption><span aria-hidden="true">Build an arc shows two selected ideas, four completed fields for a bus-stop scene and the Add completed arc to writing plan button.</span> <a href="/assets/identity/adage-completed-arc.png">Open full-size screenshot <span aria-hidden="true">↗</span></a></figcaption></figure>
+        <figcaption><span aria-hidden="true">Proposed words contains the writer’s line about a petal on a bus ticket. The Sonnet 18.3 reference appears underneath.</span> <a href="/assets/identity/sonnet-to-lyric.png">Open full-size screenshot<span class="sr-only"> · Proposed words contains the writer’s line about a petal on a bus ticket. The Sonnet 18.3 reference appears underneath.</span></a></figcaption></figure>
             </section><section data-manual-step="consult-an-almanac-lesson" aria-labelledby="consult-an-almanac-lesson">
             <h2 id="consult-an-almanac-lesson" tabindex="-1">Use an Almanac lesson to protect a refrain</h2>
             <p class="chapter-action">With a finished song open, use <strong>Search everything</strong> and choose <strong>Go to Help</strong>. Open <strong>Worked examples</strong> and search for “Protect a refrain.” Read what the lesson asks you to keep. Choose <strong>Start lesson</strong> to work through the rewrite.</p>
             <p class="step-purpose"><strong>Why it helps.</strong> Keep the last line of a four-line section in place. Try a different third line. Read the last two lines together and listen for what has changed in the refrain.</p>
             <figure class="manual-shot" style="--shot-width: 981px">
         <img src="/assets/identity/entry-almanac-refrain.png" width="981" height="606" alt="The Almanac lesson “Protect a refrain, then propose a rewrite around it” shows Start lesson. Its stated goal is a rewritten part with the refrain still in place." loading="lazy" decoding="async">
-        <figcaption><span aria-hidden="true">The Almanac lesson “Protect a refrain, then propose a rewrite around it” shows Start lesson. Its stated goal is a rewritten part with the refrain still in place.</span> <a href="/assets/identity/entry-almanac-refrain.png">Open full-size screenshot <span aria-hidden="true">↗</span></a></figcaption></figure>
-            </section><section data-manual-step="read-a-chord-progression" aria-labelledby="read-a-chord-progression">
-            <h2 id="read-a-chord-progression" tabindex="-1">Read a chord pattern under your words</h2>
-            <p class="chapter-action">Open <strong>Harmonic Flow</strong>. Under <strong>More chord choices</strong>, open <strong>Chord patterns by style</strong>. Find <strong>Fifth-root horizon</strong>. Read the four chords in order, C, Gsus4, Fadd9 and C. To try the pattern on a section, choose <strong>Use this progression</strong>.</p>
-            <p class="step-purpose"><strong>Why it helps.</strong> The last chord returns to C. Speak a line as you point to each chord. Which word do you want to land on that return? Mark it for rehearsal.</p>
-            <figure class="manual-shot" style="--shot-width: 1820px">
-        <img src="/assets/identity/entry-progression-choice.png" width="1820" height="136" alt="The Fifth-root horizon row in Ambient spaces lists C, Gsus4, Fadd9 and C beside Play and Use this progression." loading="lazy" decoding="async">
-        <figcaption><span aria-hidden="true">The Fifth-root horizon row in Ambient spaces lists C, Gsus4, Fadd9 and C beside Play and Use this progression.</span> <a href="/assets/identity/entry-progression-choice.png">Open full-size screenshot <span aria-hidden="true">↗</span></a></figcaption></figure>
+        <figcaption><span aria-hidden="true">The Almanac lesson “Protect a refrain, then propose a rewrite around it” shows Start lesson. Its stated goal is a rewritten part with the refrain still in place.</span> <a href="/assets/identity/entry-almanac-refrain.png">Open full-size screenshot<span class="sr-only"> · The Almanac lesson “Protect a refrain, then propose a rewrite around it” shows Start lesson. Its stated goal is a rewritten part with the refrain still in place.</span></a></figcaption></figure>
             </section><section class="chapter-practice" aria-labelledby="exercise">
         <h2 id="exercise">Try it with your own words</h2>
-        <p>Take one concrete detail from a reference, such as a cracked cup or a wet sleeve. Put it in a line of your own. Read it aloud. Which word makes the image easiest to see?</p><a class="section-link" href="/muse-atlas/creative-tools/#libraries">Try the website exercise <span aria-hidden="true">↗</span></a></section><ul class="guide-adjacent"><li><a href="/manual/chants/"><span>Previous guide</span>Build a chant from one chorus line <span aria-hidden="true">↗</span></a></li><li><a href="/manual/ar/"><span>Next guide</span>Choose a chorus for rehearsal <span aria-hidden="true">↗</span></a></li></ul></div>
+        <p>Take one concrete detail from a reference, such as a cracked cup or a wet sleeve. Put it in a line of your own. Read it aloud. Which word makes the image easiest to see?</p><a class="section-link" href="/muse-atlas/creative-tools/#libraries">Try the website exercise</a></section><ul class="guide-adjacent"><li><a href="/manual/chants/"><span>Previous guide:</span>Build a chant from one chorus line</a></li><li><a href="/manual/ar/"><span>Next guide:</span>Choose a chorus for rehearsal</a></li></ul></div>
                 </div></article></div>
     </main>
     <footer class="site-footer">
@@ -108,6 +84,8 @@
             <a class="brand" href="/muse-atlas/"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>Muse Atlas</span></a>
             <nav aria-label="Footer navigation">
                 <a href="/">Signalspan</a>
+                <a href="/muse-atlas/">Overview</a>
+                <a href="/muse-atlas/exercises/">Exercises</a>
                 <a href="/manual/">Manual</a>
                 <a href="/blog/">Blog</a>
             </nav>

@@ -1,10 +1,12 @@
 /* Muse Atlas rhyme examples and directory. Use the shared page palette and type. */
 .rhyme-landing, .rhyme-library {
-    --rhyme-second: #aed8c8;
     min-inline-size: 0;
     color: var(--text);
 }
 .rhyme-landing [hidden], .rhyme-library [hidden] { display: none !important; }
+@media (max-width: 63.99em) {
+    .site-folio > .rhyme-library > .rhyme-library-head { inline-size: 100%; }
+}
 .rhyme-proof, .rhyme-showcase, .rhyme-reading, .rhyme-example-body { min-inline-size: 0; }
 .rhyme-landing { display: grid; gap: 1.35rem; }
 .rhyme-proof {
@@ -125,7 +127,7 @@
 }
 .rhyme-kind-index { column-gap: 1rem; }
 .rhyme-kind-index a { gap: 0.25em; }
-.rhyme-library-examples .rhyme-showcase { margin: 0; }
+.rhyme-search-all { margin-block-start: 1rem; }
 .rhyme-library .rhyme-example-list { max-inline-size: 60rem; }
 .rhyme-finder-list {
     margin: 1.45rem 0 0;
@@ -174,8 +176,8 @@
     padding: 0;
 }
 .rhyme-methods li { min-inline-size: 0; border-block-start: 1px solid var(--line); padding-block: 0.9rem; }
-.rhyme-methods h4 { margin: 0; font: 600 1.03rem/1.35 var(--sans); }
-.rhyme-methods h4 a { text-underline-offset: 0.18em; }
+.rhyme-methods :is(h2, h4) { margin: 0; font: 600 1.03rem/1.35 var(--sans); }
+.rhyme-methods :is(h2, h4) a { text-underline-offset: 0.18em; }
 .rhyme-methods li > p { margin-block-start: 0.36rem; color: var(--muted); }
 .rhyme-methods li:target { border-block-start-color: var(--accent); background: var(--panel); }
 .rhyme-original { font-weight: 400; font-style: italic; }

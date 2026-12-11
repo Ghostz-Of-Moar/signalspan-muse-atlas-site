@@ -2,10 +2,12 @@
 <html lang="fr">
 <head>
     <meta charset="utf-8">
-    <meta name="color-scheme" content="dark">
+    <meta name="color-scheme" content="dark light">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="text-scale" content="scale">
-    <meta name="theme-color" content="#14120f">
+    <meta name="theme-color" content="#1a1524" media="(prefers-color-scheme: dark)">
+    <meta name="theme-color" content="#f4f2f7" media="(prefers-color-scheme: light)">
+    <link rel="expect" href="#page-title" blocking="render" media="(prefers-reduced-motion: no-preference)">
     <title>Exporte une chanson · Muse Atlas</title>
     <meta name="description" content="Vérifie les paroles et les indications. Copie les champs que tu veux partager.">
     <link rel="canonical" href="https://signalspan.app/manual/fr/export-a-song/">
@@ -22,7 +24,7 @@
     <link rel="alternate" hreflang="x-default" href="https://signalspan.app/manual/export-a-song/">
     <link rel="icon" type="image/png" href="/assets/favicon.png">
     <link rel="stylesheet" href="/styles.css">
-
+    <link rel="stylesheet" href="/identity.css">
     <link rel="stylesheet" href="/handbook.css">
 </head>
 <body>
@@ -30,11 +32,12 @@
     <header class="site-header">
         <div class="shell header-inner">
             <a class="brand" href="/muse-atlas/fr/"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>Muse Atlas</span></a>
-            <nav class="product-navigation" aria-label="Navigation principale"><a class="nav-link" href="/muse-atlas/fr/">Présentation</a><a class="nav-link" href="/muse-atlas/fr/exercises/">Exercices</a><a class="nav-link is-active" href="/manual/fr/" aria-current="location">Manuel</a><a class="nav-link" href="/blog/" hreflang="en">Blog (en anglais)</a></nav>
+            <nav aria-label="Navigation principale"><a class="nav-link" href="/muse-atlas/fr/">Présentation</a><a class="nav-link" href="/muse-atlas/fr/exercises/">Exercices</a><a class="nav-link is-active" href="/manual/fr/">Mode d’emploi</a><a class="nav-link" href="/blog/" hreflang="en">Blog (en anglais)</a></nav>
         </div>
+
     </header>
-    <div class="product-context"><div class="shell"><strong>Manuel</strong><span>Lis ce chapitre avec Muse Atlas ouvert sur ton Mac pour découvrir les commandes et suivre les étapes sur un brouillon.</span></div></div>
-    <main>
+    <main class="site-folio">
+
 
         <div class="shell article-shell manual-article">
             <div class="manual-toolbar">
@@ -47,7 +50,7 @@
                     <p class="deck">Prépare une copie pour quelqu’un avec qui tu écris ou pour une autre application. Muse Atlas ne génère pas de musique. Pars d’un brouillon enregistré.</p>
 
                     <p class="manual-scope">Les captures montrent l’interface en anglais de la version de prévisualisation du 3 décembre 2026.</p>
-                    <p class="translation-note">Traduction provisoire, en attente d’une relecture humaine.</p>
+                    <p class="translation-note">Traduction provisoire, en attente d’une relecture humaine. (version préliminaire)</p>
                 </header>
                 <div class="article-layout">
                     <nav class="toc" aria-label="Sur cette page">
@@ -60,7 +63,7 @@
             <ol><li>Ouvre <strong lang="en">Export</strong> et sélectionne l’onglet des paroles <strong lang="en">Lyrics</strong>.</li><li>Ouvre <strong lang="en">Lyrics kind and sections</strong>. Dans <strong lang="en">Export document</strong>, choisis <strong lang="en">Plain lyrics — your words and section headings</strong>.</li><li>Dans <strong lang="en">Export scope</strong>, choisis <strong lang="en">All sections</strong> pour inclure toute la chanson. Pour une seule section, choisis <strong lang="en">Selected section (partial)</strong> et vérifie laquelle est sélectionnée.</li></ol>
             <figure class="manual-shot" style="--shot-width: 2116px">
         <img src="/assets/manual-chapters/starting-export-scope.png" width="2116" height="498" alt="Lyrics kind and sections est ouvert. Export document indique Plain lyrics et Export scope indique Selected section (partial)." loading="lazy" decoding="async">
-        <figcaption>Vérifie le nom de la section au-dessus d’Export document. Pour partager toute la chanson, choisis All sections dans Export scope. <a href="/assets/manual-chapters/starting-export-scope.png">Ouvrir la capture en taille réelle <span aria-hidden="true">↗</span></a></figcaption></figure>
+        <figcaption>Vérifie le nom de la section au-dessus d’Export document. Pour partager toute la chanson, choisis All sections dans Export scope. <a href="/assets/manual-chapters/starting-export-scope.png">Ouvrir la capture en taille réelle<span class="sr-only"> · Lyrics kind and sections est ouvert. Export document indique Plain lyrics et Export scope indique Selected section (partial).</span></a></figcaption></figure>
             <p class="step-purpose"><strong>Pourquoi c’est utile.</strong> Partage une seule section si tu veux que la personne qui écrit avec toi se concentre sur un vers à retravailler.</p>
         </section><section aria-labelledby="review">
 
@@ -71,7 +74,7 @@
              alt="La vue Export affiche All sections et deux passages du refrain dans les paroles." loading="lazy" decoding="async">
         <figcaption>
             Vérifie les mots et le retour du refrain dans les paroles avant de les copier.
-            <a href="/assets/manual/export-a-song.png">Ouvrir la capture en taille réelle <span aria-hidden="true">↗</span></a>
+            <a href="/assets/manual/export-a-song.png">Ouvrir la capture en taille réelle<span class="sr-only"> · La vue Export affiche All sections et deux passages du refrain dans les paroles.</span></a>
         </figcaption>
     </figure>
             <p class="step-purpose"><strong>Pourquoi c’est utile.</strong> Lis d’un trait le texte à exporter pour voir si les paroles suffisent à faire comprendre l’histoire.</p>
@@ -84,12 +87,13 @@
              alt="La vue Export montre le plan de phrasé dans les indications de section. Reviewed Style et Reviewed Exclude apparaissent en dessous." loading="lazy" decoding="async">
         <figcaption>
             Les indications de section, le style et les éléments à éviter figurent dans des champs distincts.
-            <a href="/assets/manual/export-a-song-destination.png">Ouvrir la capture en taille réelle <span aria-hidden="true">↗</span></a>
+            <a href="/assets/manual/export-a-song-destination.png">Ouvrir la capture en taille réelle<span class="sr-only"> · La vue Export montre le plan de phrasé dans les indications de section. Reviewed Style et Reviewed Exclude apparaissent en dessous.</span></a>
         </figcaption>
     </figure>
             <p class="step-result">Les champs <strong lang="en">Reviewed Style</strong> et <strong lang="en">Reviewed Exclude</strong> sont séparés des paroles. Si tu en as besoin, utilise leur propre bouton de copie.</p><p class="step-purpose"><strong>Pourquoi c’est utile.</strong> Avant la répétition, montre la copie à la personne qui écrit avec toi pour lui demander où elle reprendrait son souffle.</p>
         </section>
-                        <ul class="guide-adjacent"><li><a href="/manual/fr/arrange-a-song/"><span>Guide précédent</span>Mets les sections de ta chanson dans l’ordre <span aria-hidden="true">↗</span></a></li><li><a href="/manual/fr/poem-refrain/"><span>Guide suivant</span>Écris un refrain qui change de sens <span aria-hidden="true">↗</span></a></li></ul>
+
+                        <ul class="guide-adjacent"><li><a href="/manual/fr/arrange-a-song/"><span>Guide précédent:</span>Mets les sections de ta chanson dans l’ordre</a></li><li><a href="/manual/fr/poem-refrain/"><span>Guide suivant:</span>Écris un refrain qui change de sens</a></li></ul>
                     </div>
                 </div>
             </article>
@@ -100,6 +104,8 @@
             <a class="brand" href="/muse-atlas/fr/"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>Muse Atlas</span></a>
             <nav aria-label="Navigation de pied de page">
                 <a href="/fr/">Signalspan</a>
+                <a href="/muse-atlas/fr/">Présentation</a>
+                <a href="/muse-atlas/fr/exercises/">Exercices</a>
                 <a href="/manual/fr/">Mode d’emploi</a>
                 <a href="/blog/" hreflang="en">Blog (en anglais)</a>
             </nav>

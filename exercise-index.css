@@ -1,19 +1,19 @@
 /* Keep the four product links visible when they wrap at larger text sizes. */
-.exercise-index .site-header {
+.identity-exercises .site-header {
     position: relative;
 }
 
-.exercise-index .product-navigation {
+.identity-exercises .site-header nav {
     column-gap: clamp(0.75rem, 2vw, 1.5rem);
 }
 
-.exercise-index .product-navigation [aria-current="page"] {
+.identity-exercises .site-header [aria-current="page"] {
     font-weight: 700;
     text-decoration: underline;
     text-underline-offset: 0.27em;
 }
 
-.exercise-index .product-navigation [aria-current="page"]::after {
+.identity-exercises .site-header [aria-current="page"]::after {
     display: none;
 }
 

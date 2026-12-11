@@ -2,10 +2,12 @@
 <html lang="es">
 <head>
     <meta charset="utf-8">
-    <meta name="color-scheme" content="dark">
+    <meta name="color-scheme" content="dark light">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="text-scale" content="scale">
-    <meta name="theme-color" content="#14120f">
+    <meta name="theme-color" content="#1a1524" media="(prefers-color-scheme: dark)">
+    <meta name="theme-color" content="#f4f2f7" media="(prefers-color-scheme: light)">
+    <link rel="expect" href="#page-title" blocking="render" media="(prefers-reduced-motion: no-preference)">
     <title>Reparte los versos entre varias voces · Muse Atlas</title>
     <meta name="description" content="Decide quién toma la palabra, qué repite el grupo y cuánto tarda en llegar la respuesta.">
     <link rel="canonical" href="https://signalspan.app/manual/es/rhyme/voices/">
@@ -22,7 +24,7 @@
     <link rel="alternate" hreflang="x-default" href="https://signalspan.app/manual/rhyme/voices/">
     <link rel="icon" type="image/png" href="/assets/favicon.png">
     <link rel="stylesheet" href="/styles.css">
-
+    <link rel="stylesheet" href="/identity.css">
     <link rel="stylesheet" href="/rhyme-language-targets.css">
     <link rel="stylesheet" href="/handbook.css">
 </head>
@@ -31,11 +33,12 @@
     <header class="site-header">
         <div class="shell header-inner">
             <a class="brand" href="/muse-atlas/es/"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>Muse Atlas</span></a>
-            <nav class="product-navigation" aria-label="Navegación principal"><a class="nav-link" href="/muse-atlas/es/">Presentación</a><a class="nav-link" href="/muse-atlas/es/exercises/">Ejercicios</a><a class="nav-link is-active" href="/manual/es/" aria-current="location">Manual</a><a class="nav-link" href="/blog/" hreflang="en">Blog (en inglés)</a></nav>
+            <nav aria-label="Navegación principal"><a class="nav-link" href="/muse-atlas/es/">Inicio</a><a class="nav-link" href="/muse-atlas/es/exercises/">Ejercicios</a><a class="nav-link is-active" href="/manual/es/">Manual de uso</a><a class="nav-link" href="/blog/" hreflang="en">Blog (en inglés)</a></nav>
         </div>
+
     </header>
-    <div class="product-context"><div class="shell"><strong>Manual</strong><span>Lee este capítulo con Muse Atlas abierto en tu Mac para conocer los controles y seguir los pasos con un borrador.</span></div></div>
-    <main>
+    <main class="site-folio">
+        <p class="translation-note">Traducción preliminar, pendiente de revisión humana. (vista previa)</p>
 
         <div class="shell article-shell manual-article rhyme-field-guide">
           <div class="manual-toolbar">
@@ -44,310 +47,83 @@
           <article aria-labelledby="page-title">
             <header class="article-head"><h1 id="page-title" tabindex="-1">Reparte los versos entre varias voces</h1>
                 <p class="deck">Decide quién toma la palabra, qué repite el grupo y cuánto tarda en llegar la respuesta.</p></header>
-            <div class="method-intro"><p>En Muse Atlas, abre Rhyme, elige Practise y busca el método por su nombre en inglés. Lee Example 1 y prueba el recurso con tus propias palabras.</p><p>Lee las dos versiones en voz alta. Cada primer borrador se escribió para este manual. La segunda versión es el ejemplo en inglés de la ficha de Muse Atlas. Fíjate en qué podrías cambiar en tu propia estrofa.</p></div>
             <nav class="method-menu" aria-labelledby="choose-method">
                 <h2 id="choose-method" tabindex="-1">Elige un método</h2>
                 <ul role="list"><li><a href="#method-call-and-response-refrain">Estribillo de llamada y respuesta</a></li><li><a href="#method-call-and-response-refrain-variable">Llamada y respuesta con una parte fija</a></li><li><a href="#method-proverb-and-response-structure">Estructura de dicho y respuesta</a></li><li><a href="#method-answer-line-pairing">Un verso que responde a otro</a></li><li><a href="#method-refrain-based-call-and-return">Llamada con respuesta de estribillo</a></li><li><a href="#method-fixed-response">Respuesta fija</a></li><li><a href="#method-variable-response">Respuesta variable</a></li><li><a href="#method-delayed-response">Respuesta tardía</a></li><li><a href="#method-overlapping-response">Respuesta superpuesta</a></li><li><a href="#method-repeated-refrain-with-changing-verse-responses">Estribillo con respuestas cambiantes</a></li><li><a href="#method-proverb-and-response">Dicho y respuesta</a></li><li><a href="#method-wisdom-line-with-communal-seal">Sentencia con respuesta colectiva</a></li><li><a href="#method-leader-chorus-overlap">Cruce de voz principal y coro</a></li><li><a href="#method-responsorial-improvisation-frame">Improvisación con respuesta fija</a></li></ul></nav>
             <section class="method-lesson" data-rhyme-method="call-and-response-refrain" aria-labelledby="method-call-and-response-refrain">
         <h2 id="method-call-and-response-refrain" tabindex="-1">Estribillo de llamada y respuesta</h2>
-        <p class="method-choice">Nombre en la aplicación · <span lang="en">Call-and-response refrain · approach 1</span></p>
+
         <p>Cambia cada llamada. Dale al grupo el mismo estribillo para contestar.</p>
-        <div class="method-pair"><div class="method-version"><h3>Primer borrador</h3>
-          <div class="method-lines method-before" lang="en">Lead: Who is taking water out to the field?
-Response: The group will do it.
-Lead: Who is crossing the hot, long road?
-Response: All of us will go.
-Lead: Who sings after the labour ends?
-Response: The workers will sing.</div></div><div class="method-version"><h3>Ejemplo de la ficha de práctica</h3>
-          <div class="method-lines method-after" lang="en">Lead: Who will carry water to the field?
-Response: We will, we will.
-Lead: Who will walk the long road in the heat?
-Response: We will, we will.
-Lead: Who will sing when the work is done?
-Response: We will, we will.</div></div></div>
-        <p class="step-purpose"><strong>Qué cambia.</strong> <span class="method-change">La revisión cambia cada pregunta del solista —agua, camino y canto—, pero el grupo responde siempre exactamente «We will, we will». La respuesta estable hace audible la responsabilidad colectiva aunque cambie la tarea.</span></p>
-        <div class="method-pair method-photos"><div data-method-version="before"><figure class="manual-shot" style="--shot-width: 1198px">
-        <img src="/assets/rhyme-drafts/call-and-response-refrain.png" width="1198" height="1680" alt="El borrador y el ejemplo de la ficha en Write · Call-and-response refrain · approach 1" loading="lazy" decoding="async">
-        <figcaption>El borrador y el ejemplo de la ficha en Write · Call-and-response refrain · approach 1 <a href="/assets/rhyme-drafts/call-and-response-refrain.png">Abrir la captura a tamaño completo · Primer borrador · Estribillo de llamada y respuesta <span aria-hidden="true">↗</span></a></figcaption></figure></div><div data-method-version="after"><figure class="manual-shot" style="--shot-width: 1053px">
-        <img src="/assets/identity/practice/call-and-response-refrain.png" width="1053" height="585" alt="Example 1 en la ficha de práctica de Muse Atlas · Call-and-response refrain · approach 1" loading="lazy" decoding="async">
-        <figcaption>Example 1 en la ficha de práctica de Muse Atlas · Call-and-response refrain · approach 1 <a href="/assets/identity/practice/call-and-response-refrain.png">Abrir la captura a tamaño completo · Ejemplo de la ficha de práctica · Estribillo de llamada y respuesta <span aria-hidden="true">↗</span></a></figcaption></figure></div></div>
         <div class="method-actions"><a href="/muse-atlas/es/rhyme-library/#method-call-and-response-refrain">Ver esta ficha en la biblioteca de rimas</a>
         <a href="#choose-method">Elegir otro método</a></div></section><section class="method-lesson" data-rhyme-method="call-and-response-refrain-variable" aria-labelledby="method-call-and-response-refrain-variable">
         <h2 id="method-call-and-response-refrain-variable" tabindex="-1">Llamada y respuesta con una parte fija</h2>
-        <p class="method-choice">Nombre en la aplicación · <span lang="en">Call-and-response refrain · approach 2</span></p>
+
         <p>Escribe una llamada para la voz principal y una respuesta para el grupo. Conserva una parte de la respuesta y varía el resto.</p>
-        <div class="method-pair"><div class="method-version"><h3>Primer borrador</h3>
-          <div class="method-lines method-before" lang="en">Lead: Sunlight lies across the water.
-Group: Everyone pull at once.
-Lead: Brothers, this boat weighs heavily.
-Group: Keep pulling as one.
-Lead: We are approaching the shore.
-Group: Pull together now.</div></div><div class="method-version"><h3>Ejemplo de la ficha de práctica</h3>
-          <div class="method-lines method-after" lang="en">Lead: The sun is on the water.
-Group: Pull, pull together.
-Lead: The boat is heavy, brothers.
-Group: Pull, pull together.
-Lead: The shore is getting nearer.
-Group: Pull, pull together.</div></div></div>
-        <p class="step-purpose"><strong>Qué cambia.</strong> <span class="method-change">En el borrador cambia la respuesta entera. En la tarjeta cambia lo que dice la voz principal y el grupo contesta cada vez «Pull, pull together». Prueba a conservar «Pull, pull» y cambiar lo que sigue para ensayar la variante del método.</span></p>
-        <div class="method-pair method-photos"><div data-method-version="before"><figure class="manual-shot" style="--shot-width: 1198px">
-        <img src="/assets/rhyme-drafts/call-and-response-refrain-variable.png" width="1198" height="1710" alt="El borrador y el ejemplo de la ficha en Write · Call-and-response refrain · approach 2" loading="lazy" decoding="async">
-        <figcaption>El borrador y el ejemplo de la ficha en Write · Call-and-response refrain · approach 2 <a href="/assets/rhyme-drafts/call-and-response-refrain-variable.png">Abrir la captura a tamaño completo · Primer borrador · Llamada y respuesta con una parte fija <span aria-hidden="true">↗</span></a></figcaption></figure></div><div data-method-version="after"><figure class="manual-shot" style="--shot-width: 1053px">
-        <img src="/assets/identity/practice/call-and-response-refrain-variable.png" width="1053" height="621" alt="Example 1 en la ficha de práctica de Muse Atlas · Call-and-response refrain · approach 2" loading="lazy" decoding="async">
-        <figcaption>Example 1 en la ficha de práctica de Muse Atlas · Call-and-response refrain · approach 2 <a href="/assets/identity/practice/call-and-response-refrain-variable.png">Abrir la captura a tamaño completo · Ejemplo de la ficha de práctica · Llamada y respuesta con una parte fija <span aria-hidden="true">↗</span></a></figcaption></figure></div></div>
         <div class="method-actions"><a href="/muse-atlas/es/rhyme-library/#method-call-and-response-refrain-variable">Ver esta ficha en la biblioteca de rimas</a>
         <a href="#choose-method">Elegir otro método</a></div></section><section class="method-lesson" data-rhyme-method="proverb-and-response-structure" aria-labelledby="method-proverb-and-response-structure">
         <h2 id="method-proverb-and-response-structure" tabindex="-1">Estructura de dicho y respuesta</h2>
-        <p class="method-choice">Nombre en la aplicación · <span lang="en">Proverb-and-response structure</span></p>
+
         <p>Escribe un verso que parezca un dicho. Añade una respuesta, un eco o una señal de acuerdo.</p>
-        <div class="method-pair"><div class="method-version"><h3>Primer borrador</h3>
-          <div class="method-lines method-before" lang="en">Lead: A goat trying to count a leopard&#x27;s teeth no longer eats.
-All: That goat no longer eats.
-Lead: A heavy basket keeps the road silent.
-All: The road stays silent.</div></div><div class="method-version"><h3>Ejemplo de la ficha de práctica</h3>
-          <div class="method-lines method-after" lang="en">Lead: The goat that counts the leopard&#x27;s teeth has stopped eating.
-All: It has stopped eating.
-Lead: A full basket makes a quiet road.
-All: A quiet road.</div></div></div>
-        <p class="step-purpose"><strong>Qué cambia.</strong> <span class="method-change">La revisión afila cada intervención principal como refrán y hace que el grupo recoja su final: «It has stopped eating» y el más breve «A quiet road». Las respuestas desiguales muestran dos opciones —acuerdo pleno y eco comprimido— sin cambiar la imagen proverbial.</span></p>
-        <div class="method-pair method-photos"><div data-method-version="before"><figure class="manual-shot" style="--shot-width: 1198px">
-        <img src="/assets/rhyme-drafts/proverb-and-response-structure.png" width="1198" height="1432" alt="El borrador y el ejemplo de la ficha en Write · Proverb-and-response structure" loading="lazy" decoding="async">
-        <figcaption>El borrador y el ejemplo de la ficha en Write · Proverb-and-response structure <a href="/assets/rhyme-drafts/proverb-and-response-structure.png">Abrir la captura a tamaño completo · Primer borrador · Estructura de dicho y respuesta <span aria-hidden="true">↗</span></a></figcaption></figure></div><div data-method-version="after"><figure class="manual-shot" style="--shot-width: 1053px">
-        <img src="/assets/identity/practice/proverb-and-response-structure.png" width="1053" height="531" alt="Example 1 en la ficha de práctica de Muse Atlas · Proverb-and-response structure" loading="lazy" decoding="async">
-        <figcaption>Example 1 en la ficha de práctica de Muse Atlas · Proverb-and-response structure <a href="/assets/identity/practice/proverb-and-response-structure.png">Abrir la captura a tamaño completo · Ejemplo de la ficha de práctica · Estructura de dicho y respuesta <span aria-hidden="true">↗</span></a></figcaption></figure></div></div>
         <div class="method-actions"><a href="/muse-atlas/es/rhyme-library/#method-proverb-and-response-structure">Ver esta ficha en la biblioteca de rimas</a>
         <a href="#choose-method">Elegir otro método</a></div></section><section class="method-lesson" data-rhyme-method="answer-line-pairing" aria-labelledby="method-answer-line-pairing">
         <h2 id="method-answer-line-pairing" tabindex="-1">Un verso que responde a otro</h2>
-        <p class="method-choice">Nombre en la aplicación · <span lang="en">answer-line pairing</span></p>
+
         <p>Haz que el segundo verso conteste a una pregunta, afirmación o petición del primero. Pruébalo con una voz y luego con dos.</p>
-        <div class="method-pair"><div class="method-version"><h3>Primer borrador</h3>
-          <div class="method-lines method-before" lang="en">I asked where summer had gone.
-You said it was preserved in jars above us.</div></div><div class="method-version"><h3>Ejemplo de la ficha de práctica</h3>
-          <div class="method-lines method-after" lang="en">Where did the summer go?
-Into the jars on the top shelf.</div></div></div>
-        <p class="step-purpose"><strong>Qué cambia.</strong> <span class="method-change">La revisión separa el intercambio en la pregunta directa “Where did the summer go?” y la respuesta concisa “Into the jars on the top shelf”; la segunda imagen completa lo que pide la primera línea.</span></p>
-        <div class="method-pair method-photos"><div data-method-version="before"><figure class="manual-shot" style="--shot-width: 1198px">
-        <img src="/assets/rhyme-drafts/answer-line-pairing.png" width="1198" height="884" alt="El borrador y el ejemplo de la ficha en Write · answer-line pairing" loading="lazy" decoding="async">
-        <figcaption>El borrador y el ejemplo de la ficha en Write · answer-line pairing <a href="/assets/rhyme-drafts/answer-line-pairing.png">Abrir la captura a tamaño completo · Primer borrador · Un verso que responde a otro <span aria-hidden="true">↗</span></a></figcaption></figure></div><div data-method-version="after"><figure class="manual-shot" style="--shot-width: 1053px">
-        <img src="/assets/identity/practice/answer-line-pairing.png" width="1053" height="443" alt="Example 1 en la ficha de práctica de Muse Atlas · answer-line pairing" loading="lazy" decoding="async">
-        <figcaption>Example 1 en la ficha de práctica de Muse Atlas · answer-line pairing <a href="/assets/identity/practice/answer-line-pairing.png">Abrir la captura a tamaño completo · Ejemplo de la ficha de práctica · Un verso que responde a otro <span aria-hidden="true">↗</span></a></figcaption></figure></div></div>
         <div class="method-actions"><a href="/muse-atlas/es/rhyme-library/#method-answer-line-pairing">Ver esta ficha en la biblioteca de rimas</a>
         <a href="#choose-method">Elegir otro método</a></div></section><section class="method-lesson" data-rhyme-method="refrain-based-call-and-return" aria-labelledby="method-refrain-based-call-and-return">
         <h2 id="method-refrain-based-call-and-return" tabindex="-1">Llamada con respuesta de estribillo</h2>
-        <p class="method-choice">Nombre en la aplicación · <span lang="en">refrain-based call-and-return</span></p>
+
         <p>Contesta a cada llamada con un estribillo fijo de uno o dos versos completos.</p>
-        <div class="method-pair"><div class="method-version"><h3>Primer borrador</h3>
-          <div class="method-lines method-before" lang="en">Lead: Lamps shine beside the road.
-Group: Come down to the water.
-Lead: Those who went away are returning.
-Group: Make room for everyone.</div></div><div class="method-version"><h3>Ejemplo de la ficha de práctica</h3>
-          <div class="method-lines method-after" lang="en">Lead: The lamps are lit along the road.
-Return: Come to the water, come to the water, all of you.
-Lead: The ones who left are coming back.
-Return: Come to the water, come to the water, all of you.</div></div></div>
-        <p class="step-purpose"><strong>Qué cambia.</strong> <span class="method-change">En el borrador, el grupo da una respuesta distinta a cada llamada. En la tarjeta, ambas reciben «Come to the water, come to the water, all of you». Quien aprendió la invitación en la primera vuelta puede sumarse en la segunda.</span></p>
-        <div class="method-pair method-photos"><div data-method-version="before"><figure class="manual-shot" style="--shot-width: 1198px">
-        <img src="/assets/rhyme-drafts/refrain-based-call-and-return.png" width="1198" height="1374" alt="El borrador y el ejemplo de la ficha en Write · refrain-based call-and-return" loading="lazy" decoding="async">
-        <figcaption>El borrador y el ejemplo de la ficha en Write · refrain-based call-and-return <a href="/assets/rhyme-drafts/refrain-based-call-and-return.png">Abrir la captura a tamaño completo · Primer borrador · Llamada con respuesta de estribillo <span aria-hidden="true">↗</span></a></figcaption></figure></div><div data-method-version="after"><figure class="manual-shot" style="--shot-width: 1053px">
-        <img src="/assets/identity/practice/refrain-based-call-and-return.png" width="1053" height="531" alt="Example 1 en la ficha de práctica de Muse Atlas · refrain-based call-and-return" loading="lazy" decoding="async">
-        <figcaption>Example 1 en la ficha de práctica de Muse Atlas · refrain-based call-and-return <a href="/assets/identity/practice/refrain-based-call-and-return.png">Abrir la captura a tamaño completo · Ejemplo de la ficha de práctica · Llamada con respuesta de estribillo <span aria-hidden="true">↗</span></a></figcaption></figure></div></div>
         <div class="method-actions"><a href="/muse-atlas/es/rhyme-library/#method-refrain-based-call-and-return">Ver esta ficha en la biblioteca de rimas</a>
         <a href="#choose-method">Elegir otro método</a></div></section><section class="method-lesson" data-rhyme-method="fixed-response" aria-labelledby="method-fixed-response">
         <h2 id="method-fixed-response" tabindex="-1">Respuesta fija</h2>
-        <p class="method-choice">Nombre en la aplicación · <span lang="en">fixed response</span></p>
+
         <p>Cambia la llamada. Dale al grupo exactamente las mismas palabras cada vez.</p>
-        <div class="method-pair"><div class="method-version"><h3>Primer borrador</h3>
-          <div class="method-lines method-before" lang="en">The water has reached the door.
-Tie the rope tight.
-The children wait on the roof.
-Pull them close.
-Morning is slow to arrive.
-Keep holding on.</div></div><div class="method-version"><h3>Ejemplo de la ficha de práctica</h3>
-          <div class="method-lines method-after" lang="en">Lead: The water&#x27;s at the door.
-Group: Hold the rope.
-Lead: The children on the roof.
-Group: Hold the rope.
-Lead: The morning&#x27;s coming slow.
-Group: Hold the rope.</div></div></div>
-        <p class="step-purpose"><strong>Qué cambia.</strong> <span class="method-change">Las respuestas variables se convierten en la misma contestación, «Hold the rope», después de cada nuevo peligro. Esa línea fija del grupo reúne el agua, los niños y la mañana tardía bajo una orden práctica común.</span></p>
-        <div class="method-pair method-photos"><div data-method-version="before"><figure class="manual-shot" style="--shot-width: 1198px">
-        <img src="/assets/rhyme-drafts/fixed-response.png" width="1198" height="1710" alt="El borrador y el ejemplo de la ficha en Write · fixed response" loading="lazy" decoding="async">
-        <figcaption>El borrador y el ejemplo de la ficha en Write · fixed response <a href="/assets/rhyme-drafts/fixed-response.png">Abrir la captura a tamaño completo · Primer borrador · Respuesta fija <span aria-hidden="true">↗</span></a></figcaption></figure></div><div data-method-version="after"><figure class="manual-shot" style="--shot-width: 1053px">
-        <img src="/assets/identity/practice/fixed-response.png" width="1053" height="621" alt="Example 1 en la ficha de práctica de Muse Atlas · fixed response" loading="lazy" decoding="async">
-        <figcaption>Example 1 en la ficha de práctica de Muse Atlas · fixed response <a href="/assets/identity/practice/fixed-response.png">Abrir la captura a tamaño completo · Ejemplo de la ficha de práctica · Respuesta fija <span aria-hidden="true">↗</span></a></figcaption></figure></div></div>
         <div class="method-actions"><a href="/muse-atlas/es/rhyme-library/#method-fixed-response">Ver esta ficha en la biblioteca de rimas</a>
         <a href="#choose-method">Elegir otro método</a></div></section><section class="method-lesson" data-rhyme-method="variable-response" aria-labelledby="method-variable-response">
         <h2 id="method-variable-response" tabindex="-1">Respuesta variable</h2>
-        <p class="method-choice">Nombre en la aplicación · <span lang="en">variable response</span></p>
+
         <p>Conserva el sitio y la extensión de la respuesta. Cambia sus palabras según la llamada.</p>
-        <div class="method-pair"><div class="method-version"><h3>Primer borrador</h3>
-          <div class="method-lines method-before" lang="en">What came back from the market?
-It brought what we needed.
-What came back from the river?
-It brought what we needed.
-What came back from the road?
-It brought what we needed.</div></div><div class="method-version"><h3>Ejemplo de la ficha de práctica</h3>
-          <div class="method-lines method-after" lang="en">Lead: What did the market give you?
-Group: Peppers and salt.
-Lead: What did the river give you?
-Group: Fish and a cold.
-Lead: What did the road give you?
-Group: Dust and a song.</div></div></div>
-        <p class="step-purpose"><strong>Qué cambia.</strong> <span class="method-change">Las respuestas conservan la misma forma y cambian lo que trae cada lugar: «Peppers and salt», «Fish and a cold» y «Dust and a song». Léelas al mismo pulso para que se noten los cambios.</span></p>
-        <div class="method-pair method-photos"><div data-method-version="before"><figure class="manual-shot" style="--shot-width: 1198px">
-        <img src="/assets/rhyme-drafts/variable-response.png" width="1198" height="1696" alt="El borrador y el ejemplo de la ficha en Write · variable response" loading="lazy" decoding="async">
-        <figcaption>El borrador y el ejemplo de la ficha en Write · variable response <a href="/assets/rhyme-drafts/variable-response.png">Abrir la captura a tamaño completo · Primer borrador · Respuesta variable <span aria-hidden="true">↗</span></a></figcaption></figure></div><div data-method-version="after"><figure class="manual-shot" style="--shot-width: 1053px">
-        <img src="/assets/identity/practice/variable-response.png" width="1053" height="621" alt="Example 1 en la ficha de práctica de Muse Atlas · variable response" loading="lazy" decoding="async">
-        <figcaption>Example 1 en la ficha de práctica de Muse Atlas · variable response <a href="/assets/identity/practice/variable-response.png">Abrir la captura a tamaño completo · Ejemplo de la ficha de práctica · Respuesta variable <span aria-hidden="true">↗</span></a></figcaption></figure></div></div>
         <div class="method-actions"><a href="/muse-atlas/es/rhyme-library/#method-variable-response">Ver esta ficha en la biblioteca de rimas</a>
         <a href="#choose-method">Elegir otro método</a></div></section><section class="method-lesson" data-rhyme-method="delayed-response" aria-labelledby="method-delayed-response">
         <h2 id="method-delayed-response" tabindex="-1">Respuesta tardía</h2>
-        <p class="method-choice">Nombre en la aplicación · <span lang="en">delayed response</span></p>
+
         <p>Deja pasar dos o más versos antes de que el grupo responda. Escucha el efecto de la espera.</p>
-        <div class="method-pair"><div class="method-version"><h3>Primer borrador</h3>
-          <div class="method-lines method-before" lang="en">The rain has ended.
-Then go.
-The road is clear.
-Then go.
-The bus waits at the corner.
-Then go.</div></div><div class="method-version"><h3>Ejemplo de la ficha de práctica</h3>
-          <div class="method-lines method-after" lang="en">Lead: The rain has stopped.
-Lead: The road is open.
-Lead: The bus is at the corner.
-Group: Then go, then go.</div></div></div>
-        <p class="step-purpose"><strong>Qué cambia.</strong> <span class="method-change">En vez de responder a cada dato, el grupo espera durante tres líneas del solista antes de decir «Then go, then go». La demora acumula la lluvia terminada, el camino abierto y el autobús en espera hasta convertirlos en una sola respuesta decisiva.</span></p>
-        <div class="method-pair method-photos"><div data-method-version="before"><figure class="manual-shot" style="--shot-width: 1198px">
-        <img src="/assets/rhyme-drafts/delayed-response.png" width="1198" height="1534" alt="El borrador y el ejemplo de la ficha en Write · delayed response" loading="lazy" decoding="async">
-        <figcaption>El borrador y el ejemplo de la ficha en Write · delayed response <a href="/assets/rhyme-drafts/delayed-response.png">Abrir la captura a tamaño completo · Primer borrador · Respuesta tardía <span aria-hidden="true">↗</span></a></figcaption></figure></div><div data-method-version="after"><figure class="manual-shot" style="--shot-width: 1053px">
-        <img src="/assets/identity/practice/delayed-response.png" width="1053" height="531" alt="Example 1 en la ficha de práctica de Muse Atlas · delayed response" loading="lazy" decoding="async">
-        <figcaption>Example 1 en la ficha de práctica de Muse Atlas · delayed response <a href="/assets/identity/practice/delayed-response.png">Abrir la captura a tamaño completo · Ejemplo de la ficha de práctica · Respuesta tardía <span aria-hidden="true">↗</span></a></figcaption></figure></div></div>
         <div class="method-actions"><a href="/muse-atlas/es/rhyme-library/#method-delayed-response">Ver esta ficha en la biblioteca de rimas</a>
         <a href="#choose-method">Elegir otro método</a></div></section><section class="method-lesson" data-rhyme-method="overlapping-response" aria-labelledby="method-overlapping-response">
         <h2 id="method-overlapping-response" tabindex="-1">Respuesta superpuesta</h2>
-        <p class="method-choice">Nombre en la aplicación · <span lang="en">overlapping response</span></p>
+
         <p>Marca dónde empieza la respuesta antes de que termine la llamada. Prueba el cruce con dos voces.</p>
-        <div class="method-pair"><div class="method-version"><h3>Primer borrador</h3>
-          <div class="method-lines method-before" lang="en">Carry the water all the way down.
-Take it to the river.
-Carry the firewood all the way up.
-Take it to the house.</div></div><div class="method-version"><h3>Ejemplo de la ficha de práctica</h3>
-          <div class="method-lines method-after" lang="en">Lead: Carry the water down to the river, down.
-Group: Down to the river, down.
-Lead: Carry the firewood up to the house, up.
-Group: Up to the house, up.</div></div></div>
-        <p class="step-purpose"><strong>Qué cambia.</strong> <span class="method-change">Las llamadas ahora terminan en «down» y «up», las mismas palabras que abren «Down to the river» y «Up to the house». Esas palabras compartidas en el límite señalan dónde puede entrar la segunda voz antes de que la primera haya soltado del todo la llamada.</span></p>
-        <div class="method-pair method-photos"><div data-method-version="before"><figure class="manual-shot" style="--shot-width: 1198px">
-        <img src="/assets/rhyme-drafts/overlapping-response.png" width="1198" height="1342" alt="El borrador y el ejemplo de la ficha en Write · overlapping response" loading="lazy" decoding="async">
-        <figcaption>El borrador y el ejemplo de la ficha en Write · overlapping response <a href="/assets/rhyme-drafts/overlapping-response.png">Abrir la captura a tamaño completo · Primer borrador · Respuesta superpuesta <span aria-hidden="true">↗</span></a></figcaption></figure></div><div data-method-version="after"><figure class="manual-shot" style="--shot-width: 1053px">
-        <img src="/assets/identity/practice/overlapping-response.png" width="1053" height="567" alt="Example 1 en la ficha de práctica de Muse Atlas · overlapping response" loading="lazy" decoding="async">
-        <figcaption>Example 1 en la ficha de práctica de Muse Atlas · overlapping response <a href="/assets/identity/practice/overlapping-response.png">Abrir la captura a tamaño completo · Ejemplo de la ficha de práctica · Respuesta superpuesta <span aria-hidden="true">↗</span></a></figcaption></figure></div></div>
         <div class="method-actions"><a href="/muse-atlas/es/rhyme-library/#method-overlapping-response">Ver esta ficha en la biblioteca de rimas</a>
         <a href="#choose-method">Elegir otro método</a></div></section><section class="method-lesson" data-rhyme-method="repeated-refrain-with-changing-verse-responses" aria-labelledby="method-repeated-refrain-with-changing-verse-responses">
         <h2 id="method-repeated-refrain-with-changing-verse-responses" tabindex="-1">Estribillo con respuestas cambiantes</h2>
-        <p class="method-choice">Nombre en la aplicación · <span lang="en">repeated refrain with changing verse responses</span></p>
+
         <p>Alterna un estribillo fijo con versos nuevos que lo contesten de otra manera en cada vuelta.</p>
-        <div class="method-pair"><div class="method-version"><h3>Primer borrador</h3>
-          <div class="method-lines method-before" lang="en">The road runs far, so we keep walking.
-The road runs far, so we keep singing.
-The road runs far, so we divide the bread.</div></div><div class="method-version"><h3>Ejemplo de la ficha de práctica</h3>
-          <div class="method-lines method-after" lang="en">Refrain: The road is long.
-Response: So we walk it.
-Refrain: The road is long.
-Response: So we sing on it.
-Refrain: The road is long.
-Response: So we share the bread.</div></div></div>
-        <p class="step-purpose"><strong>Qué cambia.</strong> <span class="method-change">La revisión separa la afirmación fija «The road is long» de tres respuestas cambiantes: caminar, cantar y compartir el pan. La alternancia convierte cada respuesta en una manera humana distinta de afrontar el mismo camino.</span></p>
-        <div class="method-pair method-photos"><div data-method-version="before"><figure class="manual-shot" style="--shot-width: 1198px">
-        <img src="/assets/rhyme-drafts/repeated-refrain-with-changing-verse-responses.png" width="1198" height="1452" alt="El borrador y el ejemplo de la ficha en Write · repeated refrain with changing verse responses" loading="lazy" decoding="async">
-        <figcaption>El borrador y el ejemplo de la ficha en Write · repeated refrain with changing verse responses <a href="/assets/rhyme-drafts/repeated-refrain-with-changing-verse-responses.png">Abrir la captura a tamaño completo · Primer borrador · Estribillo con respuestas cambiantes <span aria-hidden="true">↗</span></a></figcaption></figure></div><div data-method-version="after"><figure class="manual-shot" style="--shot-width: 1053px">
-        <img src="/assets/identity/practice/repeated-refrain-with-changing-verse-responses.png" width="1053" height="621" alt="Example 1 en la ficha de práctica de Muse Atlas · repeated refrain with changing verse responses" loading="lazy" decoding="async">
-        <figcaption>Example 1 en la ficha de práctica de Muse Atlas · repeated refrain with changing verse responses <a href="/assets/identity/practice/repeated-refrain-with-changing-verse-responses.png">Abrir la captura a tamaño completo · Ejemplo de la ficha de práctica · Estribillo con respuestas cambiantes <span aria-hidden="true">↗</span></a></figcaption></figure></div></div>
         <div class="method-actions"><a href="/muse-atlas/es/rhyme-library/#method-repeated-refrain-with-changing-verse-responses">Ver esta ficha en la biblioteca de rimas</a>
         <a href="#choose-method">Elegir otro método</a></div></section><section class="method-lesson" data-rhyme-method="proverb-and-response" aria-labelledby="method-proverb-and-response">
         <h2 id="method-proverb-and-response" tabindex="-1">Dicho y respuesta</h2>
-        <p class="method-choice">Nombre en la aplicación · <span lang="en">proverb-and-response</span></p>
+
         <p>Responde a un dicho de tres maneras. Prueba una contestación directa, un eco y una señal de acuerdo.</p>
-        <div class="method-pair"><div class="method-version"><h3>Primer borrador</h3>
-          <div class="method-lines method-before" lang="en">The hen that quarrels with the knife has chosen the pot.
-Yes, the hen is finished.</div></div><div class="method-version"><h3>Ejemplo de la ficha de práctica</h3>
-          <div class="method-lines method-after" lang="en">Lead: The hen that argues with the knife is already in the pot.
-Group: Already in the pot.</div></div></div>
-        <p class="step-purpose"><strong>Qué cambia.</strong> <span class="method-change">El grupo ya no explica el dicho, sino que toma directamente del solista las palabras finales «already in the pot». Ese eco convierte el desenlace del proverbio en una confirmación colectiva y compacta.</span></p>
-        <div class="method-pair method-photos"><div data-method-version="before"><figure class="manual-shot" style="--shot-width: 1198px">
-        <img src="/assets/rhyme-drafts/proverb-and-response.png" width="1198" height="974" alt="El borrador y el ejemplo de la ficha en Write · proverb-and-response" loading="lazy" decoding="async">
-        <figcaption>El borrador y el ejemplo de la ficha en Write · proverb-and-response <a href="/assets/rhyme-drafts/proverb-and-response.png">Abrir la captura a tamaño completo · Primer borrador · Dicho y respuesta <span aria-hidden="true">↗</span></a></figcaption></figure></div><div data-method-version="after"><figure class="manual-shot" style="--shot-width: 1053px">
-        <img src="/assets/identity/practice/proverb-and-response.png" width="1053" height="443" alt="Example 1 en la ficha de práctica de Muse Atlas · proverb-and-response" loading="lazy" decoding="async">
-        <figcaption>Example 1 en la ficha de práctica de Muse Atlas · proverb-and-response <a href="/assets/identity/practice/proverb-and-response.png">Abrir la captura a tamaño completo · Ejemplo de la ficha de práctica · Dicho y respuesta <span aria-hidden="true">↗</span></a></figcaption></figure></div></div>
         <div class="method-actions"><a href="/muse-atlas/es/rhyme-library/#method-proverb-and-response">Ver esta ficha en la biblioteca de rimas</a>
         <a href="#choose-method">Elegir otro método</a></div></section><section class="method-lesson" data-rhyme-method="wisdom-line-with-communal-seal" aria-labelledby="method-wisdom-line-with-communal-seal">
         <h2 id="method-wisdom-line-with-communal-seal" tabindex="-1">Sentencia con respuesta colectiva</h2>
-        <p class="method-choice">Nombre en la aplicación · <span lang="en">wisdom-line with communal seal</span></p>
+
         <p>Haz que una voz ofrezca una sentencia. Ciérrala cada vez con la misma respuesta breve del grupo.</p>
-        <div class="method-pair"><div class="method-version"><h3>Primer borrador</h3>
-          <div class="method-lines method-before" lang="en">Plant while angry and you may reap alone.
-That is true.
-A quiet loan may come quietly back.
-We agree.</div></div><div class="method-version"><h3>Ejemplo de la ficha de práctica</h3>
-          <div class="method-lines method-after" lang="en">Elder: What you plant in anger you harvest alone.
-All: So it is.
-Elder: What you lend in silence returns in silence.
-All: So it is.</div></div></div>
-        <p class="step-purpose"><strong>Qué cambia.</strong> <span class="method-change">Dos aprobaciones formuladas de manera distinta se convierten en el mismo sello: «So it is». Repetir esa breve respuesta comunitaria tras las máximas sobre sembrar y prestar concede el mismo peso a cada reflexión del mayor.</span></p>
-        <div class="method-pair method-photos"><div data-method-version="before"><figure class="manual-shot" style="--shot-width: 1198px">
-        <img src="/assets/rhyme-drafts/wisdom-line-with-communal-seal.png" width="1198" height="1312" alt="El borrador y el ejemplo de la ficha en Write · wisdom-line with communal seal" loading="lazy" decoding="async">
-        <figcaption>El borrador y el ejemplo de la ficha en Write · wisdom-line with communal seal <a href="/assets/rhyme-drafts/wisdom-line-with-communal-seal.png">Abrir la captura a tamaño completo · Primer borrador · Sentencia con respuesta colectiva <span aria-hidden="true">↗</span></a></figcaption></figure></div><div data-method-version="after"><figure class="manual-shot" style="--shot-width: 1053px">
-        <img src="/assets/identity/practice/wisdom-line-with-communal-seal.png" width="1053" height="531" alt="Example 1 en la ficha de práctica de Muse Atlas · wisdom-line with communal seal" loading="lazy" decoding="async">
-        <figcaption>Example 1 en la ficha de práctica de Muse Atlas · wisdom-line with communal seal <a href="/assets/identity/practice/wisdom-line-with-communal-seal.png">Abrir la captura a tamaño completo · Ejemplo de la ficha de práctica · Sentencia con respuesta colectiva <span aria-hidden="true">↗</span></a></figcaption></figure></div></div>
         <div class="method-actions"><a href="/muse-atlas/es/rhyme-library/#method-wisdom-line-with-communal-seal">Ver esta ficha en la biblioteca de rimas</a>
         <a href="#choose-method">Elegir otro método</a></div></section><section class="method-lesson" data-rhyme-method="leader-chorus-overlap" aria-labelledby="method-leader-chorus-overlap">
         <h2 id="method-leader-chorus-overlap" tabindex="-1">Cruce de voz principal y coro</h2>
-        <p class="method-choice">Nombre en la aplicación · <span lang="en">leader-chorus overlap</span></p>
+
         <p>Haz entrar al coro en la última palabra de la voz principal. Inicia la llamada siguiente antes de que termine el coro.</p>
-        <div class="method-pair"><div class="method-version"><h3>Primer borrador</h3>
-          <div class="method-lines method-before" lang="en">Leader: Bring the baskets out to the road.
-Chorus: We bring the baskets to the road.
-Leader: Bring the water out to the road.
-Chorus: We bring the water to the road.</div></div><div class="method-version"><h3>Ejemplo de la ficha de práctica</h3>
-          <div class="method-lines method-after" lang="en">Leader: Bring the baskets to the [road]
-Chorus:                          [road, we bring them, we bring them to the] road.
-Leader:                       [Bring the water to the] road…
-Chorus:                                                [road, we bring it…]</div></div></div>
-        <p class="step-purpose"><strong>Qué cambia.</strong> <span class="method-change">Los corchetes convierten «road» en el primer relevo: el coro empieza sobre la última palabra del solista. El siguiente «Bring the water» entre corchetes entra antes de que el coro alcance su «road» final, de modo que la notación muestra dos solapamientos distintos y no una simple alternancia.</span></p>
-        <div class="method-pair method-photos"><div data-method-version="before"><figure class="manual-shot" style="--shot-width: 1198px">
-        <img src="/assets/rhyme-drafts/leader-chorus-overlap.png" width="1198" height="1402" alt="El borrador y el ejemplo de la ficha en Write · leader-chorus overlap" loading="lazy" decoding="async">
-        <figcaption>El borrador y el ejemplo de la ficha en Write · leader-chorus overlap <a href="/assets/rhyme-drafts/leader-chorus-overlap.png">Abrir la captura a tamaño completo · Primer borrador · Cruce de voz principal y coro <span aria-hidden="true">↗</span></a></figcaption></figure></div><div data-method-version="after"><figure class="manual-shot" style="--shot-width: 1053px">
-        <img src="/assets/identity/practice/leader-chorus-overlap.png" width="1053" height="531" alt="Example 1 en la ficha de práctica de Muse Atlas · leader-chorus overlap" loading="lazy" decoding="async">
-        <figcaption>Example 1 en la ficha de práctica de Muse Atlas · leader-chorus overlap <a href="/assets/identity/practice/leader-chorus-overlap.png">Abrir la captura a tamaño completo · Ejemplo de la ficha de práctica · Cruce de voz principal y coro <span aria-hidden="true">↗</span></a></figcaption></figure></div></div>
         <div class="method-actions"><a href="/muse-atlas/es/rhyme-library/#method-leader-chorus-overlap">Ver esta ficha en la biblioteca de rimas</a>
         <a href="#choose-method">Elegir otro método</a></div></section><section class="method-lesson" data-rhyme-method="responsorial-improvisation-frame" aria-labelledby="method-responsorial-improvisation-frame">
         <h2 id="method-responsorial-improvisation-frame" tabindex="-1">Improvisación con respuesta fija</h2>
-        <p class="method-choice">Nombre en la aplicación · <span lang="en">responsorial improvisation frame</span></p>
+
         <p>Fija la respuesta del grupo. Deja que la voz principal improvise los versos que necesite antes de cada vuelta.</p>
-        <div class="method-pair"><div class="method-version"><h3>Primer borrador</h3>
-          <div class="method-lines method-before" lang="en">The bus failed on the second hill.
-We heard.
-The driver climbed out and kicked it twice.
-We saw.
-We had to walk.
-Of course.</div></div><div class="method-version"><h3>Ejemplo de la ficha de práctica</h3>
-          <div class="method-lines method-after" lang="en">Lead (improvised): The bus broke down at the second hill, and the driver, you know the driver.
-Group: We know.
-Lead (improvised): He got out, he looked, he kicked it.
-Lead (improvised): He kicked it twice.
-Group: We know.
-Lead (improvised): So we walked.
-Group: We know.</div></div></div>
-        <p class="step-purpose"><strong>Qué cambia.</strong> <span class="method-change">Las secciones del solista varían ahora de una a dos líneas, mientras el grupo siempre vuelve con «We know». Esa respuesta estable puede enmarcar detalles hablados ampliables —el conductor, su mirada y sus patadas— sin obligar a que cada episodio tenga la misma extensión.</span></p>
-        <div class="method-pair method-photos"><div data-method-version="before"><figure class="manual-shot" style="--shot-width: 1198px">
-        <img src="/assets/rhyme-drafts/responsorial-improvisation-frame.png" width="1198" height="1898" alt="El borrador y el ejemplo de la ficha en Write · responsorial improvisation frame" loading="lazy" decoding="async">
-        <figcaption>El borrador y el ejemplo de la ficha en Write · responsorial improvisation frame <a href="/assets/rhyme-drafts/responsorial-improvisation-frame.png">Abrir la captura a tamaño completo · Primer borrador · Improvisación con respuesta fija <span aria-hidden="true">↗</span></a></figcaption></figure></div><div data-method-version="after"><figure class="manual-shot" style="--shot-width: 1053px">
-        <img src="/assets/identity/practice/responsorial-improvisation-frame.png" width="1053" height="707" alt="Example 1 en la ficha de práctica de Muse Atlas · responsorial improvisation frame" loading="lazy" decoding="async">
-        <figcaption>Example 1 en la ficha de práctica de Muse Atlas · responsorial improvisation frame <a href="/assets/identity/practice/responsorial-improvisation-frame.png">Abrir la captura a tamaño completo · Ejemplo de la ficha de práctica · Improvisación con respuesta fija <span aria-hidden="true">↗</span></a></figcaption></figure></div></div>
         <div class="method-actions"><a href="/muse-atlas/es/rhyme-library/#method-responsorial-improvisation-frame">Ver esta ficha en la biblioteca de rimas</a>
         <a href="#choose-method">Elegir otro método</a></div></section>
             <nav class="method-more" aria-label="Explorar otro objetivo">
                 <a href="/manual/es/rhyme/#methods">← Explorar otro objetivo</a>
-                <a href="/muse-atlas/es/rhyme-library/#verse-workshop">Prueba dos lecturas de tu estrofa <span aria-hidden="true">↗</span></a>
+                <a href="/muse-atlas/es/rhyme-library/#verse-workshop">Prueba dos lecturas de tu estrofa</a>
             </nav></article></div>
     </main>
     <footer class="site-footer">
@@ -355,6 +131,8 @@ Group: We know.</div></div></div>
             <a class="brand" href="/muse-atlas/es/"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>Muse Atlas</span></a>
             <nav aria-label="Navegación del pie de página">
                 <a href="/es/">Signalspan</a>
+                <a href="/muse-atlas/es/">Inicio</a>
+                <a href="/muse-atlas/es/exercises/">Ejercicios</a>
                 <a href="/manual/es/">Manual de uso</a>
                 <a href="/blog/" hreflang="en">Blog (en inglés)</a>
             </nav>

@@ -2,14 +2,15 @@
 <html lang="en">
 <head>
     <meta charset="utf-8">
-    <meta name="color-scheme" content="dark">
+    <meta name="color-scheme" content="dark light">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="text-scale" content="scale">
     <meta name="referrer" content="no-referrer">
     <meta name="robots" content="noindex">
-    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; object-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src https://kcwshpiihwgrhckzfezw.supabase.co; form-action 'none'">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; object-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; connect-src https://kcwshpiihwgrhckzfezw.supabase.co; form-action 'none'">
     <title>Account · Signalspan</title>
     <link rel="icon" type="image/png" href="/assets/favicon.png">
+    <link rel="expect" href="#page-title" blocking="render" media="(prefers-reduced-motion: no-preference)">
     <link rel="stylesheet" href="/styles.css">
     <link rel="stylesheet" href="/identity.css">
     <link rel="stylesheet" href="/account/account.css">
@@ -26,7 +27,7 @@
             </nav>
         </div>
     </header>
-    <main class="shell account-main">
+    <main class="site-folio account-main">
         <h1 id="page-title" tabindex="-1">Your account</h1>
         <p id="account-status" class="account-status" role="status"></p>
         <noscript><p>Enable JavaScript to sign in.</p></noscript>
@@ -46,8 +47,8 @@
             <h2 id="email-updates-title">Email updates</h2>
             <p>Sign up for Signalspan product news. If you have signed up, you can request to stop future messages.</p>
             <div class="account-actions">
-                <a class="button secondary" href="https://form.typeform.com/to/bLMXRDpU" rel="noreferrer">Sign up for email updates</a>
-                <a href="https://form.typeform.com/to/NXa4Ld4q" rel="noreferrer">Request to unsubscribe</a>
+                <a class="button secondary" href="https://form.typeform.com/to/bLMXRDpU" rel="noreferrer">Sign up for email updates (form on Typeform, another site)</a>
+                <a href="https://form.typeform.com/to/NXa4Ld4q" rel="noreferrer">Request to unsubscribe (form on Typeform, another site)</a>
             </div>
         </section>
     </main>

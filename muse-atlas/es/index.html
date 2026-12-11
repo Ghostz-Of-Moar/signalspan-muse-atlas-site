@@ -2,20 +2,22 @@
 <html lang="es">
 <head>
     <meta charset="utf-8">
-    <meta name="color-scheme" content="dark">
+    <meta name="color-scheme" content="dark light">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="text-scale" content="scale">
-    <meta name="theme-color" content="#14120f">
+    <meta name="theme-color" content="#1a1524" media="(prefers-color-scheme: dark)">
+    <meta name="theme-color" content="#f4f2f7" media="(prefers-color-scheme: light)">
+    <link rel="expect" href="#page-title" blocking="render" media="(prefers-reduced-motion: no-preference)">
     <title>Muse Atlas · Almanaque de la canción</title>
-    <meta name="description" content="Muse Atlas es el Almanaque de la canción de Signalspan. Descubre la aplicación para Mac para escribir letras y poesía o prueba un ejercicio en tu navegador.">
+    <meta name="description" content="Descubre Muse Atlas, un procesador de textos basado en reglas para letristas y poetas. Intercambia los finales de dos versos, cambia el esquema de rima o haz que un estribillo evolucione cada vez que vuelve.">
     <link rel="canonical" href="https://signalspan.app/muse-atlas/es/">
     <meta property="og:site_name" content="Muse Atlas">
     <meta property="og:type" content="website">
     <meta property="og:title" content="Muse Atlas · Almanaque de la canción">
-    <meta property="og:description" content="Muse Atlas es el Almanaque de la canción de Signalspan. Descubre la aplicación para Mac para escribir letras y poesía o prueba un ejercicio en tu navegador.">
+    <meta property="og:description" content="Descubre Muse Atlas, un procesador de textos basado en reglas para letristas y poetas. Intercambia los finales de dos versos, cambia el esquema de rima o haz que un estribillo evolucione cada vez que vuelve.">
     <meta property="og:url" content="https://signalspan.app/muse-atlas/es/">
-    <meta property="og:image" content="https://signalspan.app/assets/identity/clustered-internal-rhyme.png">
-    <meta property="og:image:alt" content="El panel de práctica de rimas subraya «slip», «trip» y «grip» dentro del mismo verso y permite cargar el ejemplo en el editor.">
+    <meta property="og:image" content="https://signalspan.app/assets/identity/rhyme-map-verse.png">
+    <meta property="og:image:alt" content="La estrofa tiene un esquema A B B A. Cada verso tiene ocho sílabas.">
     <link rel="alternate" hreflang="en" href="https://signalspan.app/muse-atlas/">
     <link rel="alternate" hreflang="es" href="https://signalspan.app/muse-atlas/es/">
     <link rel="alternate" hreflang="fr" href="https://signalspan.app/muse-atlas/fr/">
@@ -33,41 +35,21 @@
     <header class="site-header">
         <div class="shell header-inner">
             <a class="brand" href="/muse-atlas/es/"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>Muse Atlas</span></a>
-            <nav class="product-navigation" aria-label="Navegación principal"><a class="nav-link is-active" href="/muse-atlas/es/" aria-current="page">Presentación</a><a class="nav-link" href="/muse-atlas/es/exercises/">Ejercicios</a><a class="nav-link" href="/manual/es/">Manual</a><a class="nav-link" href="/blog/" hreflang="en">Blog (en inglés)</a></nav>
+            <nav aria-label="Navegación principal"><a class="nav-link is-active" href="/muse-atlas/es/" aria-current="page">Inicio</a><a class="nav-link" href="/muse-atlas/es/exercises/">Ejercicios</a><a class="nav-link" href="/manual/es/">Manual de uso</a><a class="nav-link" href="/blog/" hreflang="en">Blog (en inglés)</a></nav>
         </div>
+
     </header>
-    <main>
+    <main class="site-folio">
+        <p class="translation-note">Traducción preliminar, pendiente de revisión humana. (vista previa)</p>
 
         <section class="shell index-head identity-head" aria-labelledby="page-title">
             <nav class="language-nav" aria-label="Idioma de la página"><ul><li><a href="/muse-atlas/" lang="en" hreflang="en">English</a></li><li><a href="/muse-atlas/es/" lang="es" hreflang="es" aria-current="page">Español</a></li><li><a href="/muse-atlas/fr/" lang="fr" hreflang="fr">Français</a></li></ul></nav>
-            <div class="product-introduction">
-              <div class="product-lead">
-                <a class="studio-credit" href="/es/">Una aplicación de Signalspan</a>
-                <h1 id="page-title" tabindex="-1">Muse Atlas</h1>
-                <p class="identity-almanac">El Almanaque de la canción</p>
-                <p class="deck">Muse Atlas es un procesador de texto para Mac que trabaja con reglas. Elige una regla y lee qué cambia en tus propias palabras. Si intercambias los finales de dos versos, «Te quedaste por la luz» puede convertirse en «Te quedaste por la lluvia». Prueba a cantar cada versión como si fuera una promesa.</p>
-                <p class="identity-detail">Si escribes canciones o poemas, quizá tengas un verso que casi dice lo que quieres. Toma aire antes del reproche, dale la respuesta a otra voz o repite el verso cuando quien escucha ya sabe algo más. Compara las versiones y lleva al ensayo la que te suene sincera al cantarla.</p>
-                <div class="actions product-actions">
-                  <a class="button primary" href="/muse-atlas/es/revision-desk/#chorus-editor">Prueba un estribillo en el navegador</a>
-                  <a class="button secondary" href="/muse-atlas/es/tour/">Ver la aplicación para Mac</a>
-                  <a class="section-link" href="#parts-directory-title">Elige una parte de tu canción</a>
+            <div class="identity-intro">
+                <div>
+                    <h1 id="page-title" tabindex="-1">Muse Atlas</h1><p class="identity-almanac">Almanaque de la canción</p><p class="deck">Muse Atlas es un procesador de texto para Mac que trabaja con reglas. Elige una regla y lee qué cambia en tus propias palabras. Si intercambias los finales de dos versos, «Te quedaste por la luz» puede convertirse en «Te quedaste por la lluvia». Prueba a cantar cada versión como si fuera una promesa.</p><p class="identity-detail">Si escribes canciones o poemas, quizá tengas un verso que casi dice lo que quieres. Toma aire antes del reproche, dale la respuesta a otra voz o repite el verso cuando quien escucha ya sabe algo más. Compara las versiones y lleva al ensayo la que te suene sincera al cantarla.</p>
                 </div>
-                <p class="platform-status"><strong>Versión preliminar para Mac</strong><span>Próximamente para móviles, PC con Windows y Linux.</span></p>
-              </div>
-              <figure class="mac-example">
-                <p class="demo-provenance">En la aplicación para Mac</p>
-                <a href="/assets/ar-exercise-songs/04/accepted.png"><img src="/assets/ar-exercise-songs/04/accepted.png" width="1400" height="980" alt="La vista Write de Muse Atlas muestra los dos versos guardados del estribillo de The Ticket in Your Coat."></a>
-                <figcaption>Una canción country escrita a dos manos. Quien canta deja un billete en el bolsillo del abrigo. Al cambiar un solo verso, la decisión de irse queda en manos de quien está en la puerta.</figcaption>
-              </figure>
-            </div>
-        </section>
-        <section class="shell product-value" aria-labelledby="product-value-title">
-           <div class="product-reasons"><h2 id="product-value-title">¿Qué puedes hacer con un borrador?</h2>
-             <div><h3>Encuentra el verso que quieres conservar</h3><p>Guarda la frase que te hizo empezar la canción. Prueba a su lado una imagen más precisa o una rima menos previsible. Lee las dos versiones en voz alta antes de elegir.</p></div><div><h3>Dale forma a la canción</h3><p>Adelanta el estribillo o haz que quien escucha espere otra estrofa. En un poema, cierra dos escenas distintas con el mismo verso. ¿De quién parece la voz en cada una?</p></div><div><h3>Prepara la próxima sesión</h3><p>Dale a quien canta la letra en orden, con la respiración marcada antes del verso decisivo. Si compartes la escritura, entrega la estrofa a la que quieres que responda la otra persona.</p></div>
-             <div class="actions"><a class="section-link" href="/muse-atlas/es/exercises/">Explora los ejercicios de escritura</a></div>
-           </div>
-           <div class="intro-trial">
-                    <p class="demo-provenance">Ejercicio en el navegador · Prueba dos lecturas</p>
+                <div class="intro-trial">
+                    <p class="demo-provenance">Prueba un ejemplo de la versión preliminar para Mac</p>
                     <section class="writing-demo" data-demo="endings" aria-labelledby="endings-title">
         <h2 id="endings-title">¿Quién se queda con la luz?</h2>
         <fieldset hidden>
@@ -84,7 +66,19 @@
             <p class="demo-note">Al intercambiar los finales, a quien se queda le toca la lluvia. Vuelve a leerlo. ¿Oyes un reproche en esas mismas diez palabras?</p>
         </div></div>
     </section>
-
+                    <div class="actions intro-paths">
+                        <a class="button primary" href="/muse-atlas/es/revision-desk/#chorus-editor">Prueba con tu estribillo</a>
+                        <a class="section-link" href="/muse-atlas/es/tour/">Descubre Muse Atlas por dentro</a>
+                        <a class="section-link" href="#parts-directory-title">Elige una parte de tu canción</a>
+                    </div>
+                    <div class="intro-directory">
+                        <a class="section-link" href="/muse-atlas/es/exercises/">Ejercicios</a>
+                        <a class="section-link" href="/muse-atlas/es/verse-workshop/">Abrir el Taller de versos</a>
+                        <a class="section-link" href="/muse-atlas/es/genres/">Explora escenas por género</a>
+                        <a class="section-link" href="/muse-atlas/es/writing-room/">Entra en el taller de escritura</a>
+                        <a class="section-link" href="/muse-atlas/es/compare/">Compara herramientas de escritura</a>
+                        <a class="section-link" href="/muse-atlas/es/labels/">Lleva una canción al ensayo</a>
+                    </div>
                     <details class="scene-capture intro-proof">
                         <summary>Ver el intercambio en la app para Mac</summary>
                         <div class="app-walk" data-walk="home-endings">
@@ -92,16 +86,25 @@
         <p class="craft-purpose">Intercambia los finales y fíjate en quién actúa, quién recibe la imagen y dónde se queda tu atención.</p><ol><li>En Rain and Light, abre Write. Selecciona la estrofa y abre Word treatments.</li><li>Abre Swap phrase endings. En More settings, compara los valores 0 y 1 de Ending rotation. Lee en Exact result a quién le toca la luz.</li></ol><div class="app-walk-figures"><figure class="manual-shot" style="--shot-width:452px">
         <img src="/assets/identity/swap-control.png" width="452" height="177" alt="El ajuste Ending rotation cambia el par de palabras que cierra cada verso." loading="lazy" decoding="async">
         <figcaption>Versión para Mac en inglés · El ajuste Ending rotation cambia el par de palabras que cierra cada verso.
-        <a href="/assets/identity/swap-control.png">Abrir la captura a tamaño completo</a></figcaption></figure><figure class="manual-shot" style="--shot-width:455px">
+        <a href="/assets/identity/swap-control.png">Abrir la captura a tamaño completo<span class="sr-only"> · El ajuste Ending rotation cambia el par de palabras que cierra cada verso.</span></a></figcaption></figure><figure class="manual-shot" style="--shot-width:455px">
         <img src="/assets/identity/swap-result.png" width="455" height="260" alt="Las terminaciones son «the rain» y «the light». En el resultado, la luz le toca a quien habla." loading="lazy" decoding="async">
         <figcaption>Versión para Mac en inglés · Las terminaciones son «the rain» y «the light». En el resultado, la luz le toca a quien habla.
-        <a href="/assets/identity/swap-result.png">Abrir la captura a tamaño completo</a></figcaption></figure></div></div>
+        <a href="/assets/identity/swap-result.png">Abrir la captura a tamaño completo<span class="sr-only"> · Las terminaciones son «the rain» y «the light». En el resultado, la luz le toca a quien habla.</span></a></figcaption></figure></div></div>
                     </details>
+                    <figure class="mac-example">
+                <p class="demo-provenance">En la aplicación para Mac</p>
+                <a href="/assets/ar-exercise-songs/04/accepted.png"><img src="/assets/ar-exercise-songs/04/accepted.png" width="1400" height="980" loading="lazy" decoding="async" alt="La vista Write de Muse Atlas muestra los dos versos guardados del estribillo de The Ticket in Your Coat."></a>
+                <figcaption>Una canción country escrita a dos manos. Quien canta deja un billete en el bolsillo del abrigo. Al cambiar un solo verso, la decisión de irse queda en manos de quien está en la puerta.</figcaption>
+              </figure>
+
                 </div>
+            </div>
         </section>
         <section class="shell song-parts-directory" aria-labelledby="parts-directory-title">
         <div><h2 id="parts-directory-title">¿En qué parte de la canción te atascas?</h2>
-        <p>¿Qué parte te cuesta cantar delante de alguien? Empieza por ahí. Trae unos versos, prueba un cambio y quédate con las palabras que volverías a cantar.</p><p><a class="section-link" href="/muse-atlas/es/verse-workshop/#song-arrangement">Ordenar mis versos guardados</a></p><figure class="song-part-shot">
+        <p>Alguien reconoce su propia risa en un disco. Su nombre no sale en los créditos, pero su hermana sabe de quién es la risa. Con esos cuatro versos podrías escribir una protesta, una broma que solo entienden en casa o una canción de cariño entre hermanos. Empieza por la parte que tengas entre manos.</p>
+        <p><a class="section-link" href="/muse-atlas/es/verse-workshop/#song-arrangement">Ordenar mis versos guardados</a></p>
+        <figure class="song-part-shot">
         <a href="/assets/verse-workshop/write.png"><img src="/assets/verse-workshop/write.png" width="1340" height="596" loading="lazy"
             decoding="async" alt="Write muestra en la sección Verse los cuatro versos en inglés de la canción sobre el nombre que falta en los créditos."></a>
         <figcaption>La captura para Mac empieza con «That&#x27;s my laugh before the kick». El nombre que falta aparece en el segundo verso.</figcaption></figure></div>
@@ -137,17 +140,17 @@
         <p class="craft-purpose">La misma respuesta puede sonar paciente o evasiva según el momento en que llegue.</p><ol><li>En <span lang="en">Arrange</span>, abre <span lang="en">Writing steps</span> y elige <span lang="en">Call and answer</span>. En <span lang="en">Section</span>, selecciona la parte que contiene el diálogo.</li><li>Asigna las preguntas a <span lang="en">Call</span> y las respuestas a <span lang="en">Answer</span>. Pulsa <span lang="en">Start flow</span> y después <span lang="en">Save</span>.</li></ol><div class="app-walk-figures"><figure class="manual-shot" style="--shot-width:1220px">
         <img src="/assets/identity/entry-pick-voices.png" width="1220" height="1148" alt="En Call and answer, las dos preguntas de la cocina llevan la marca Call y las dos respuestas, Answer." loading="lazy" decoding="async">
         <figcaption>Versión para Mac en inglés · Una voz pregunta por la luz y el sitio en la mesa. La otra habla de la bombilla y de la sopa.
-        <a href="/assets/identity/entry-pick-voices.png">Abrir la captura a tamaño completo</a></figcaption></figure></div></div></li><li data-tool-door="chant"><a href="/muse-atlas/es/creative-tools/#try-chant">Convierte un verso en un canto para el público</a><p>Elige qué palabras puede reconocer el público y qué sonidos puede corear.</p><div class="app-walk" data-walk="tool-door-chant">
+        <a href="/assets/identity/entry-pick-voices.png">Abrir la captura a tamaño completo<span class="sr-only"> · En Call and answer, las dos preguntas de la cocina llevan la marca Call y las dos respuestas, Answer.</span></a></figcaption></figure></div></div></li><li data-tool-door="chant"><a href="/muse-atlas/es/creative-tools/#try-chant">Convierte un verso en un canto para el público</a><p>Elige qué palabras puede reconocer el público y qué sonidos puede corear.</p><div class="app-walk" data-walk="tool-door-chant">
         <strong class="app-walk-title">En Muse Atlas</strong>
         <p class="craft-purpose">Dale al público un sonido fácil de repetir y una palabra que se le quede.</p><ol><li>En la hoja, selecciona el verso «<span lang="en">Morning keeps the river bright</span>». Abre <span lang="en">More line actions</span> y elige <span lang="en">Make a chant from this</span>.</li><li>En <span lang="en">Advanced settings</span>, pon <span lang="en">Words kept whole</span> en 2. Lee en voz alta «<span lang="en">rr IH the river</span>» en <span lang="en">Sung spelling</span>.</li></ol><div class="app-walk-figures"><figure class="manual-shot" style="--shot-width:864px">
         <img src="/assets/identity/entry-chant-two-words.png" width="864" height="1086" alt="Al conservar dos palabras enteras, Sung spelling muestra «rr IH the river»." loading="lazy" decoding="async">
         <figcaption>Versión para Mac en inglés · El pulso sigue ahí y ahora el público tiene dos palabras que puede corear.
-        <a href="/assets/identity/entry-chant-two-words.png">Abrir la captura a tamaño completo</a></figcaption></figure></div></div></li><li data-tool-door="libraries"><a href="/muse-atlas/es/creative-tools/#libraries">Busca en las bibliotecas una imagen de partida</a><p>Lee un pasaje con su referencia, pon un dicho a prueba con un personaje o toma la forma de un cambio de acordes.</p><div class="app-walk" data-walk="tool-door-libraries">
+        <a href="/assets/identity/entry-chant-two-words.png">Abrir la captura a tamaño completo<span class="sr-only"> · Al conservar dos palabras enteras, Sung spelling muestra «rr IH the river».</span></a></figcaption></figure></div></div></li><li data-tool-door="libraries"><a href="/muse-atlas/es/creative-tools/#libraries">Busca en las bibliotecas una imagen de partida</a><p>Lee un pasaje con su referencia y escribe una escena de tu propio borrador.</p><div class="app-walk" data-walk="tool-door-libraries">
         <strong class="app-walk-title">En Muse Atlas</strong>
         <p class="craft-purpose">Un verbo puede dar pie a otra escena. Fíjate en lo que el viento les hace a los capullos en el soneto.</p><ol><li>En <span lang="en">Books</span>, elige Shakespeare. En <span lang="en">Passage length</span>, selecciona <span lang="en">Short fragments</span>.</li><li>Busca <span lang="en">darling buds</span>. Abre el verso y consulta su ubicación en el soneto 18.</li></ol><div class="app-walk-figures"><figure class="manual-shot" style="--shot-width:1054px">
         <img src="/assets/identity/entry-sonnet-source.png" width="1054" height="109" alt="El pasaje seleccionado comienza con «Rough winds do shake» y lleva la referencia Sonnets, Sonnet 18.3." loading="lazy" decoding="async">
         <figcaption>Versión para Mac en inglés · El resultado sitúa el verso de Shakespeare dentro del soneto 18.
-        <a href="/assets/identity/entry-sonnet-source.png">Abrir la captura a tamaño completo</a></figcaption></figure></div></div></li></ul>
+        <a href="/assets/identity/entry-sonnet-source.png">Abrir la captura a tamaño completo<span class="sr-only"> · El pasaje seleccionado comienza con «Rough winds do shake» y lleva la referencia Sonnets, Sonnet 18.3.</span></a></figcaption></figure></div></div></li></ul>
             <a class="section-link session-shortcut" href="/muse-atlas/es/writing-room/#writer-sessions">Trabaja un verso en la sala de escritura</a>
         </section>
 
@@ -187,10 +190,10 @@
         <p class="craft-purpose">Mira juntos los ecos y la longitud de los versos para decidir si el patrón sonoro suena natural al hablar.</p><ol><li>En Write, escribe los cuatro versos en inglés en una misma estrofa. Abre Rhyme, elige Sounds y selecciona la estrofa.</li><li>Lee las letras y los recuentos de sílabas junto a los versos. Selecciona «brass» y elige Internal rhyme en Show relationships para ver su relación con «glass».</li></ol><div class="app-walk-figures"><figure class="manual-shot" style="--shot-width:1488px">
         <img src="/assets/identity/rhyme-map-verse.png" width="1488" height="587" alt="La estrofa tiene un esquema A B B A. Cada verso tiene ocho sílabas." loading="lazy" decoding="async">
         <figcaption>Versión para Mac en inglés · La estrofa tiene un esquema A B B A. Cada verso tiene ocho sílabas.
-        <a href="/assets/identity/rhyme-map-verse.png">Abrir la captura a tamaño completo</a></figcaption></figure><figure class="manual-shot" style="--shot-width:1488px">
+        <a href="/assets/identity/rhyme-map-verse.png">Abrir la captura a tamaño completo<span class="sr-only"> · La estrofa tiene un esquema A B B A. Cada verso tiene ocho sílabas.</span></a></figcaption></figure><figure class="manual-shot" style="--shot-width:1488px">
         <img src="/assets/identity/map-internal.png" width="1488" height="417" alt="Internal rhyme enlaza «brass» y «glass» dentro del primer verso." loading="lazy" decoding="async">
         <figcaption>Versión para Mac en inglés · Internal rhyme enlaza «brass» y «glass» dentro del primer verso.
-        <a href="/assets/identity/map-internal.png">Abrir la captura a tamaño completo</a></figcaption></figure></div></div>
+        <a href="/assets/identity/map-internal.png">Abrir la captura a tamaño completo<span class="sr-only"> · Internal rhyme enlaza «brass» y «glass» dentro del primer verso.</span></a></figcaption></figure></div></div>
     </section>
         <section class="rhyme-showcase" aria-labelledby="rhyme-examples" data-rhyme-showcase>
         <h3 id="rhyme-examples">Seis maneras de revisar un verso</h3>
@@ -203,13 +206,6 @@
                 <p class="rhyme-label">Prueba esta versión</p>
                 <blockquote class="rhyme-verse" lang="es"><p>Apago el <mark class="rhyme-echo">fuego</mark>, <mark class="rhyme-echo">luego</mark> doblo el paño.</p><p>En la <mark class="rhyme-echo">silla</mark> de <mark class="rhyme-echo">rejilla</mark> duerme tu delantal.</p></blockquote>
                 <p class="rhyme-note">Fuego encuentra a luego antes de que se doble el paño. Silla encuentra a rejilla antes de que aparezca el delantal.</p>
-                <div class="app-walk app-walk-compact" data-walk="practice-internal-rhyme">
-        <p class="craft-purpose">La rima dentro del verso le da impulso y deja espacio al final para que se entienda la idea.</p><figure class="manual-shot" style="--shot-width:1053px">
-        <img src="/assets/identity/practice/internal-rhyme.png" width="1053" height="407" alt="Internal rhyme en Practise. El primer ejemplo empieza así «I stay awake and take the slow way home.»." loading="lazy" decoding="async">
-        <figcaption>Versión para Mac en inglés · Así empieza el primer ejemplo · I stay awake and take the slow way home.
-        <a href="/assets/identity/practice/internal-rhyme.png">Abrir la captura a tamaño completo</a></figcaption></figure><details>
-        <summary>Ver los pasos en la aplicación<span class="rhyme-sr-only"> · Rima interna</span></summary>
-        <ol><li>Abre Rhyme y elige Practise.</li><li>Selecciona Internal rhyme en la lista de métodos. Lee el primer ejemplo y prueba el método con tus versos.</li></ol></details></div>
                 <a class="rhyme-method-link" href="/muse-atlas/es/rhyme-library/#method-internal-rhyme">Ver el método en el directorio</a>
             </div></details><details class="rhyme-example" id="example-slant-rhyme-drift" data-rhyme-example="slant-rhyme-drift">
             <summary>Deja que la rima se desplace</summary>
@@ -219,13 +215,6 @@
                 <p class="rhyme-label">Prueba esta versión</p>
                 <blockquote class="rhyme-verse" lang="es"><p>En tu plato queda un trozo de <mark class="rhyme-echo">pan</mark>.</p><p>Tu pulgar dejó un hueco en la <mark class="rhyme-echo">sal</mark>.</p><p>Sobre el mantel se inclina el <mark class="rhyme-echo">sol</mark>.</p><p>La radio vuelve a prestarme tu <mark class="rhyme-echo">voz</mark>.</p></blockquote>
                 <p class="rhyme-note">Pan y sal comparten la a. Sal y sol conservan la l. Sol y voz comparten la o. El oído viaja de pan a voz por pasos pequeños.</p>
-                <div class="app-walk app-walk-compact" data-walk="practice-slant-rhyme-drift">
-        <p class="craft-purpose">Cambia el sonido poco a poco para que el oído note cómo los versos se van alejando.</p><figure class="manual-shot" style="--shot-width:1053px">
-        <img src="/assets/identity/practice/slant-rhyme-drift.png" width="1053" height="531" alt="slant-rhyme drift en Practise. El primer ejemplo empieza así «The lamp is burning low at home.»." loading="lazy" decoding="async">
-        <figcaption>Versión para Mac en inglés · Así empieza el primer ejemplo · The lamp is burning low at home.
-        <a href="/assets/identity/practice/slant-rhyme-drift.png">Abrir la captura a tamaño completo</a></figcaption></figure><details>
-        <summary>Ver los pasos en la aplicación<span class="rhyme-sr-only"> · Rima aproximada que se desplaza</span></summary>
-        <ol><li>Abre Rhyme y elige Practise.</li><li>Selecciona slant-rhyme drift en la lista de métodos. Lee el primer ejemplo y prueba el método con tus versos.</li></ol></details></div>
                 <a class="rhyme-method-link" href="/muse-atlas/es/rhyme-library/#method-slant-rhyme-drift">Ver el método en el directorio</a>
             </div></details><details class="rhyme-example" id="example-multisyllabic-clustering" data-rhyme-example="multisyllabic-clustering">
             <summary>Haz que la rima ocupe dos sílabas</summary>
@@ -235,13 +224,6 @@
                 <p class="rhyme-label">Prueba esta versión</p>
                 <blockquote class="rhyme-verse" lang="es"><p>La harina aún huele al <mark class="rhyme-echo">molino</mark>.</p><p>Dejo un rastro blanco en el <mark class="rhyme-echo">camino</mark>.</p><p>Y amanece en las botas del <mark class="rhyme-echo">vecino</mark>.</p></blockquote>
                 <p class="rhyme-note">En «molino», «camino» y «vecino» oyes la misma i tónica seguida de «no». El rastro de harina también pasa de verso en verso.</p>
-                <div class="app-walk app-walk-compact" data-walk="practice-multisyllabic-clustering">
-        <p class="craft-purpose">Los ecos largos y densos pueden volver el pasaje ágil, urgente o deliberadamente trabado.</p><figure class="manual-shot" style="--shot-width:1053px">
-        <img src="/assets/identity/practice/multisyllabic-clustering.png" width="1053" height="488" alt="multisyllabic clustering en Practise. El primer ejemplo empieza así «Picking at the paper,»." loading="lazy" decoding="async">
-        <figcaption>Versión para Mac en inglés · Así empieza el primer ejemplo · Picking at the paper,
-        <a href="/assets/identity/practice/multisyllabic-clustering.png">Abrir la captura a tamaño completo</a></figcaption></figure><details>
-        <summary>Ver los pasos en la aplicación<span class="rhyme-sr-only"> · Grupo de rimas multisilábicas</span></summary>
-        <ol><li>Abre Rhyme y elige Practise.</li><li>Selecciona multisyllabic clustering en la lista de métodos. Lee el primer ejemplo y prueba el método con tus versos.</li></ol></details></div>
                 <a class="rhyme-method-link" href="/muse-atlas/es/rhyme-library/#method-multisyllabic-clustering">Ver el método en el directorio</a>
             </div></details><details class="rhyme-example" id="example-hook-laddering" data-rhyme-example="hook-laddering">
             <summary>Haz crecer la frase gancho en cada vuelta</summary>
@@ -251,13 +233,6 @@
                 <p class="rhyme-label">Prueba esta versión</p>
                 <blockquote class="rhyme-verse" lang="es"><p><mark class="rhyme-echo">Haz sitio</mark>.</p><p><mark class="rhyme-echo">Haz sitio</mark> <mark class="rhyme-return">en la mesa</mark>.</p><p><mark class="rhyme-echo">Haz sitio</mark> en la mesa <mark class="rhyme-return">para el nombre que callamos</mark>.</p></blockquote>
                 <p class="rhyme-note">La primera vez solo oyes «Haz sitio». Luego sabes dónde. Al final descubres que en esa mesa hay un nombre que nadie dice.</p>
-                <div class="app-walk app-walk-compact" data-walk="practice-hook-laddering">
-        <p class="craft-purpose">Al añadir una parte cada vez, crece la expectativa hasta que por fin se oye la frase completa.</p><figure class="manual-shot" style="--shot-width:1053px">
-        <img src="/assets/identity/practice/hook-laddering.png" width="1053" height="641" alt="hook laddering en Practise. El primer ejemplo empieza así «Hook 1: Come back.»." loading="lazy" decoding="async">
-        <figcaption>Versión para Mac en inglés · Así empieza el primer ejemplo · Hook 1: Come back.
-        <a href="/assets/identity/practice/hook-laddering.png">Abrir la captura a tamaño completo</a></figcaption></figure><details>
-        <summary>Ver los pasos en la aplicación<span class="rhyme-sr-only"> · Frase gancho que crece</span></summary>
-        <ol><li>Abre Rhyme y elige Practise.</li><li>Selecciona hook laddering en la lista de métodos. Lee el primer ejemplo y prueba el método con tus versos.</li></ol></details></div>
                 <a class="rhyme-method-link" href="/muse-atlas/es/rhyme-library/#method-hook-laddering">Ver el método en el directorio</a>
             </div></details><details class="rhyme-example" id="example-radif-qafiya-logic" data-rhyme-example="radif-qafiya-logic">
             <summary>Pon la rima justo antes de la frase fija</summary>
@@ -267,13 +242,6 @@
                 <p class="rhyme-label">Prueba esta versión</p>
                 <blockquote class="rhyme-verse" lang="es"><p>Se enfría el <mark class="rhyme-echo">café</mark> <mark class="rhyme-return">cuando llamas</mark>.</p><p>Me pongo de <mark class="rhyme-echo">pie</mark> <mark class="rhyme-return">cuando llamas</mark>.</p><p>Me sale la voz que <mark class="rhyme-echo">guardé</mark> <mark class="rhyme-return">cuando llamas</mark>.</p></blockquote>
                 <p class="rhyme-note">Café, pie y guardé dejan oír la misma e tónica. Cuando llamas vuelve intacto. Quien escucha puede sumarse al estribillo mientras cambia la escena.</p>
-                <div class="app-walk app-walk-compact" data-walk="practice-radif-qafiya-logic">
-        <p class="craft-purpose">Una rima nueva antes de las mismas palabras sorprende al oído sin quitarle su cierre conocido.</p><figure class="manual-shot" style="--shot-width:1053px">
-        <img src="/assets/identity/practice/radif-qafiya-logic.png" width="1053" height="524" alt="radif/qafiya logic en Practise. El primer ejemplo empieza así «All afternoon the boats are waiting on the shore.»." loading="lazy" decoding="async">
-        <figcaption>Versión para Mac en inglés · Así empieza el primer ejemplo · All afternoon the boats are waiting on the shore.
-        <a href="/assets/identity/practice/radif-qafiya-logic.png">Abrir la captura a tamaño completo</a></figcaption></figure><details>
-        <summary>Ver los pasos en la aplicación<span class="rhyme-sr-only"> · Una rima que cambia de palabra ante una frase fija</span></summary>
-        <ol><li>Abre Rhyme y elige Practise.</li><li>Selecciona radif/qafiya logic en la lista de métodos. Lee el primer ejemplo y prueba el método con tus versos.</li></ol></details></div>
                 <a class="rhyme-method-link" href="/muse-atlas/es/rhyme-library/#method-radif-qafiya-logic">Ver el método en el directorio</a>
             </div></details><details class="rhyme-example" id="example-abab-internal-rhyme" data-rhyme-example="abab-internal-rhyme">
             <summary>Sostén dos tipos de rima a la vez</summary>
@@ -283,17 +251,11 @@
                 <p class="rhyme-label">Prueba esta versión</p>
                 <blockquote class="rhyme-verse" lang="es"><p>La <mark class="rhyme-echo">brisa</mark>, sin <mark class="rhyme-echo">prisa</mark>, trae olor a <mark class="rhyme-return">mar</mark>.</p><p>Mi <mark class="rhyme-echo">mano</mark>, en <mark class="rhyme-echo">vano</mark>, empaña el <mark class="rhyme-return">cristal</mark>.</p><p>¿Quién de los dos acaba de <mark class="rhyme-return">llegar</mark>?</p><p>Tu sombra lleva un siglo en el <mark class="rhyme-return">umbral</mark>.</p></blockquote>
                 <p class="rhyme-note">Lee los finales. Mar rima con llegar, y cristal con umbral. Vuelve al interior de los versos. Brisa y prisa, mano y vano dan otro pulso a la misma escena.</p>
-                <div class="app-walk app-walk-compact" data-walk="practice-abab-internal-rhyme">
-        <p class="craft-purpose">Las rimas alternas te orientan al final del verso y el eco interno añade una sorpresa antes de llegar.</p><figure class="manual-shot" style="--shot-width:1053px">
-        <img src="/assets/identity/practice/abab-internal-rhyme.png" width="1053" height="495" alt="ABAB + internal rhyme en Practise. El primer ejemplo empieza así «I keep the sweep of the stairs in mind.»." loading="lazy" decoding="async">
-        <figcaption>Versión para Mac en inglés · Así empieza el primer ejemplo · I keep the sweep of the stairs in mind.
-        <a href="/assets/identity/practice/abab-internal-rhyme.png">Abrir la captura a tamaño completo</a></figcaption></figure><details>
-        <summary>Ver los pasos en la aplicación<span class="rhyme-sr-only"> · ABAB con rima interna</span></summary>
-        <ol><li>Abre Rhyme y elige Practise.</li><li>Selecciona ABAB + internal rhyme en la lista de métodos. Lee el primer ejemplo y prueba el método con tus versos.</li></ol></details></div>
                 <a class="rhyme-method-link" href="/muse-atlas/es/rhyme-library/#method-abab-internal-rhyme">Ver el método en el directorio</a>
             </div></details></div>
     </section>
-        <div class="rhyme-invite"><a class="section-link" href="/muse-atlas/es/rhyme-library/#verse-workshop">Compara métodos con tus versos</a><a class="section-link" href="/muse-atlas/es/rhyme-library/#phrase-rhymes">Prueba cómo riman ice cream y I scream</a><p>La sección de práctica de Muse Atlas incluye 108 entradas y 570 ejemplos de escritura. Empieza por un sonido, una forma o una pregunta que quieras contestar en el verso siguiente.</p>
+        <div class="rhyme-invite"><a class="section-link" href="/muse-atlas/es/rhyme-library/#verse-workshop">Compara métodos con tus versos</a><p>La sección de práctica de Muse Atlas incluye 108 métodos de rima. Empieza por un sonido, una forma o una pregunta que quieras contestar en el verso siguiente.</p>
+            <a class="section-link" href="/muse-atlas/es/rhyme-library/#phrase-rhymes">Prueba cómo riman ice cream y I scream</a>
             <a class="section-link" href="/muse-atlas/es/rhyme-library/">Explora las 108 entradas de rima</a></div>
     </div>
             <div class="story-meter">
@@ -319,53 +281,38 @@
         <p class="craft-purpose">Prueba una palabra con una sílaba más y escucha qué cambia en el acento y la fluidez del verso.</p><ol><li>En Carry Light, abre la estrofa en Write. En Word treatments, elige Fit to a syllable count.</li><li>En Syllables to land on, prueba primero 4 y luego 5. En Exact result verás cómo la misma lista de palabras da «bright» o «golden».</li></ol><div class="app-walk-figures"><figure class="manual-shot" style="--shot-width:452px">
         <img src="/assets/identity/meter-four-control.png" width="452" height="209" alt="El control Syllables to land on está en 4 sílabas." loading="lazy" decoding="async">
         <figcaption>Versión para Mac en inglés · Syllables to land on fija la longitud que debe alcanzar el verso.
-        <a href="/assets/identity/meter-four-control.png">Abrir la captura a tamaño completo</a></figcaption></figure><figure class="manual-shot" style="--shot-width:455px">
+        <a href="/assets/identity/meter-four-control.png">Abrir la captura a tamaño completo<span class="sr-only"> · El control Syllables to land on está en 4 sílabas.</span></a></figcaption></figure><figure class="manual-shot" style="--shot-width:455px">
         <img src="/assets/identity/meter-result.png" width="455" height="260" alt="La lista contiene «bright» y «golden». El resultado de cuatro sílabas dice «we see bright light»." loading="lazy" decoding="async">
         <figcaption>Versión para Mac en inglés · La lista contiene «bright» y «golden». El resultado de cuatro sílabas dice «we see bright light».
-        <a href="/assets/identity/meter-result.png">Abrir la captura a tamaño completo</a></figcaption></figure><figure class="manual-shot" style="--shot-width:1104px">
+        <a href="/assets/identity/meter-result.png">Abrir la captura a tamaño completo<span class="sr-only"> · La lista contiene «bright» y «golden». El resultado de cuatro sílabas dice «we see bright light».</span></a></figcaption></figure><figure class="manual-shot" style="--shot-width:1104px">
         <img src="/assets/identity/meter-five.png" width="1104" height="531" alt="La versión de cinco sílabas usa «golden» en lugar de «bright»." loading="lazy" decoding="async">
         <figcaption>Versión para Mac en inglés · La versión de cinco sílabas usa «golden» en lugar de «bright».
-        <a href="/assets/identity/meter-five.png">Abrir la captura a tamaño completo</a></figcaption></figure></div></div>
+        <a href="/assets/identity/meter-five.png">Abrir la captura a tamaño completo<span class="sr-only"> · La versión de cinco sílabas usa «golden» en lugar de «bright».</span></a></figcaption></figure></div></div>
             </div>
 
         <div class="story-chapter" data-story-walk="home-chorus">
             <h3>Haz que el último estribillo recuerde al primero</h3>
-            <div><p>Empieza con «Carry the fire through rain», una invitación a llevar el fuego a través de la lluvia. Protege «Carry the fire» y usa «bright morning bloom» como segunda fuente de palabras. Deja que el estribillo del medio tome prestadas «bright morning», una mañana luminosa, y que el último recupere el verso original. ¿Pesa lo mismo volver a llevar ese fuego bajo la lluvia después de haber visto amanecer?</p><p>Si quieres repetir el mismo estribillo en toda la canción, vincula cada repetición al original. Al editar el original, el cambio llega a todas sus repeticiones.</p><div class="app-walk" data-walk="home-chorus">
+            <div><p>Empieza con «Carry the fire through rain», una invitación a llevar el fuego a través de la lluvia. Protege «Carry the fire» y usa «bright morning bloom» como segunda fuente de palabras. Deja que el estribillo del medio tome prestadas «bright morning», una mañana luminosa, y que el último recupere el verso original. ¿Pesa lo mismo volver a llevar ese fuego bajo la lluvia después de haber visto amanecer?</p><p>Si quieres repetir el mismo estribillo en toda la canción, vincula cada repetición al original. Al editar el original, el cambio llega a todas sus repeticiones.</p><details><summary>Ver los pasos en la aplicación</summary><div class="app-walk" data-walk="home-chorus">
         <strong class="app-walk-title">En Muse Atlas</strong>
         <p class="craft-purpose">Lee los estribillos en orden y comprueba si las palabras que decidiste conservar aún funcionan después de cada estrofa.</p><ol><li>Abre Carry the Fire y selecciona el estribillo. En Word treatments, abre Keep a phrase across repeats.</li><li>Lee las palabras protegidas y la segunda fuente. Compara el estribillo central con el último. Di «Carry the fire» en voz alta en ambos pasajes.</li><li>En Export, abre Lyrics y elige Lyrics with directions and treatments. Lee los tres estribillos en el orden de la canción.</li></ol><div class="app-walk-figures"><figure class="manual-shot" style="--shot-width:398px">
         <img src="/assets/identity/protected-chorus.png" width="398" height="33" alt="El tratamiento conserva «Carry the fire» cuando cambia el resto del estribillo." loading="lazy" decoding="async">
         <figcaption>Versión para Mac en inglés · El tratamiento conserva «Carry the fire» cuando cambia el resto del estribillo.
-        <a href="/assets/identity/protected-chorus.png">Abrir la captura a tamaño completo</a></figcaption></figure><figure class="manual-shot" style="--shot-width:1569px">
+        <a href="/assets/identity/protected-chorus.png">Abrir la captura a tamaño completo<span class="sr-only"> · El tratamiento conserva «Carry the fire» cuando cambia el resto del estribillo.</span></a></figcaption></figure><figure class="manual-shot" style="--shot-width:1569px">
         <img src="/assets/identity/middle-chorus.png" width="1569" height="434" alt="En la exportación escrita, llueve en el primer y el último estribillo. En el del medio llega la mañana luminosa." loading="lazy" decoding="async">
         <figcaption>Versión para Mac en inglés · En la exportación escrita, llueve en el primer y el último estribillo. En el del medio llega la mañana luminosa.
-        <a href="/assets/identity/middle-chorus.png">Abrir la captura a tamaño completo</a></figcaption></figure></div></div></div>
+        <a href="/assets/identity/middle-chorus.png">Abrir la captura a tamaño completo<span class="sr-only"> · En la exportación escrita, llueve en el primer y el último estribillo. En el del medio llega la mañana luminosa.</span></a></figcaption></figure></div></div></details></div>
         </div>
         <div class="story-chapter" data-story-walk="home-boundary">
             <h3>Cambia el clima de un poema</h3>
-            <div><p>Di despacio «a nice dawn», un amanecer agradable. Ahora prueba «an ice dawn», un amanecer de hielo. Pasa la n del principio de «nice» al final de la palabra anterior. En el espacio entre dos palabras, la mañana se enfría.</p><p>En este ejercicio en inglés puedes mover la consonante y ver dónde queda. Tú eliges cómo se escribe el resultado. Prueba los dos amaneceres en la misma estrofa. Lee hasta el último verso. ¿Cuál de los dos le da al final el sentido que buscas?</p><div class="app-walk" data-walk="home-boundary">
+            <div><p>Di despacio «a nice dawn», un amanecer agradable. Ahora prueba «an ice dawn», un amanecer de hielo. Pasa la n del principio de «nice» al final de la palabra anterior. En el espacio entre dos palabras, la mañana se enfría.</p><p>En este ejercicio en inglés puedes mover la consonante y ver dónde queda. Tú eliges cómo se escribe el resultado. Prueba los dos amaneceres en la misma estrofa. Lee hasta el último verso. ¿Cuál de los dos le da al final el sentido que buscas?</p><details><summary>Ver los pasos en la aplicación</summary><div class="app-walk" data-walk="home-boundary">
         <strong class="app-walk-title">En Muse Atlas</strong>
         <p class="craft-purpose">Lee en voz alta las dos versiones y escucha cómo mover el corte entre palabras puede cambiar la imagen.</p><ol><li>Abre la estrofa que dice «a nice dawn». En Word treatments, elige Move a sound seam.</li><li>En Word boundary y Sounds to move, elige 1. Lee en voz alta la nueva unión de sonidos y compara «an ice dawn» con el original.</li></ol><div class="app-walk-figures"><figure class="manual-shot" style="--shot-width:452px">
         <img src="/assets/identity/word-seam-control.png" width="452" height="209" alt="Word boundary y Sounds to move están en 1." loading="lazy" decoding="async">
         <figcaption>Versión para Mac en inglés · Word boundary y Sounds to move están en 1.
-        <a href="/assets/identity/word-seam-control.png">Abrir la captura a tamaño completo</a></figcaption></figure><figure class="manual-shot" style="--shot-width:1104px">
+        <a href="/assets/identity/word-seam-control.png">Abrir la captura a tamaño completo<span class="sr-only"> · Word boundary y Sounds to move están en 1.</span></a></figcaption></figure><figure class="manual-shot" style="--shot-width:1104px">
         <img src="/assets/identity/word-seam.png" width="1104" height="531" alt="La hoja compara «a nice dawn» con la grafía que ha elegido el autor: «an ice dawn»." loading="lazy" decoding="async">
         <figcaption>Versión para Mac en inglés · La hoja compara «a nice dawn» con la grafía que ha elegido el autor: «an ice dawn».
-        <a href="/assets/identity/word-seam.png">Abrir la captura a tamaño completo</a></figcaption></figure></div></div></div>
-        </div>
-        <div class="story-chapter" data-story-walk="home-timing">
-            <h3>Toma prestado el ritmo de otro verso</h3>
-            <div><p>Imagina que te gusta «Ferry lamps cross mist», la imagen de unas luces de transbordador que atraviesan la niebla. Al leerlo, sin embargo, las cuatro palabras entran con una regularidad que te aburre. Prueba a darles el ritmo desigual de otra frase, primero a media intensidad y luego por completo. Conservas las cuatro palabras y cambias el momento en que entra cada una.</p><p>Marca el ritmo de las dos versiones con los dedos o cántalas. Aquí pruebas el fraseo por escrito. Muse Atlas no genera música.</p><div class="app-walk" data-walk="home-timing">
-        <strong class="app-walk-title">En Muse Atlas</strong>
-        <p class="craft-purpose">Prueba distintas intensidades del ajuste rítmico y escucha si las mismas palabras suenan más sueltas o más insistentes.</p><ol><li>Abre la estrofa «Ferry lamps cross mist». En Word treatments, elige Borrow the timing.</li><li>Usa la segunda frase como referencia rítmica. Compara los valores 50 y 100 de Groove strength. Marca con la mano la entrada de cada palabra.</li><li>Para ver cuándo entra cada palabra, abre Section details en Verse, luego Section actions y Section properties. Abre el tratamiento y consulta Result timing.</li></ol><div class="app-walk-figures"><figure class="manual-shot" style="--shot-width:455px">
-        <img src="/assets/identity/groove-setting.png" width="455" height="209" alt="Groove strength regula cuánto ritmo toma el verso de la otra frase." loading="lazy" decoding="async">
-        <figcaption>Versión para Mac en inglés · Groove strength regula cuánto ritmo toma el verso de la otra frase.
-        <a href="/assets/identity/groove-setting.png">Abrir la captura a tamaño completo</a></figcaption></figure><figure class="manual-shot" style="--shot-width:903px">
-        <img src="/assets/identity/groove-half-result.png" width="903" height="321" alt="Con la intensidad a la mitad, «lamps» entra en 27 y «mist» en 75. Cada palabra sigue durando seis unidades." loading="lazy" decoding="async">
-        <figcaption>Versión para Mac en inglés · Con la intensidad a la mitad, «lamps» entra en 27 y «mist» en 75. Cada palabra sigue durando seis unidades.
-        <a href="/assets/identity/groove-half-result.png">Abrir la captura a tamaño completo</a></figcaption></figure><figure class="manual-shot" style="--shot-width:903px">
-        <img src="/assets/identity/groove-full-result.png" width="903" height="321" alt="Con la intensidad al máximo, «lamps» empieza en 30 y «mist» en 78." loading="lazy" decoding="async">
-        <figcaption>Versión para Mac en inglés · Con la intensidad al máximo, «lamps» empieza en 30 y «mist» en 78.
-        <a href="/assets/identity/groove-full-result.png">Abrir la captura a tamaño completo</a></figcaption></figure></div></div></div>
+        <a href="/assets/identity/word-seam.png">Abrir la captura a tamaño completo<span class="sr-only"> · La hoja compara «a nice dawn» con la grafía que ha elegido el autor: «an ice dawn».</span></a></figcaption></figure></div></div></details></div>
         </div>
         </section>
         <section class="shell feature story-method" aria-labelledby="method-title">
@@ -377,7 +324,7 @@
         <p class="craft-purpose">Lee los dos finales en voz alta para sentir si la palabra extra refuerza o retrasa el cierre.</p><ol><li>En Arrange, abre Writing steps y elige Compare verses. Guarda, pulsa Cook output y selecciona Closing en el ejemplo.</li><li>Lee la comparación verso por verso. Prueba los dos finales del segundo verso en voz alta antes de decidir si conservas la palabra de más.</li></ol><div class="app-walk-figures"><figure class="manual-shot" style="--shot-width:1944px">
         <img src="/assets/identity/verse-comparison.png" width="1944" height="149" alt="Las dos estrofas difieren en el segundo verso. Una termina en «red» y la otra en «cold ash»." loading="lazy" decoding="async">
         <figcaption>Versión para Mac en inglés · Las dos estrofas difieren en el segundo verso. Una termina en «red» y la otra en «cold ash».
-        <a href="/assets/identity/verse-comparison.png">Abrir la captura a tamaño completo</a></figcaption></figure></div></div>
+        <a href="/assets/identity/verse-comparison.png">Abrir la captura a tamaño completo<span class="sr-only"> · Las dos estrofas difieren en el segundo verso. Una termina en «red» y la otra en «cold ash».</span></a></figcaption></figure></div></div>
         </section>
         <section class="shell feature identity-examples" aria-labelledby="examples-title">
             <div class="story-manual-head">
@@ -402,14 +349,14 @@
              alt="La vista de fraseo muestra la línea de ejemplo, sus tres fragmentos y la cuadrícula de un compás." loading="lazy" decoding="async">
         <figcaption>
             Usa la cuadrícula para ver dónde puedes colocar cada fragmento.
-            <a href="/assets/manual/phrase-a-line.png">Abrir la captura a tamaño completo <span aria-hidden="true">↗</span></a>
+            <a href="/assets/manual/phrase-a-line.png">Abrir la captura a tamaño completo<span class="sr-only"> · La vista de fraseo muestra la línea de ejemplo, sus tres fragmentos y la cuadrícula de un compás.</span></a>
         </figcaption>
     </figure><figure class="manual-shot" style="--shot-width: 1440px">
         <img src="/assets/manual/phrase-a-line-plan.png" width="1440" height="900"
              alt="Los tres fragmentos empiezan en las marcas 1, 3 y 6. El botón Keep in Verse está al final." loading="lazy" decoding="async">
         <figcaption>
             Comprueba los valores de inicio y duración antes de que el plan pase a la estrofa.
-            <a href="/assets/manual/phrase-a-line-plan.png">Abrir la captura a tamaño completo <span aria-hidden="true">↗</span></a>
+            <a href="/assets/manual/phrase-a-line-plan.png">Abrir la captura a tamaño completo<span class="sr-only"> · Los tres fragmentos empiezan en las marcas 1, 3 y 6. El botón Keep in Verse está al final.</span></a>
         </figcaption>
     </figure></div></div>
                 </li>
@@ -426,7 +373,7 @@
              alt="Cuatro versos en la hoja de texto. El primero y el cuarto repiten en inglés «Deja encendida la luz del pasillo»." loading="lazy" decoding="async">
         <figcaption>
             El estribillo abre y cierra la estrofa. Vista previa de la aplicación en inglés del 3 de diciembre de 2026.
-            <a href="/assets/manual/almanac-poem-refrain.png">Abrir la captura a tamaño completo <span aria-hidden="true">↗</span></a>
+            <a href="/assets/manual/almanac-poem-refrain.png">Abrir la captura a tamaño completo<span class="sr-only"> · Cuatro versos en la hoja de texto. El primero y el cuarto repiten en inglés «Deja encendida la luz del pasillo».</span></a>
         </figcaption>
     </figure></div></div>
                 </li>
@@ -443,14 +390,14 @@
              alt="Tres versos en inglés describen la lluvia en el mismo pasamanos. El agua se acumula, forma gotas o corre." loading="lazy" decoding="async">
         <figcaption>
             Tres verbos le dan al agua tres movimientos distintos. Vista previa de la aplicación en inglés del 3 de diciembre de 2026.
-            <a href="/assets/manual/almanac-verb-study.png">Abrir la captura a tamaño completo <span aria-hidden="true">↗</span></a>
+            <a href="/assets/manual/almanac-verb-study.png">Abrir la captura a tamaño completo<span class="sr-only"> · Tres versos en inglés describen la lluvia en el mismo pasamanos. El agua se acumula, forma gotas o corre.</span></a>
         </figcaption>
     </figure><figure class="manual-shot" style="--shot-width: 703px">
         <img src="/assets/manual/almanac-pin-line.png" width="703" height="470"
              alt="El formulario muestra el segundo verso seleccionado, una nota en inglés sobre las gotas y el botón Pin chosen line." loading="lazy" decoding="async">
         <figcaption>
             Guarda el verso completo con una nota sobre el verbo que elegiste. Vista previa de la aplicación en inglés del 3 de diciembre de 2026.
-            <a href="/assets/manual/almanac-pin-line.png">Abrir la captura a tamaño completo <span aria-hidden="true">↗</span></a>
+            <a href="/assets/manual/almanac-pin-line.png">Abrir la captura a tamaño completo<span class="sr-only"> · El formulario muestra el segundo verso seleccionado, una nota en inglés sobre las gotas y el botón Pin chosen line.</span></a>
         </figcaption>
     </figure></div></div>
                 </li></ul>
@@ -468,6 +415,8 @@
             <a class="brand" href="/muse-atlas/es/"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>Muse Atlas</span></a>
             <nav aria-label="Navegación del pie de página">
                 <a href="/es/">Signalspan</a>
+                <a href="/muse-atlas/es/">Inicio</a>
+                <a href="/muse-atlas/es/exercises/">Ejercicios</a>
                 <a href="/manual/es/">Manual de uso</a>
                 <a href="/blog/" hreflang="en">Blog (en inglés)</a>
             </nav>

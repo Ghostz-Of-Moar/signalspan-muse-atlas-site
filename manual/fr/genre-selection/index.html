@@ -2,10 +2,12 @@
 <html lang="fr">
 <head>
     <meta charset="utf-8">
-    <meta name="color-scheme" content="dark">
+    <meta name="color-scheme" content="dark light">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="text-scale" content="scale">
-    <meta name="theme-color" content="#14120f">
+    <meta name="theme-color" content="#1a1524" media="(prefers-color-scheme: dark)">
+    <meta name="theme-color" content="#f4f2f7" media="(prefers-color-scheme: light)">
+    <link rel="expect" href="#page-title" blocking="render" media="(prefers-reduced-motion: no-preference)">
     <title>Choisis un genre pour ta chanson · Muse Atlas</title>
     <meta name="description" content="Pars du folk pour écrire un refrain sur la lumière sous le porche. Lis une piste d’écriture, décide si tu veux ajouter le genre au champ Style, puis enregistre ton choix avec la chanson.">
     <link rel="canonical" href="https://signalspan.app/manual/fr/genre-selection/">
@@ -22,7 +24,7 @@
     <link rel="alternate" hreflang="x-default" href="https://signalspan.app/manual/genre-selection/">
     <link rel="icon" type="image/png" href="/assets/favicon.png">
     <link rel="stylesheet" href="/styles.css">
-
+    <link rel="stylesheet" href="/identity.css">
     <link rel="stylesheet" href="/handbook.css">
 </head>
 <body>
@@ -30,11 +32,12 @@
     <header class="site-header">
         <div class="shell header-inner">
             <a class="brand" href="/muse-atlas/fr/"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>Muse Atlas</span></a>
-            <nav class="product-navigation" aria-label="Navigation principale"><a class="nav-link" href="/muse-atlas/fr/">Présentation</a><a class="nav-link" href="/muse-atlas/fr/exercises/">Exercices</a><a class="nav-link is-active" href="/manual/fr/" aria-current="location">Manuel</a><a class="nav-link" href="/blog/" hreflang="en">Blog (en anglais)</a></nav>
+            <nav aria-label="Navigation principale"><a class="nav-link" href="/muse-atlas/fr/">Présentation</a><a class="nav-link" href="/muse-atlas/fr/exercises/">Exercices</a><a class="nav-link is-active" href="/manual/fr/">Mode d’emploi</a><a class="nav-link" href="/blog/" hreflang="en">Blog (en anglais)</a></nav>
         </div>
+
     </header>
-    <div class="product-context"><div class="shell"><strong>Manuel</strong><span>Lis ce chapitre avec Muse Atlas ouvert sur ton Mac pour découvrir les commandes et suivre les étapes sur un brouillon.</span></div></div>
-    <main>
+    <main class="site-folio">
+
 
         <div class="shell article-shell manual-article">
             <div class="manual-toolbar">
@@ -45,7 +48,8 @@
                     <h1 id="page-title" tabindex="-1">Choisis un genre pour ta chanson</h1>
                     <p class="deck">Pars du folk pour écrire un refrain sur la lumière sous le porche. Lis une piste d’écriture, décide si tu veux ajouter le genre au champ Style, puis enregistre ton choix avec la chanson.</p>
                     <p class="manual-scope">Les captures montrent l’application Mac en anglais. Les noms des commandes correspondent à ceux que tu verras à l’écran.</p>
-                    <p class="translation-note">Traduction provisoire, en attente d’une relecture humaine.</p></header>
+                    <p class="translation-note">Traduction provisoire, en attente d’une relecture humaine. (version préliminaire)</p></header>
+
                 <div class="article-layout"><nav class="toc" aria-label="Sur cette page">
         <p class="eyebrow">Sur cette page</p><ul><li><a href="#find-genre">Ouvre le sélecteur de genre</a></li><li><a href="#choose-folk">Trouve Folk et lis la piste d’écriture</a></li><li><a href="#review-direction">Vérifie le champ Style avant de garder le genre</a></li><li><a href="#save-genre">Enregistre la chanson et vérifie le genre</a></li><li><a href="#exercise">Essaie avec tes propres mots</a></li></ul>
     </nav>
@@ -55,31 +59,31 @@
             <p class="step-purpose"><strong>Pourquoi c’est utile.</strong> En parcourant les genres, garde en tête le refrain sur la lumière sous le porche. Lequel te donne une idée pour le couplet qui ramène à ce refrain ?</p>
             <figure class="manual-shot" style="--shot-width: 1280px">
         <img src="/assets/manual-chapters/genre-search.png" width="1280" height="656" alt="La recherche « genre » affiche Genre &amp; mood dans la catégorie Song." loading="lazy" decoding="async">
-        <figcaption><span aria-hidden="true">La recherche « genre » affiche Genre &amp; mood dans la catégorie Song.</span> <a href="/assets/manual-chapters/genre-search.png">Ouvrir la capture en taille réelle <span aria-hidden="true">↗</span></a></figcaption></figure>
+        <figcaption><span aria-hidden="true">La recherche « genre » affiche Genre &amp; mood dans la catégorie Song.</span> <a href="/assets/manual-chapters/genre-search.png">Ouvrir la capture en taille réelle<span class="sr-only"> · La recherche « genre » affiche Genre &amp; mood dans la catégorie Song.</span></a></figcaption></figure>
             </section><section data-manual-step="choose-folk" aria-labelledby="choose-folk">
             <h2 id="choose-folk" tabindex="-1">Trouve Folk et lis la piste d’écriture</h2>
             <p class="chapter-action">Tape « folk » dans <strong lang="en">Search genre</strong>. Sélectionne <strong lang="en">Folk</strong> dans <strong lang="en">Choose genre</strong>. Lis la piste proposée sous la liste.</p>
             <p class="step-purpose"><strong>Pourquoi c’est utile.</strong> Pour le folk, l’application te propose de changer de scène à chaque couplet. Si l’image de la lumière sous le porche revient au refrain, que pourrait-il se passer au couplet suivant pour qu’elle prenne un autre sens ?</p>
             <figure class="manual-shot" style="--shot-width: 563px">
         <img src="/assets/manual-chapters/genre-choose-folk.png" width="563" height="573" alt="Folk est sélectionné. La piste d’écriture explique comment un vers répété peut prendre un nouveau sens d’un couplet à l’autre." loading="lazy" decoding="async">
-        <figcaption><span aria-hidden="true">Folk est sélectionné. La piste d’écriture explique comment un vers répété peut prendre un nouveau sens d’un couplet à l’autre.</span> <a href="/assets/manual-chapters/genre-choose-folk.png">Ouvrir la capture en taille réelle <span aria-hidden="true">↗</span></a></figcaption></figure>
+        <figcaption><span aria-hidden="true">Folk est sélectionné. La piste d’écriture explique comment un vers répété peut prendre un nouveau sens d’un couplet à l’autre.</span> <a href="/assets/manual-chapters/genre-choose-folk.png">Ouvrir la capture en taille réelle<span class="sr-only"> · Folk est sélectionné. La piste d’écriture explique comment un vers répété peut prendre un nouveau sens d’un couplet à l’autre.</span></a></figcaption></figure>
             </section><section data-manual-step="review-direction" aria-labelledby="review-direction">
             <h2 id="review-direction" tabindex="-1">Vérifie le champ Style avant de garder le genre</h2>
             <p class="chapter-action">Si tu veux aussi ajouter « folk » au champ <strong lang="en">Style</strong>, coche <strong lang="en">Add suggested words to Style</strong>. Choisis <strong lang="en">Preview direction</strong>. Compare <strong lang="en">Style before</strong> et <strong lang="en">Style after</strong>. Si le résultat te convient, choisis <strong lang="en">Keep direction</strong>.</p>
             <p class="step-purpose"><strong>Pourquoi c’est utile.</strong> L’aperçu montre que le champ de style, jusque-là vide, contiendra « folk ». Pour garder le genre uniquement dans la fiche de la chanson, laisse l’option de style décochée.</p>
             <figure class="manual-shot" style="--shot-width: 536px">
         <img src="/assets/manual-chapters/genre-review-direction.png" width="536" height="345" alt="L’aperçu montre que le champ de style vide contiendra « folk ». Le bouton Keep direction se trouve en dessous." loading="lazy" decoding="async">
-        <figcaption><span aria-hidden="true">L’aperçu montre que le champ de style vide contiendra « folk ». Le bouton Keep direction se trouve en dessous.</span> <a href="/assets/manual-chapters/genre-review-direction.png">Ouvrir la capture en taille réelle <span aria-hidden="true">↗</span></a></figcaption></figure>
+        <figcaption><span aria-hidden="true">L’aperçu montre que le champ de style vide contiendra « folk ». Le bouton Keep direction se trouve en dessous.</span> <a href="/assets/manual-chapters/genre-review-direction.png">Ouvrir la capture en taille réelle<span class="sr-only"> · L’aperçu montre que le champ de style vide contiendra « folk ». Le bouton Keep direction se trouve en dessous.</span></a></figcaption></figure>
             </section><section data-manual-step="save-genre" aria-labelledby="save-genre">
             <h2 id="save-genre" tabindex="-1">Enregistre la chanson et vérifie le genre</h2>
             <p class="chapter-action">Ferme <strong lang="en">Genre and mood</strong>. Choisis <strong lang="en">Save</strong> dans la barre du haut. Rouvre la chanson. Retourne dans <strong lang="en">Genre &amp; mood</strong> et vérifie le choix affiché dans <strong lang="en">Choose genre</strong>.</p>
             <p class="step-purpose"><strong>Pourquoi c’est utile.</strong> Quand tu reprendras le couplet, le choix Folk te rappellera de chercher une nouvelle scène. Tu retrouveras aussi les deux vers du refrain sur la lumière sous le porche, prêts à être chantés.</p>
             <figure class="manual-shot" style="--shot-width: 502px">
         <img src="/assets/manual-chapters/genre-saved.png" width="502" height="557" alt="Après la réouverture de la chanson, Choose genre affiche Folk et le champ de recherche du genre est vide." loading="lazy" decoding="async">
-        <figcaption><span aria-hidden="true">Après la réouverture de la chanson, Choose genre affiche Folk et le champ de recherche du genre est vide.</span> <a href="/assets/manual-chapters/genre-saved.png">Ouvrir la capture en taille réelle <span aria-hidden="true">↗</span></a></figcaption></figure>
+        <figcaption><span aria-hidden="true">Après la réouverture de la chanson, Choose genre affiche Folk et le champ de recherche du genre est vide.</span> <a href="/assets/manual-chapters/genre-saved.png">Ouvrir la capture en taille réelle<span class="sr-only"> · Après la réouverture de la chanson, Choose genre affiche Folk et le champ de recherche du genre est vide.</span></a></figcaption></figure>
             </section><section class="chapter-practice" aria-labelledby="exercise">
         <h2 id="exercise">Essaie avec tes propres mots</h2>
-        <p>Dis un vers dans le style que tu as choisi. Quel détail s’attendrait-on à entendre ? Change une image ou ta façon de dire le vers, puis reprends-le.</p><a class="section-link" href="/muse-atlas/fr/genres/">Explore les scènes par genre <span aria-hidden="true">↗</span></a></section><ul class="guide-adjacent"><li><a href="/manual/fr/interface/"><span>Guide précédent</span>Prends tes repères dans la fenêtre de la chanson <span aria-hidden="true">↗</span></a></li><li><a href="/manual/fr/rhyme/"><span>Guide suivant</span>Travailler la rime dans une strophe <span aria-hidden="true">↗</span></a></li></ul></div>
+        <p>Dis un vers dans le style que tu as choisi. Quel détail s’attendrait-on à entendre ? Change une image ou ta façon de dire le vers, puis reprends-le.</p><a class="section-link" href="/muse-atlas/fr/genres/">Explore les scènes par genre</a></section><ul class="guide-adjacent"><li><a href="/manual/fr/interface/"><span>Guide précédent:</span>Prends tes repères dans la fenêtre de la chanson</a></li><li><a href="/manual/fr/rhyme/"><span>Guide suivant:</span>Travailler la rime dans une strophe</a></li></ul></div>
                 </div></article></div>
     </main>
     <footer class="site-footer">
@@ -87,6 +91,8 @@
             <a class="brand" href="/muse-atlas/fr/"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>Muse Atlas</span></a>
             <nav aria-label="Navigation de pied de page">
                 <a href="/fr/">Signalspan</a>
+                <a href="/muse-atlas/fr/">Présentation</a>
+                <a href="/muse-atlas/fr/exercises/">Exercices</a>
                 <a href="/manual/fr/">Mode d’emploi</a>
                 <a href="/blog/" hreflang="en">Blog (en anglais)</a>
             </nav>

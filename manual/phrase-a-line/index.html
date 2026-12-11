@@ -2,10 +2,12 @@
 <html lang="en">
 <head>
     <meta charset="utf-8">
-    <meta name="color-scheme" content="dark">
+    <meta name="color-scheme" content="dark light">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="text-scale" content="scale">
-    <meta name="theme-color" content="#14120f">
+    <meta name="theme-color" content="#1a1524" media="(prefers-color-scheme: dark)">
+    <meta name="theme-color" content="#f4f2f7" media="(prefers-color-scheme: light)">
+    <link rel="expect" href="#page-title" blocking="render" media="(prefers-reduced-motion: no-preference)">
     <title>Place words against the beat · Muse Atlas</title>
     <meta name="description" content="Make a written plan for where a line starts, rests, and holds.">
     <link rel="canonical" href="https://signalspan.app/manual/phrase-a-line/">
@@ -22,7 +24,7 @@
     <link rel="alternate" hreflang="x-default" href="https://signalspan.app/manual/phrase-a-line/">
     <link rel="icon" type="image/png" href="/assets/favicon.png">
     <link rel="stylesheet" href="/styles.css">
-
+    <link rel="stylesheet" href="/identity.css">
     <link rel="stylesheet" href="/handbook.css">
 </head>
 <body>
@@ -30,11 +32,12 @@
     <header class="site-header">
         <div class="shell header-inner">
             <a class="brand" href="/muse-atlas/"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>Muse Atlas</span></a>
-            <nav class="product-navigation" aria-label="Main navigation"><a class="nav-link" href="/muse-atlas/">Overview</a><a class="nav-link" href="/muse-atlas/exercises/">Exercises</a><a class="nav-link is-active" href="/manual/" aria-current="location">Manual</a><a class="nav-link" href="/blog/">Blog</a></nav>
+            <nav aria-label="Main navigation"><a class="nav-link" href="/muse-atlas/">Overview</a><a class="nav-link" href="/muse-atlas/exercises/">Exercises</a><a class="nav-link is-active" href="/manual/">Manual</a><a class="nav-link" href="/blog/">Blog</a></nav>
         </div>
+
     </header>
-    <div class="product-context"><div class="shell"><strong>Manual</strong><span>Use this chapter alongside Muse Atlas on your Mac to learn the controls and try the steps on a draft.</span></div></div>
-    <main>
+    <main class="site-folio">
+
 
         <div class="shell article-shell manual-article">
             <div class="manual-toolbar">
@@ -46,7 +49,7 @@
                     <h1 id="page-title" tabindex="-1">Place words against the beat</h1>
                     <p class="deck">Use Phrasing to plan one line. Read or sing the example yourself to hear what changes when a word lands later.</p>
 
-                    <p class="manual-scope">The screenshots show the English interface in the December 3, 2026 preview build.</p>
+                    <p class="manual-scope">The screenshots show the Mac app in English.</p>
 
                 </header>
                 <div class="article-layout">
@@ -60,7 +63,7 @@
             <ol><li>In <strong>Write</strong>, enter “I left the heater on.” on its own line.</li><li>Open <strong>Search everything</strong>. Enter “Phrasing” and choose <strong>Go to Phrasing</strong>.</li><li>Use <strong>Line</strong> to choose “I left the heater on.”.</li><li>Under <strong>Meter and tempo</strong>, set the meter to 4/4 and set <strong>Bars</strong> to 1.</li><li>Under <strong>Pieces of the line</strong>, enter “I left ”, “the heater ”, and “on.” in separate rows. Keep the spaces after the first two pieces.</li></ol>
             <figure class="manual-shot" style="--shot-width: 2116px">
         <img src="/assets/manual-chapters/starting-phrasing-setup.png" width="2116" height="764" alt="Pieces of the line shows three rows. Meter and tempo shows four quarter notes per bar and one bar." loading="lazy" decoding="async">
-        <figcaption>“I left”, “the heater” and “on.” each have a row. Leave a space at the end of the first two pieces. <a href="/assets/manual-chapters/starting-phrasing-setup.png">Open full-size screenshot <span aria-hidden="true">↗</span></a></figcaption></figure>
+        <figcaption>“I left”, “the heater” and “on.” each have a row. Leave a space at the end of the first two pieces. <a href="/assets/manual-chapters/starting-phrasing-setup.png">Open full-size screenshot<span class="sr-only"> · Pieces of the line shows three rows. Meter and tempo shows four quarter notes per bar and one bar.</span></a></figcaption></figure>
             <p class="step-result">The three pieces must join to make the original line, with its spaces and full stop.</p><p class="step-purpose"><strong>Why it helps.</strong> Group the words as you would say them so each pause has a clear place.</p>
         </section><section aria-labelledby="place">
 
@@ -71,7 +74,7 @@
              alt="The Phrasing workspace shows a timing grid for the selected line." loading="lazy" decoding="async">
         <figcaption>
             Use the Phrasing grid to compare where the words start and how long they last.
-            <a href="/assets/manual/phrase-a-line.png">Open full-size screenshot <span aria-hidden="true">↗</span></a>
+            <a href="/assets/manual/phrase-a-line.png">Open full-size screenshot<span class="sr-only"> · The Phrasing workspace shows a timing grid for the selected line.</span></a>
         </figcaption>
     </figure>
             <p class="step-purpose"><strong>Why it helps.</strong> Read the line straight through, then with the pause, to hear if the last word starts to sound like a confession.</p>
@@ -83,13 +86,17 @@
         <img src="/assets/manual/phrase-a-line-plan.png" width="1440" height="900"
              alt="The phrase plan shows the three starts and durations, and the Keep in Verse button." loading="lazy" decoding="async">
         <figcaption>
-            Check the start and duration values before you choose Keep in Verse.
-            <a href="/assets/manual/phrase-a-line-plan.png">Open full-size screenshot <span aria-hidden="true">↗</span></a>
+            The timing plan shows all three pieces.
+            <a href="/assets/manual/phrase-a-line-plan.png">Open full-size screenshot<span class="sr-only"> · The phrase plan shows the three starts and durations, and the Keep in Verse button.</span></a>
         </figcaption>
     </figure>
             <p class="step-purpose"><strong>Why it helps.</strong> Use the plan at your next read-through to hear whether you still want to hold the last word.</p>
         </section>
-                        <ul class="guide-adjacent"><li><a href="/manual/rework-a-line/"><span>Previous guide</span>Rework one line <span aria-hidden="true">↗</span></a></li><li><a href="/manual/arrange-a-song/"><span>Next guide</span>Set the order of your song <span aria-hidden="true">↗</span></a></li></ul>
+                        <section class="almanac-block" id="written-timing" aria-labelledby="written-timing-title"><h2 id="written-timing-title">Where the words land</h2>
+<ul><li><strong>Phrasing.</strong> Place the exact words of a line on a grid of eighth notes. Mark emphasis and breath. Mark each piece Rising, Falling or Held.</li><li><strong>Reply in the gaps.</strong> Put a second voice only in the spaces the lead leaves open, so that the answer never talks over the line.</li></ul>
+<p>All of this is written timing. Nothing plays.</p>
+<p class="almanac-action"><a href="#place">Place a word on the grid</a>.</p></section>
+                        <ul class="guide-adjacent"><li><a href="/manual/rework-a-line/"><span>Previous guide:</span>Rework one line</a></li><li><a href="/manual/arrange-a-song/"><span>Next guide:</span>Set the order of your song</a></li></ul>
                     </div>
                 </div>
             </article>
@@ -100,6 +107,8 @@
             <a class="brand" href="/muse-atlas/"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>Muse Atlas</span></a>
             <nav aria-label="Footer navigation">
                 <a href="/">Signalspan</a>
+                <a href="/muse-atlas/">Overview</a>
+                <a href="/muse-atlas/exercises/">Exercises</a>
                 <a href="/manual/">Manual</a>
                 <a href="/blog/">Blog</a>
             </nav>

@@ -2,10 +2,12 @@
 <html lang="es">
 <head>
     <meta charset="utf-8">
-    <meta name="color-scheme" content="dark">
+    <meta name="color-scheme" content="dark light">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="text-scale" content="scale">
-    <meta name="theme-color" content="#14120f">
+    <meta name="theme-color" content="#1a1524" media="(prefers-color-scheme: dark)">
+    <meta name="theme-color" content="#f4f2f7" media="(prefers-color-scheme: light)">
+    <link rel="expect" href="#page-title" blocking="render" media="(prefers-reduced-motion: no-preference)">
     <title>Ordena las secciones de tu canción · Muse Atlas</title>
     <meta name="description" content="Comprueba el orden de las secciones. Prueba a repetir un estribillo después de una estrofa.">
     <link rel="canonical" href="https://signalspan.app/manual/es/arrange-a-song/">
@@ -22,7 +24,7 @@
     <link rel="alternate" hreflang="x-default" href="https://signalspan.app/manual/arrange-a-song/">
     <link rel="icon" type="image/png" href="/assets/favicon.png">
     <link rel="stylesheet" href="/styles.css">
-
+    <link rel="stylesheet" href="/identity.css">
     <link rel="stylesheet" href="/handbook.css">
 </head>
 <body>
@@ -30,11 +32,12 @@
     <header class="site-header">
         <div class="shell header-inner">
             <a class="brand" href="/muse-atlas/es/"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>Muse Atlas</span></a>
-            <nav class="product-navigation" aria-label="Navegación principal"><a class="nav-link" href="/muse-atlas/es/">Presentación</a><a class="nav-link" href="/muse-atlas/es/exercises/">Ejercicios</a><a class="nav-link is-active" href="/manual/es/" aria-current="location">Manual</a><a class="nav-link" href="/blog/" hreflang="en">Blog (en inglés)</a></nav>
+            <nav aria-label="Navegación principal"><a class="nav-link" href="/muse-atlas/es/">Inicio</a><a class="nav-link" href="/muse-atlas/es/exercises/">Ejercicios</a><a class="nav-link is-active" href="/manual/es/">Manual de uso</a><a class="nav-link" href="/blog/" hreflang="en">Blog (en inglés)</a></nav>
         </div>
+
     </header>
-    <div class="product-context"><div class="shell"><strong>Manual</strong><span>Lee este capítulo con Muse Atlas abierto en tu Mac para conocer los controles y seguir los pasos con un borrador.</span></div></div>
-    <main>
+    <main class="site-folio">
+
 
         <div class="shell article-shell manual-article">
             <div class="manual-toolbar">
@@ -47,7 +50,7 @@
                     <p class="deck">Usa un borrador con dos estrofas y un estribillo. Una estrofa puede hacer avanzar la historia. Un estribillo puede devolver al público a la idea central.</p>
 
                     <p class="manual-scope">Las capturas muestran la interfaz en inglés de la versión preliminar del 3 de diciembre de 2026.</p>
-                    <p class="translation-note">Traducción preliminar, pendiente de revisión humana.</p>
+                    <p class="translation-note">Traducción preliminar, pendiente de revisión humana. (vista previa)</p>
                 </header>
                 <div class="article-layout">
                     <nav class="toc" aria-label="En esta página">
@@ -63,7 +66,7 @@
              alt="El cuadro Song order compara el orden actual con una propuesta que empieza por el estribillo." loading="lazy" decoding="async">
         <figcaption>
             La opción Chorus first coloca el estribillo al principio del orden propuesto.
-            <a href="/assets/manual/arrange-a-song.png">Abrir la captura a tamaño completo <span aria-hidden="true">↗</span></a>
+            <a href="/assets/manual/arrange-a-song.png">Abrir la captura a tamaño completo<span class="sr-only"> · El cuadro Song order compara el orden actual con una propuesta que empieza por el estribillo.</span></a>
         </figcaption>
     </figure>
             <p class="step-purpose"><strong>Por qué te ayuda.</strong> Lee primero el estribillo y pregúntate qué esperas ahora que explique la estrofa.</p>
@@ -76,7 +79,7 @@
              alt="El orden propuesto añade una repetición vinculada del estribillo después de la segunda estrofa y muestra las opciones de repetición." loading="lazy" decoding="async">
         <figcaption>
             La repetición vinculada aparece después de la segunda estrofa. El estribillo original ya sigue a la primera estrofa.
-            <a href="/assets/manual/arrange-a-song-repeat.png">Abrir la captura a tamaño completo <span aria-hidden="true">↗</span></a>
+            <a href="/assets/manual/arrange-a-song-repeat.png">Abrir la captura a tamaño completo<span class="sr-only"> · El orden propuesto añade una repetición vinculada del estribillo después de la segunda estrofa y muestra las opciones de repetición.</span></a>
         </figcaption>
     </figure>
             <p class="step-result">Una repetición vinculada usa las palabras y las indicaciones del estribillo original. Edita ese estribillo para actualizar sus repeticiones.</p><p class="step-purpose"><strong>Por qué te ayuda.</strong> Lee el estribillo después de la segunda estrofa y escucha qué palabras tienen más peso esta vez.</p>
@@ -86,10 +89,11 @@
             <ol><li>Vuelve a leer el orden propuesto y pulsa <strong lang="en">Keep order</strong>.</li><li>Comprueba que aparezca <strong lang="en">Kept new order</strong>.</li><li>Pulsa <strong lang="en">Close Song order</strong> y luego <strong lang="en">Save</strong>.</li></ol>
             <figure class="manual-shot" style="--shot-width: 964px">
         <img src="/assets/manual-chapters/starting-arrangement-kept.png" width="964" height="594" alt="Current song order enumera Verse, Chorus, Verse 2 y una repetición vinculada de Chorus. Aparece «Kept new order»." loading="lazy" decoding="async">
-        <figcaption>El estribillo vinculado aparece después de Verse 2 en Current song order. Cierra la ventana y guarda la canción. <a href="/assets/manual-chapters/starting-arrangement-kept.png">Abrir la captura a tamaño completo <span aria-hidden="true">↗</span></a></figcaption></figure>
+        <figcaption>El estribillo vinculado aparece después de Verse 2 en Current song order. Cierra la ventana y guarda la canción. <a href="/assets/manual-chapters/starting-arrangement-kept.png">Abrir la captura a tamaño completo<span class="sr-only"> · Current song order enumera Verse, Chorus, Verse 2 y una repetición vinculada de Chorus. Aparece «Kept new order».</span></a></figcaption></figure>
             <p class="step-result">Al exportar la canción completa, comprueba que la vista previa incluya las repeticiones vinculadas que conservaste.</p><p class="step-purpose"><strong>Por qué te ayuda.</strong> Elige el orden que le dé a la canción el final que quieres que recuerde quien la escuche.</p>
         </section>
-                        <ul class="guide-adjacent"><li><a href="/manual/es/phrase-a-line/"><span>Guía anterior</span>Coloca las palabras sobre el pulso <span aria-hidden="true">↗</span></a></li><li><a href="/manual/es/export-a-song/"><span>Guía siguiente</span>Exporta una canción <span aria-hidden="true">↗</span></a></li></ul>
+
+                        <ul class="guide-adjacent"><li><a href="/manual/es/phrase-a-line/"><span>Guía anterior:</span>Coloca las palabras sobre el pulso</a></li><li><a href="/manual/es/export-a-song/"><span>Guía siguiente:</span>Exporta una canción</a></li></ul>
                     </div>
                 </div>
             </article>
@@ -100,6 +104,8 @@
             <a class="brand" href="/muse-atlas/es/"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>Muse Atlas</span></a>
             <nav aria-label="Navegación del pie de página">
                 <a href="/es/">Signalspan</a>
+                <a href="/muse-atlas/es/">Inicio</a>
+                <a href="/muse-atlas/es/exercises/">Ejercicios</a>
                 <a href="/manual/es/">Manual de uso</a>
                 <a href="/blog/" hreflang="en">Blog (en inglés)</a>
             </nav>

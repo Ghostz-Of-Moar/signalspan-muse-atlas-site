@@ -2,10 +2,12 @@
 <html lang="es">
 <head>
     <meta charset="utf-8">
-    <meta name="color-scheme" content="dark">
+    <meta name="color-scheme" content="dark light">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="text-scale" content="scale">
-    <meta name="theme-color" content="#14120f">
+    <meta name="theme-color" content="#1a1524" media="(prefers-color-scheme: dark)">
+    <meta name="theme-color" content="#f4f2f7" media="(prefers-color-scheme: light)">
+    <link rel="expect" href="#page-title" blocking="render" media="(prefers-reduced-motion: no-preference)">
     <title>Manual de uso · Muse Atlas</title>
     <meta name="description" content="Abre Muse Atlas en tu Mac y empieza con un verso. Sigue una guía breve para escribir tu primer borrador o ve directamente a la herramienta que quieras usar.">
     <link rel="canonical" href="https://signalspan.app/manual/es/">
@@ -22,7 +24,7 @@
     <link rel="alternate" hreflang="x-default" href="https://signalspan.app/manual/">
     <link rel="icon" type="image/png" href="/assets/favicon.png">
     <link rel="stylesheet" href="/styles.css">
-
+    <link rel="stylesheet" href="/identity.css">
     <link rel="stylesheet" href="/handbook.css">
 </head>
 <body>
@@ -30,58 +32,60 @@
     <header class="site-header">
         <div class="shell header-inner">
             <a class="brand" href="/muse-atlas/es/"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>Muse Atlas</span></a>
-            <nav class="product-navigation" aria-label="Navegación principal"><a class="nav-link" href="/muse-atlas/es/">Presentación</a><a class="nav-link" href="/muse-atlas/es/exercises/">Ejercicios</a><a class="nav-link is-active" href="/manual/es/" aria-current="page">Manual</a><a class="nav-link" href="/blog/" hreflang="en">Blog (en inglés)</a></nav>
+            <nav aria-label="Navegación principal"><a class="nav-link" href="/muse-atlas/es/">Inicio</a><a class="nav-link" href="/muse-atlas/es/exercises/">Ejercicios</a><a class="nav-link is-active" href="/manual/es/" aria-current="page">Manual de uso</a><a class="nav-link" href="/blog/" hreflang="en">Blog (en inglés)</a></nav>
         </div>
+
     </header>
-    <div class="product-context"><div class="shell"><strong>Manual</strong><span>Abre Muse Atlas en tu Mac y elige una guía para tu primer borrador o para la herramienta que quieras aprender a usar.</span></div></div>
-    <main>
+    <main class="site-folio">
+
 
         <header class="shell index-head manual-index" data-manual-index aria-labelledby="page-title">
             <nav class="language-nav" aria-label="Idioma del manual"><ul><li><a href="/manual/" lang="en" hreflang="en">English</a></li><li><a href="/manual/es/" lang="es" hreflang="es" aria-current="page">Español</a></li><li><a href="/manual/fr/" lang="fr" hreflang="fr">Français</a></li></ul></nav>
             <p class="eyebrow">Almanaque de la canción</p>
             <h1 id="page-title" tabindex="-1">Manual de uso</h1>
             <p class="deck">Abre Muse Atlas en tu Mac y empieza con un verso. Sigue una guía breve para escribir tu primer borrador o ve directamente a la herramienta que quieras usar.</p>
-            <p class="translation-note">Traducción preliminar, pendiente de revisión humana.</p>
+            <p class="translation-note">Traducción preliminar, pendiente de revisión humana. (vista previa)</p>
             <nav class="manual-jumps" aria-label="En esta página">
                 <a href="#getting-started">Primeros pasos</a>
-                <a href="#chapters">Capítulos</a><a href="/manual/tutorials/" hreflang="en">50 tutoriales ilustrados (en inglés)</a></nav></header>
+                <a href="#chapters">Capítulos</a>
+                <a href="/manual/tutorials/" hreflang="en">Tutoriales ilustrados (en inglés)</a></nav></header>
         <div class="shell manual-contents">
           <section class="manual-group manual-first-guides" id="getting-started" aria-labelledby="start-heading">
             <span class="anchor-alias" id="choose-path" aria-hidden="true"></span>
             <h2 id="start-heading">Primeros pasos</h2>
             <ul class="guide-grid"><li class="guide-card">
     <a href="/manual/es/first-draft/">
-        <h3>Escribe y guarda tu primer borrador <span aria-hidden="true">↗</span></h3>
+        <h3>Escribe y guarda tu primer borrador</h3>
         <p>Escribe dos líneas. Ponle un título al borrador y guárdalo.</p>
     </a>
 </li><li class="guide-card">
     <a href="/manual/es/rework-a-line/">
-        <h3>Revisa una línea <span aria-hidden="true">↗</span></h3>
+        <h3>Revisa una línea</h3>
         <p>Compara una propuesta de revisión con tu línea original antes de aceptarla.</p>
     </a>
 </li><li class="guide-card">
     <a href="/manual/es/phrase-a-line/">
-        <h3>Coloca las palabras sobre el pulso <span aria-hidden="true">↗</span></h3>
+        <h3>Coloca las palabras sobre el pulso</h3>
         <p>Anota dónde empieza la línea, dónde hay una pausa y qué palabras se alargan.</p>
     </a>
 </li><li class="guide-card">
     <a href="/manual/es/arrange-a-song/">
-        <h3>Ordena las secciones de tu canción <span aria-hidden="true">↗</span></h3>
+        <h3>Ordena las secciones de tu canción</h3>
         <p>Comprueba el orden de las secciones. Prueba a repetir un estribillo después de una estrofa.</p>
     </a>
 </li><li class="guide-card">
     <a href="/manual/es/export-a-song/">
-        <h3>Exporta una canción <span aria-hidden="true">↗</span></h3>
+        <h3>Exporta una canción</h3>
         <p>Comprueba la letra y las indicaciones. Copia los campos que quieras compartir.</p>
     </a>
 </li><li class="guide-card">
     <a href="/manual/es/poem-refrain/">
-        <h3>Escribe un estribillo que cambie de sentido <span aria-hidden="true">↗</span></h3>
+        <h3>Escribe un estribillo que cambie de sentido</h3>
         <p>Repite un verso al principio y al final de un poema breve. Cambia una imagen entre las dos apariciones y observa cómo cambia el sentido.</p>
     </a>
 </li><li class="guide-card">
     <a href="/manual/es/collect-words/">
-        <h3>Prueba tres verbos y guarda un verso <span aria-hidden="true">↗</span></h3>
+        <h3>Prueba tres verbos y guarda un verso</h3>
         <p>Escribe tres versiones de una imagen. Guarda el verso que quieras conservar con una nota que explique por qué lo elegiste.</p>
     </a>
 </li></ul></section>
@@ -89,26 +93,26 @@
             <h2 id="chapters-heading">Capítulos</h2>
             <ul class="chapter-cards" role="list"><li><a class="chapter-card" href="/manual/es/interface/">
             <div class="chapter-card-preview"><img src="/assets/manual-chapters/interface-write-workspace.png" width="1280" height="850" alt="" loading="lazy" decoding="async"></div>
-            <div class="chapter-card-copy"><h3>Interfaz <span aria-hidden="true">↗</span></h3>
+            <div class="chapter-card-copy"><h3>Interfaz</h3>
             <p>Encuentra tus versos en Write, sitúalos en el mapa de la canción y abre la hoja de la letra.</p></div></a></li><li><a class="chapter-card" href="/manual/es/genre-selection/">
             <div class="chapter-card-preview"><img src="/assets/manual-chapters/genre-search.png" width="1280" height="656" alt="" loading="lazy" decoding="async"></div>
-            <div class="chapter-card-copy"><h3>Selección de género <span aria-hidden="true">↗</span></h3>
+            <div class="chapter-card-copy"><h3>Selección de género</h3>
             <p>Prueba un género como punto de partida y decide si quieres guardar su sugerencia de estilo con la canción.</p></div></a></li><li><a class="chapter-card" href="/manual/es/rhyme/">
             <div class="chapter-card-preview"><img src="/assets/identity/rhyme-map-verse.png" width="1488" height="587" alt="" loading="lazy" decoding="async"></div>
-            <div class="chapter-card-copy"><h3>Rima <span aria-hidden="true">↗</span></h3>
+            <div class="chapter-card-copy"><h3>Rima</h3>
             <p>Elige entre 108 métodos según lo que quieras cambiar en tu estrofa. Compara un borrador con el ejemplo de la ficha de Muse Atlas.</p></div></a></li><li><a class="chapter-card" href="/manual/es/flowcharts/">
             <div class="chapter-card-preview"><img src="/assets/identity/entry-song-map.png" width="700" height="1125" alt="" loading="lazy" decoding="async"></div>
-            <div class="chapter-card-copy"><h3>Diagramas de flujo <span aria-hidden="true">↗</span></h3>
+            <div class="chapter-card-copy"><h3>Diagramas de flujo</h3>
             <p>Prueba dos maneras de ordenar los mismos cuatro versos en un dúo. Escucha qué cambia cuando una voz tiene que esperar.</p></div></a></li><li><a class="chapter-card" href="/manual/es/chants/">
             <div class="chapter-card-preview"><img src="/assets/identity/builder-chant-sounds.png" width="542" height="209" alt="" loading="lazy" decoding="async"></div>
-            <div class="chapter-card-copy"><h3>Cantos <span aria-hidden="true">↗</span></h3>
+            <div class="chapter-card-copy"><h3>Cantos</h3>
             <p>Convierte un verso en un canto escrito. Conserva una vocal o una palabra entera y dale el eco a una segunda voz.</p></div></a></li><li><a class="chapter-card" href="/manual/es/libraries/">
             <div class="chapter-card-preview"><img src="/assets/identity/entry-sonnet-source.png" width="1054" height="109" alt="" loading="lazy" decoding="async"></div>
-            <div class="chapter-card-copy"><h3>Bibliotecas <span aria-hidden="true">↗</span></h3>
-            <p>Busca una escena en un libro o un dicho. Prueba una lección sobre estribillos o una secuencia de acordes para darle otro final a un verso.</p></div></a></li><li><a class="chapter-card" href="/manual/es/ar/">
+            <div class="chapter-card-copy"><h3>Bibliotecas</h3>
+            <p>Busca una escena en un libro. Prueba una lección sobre estribillos si un verso necesita otro final.</p></div></a></li><li><a class="chapter-card" href="/manual/es/ar/">
             <div class="chapter-card-preview"><img src="/assets/manual-chapters/ar-original-listening-note.png" width="1432" height="876" alt="" loading="lazy" decoding="async"></div>
-            <div class="chapter-card-copy"><h3>Sesiones de A&amp;R <span aria-hidden="true">↗</span></h3>
-            <p>Rescata un verso de una maqueta, encarga una estrofa, prepara una remezcla o empieza otra canción. Practica con 25 decisiones de sello.</p></div></a></li></ul></section>
+            <div class="chapter-card-copy"><h3>Sesiones de A&amp;R</h3>
+            <p>Compara dos finales de estribillo con el artista y el sello. Copia la letra elegida y la indicación vocal para el ensayo.</p></div></a></li></ul></section>
         </div>
     </main>
     <footer class="site-footer">
@@ -116,6 +120,8 @@
             <a class="brand" href="/muse-atlas/es/"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>Muse Atlas</span></a>
             <nav aria-label="Navegación del pie de página">
                 <a href="/es/">Signalspan</a>
+                <a href="/muse-atlas/es/">Inicio</a>
+                <a href="/muse-atlas/es/exercises/">Ejercicios</a>
                 <a href="/manual/es/">Manual de uso</a>
                 <a href="/blog/" hreflang="en">Blog (en inglés)</a>
             </nav>

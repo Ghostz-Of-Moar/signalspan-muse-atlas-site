@@ -56,7 +56,9 @@
         const v=opts[f.key]??(typeof f.default==='function'?f.default(ctx):f.default);
         if(f.type==='number') {
           cfg[f.key]=Number(v);
-          if(v==='' || !Number.isInteger(cfg[f.key]) || cfg[f.key]<f.min || cfg[f.key]>f.max) return fail(invalid);
+          if(v==='' || !Number.isInteger(cfg[f.key]) || cfg[f.key]<f.min || cfg[f.key]>f.max) {
+            return {error:invalid, invalidField:f.key};
+          }
         } else if(f.type==='select') {
           if(!f.options.some(o=>o.value===v)) return fail(invalid);
           cfg[f.key]=v;
@@ -75,10 +77,10 @@
       return out;
     }};
   }
-  const tick = words("Target tick (24 per beat)","Tick de destino (24 por pulso)","Position cible (24 unités par temps)");
+  const tick = words("Target position (beats from start)","Tick de destino (24 por pulso)","Position cible (24 unités par temps)");
   const strength = number("strength",words("Timing strength (%)","Intensidad del ajuste (%)","Intensité du réglage (%)"),100,0,100);
   function timingDetail(ctx, fresh, reused) {return hasPrior(ctx)?reused:fresh;}
-  const standardGrid = words("Fresh A grid: one word per beat, held for 8 ticks.","Cuadrícula nueva de A: una palabra por pulso, de 8 ticks cada una.","Nouvelle grille A : un mot par temps, tenu pendant 8 unités.");
+  const standardGrid = words("Fresh A grid: one word per beat, held for a third of a beat.","Cuadrícula nueva de A: una palabra por pulso, de 8 ticks cada una.","Nouvelle grille A : un mot par temps, tenu pendant 8 unités.");
   const reusedGrid = words("Used the written timing from the preceding step.","Se usaron los tiempos escritos del paso anterior.","Les positions écrites proviennent de l’étape précédente.");
   register(7,words("Move the final entrance while keeping the first one fixed. A fresh line starts with one word per beat.","Mueve la última entrada sin mover la primera. Un verso nuevo empieza con una palabra por pulso.","Déplace la dernière entrée en gardant la première en place. Un vers neuf commence avec un mot par temps."),[
     number("landingTick",tick,ctx=>{
@@ -110,10 +112,10 @@
       }
       times.set(ss[right.i],right.at);
     }
-    return result(ctx.a,es.map(e=>({...e,startTick:times.get(e.startTick)})),timingDetail(ctx,words("Fresh grid: one word every 24 ticks, each held for 24 ticks.","Cuadrícula nueva: cada palabra entra cada 24 ticks y dura 24 ticks.","Nouvelle grille : un mot toutes les 24 unités, tenu pendant 24 unités."),reusedGrid),ctx.aWitnesses,false);
+    return result(ctx.a,es.map(e=>({...e,startTick:times.get(e.startTick)})),timingDetail(ctx,words("Fresh grid: one word per beat, each held for one beat.","Cuadrícula nueva: cada palabra entra cada 24 ticks y dura 24 ticks.","Nouvelle grille : un mot toutes les 24 unités, tenu pendant 24 unités."),reusedGrid),ctx.aWitnesses,false);
   });
   register(13,words("Give A the push and pull of a written B pattern. Set how early or late alternate B words begin.","Dale a A el vaivén de un patrón escrito para B. Adelanta o retrasa las palabras alternas de B.","Donne à A les avances et retards d’un motif écrit pour B. Décale un mot de B sur deux."),[
-    number("offbeat",words("Delay alternate B words (negative = early), ticks","Retraso en palabras alternas de B (negativo = adelanto), en ticks","Décalage d’un mot sur deux de B (négatif = avance), en unités"),6,-12,12),strength
+    number("offbeat",words("Delay every other B word (beats, negative = early)","Retraso en palabras alternas de B (negativo = adelanto), en ticks","Décalage d’un mot sur deux de B (négatif = avance), en unités"),6,-12,12),strength
   ],(ctx,o)=>{
     const es=base(ctx);if(!single(es))return fail(voiceError);
     if(!ctx.b.length)return fail(invalid);
@@ -160,10 +162,10 @@
       }
       i=j;
     }
-    return result(ctx.b,out,timingDetail(ctx,words("A uses a new one-beat grid. Each original word lasts 8 ticks.","A usa una cuadrícula nueva de un pulso por palabra. Cada palabra original dura 8 ticks.","A utilise une nouvelle grille d’un temps par mot. Chaque mot d’origine dure 8 unités."),reusedGrid),ctx.bWitnesses);
+    return result(ctx.b,out,timingDetail(ctx,words("A uses a new one-beat grid. Each original word lasts a third of a beat.","A usa una cuadrícula nueva de un pulso por palabra. Cada palabra original dura 8 ticks.","A utilise une nouvelle grille d’un temps par mot. Chaque mot d’origine dure 8 unités."),reusedGrid),ctx.bWitnesses);
   });
-  register(15,words("Fit B between A’s entries. Each reply takes the duration you choose. A fresh line leaves sixteen ticks of silence per beat.","Encaja B entre las entradas de A. Elige cuánto dura cada respuesta. Un verso nuevo deja dieciséis ticks de silencio por pulso.","Place B entre les entrées de A. Choisis la durée de chaque réponse. Un vers neuf laisse seize unités de silence par temps."),[
-    number("replyDurationTicks",words("Reply length in ticks","Duración de la respuesta en ticks","Durée de la réponse en unités"),ctx=>Math.min(1536,Math.max(12,ctx.b.length)),1,1536),
+  register(15,words("Fit B between A’s entries. Each reply takes the duration you choose. A fresh line leaves two thirds of each beat open.","Encaja B entre las entradas de A. Elige cuánto dura cada respuesta. Un verso nuevo deja dieciséis ticks de silencio por pulso.","Place B entre les entrées de A. Choisis la durée de chaque réponse. Un vers neuf laisse seize unités de silence par temps."),[
+    number("replyDurationTicks",words("Reply length (beats)","Duración de la respuesta en ticks","Durée de la réponse en unités"),ctx=>Math.min(1536,Math.max(12,ctx.b.length)),1,1536),
     number("maxReplies",words("Maximum replies","Máximo de respuestas","Nombre maximal de réponses"),2,1,16),
     select("slotPattern",words("Which gaps to use","Qué huecos usar","Quels silences utiliser"),'first',[
       ['first','First available gaps','Primeros huecos disponibles','Premiers silences disponibles'],
@@ -171,7 +173,7 @@
   ],(ctx,o)=>{
     const es=base(ctx);if(!single(es))return fail(voiceError);
     if(ctx.bWitnesses.some(ref=>ref.locked))return fail(lockedError);
-    const n=ctx.b.length;if(!n||o.replyDurationTicks<n)return fail(words("Give each reply at least one tick per word in B.","Asigna al menos un tick a cada palabra de B en la respuesta.","Prévois au moins une unité par mot de B dans la réponse."));
+    const n=ctx.b.length;if(!n||o.replyDurationTicks<n)return fail(words("Give each word in the reply more room.","Asigna al menos un tick a cada palabra de B en la respuesta.","Prévois au moins une unité par mot de B dans la réponse."));
     const intervals=[];
     for(const e of byTime(es)){
       const last=intervals.at(-1);
@@ -211,7 +213,7 @@
     }
     const outA=move(aa),outB=move(bb);if(!outA||!outB)return fail(conflict);
     if(outB.some((e,i)=>ctx.bWitnesses[e.tokenIndex].locked && e.startTick!==bb[i].startTick))return fail(lockedError);
-    const d=timingDetail(ctx,standardGrid,reusedGrid).map((s,i)=>s+' '+words("B uses a new one-beat grid with 8-tick words.","B usa una cuadrícula nueva de un pulso, con palabras de 8 ticks.","B utilise une nouvelle grille d’un temps, avec des mots de 8 unités.")[i]);
+    const d=timingDetail(ctx,standardGrid,reusedGrid).map((s,i)=>s+' '+words("B uses a one-beat grid and holds each word for a third of a beat.","B usa una cuadrícula nueva de un pulso, con palabras de 8 ticks.","B utilise une nouvelle grille d’un temps, avec des mots de 8 unités.")[i]);
     return result([...ctx.a,...ctx.b],[...outA,...outB.map(e=>({...e,tokenIndex:e.tokenIndex+ctx.a.length}))],d,[...ctx.aWitnesses,...ctx.bWitnesses]);
   });
   register(17,words("Choose a word and write the tick of its chord change. Shift the phrase to put that word on the chord.","Elige una palabra y escribe el tick del cambio de acorde. Desplaza la frase para que esa palabra caiga en el acorde.","Choisis un mot et la position écrite du changement d’accord. Décale la phrase pour que ce mot tombe sur l’accord."),[

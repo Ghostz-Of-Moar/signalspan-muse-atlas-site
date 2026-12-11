@@ -1,5 +1,4 @@
 .ar-session {
-    --take-b: #acd3bc;
     margin-block: 1rem 4rem;
 }
 .ar-heading {
@@ -42,7 +41,7 @@
     min-block-size: 3.5rem; margin-top: .35rem; border: 1px solid #8b8073; border-radius: .35rem;
     padding: .75rem .9rem; font: inherit; line-height: 1.55; color: var(--text); background: var(--background);
 }
-.ar-session textarea::selection { color: var(--ink); background: var(--accent); }
+.ar-session textarea::selection { color: var(--page); background: var(--accent); }
 .ar-session textarea::placeholder { color: var(--muted); opacity: .84; }
 .ar-session textarea:focus-visible, .ar-session button:focus-visible, .ar-option input:focus-visible {
     outline: 3px solid var(--accent-hover); outline-offset: 3px;
@@ -77,9 +76,6 @@
 }
 @media (min-width: 36em) { .ar-readings { grid-template-columns: repeat(2, minmax(0,1fr)); } }
 @media (min-width: 54em) { .ar-step { grid-template-columns: minmax(0, .9fr) minmax(0,1.1fr); } }
-@media (prefers-reduced-motion: no-preference) {
-    .ar-action, .ar-option, .ar-session textarea { transition: border-color .14s, background-color .14s, color .14s; }
-}
 
 #ar-builder { margin-block: 1rem 2rem; border-top: 1px solid var(--take-b); }
 .ar-builder-heading { max-width: 70ch; padding-block: 2.25rem 1.25rem; }
@@ -96,7 +92,6 @@
     display: block; box-sizing: border-box; width: 100%; min-width: 0; max-width: 100%;
     margin-top: .35rem; min-height: 2.75rem; border: 1px solid #8b8073; border-radius: .35rem;
     padding: .55rem .65rem; font: inherit; color: var(--text); background-color: var(--background);
-    color-scheme: dark;
 }
 #ar-builder :is(select,input,a,summary):focus-visible { outline: 3px solid var(--accent-hover); outline-offset: 3px; }
 .ar-worked-detail { margin-block: .65rem 1rem; font-size: .95rem; }
@@ -129,6 +124,7 @@
     font-variant-numeric: tabular-nums;
 }
 #ar-builder .ar-gallery-track {
+    position: relative;
     display: grid;
     grid-auto-flow: column;
     grid-auto-columns: 100%;
@@ -137,7 +133,7 @@
     overflow-x: auto;
     overscroll-behavior-x: contain;
     scroll-snap-type: x mandatory;
-    scroll-behavior: auto;
+
     scrollbar-color: var(--muted) var(--panel);
 }
 #ar-builder .ar-gallery-track:focus-visible {

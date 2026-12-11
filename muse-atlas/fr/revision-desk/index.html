@@ -2,10 +2,12 @@
 <html lang="fr">
 <head>
     <meta charset="utf-8">
-    <meta name="color-scheme" content="dark">
+    <meta name="color-scheme" content="dark light">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="text-scale" content="scale">
-    <meta name="theme-color" content="#14120f">
+    <meta name="theme-color" content="#1a1524" media="(prefers-color-scheme: dark)">
+    <meta name="theme-color" content="#f4f2f7" media="(prefers-color-scheme: light)">
+    <link rel="expect" href="#page-title" blocking="render" media="(prefers-reduced-motion: no-preference)">
     <title>La table de révision · Muse Atlas</title>
     <meta name="description" content="Essaie trois gestes de réécriture dans Muse Atlas. Modifie un refrain lié, change une image dans un poème et retrouve une indication de répétition.">
     <link rel="canonical" href="https://signalspan.app/muse-atlas/fr/revision-desk/">
@@ -32,11 +34,12 @@
     <header class="site-header">
         <div class="shell header-inner">
             <a class="brand" href="/muse-atlas/fr/"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>Muse Atlas</span></a>
-            <nav class="product-navigation" aria-label="Navigation principale"><a class="nav-link" href="/muse-atlas/fr/">Présentation</a><a class="nav-link is-active" href="/muse-atlas/fr/exercises/" aria-current="location">Exercices</a><a class="nav-link" href="/manual/fr/">Manuel</a><a class="nav-link" href="/blog/" hreflang="en">Blog (en anglais)</a></nav>
+            <nav aria-label="Navigation principale"><a class="nav-link is-active" href="/muse-atlas/fr/">Présentation</a><a class="nav-link" href="/muse-atlas/fr/exercises/">Exercices</a><a class="nav-link" href="/manual/fr/">Mode d’emploi</a><a class="nav-link" href="/blog/" hreflang="en">Blog (en anglais)</a></nav>
         </div>
+
     </header>
-    <div class="product-context"><div class="shell"><strong>Exercices</strong><span>Réécris un refrain, change une image avant le retour d’un vers ou reprends une note de répétition dans ton navigateur.</span></div></div>
-    <main>
+    <main class="site-folio">
+        <p class="translation-note">Traduction provisoire, en attente d’une relecture humaine. (version préliminaire)</p>
 <section class="shell index-head identity-head desk-head" aria-labelledby="page-title">
         <nav class="language-nav" aria-label="Langue de la page"><ul><li><a href="/muse-atlas/revision-desk/" lang="en" hreflang="en">English</a></li><li><a href="/muse-atlas/es/revision-desk/" lang="es" hreflang="es">Español</a></li><li><a href="/muse-atlas/fr/revision-desk/" lang="fr" hreflang="fr" aria-current="page">Français</a></li></ul></nav><h1 id="page-title" tabindex="-1">La table de révision</h1>
         <p class="deck">Tu tiens à un vers. Quel sens prendra-t-il à son retour ? Relis-le après un autre couplet, après le passage du dernier bus ou après une demande de silence en répétition.</p>
@@ -62,18 +65,19 @@
         <p data-reading-note>« Te ramener chez toi » peut s’entendre comme la promesse d’aller chercher quelqu’un.</p></div><div data-sheet><h3 data-static-label>Te guider</h3>
         <dl class="desk-song"><div><dt>Couplet</dt><dd>À l’aube, on essaie la cloche</dd></div><div><dt>Refrain</dt><dd data-linked-line>On sonne la cloche pour te guider sur le chemin du retour</dd></div><div><dt>Deuxième couplet</dt><dd>Un train quitte lentement la gare</dd></div><div><dt>Reprise liée</dt><dd data-linked-line>On sonne la cloche pour te guider sur le chemin du retour</dd></div></dl>
         <p data-reading-note>Une fois le train passé, la cloche du refrain peut servir de repère à quelqu’un qui est encore loin.</p></div>
+        <p class="sr-only" role="status" data-chorus-status></p>
         </div><div class="app-walk" data-walk="desk-chorus">
         <strong class="app-walk-title">Dans Muse Atlas</strong>
         <p class="craft-purpose">Avec des reprises liées, ta modification se retrouve à chaque retour du refrain et la promesse garde le même sens.</p><ol><li>Pars de deux couplets et d’un refrain. Dans <span lang="en">Arrange</span>, ouvre <span lang="en">Song order</span>, choisis <span lang="en">Preview another order</span>, puis sélectionne <span lang="en">Verse–chorus</span>.</li><li>Ouvre <span lang="en">Linked chorus or refrain repeats</span>. Choisis <span lang="en">Add linked repeat</span>. Sélectionne ton refrain dans <span lang="en">Repeat source</span> et <span lang="en">Verse</span> dans <span lang="en">After each</span>. Règle <span lang="en">Every</span> et <span lang="en">Maximum repeats</span> sur 1.</li><li>Choisis <span lang="en">Preview order</span>. Vérifie que le refrain lié suit le deuxième couplet. Choisis <span lang="en">Keep order</span>, puis enregistre.</li><li>Modifie un mot dans le refrain d’origine. Ouvre <span lang="en">Export</span>, choisis <span lang="en">Lyrics</span>, puis <span lang="en">Plain lyrics</span> et <span lang="en">All sections</span>. Vérifie que le mot a changé dans les deux refrains.</li></ol><div class="app-walk-figures"><figure class="manual-shot" style="--shot-width:880px">
         <img src="/assets/identity/bell-linked-order.png" width="880" height="436" alt="Dans Suggested order, la quatrième section est indiquée comme une reprise liée au premier refrain." loading="lazy" decoding="async">
         <figcaption>Aperçu de la version Mac en anglais · Dans Suggested order, la quatrième section est indiquée comme une reprise liée au premier refrain.
-        <a href="/assets/identity/bell-linked-order.png">Ouvrir la capture en taille réelle</a></figcaption></figure><figure class="manual-shot" style="--shot-width:910px">
+        <a href="/assets/identity/bell-linked-order.png">Ouvrir la capture en taille réelle<span class="sr-only"> · Dans Suggested order, la quatrième section est indiquée comme une reprise liée au premier refrain.</span></a></figcaption></figure><figure class="manual-shot" style="--shot-width:910px">
         <img src="/assets/identity/bell-bring-twice.png" width="910" height="646" alt="Dans l’aperçu, « bring you home » apparaît avant le passage du train, puis après." loading="lazy" decoding="async">
         <figcaption>Aperçu de la version Mac en anglais · Dans l’aperçu, « bring you home » apparaît avant le passage du train, puis après.
-        <a href="/assets/identity/bell-bring-twice.png">Ouvrir la capture en taille réelle</a></figcaption></figure><figure class="manual-shot" style="--shot-width:910px">
+        <a href="/assets/identity/bell-bring-twice.png">Ouvrir la capture en taille réelle<span class="sr-only"> · Dans l’aperçu, « bring you home » apparaît avant le passage du train, puis après.</span></a></figcaption></figure><figure class="manual-shot" style="--shot-width:910px">
         <img src="/assets/identity/bell-guide-twice.png" width="910" height="646" alt="Le remplacement par « guide you home » dans le refrain d’origine se retrouve dans la reprise qui suit le train." loading="lazy" decoding="async">
         <figcaption>Aperçu de la version Mac en anglais · Le remplacement par « guide you home » dans le refrain d’origine se retrouve dans la reprise qui suit le train.
-        <a href="/assets/identity/bell-guide-twice.png">Ouvrir la capture en taille réelle</a></figcaption></figure></div></div></div>
+        <a href="/assets/identity/bell-guide-twice.png">Ouvrir la capture en taille réelle<span class="sr-only"> · Le remplacement par « guide you home » dans le refrain d’origine se retrouve dans la reprise qui suit le train.</span></a></figcaption></figure></div></div></div>
         </section><section class="shell desk-study" id="refrain" aria-labelledby="refrain-title">
             <div class="desk-copy"><p class="eyebrow">Poésie</p>
                 <h2 id="refrain-title">Pour qui laisses-tu la lumière allumée ?</h2>
@@ -100,10 +104,10 @@
         <p class="craft-purpose">Change un vers au milieu du poème pour entendre l’émotion nouvelle que les mêmes mots prennent au retour du refrain.</p><ol><li>Ouvre <span lang="en">Write</span> dans une chanson d’exercice. Prends une section vide dans <span lang="en">Sheet</span>. Saisis chaque vers dans <span lang="en">New lyric line</span>, puis appuie sur Entrée.</li><li>Écris quatre vers. Reprends exactement le premier vers à la fin. La capture montre la strophe du manuel sur la lumière du couloir.</li><li>Lis la strophe à voix haute. Change seulement le troisième vers, puis reprends la lecture depuis le début. Enregistre la version que tu veux garder.</li></ol><div class="app-walk-figures"><figure class="manual-shot" style="--shot-width:1032px">
         <img src="/assets/identity/refrain-window.png" width="1032" height="390" alt="Dans la feuille, le refrain encadre les vers sur les bottes et le bus qui fait trembler la fenêtre." loading="lazy" decoding="async">
         <figcaption>Aperçu de la version Mac en anglais · Dans la feuille, le refrain encadre les vers sur les bottes et le bus qui fait trembler la fenêtre.
-        <a href="/assets/identity/refrain-window.png">Ouvrir la capture en taille réelle</a></figcaption></figure><figure class="manual-shot" style="--shot-width:1032px">
+        <a href="/assets/identity/refrain-window.png">Ouvrir la capture en taille réelle<span class="sr-only"> · Dans la feuille, le refrain encadre les vers sur les bottes et le bus qui fait trembler la fenêtre.</span></a></figcaption></figure><figure class="manual-shot" style="--shot-width:1032px">
         <img src="/assets/identity/refrain-last-bus.png" width="1032" height="414" alt="Le bus passe maintenant sans s’arrêter. Le même refrain sur la lumière du couloir clôt le poème." loading="lazy" decoding="async">
         <figcaption>Aperçu de la version Mac en anglais · Le bus passe maintenant sans s’arrêter. Le même refrain sur la lumière du couloir clôt le poème.
-        <a href="/assets/identity/refrain-last-bus.png">Ouvrir la capture en taille réelle</a></figcaption></figure></div></div></div>
+        <a href="/assets/identity/refrain-last-bus.png">Ouvrir la capture en taille réelle<span class="sr-only"> · Le bus passe maintenant sans s’arrêter. Le même refrain sur la lumière du couloir clôt le poème.</span></a></figcaption></figure></div></div></div>
         </section><section class="shell desk-study" id="rehearsal" aria-labelledby="rehearsal-title">
             <div class="desk-copy"><p class="eyebrow">Répétition</p>
                 <h2 id="rehearsal-title">Quel vers a-t-on chanté en répétition ?</h2>
@@ -130,7 +134,7 @@
         <p class="craft-purpose">Comparer les paroles avec leur consigne de chant t’aide à relier ce que tu avais écrit à ce que tu as entendu.</p><ol><li>Écris la première version dans <span lang="en">Write</span>. Dans <span lang="en">Export</span>, ajoute sa consigne dans <span lang="en">Style</span>, puis applique-la.</li><li>Dans <span lang="en">Export</span>, ouvre <span lang="en">Muse project</span>, puis <span lang="en">Result references and listening notes</span>. Choisis <span lang="en">Keep listening note with this revision</span>, puis enregistre.</li><li>Modifie le vers et sa consigne. Garde une deuxième note avec la nouvelle version.</li><li>Ouvre <span lang="en">Compare two listening experiments</span>. Sélectionne la première et la deuxième note, puis choisis <span lang="en">Keep comparison</span>. Lis <span lang="en">Captured source notes and words</span> pour comparer les deux versions conservées.</li></ol><div class="app-walk-figures"><figure class="manual-shot" style="--shot-width:840px">
         <img src="/assets/identity/rehearsal-note-comparison.png" width="840" height="472" alt="Chacune des deux notes d’écoute conserve ses paroles et sa consigne de chant." loading="lazy" decoding="async">
         <figcaption>Aperçu de la version Mac en anglais · Chacune des deux notes d’écoute conserve ses paroles et sa consigne de chant.
-        <a href="/assets/identity/rehearsal-note-comparison.png">Ouvrir la capture en taille réelle</a></figcaption></figure></div></div></div>
+        <a href="/assets/identity/rehearsal-note-comparison.png">Ouvrir la capture en taille réelle<span class="sr-only"> · Chacune des deux notes d’écoute conserve ses paroles et sa consigne de chant.</span></a></figcaption></figure></div></div></div>
         </section>
     </main>
     <footer class="site-footer">
@@ -138,6 +142,8 @@
             <a class="brand" href="/muse-atlas/fr/"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>Muse Atlas</span></a>
             <nav aria-label="Navigation de pied de page">
                 <a href="/fr/">Signalspan</a>
+                <a href="/muse-atlas/fr/">Présentation</a>
+                <a href="/muse-atlas/fr/exercises/">Exercices</a>
                 <a href="/manual/fr/">Mode d’emploi</a>
                 <a href="/blog/" hreflang="en">Blog (en anglais)</a>
             </nav>

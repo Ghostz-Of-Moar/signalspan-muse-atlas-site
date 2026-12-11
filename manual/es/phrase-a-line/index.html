@@ -2,10 +2,12 @@
 <html lang="es">
 <head>
     <meta charset="utf-8">
-    <meta name="color-scheme" content="dark">
+    <meta name="color-scheme" content="dark light">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="text-scale" content="scale">
-    <meta name="theme-color" content="#14120f">
+    <meta name="theme-color" content="#1a1524" media="(prefers-color-scheme: dark)">
+    <meta name="theme-color" content="#f4f2f7" media="(prefers-color-scheme: light)">
+    <link rel="expect" href="#page-title" blocking="render" media="(prefers-reduced-motion: no-preference)">
     <title>Coloca las palabras sobre el pulso · Muse Atlas</title>
     <meta name="description" content="Anota dónde empieza la línea, dónde hay una pausa y qué palabras se alargan.">
     <link rel="canonical" href="https://signalspan.app/manual/es/phrase-a-line/">
@@ -22,7 +24,7 @@
     <link rel="alternate" hreflang="x-default" href="https://signalspan.app/manual/phrase-a-line/">
     <link rel="icon" type="image/png" href="/assets/favicon.png">
     <link rel="stylesheet" href="/styles.css">
-
+    <link rel="stylesheet" href="/identity.css">
     <link rel="stylesheet" href="/handbook.css">
 </head>
 <body>
@@ -30,11 +32,12 @@
     <header class="site-header">
         <div class="shell header-inner">
             <a class="brand" href="/muse-atlas/es/"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>Muse Atlas</span></a>
-            <nav class="product-navigation" aria-label="Navegación principal"><a class="nav-link" href="/muse-atlas/es/">Presentación</a><a class="nav-link" href="/muse-atlas/es/exercises/">Ejercicios</a><a class="nav-link is-active" href="/manual/es/" aria-current="location">Manual</a><a class="nav-link" href="/blog/" hreflang="en">Blog (en inglés)</a></nav>
+            <nav aria-label="Navegación principal"><a class="nav-link" href="/muse-atlas/es/">Inicio</a><a class="nav-link" href="/muse-atlas/es/exercises/">Ejercicios</a><a class="nav-link is-active" href="/manual/es/">Manual de uso</a><a class="nav-link" href="/blog/" hreflang="en">Blog (en inglés)</a></nav>
         </div>
+
     </header>
-    <div class="product-context"><div class="shell"><strong>Manual</strong><span>Lee este capítulo con Muse Atlas abierto en tu Mac para conocer los controles y seguir los pasos con un borrador.</span></div></div>
-    <main>
+    <main class="site-folio">
+
 
         <div class="shell article-shell manual-article">
             <div class="manual-toolbar">
@@ -47,7 +50,7 @@
                     <p class="deck">Planifica el fraseo de una línea en Phrasing. Lee o canta el ejemplo para oír el efecto de la pausa antes de la última palabra.</p>
 
                     <p class="manual-scope">Las capturas muestran la interfaz en inglés de la versión preliminar del 3 de diciembre de 2026.</p>
-                    <p class="translation-note">Traducción preliminar, pendiente de revisión humana.</p>
+                    <p class="translation-note">Traducción preliminar, pendiente de revisión humana. (vista previa)</p>
                 </header>
                 <div class="article-layout">
                     <nav class="toc" aria-label="En esta página">
@@ -60,7 +63,7 @@
             <ol><li>En <strong lang="en">Write</strong>, escribe «I left the heater on.» en una línea propia.</li><li>Abre <strong lang="en">Search everything</strong>, busca «Phrasing» y pulsa <strong lang="en">Go to Phrasing</strong>.</li><li>En <strong lang="en">Line</strong>, elige «I left the heater on.».</li><li>En <strong lang="en">Meter and tempo</strong>, elige 4/4 y pon <strong lang="en">Bars</strong> en 1.</li><li>En <strong lang="en">Pieces of the line</strong>, escribe cada fragmento en su propia fila: «I left », «the heater » y «on.». Conserva el espacio al final de los dos primeros fragmentos.</li></ol>
             <figure class="manual-shot" style="--shot-width: 2116px">
         <img src="/assets/manual-chapters/starting-phrasing-setup.png" width="2116" height="764" alt="Pieces of the line muestra tres filas. Meter and tempo indica cuatro negras por compás y un solo compás." loading="lazy" decoding="async">
-        <figcaption>«I left», «the heater» y «on.» ocupan una fila cada uno. Deja un espacio al final de los dos primeros fragmentos. <a href="/assets/manual-chapters/starting-phrasing-setup.png">Abrir la captura a tamaño completo <span aria-hidden="true">↗</span></a></figcaption></figure>
+        <figcaption>«I left», «the heater» y «on.» ocupan una fila cada uno. Deja un espacio al final de los dos primeros fragmentos. <a href="/assets/manual-chapters/starting-phrasing-setup.png">Abrir la captura a tamaño completo<span class="sr-only"> · Pieces of the line muestra tres filas. Meter and tempo indica cuatro negras por compás y un solo compás.</span></a></figcaption></figure>
             <p class="step-result">Los tres fragmentos unidos deben formar la línea original, con sus espacios y su punto final.</p><p class="step-purpose"><strong>Por qué te ayuda.</strong> Agrupa las palabras como las dirías para encontrar un lugar para cada pausa.</p>
         </section><section aria-labelledby="place">
 
@@ -71,7 +74,7 @@
              alt="La vista de fraseo muestra la línea de ejemplo, sus tres fragmentos y la cuadrícula de un compás." loading="lazy" decoding="async">
         <figcaption>
             Usa la cuadrícula para ver dónde puedes colocar cada fragmento.
-            <a href="/assets/manual/phrase-a-line.png">Abrir la captura a tamaño completo <span aria-hidden="true">↗</span></a>
+            <a href="/assets/manual/phrase-a-line.png">Abrir la captura a tamaño completo<span class="sr-only"> · La vista de fraseo muestra la línea de ejemplo, sus tres fragmentos y la cuadrícula de un compás.</span></a>
         </figcaption>
     </figure>
             <p class="step-purpose"><strong>Por qué te ayuda.</strong> Lee el verso seguido y después con la pausa para oír si la última palabra empieza a sonar como una confesión.</p>
@@ -84,12 +87,13 @@
              alt="Los tres fragmentos empiezan en las marcas 1, 3 y 6. El botón Keep in Verse está al final." loading="lazy" decoding="async">
         <figcaption>
             Comprueba los valores de inicio y duración antes de que el plan pase a la estrofa.
-            <a href="/assets/manual/phrase-a-line-plan.png">Abrir la captura a tamaño completo <span aria-hidden="true">↗</span></a>
+            <a href="/assets/manual/phrase-a-line-plan.png">Abrir la captura a tamaño completo<span class="sr-only"> · Los tres fragmentos empiezan en las marcas 1, 3 y 6. El botón Keep in Verse está al final.</span></a>
         </figcaption>
     </figure>
             <p class="step-purpose"><strong>Por qué te ayuda.</strong> Usa el plan en la próxima lectura para oír si aún quieres sostener la última palabra.</p>
         </section>
-                        <ul class="guide-adjacent"><li><a href="/manual/es/rework-a-line/"><span>Guía anterior</span>Revisa una línea <span aria-hidden="true">↗</span></a></li><li><a href="/manual/es/arrange-a-song/"><span>Guía siguiente</span>Ordena las secciones de tu canción <span aria-hidden="true">↗</span></a></li></ul>
+
+                        <ul class="guide-adjacent"><li><a href="/manual/es/rework-a-line/"><span>Guía anterior:</span>Revisa una línea</a></li><li><a href="/manual/es/arrange-a-song/"><span>Guía siguiente:</span>Ordena las secciones de tu canción</a></li></ul>
                     </div>
                 </div>
             </article>
@@ -100,6 +104,8 @@
             <a class="brand" href="/muse-atlas/es/"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>Muse Atlas</span></a>
             <nav aria-label="Navegación del pie de página">
                 <a href="/es/">Signalspan</a>
+                <a href="/muse-atlas/es/">Inicio</a>
+                <a href="/muse-atlas/es/exercises/">Ejercicios</a>
                 <a href="/manual/es/">Manual de uso</a>
                 <a href="/blog/" hreflang="en">Blog (en inglés)</a>
             </nav>

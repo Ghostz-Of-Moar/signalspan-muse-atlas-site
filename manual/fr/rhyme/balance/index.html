@@ -2,10 +2,12 @@
 <html lang="fr">
 <head>
     <meta charset="utf-8">
-    <meta name="color-scheme" content="dark">
+    <meta name="color-scheme" content="dark light">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="text-scale" content="scale">
-    <meta name="theme-color" content="#14120f">
+    <meta name="theme-color" content="#1a1524" media="(prefers-color-scheme: dark)">
+    <meta name="theme-color" content="#f4f2f7" media="(prefers-color-scheme: light)">
+    <link rel="expect" href="#page-title" blocking="render" media="(prefers-reduced-motion: no-preference)">
     <title>Travaille le rythme de la parole · Muse Atlas</title>
     <meta name="description" content="Joue sur les pauses, les idées qui se répondent et le poids d’une phrase dite à voix haute.">
     <link rel="canonical" href="https://signalspan.app/manual/fr/rhyme/balance/">
@@ -22,7 +24,7 @@
     <link rel="alternate" hreflang="x-default" href="https://signalspan.app/manual/rhyme/balance/">
     <link rel="icon" type="image/png" href="/assets/favicon.png">
     <link rel="stylesheet" href="/styles.css">
-
+    <link rel="stylesheet" href="/identity.css">
     <link rel="stylesheet" href="/rhyme-language-targets.css">
     <link rel="stylesheet" href="/handbook.css">
 </head>
@@ -31,11 +33,12 @@
     <header class="site-header">
         <div class="shell header-inner">
             <a class="brand" href="/muse-atlas/fr/"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>Muse Atlas</span></a>
-            <nav class="product-navigation" aria-label="Navigation principale"><a class="nav-link" href="/muse-atlas/fr/">Présentation</a><a class="nav-link" href="/muse-atlas/fr/exercises/">Exercices</a><a class="nav-link is-active" href="/manual/fr/" aria-current="location">Manuel</a><a class="nav-link" href="/blog/" hreflang="en">Blog (en anglais)</a></nav>
+            <nav aria-label="Navigation principale"><a class="nav-link" href="/muse-atlas/fr/">Présentation</a><a class="nav-link" href="/muse-atlas/fr/exercises/">Exercices</a><a class="nav-link is-active" href="/manual/fr/">Mode d’emploi</a><a class="nav-link" href="/blog/" hreflang="en">Blog (en anglais)</a></nav>
         </div>
+
     </header>
-    <div class="product-context"><div class="shell"><strong>Manuel</strong><span>Lis ce chapitre avec Muse Atlas ouvert sur ton Mac pour découvrir les commandes et suivre les étapes sur un brouillon.</span></div></div>
-    <main>
+    <main class="site-folio">
+        <p class="translation-note">Traduction provisoire, en attente d’une relecture humaine. (version préliminaire)</p>
 
         <div class="shell article-shell manual-article rhyme-field-guide">
           <div class="manual-toolbar">
@@ -44,262 +47,83 @@
           <article aria-labelledby="page-title">
             <header class="article-head"><h1 id="page-title" tabindex="-1">Travaille le rythme de la parole</h1>
                 <p class="deck">Joue sur les pauses, les idées qui se répondent et le poids d’une phrase dite à voix haute.</p></header>
-            <div class="method-intro"><p>Dans Muse Atlas, ouvre Rhyme, choisis Practise et cherche la méthode par son nom anglais. Lis Example 1, puis essaie le procédé avec tes propres mots.</p><p>Lis les deux versions à voix haute. Chaque premier jet a été écrit pour ce manuel. La seconde version reprend l’exemple anglais de la fiche Muse Atlas. Repère un changement que tu pourrais essayer dans ta propre strophe.</p></div>
             <nav class="method-menu" aria-labelledby="choose-method">
                 <h2 id="choose-method" tabindex="-1">Choisis une méthode</h2>
                 <ul role="list"><li><a href="#method-parallel-couplets">Distiques parallèles</a></li><li><a href="#method-tone-pattern-closure">Chute par l’intonation</a></li><li><a href="#method-syllabic-symmetry">Symétrie syllabique</a></li><li><a href="#method-parallelism">Parallélisme</a></li><li><a href="#method-tonal-echo-speech-shaped-closure">Écho d’intonation ou chute parlée</a></li><li><a href="#method-semantic-pairing">Deux vers liés par le sens</a></li><li><a href="#method-mirrored-syntax">Syntaxe en miroir</a></li><li><a href="#method-contrast-pairing">Deux vers en contraste</a></li><li><a href="#method-tonal-cadence-closure">Chute par la cadence</a></li><li><a href="#method-syllabic-balance">Équilibre syllabique</a></li><li><a href="#method-moraic-symmetry">Vers de même longueur en mores</a></li><li><a href="#method-tonal-echo">Écho d’intonation</a></li><li><a href="#method-speech-shaped-closure">Une chute dictée par la voix</a></li><li><a href="#method-drum-language-adjacent-echoing">Écho du rythme d’une phrase</a></li></ul></nav>
             <section class="method-lesson" data-rhyme-method="parallel-couplets" aria-labelledby="method-parallel-couplets">
         <h2 id="method-parallel-couplets" tabindex="-1">Distiques parallèles</h2>
-        <p class="method-choice">Nom dans l’application · <span lang="en">Parallel couplets</span></p>
+
         <p>Relie deux vers par leur construction ou leur sens. Essaie une seconde image qui répond à la première.</p>
-        <div class="method-pair"><div class="method-version"><h3>Premier jet</h3>
-          <div class="method-lines method-before" lang="en">Snow remains on the mountain until spring.
-A father keeps his anger until night.</div></div><div class="method-version"><h3>Strophe de la fiche</h3>
-          <div class="method-lines method-after" lang="en">The mountain holds the snow until the spring.
-The father holds his anger until the dark.</div></div></div>
-        <p class="step-purpose"><strong>Ce qui change.</strong> <span class="method-change">Les deux vers reprennent la construction « The … holds … until … ». En entendant la même tournure pour la neige et la colère, tu peux rapprocher les deux images.</span></p>
-        <div class="method-pair method-photos"><div data-method-version="before"><figure class="manual-shot" style="--shot-width: 1198px">
-        <img src="/assets/rhyme-drafts/parallel-couplets.png" width="1198" height="912" alt="Le premier jet et l’exemple de la fiche dans Write · Parallel couplets" loading="lazy" decoding="async">
-        <figcaption>Le premier jet et l’exemple de la fiche dans Write · Parallel couplets <a href="/assets/rhyme-drafts/parallel-couplets.png">Ouvrir la capture en taille réelle · Premier jet · Distiques parallèles <span aria-hidden="true">↗</span></a></figcaption></figure></div><div data-method-version="after"><figure class="manual-shot" style="--shot-width: 1053px">
-        <img src="/assets/identity/practice/parallel-couplets.png" width="1053" height="407" alt="Example 1 sur la fiche d’exercice de Muse Atlas · Parallel couplets" loading="lazy" decoding="async">
-        <figcaption>Example 1 sur la fiche d’exercice de Muse Atlas · Parallel couplets <a href="/assets/identity/practice/parallel-couplets.png">Ouvrir la capture en taille réelle · Strophe de la fiche · Distiques parallèles <span aria-hidden="true">↗</span></a></figcaption></figure></div></div>
         <div class="method-actions"><a href="/muse-atlas/fr/rhyme-library/#method-parallel-couplets">Voir cette fiche dans la bibliothèque de rimes</a>
         <a href="#choose-method">Choisir une autre méthode</a></div></section><section class="method-lesson" data-rhyme-method="tone-pattern-closure" aria-labelledby="method-tone-pattern-closure">
         <h2 id="method-tone-pattern-closure" tabindex="-1">Chute par l’intonation</h2>
-        <p class="method-choice">Nom dans l’application · <span lang="en">Tone-pattern closure</span></p>
+
         <p>Lis les fins de vers à voix haute. Fais retomber la voix sur une syllabe appuyée pour clore le passage.</p>
-        <div class="method-pair"><div class="method-version"><h3>Premier jet</h3>
-          <div class="method-lines method-before" lang="en">The market ends while people wander away,
-the sellers pack the cloth they brought.
-Lamps are lit as children call out,
-and all the gates are being closed as evening comes.</div></div><div class="method-version"><h3>Strophe de la fiche</h3>
-          <div class="method-lines method-after" lang="en">The market closes, people drifting,
-the sellers fold their cloth and go.
-The lamps come on, the children calling,
-and every gate is shut by dark.</div></div></div>
-        <p class="step-purpose"><strong>Ce qui change.</strong> <span class="method-change">Les groupes qui finissent sur « drifting » et « calling » laissent la phrase en suspens. Lis « and every gate is shut by dark » en faisant retomber la voix sur « dark » pour marquer la fin.</span></p>
-        <div class="method-pair method-photos"><div data-method-version="before"><figure class="manual-shot" style="--shot-width: 1198px">
-        <img src="/assets/rhyme-drafts/tone-pattern-closure.png" width="1198" height="1268" alt="Le premier jet et l’exemple de la fiche dans Write · Tone-pattern closure" loading="lazy" decoding="async">
-        <figcaption>Le premier jet et l’exemple de la fiche dans Write · Tone-pattern closure <a href="/assets/rhyme-drafts/tone-pattern-closure.png">Ouvrir la capture en taille réelle · Premier jet · Chute par l’intonation <span aria-hidden="true">↗</span></a></figcaption></figure></div><div data-method-version="after"><figure class="manual-shot" style="--shot-width: 1053px">
-        <img src="/assets/identity/practice/tone-pattern-closure.png" width="1053" height="567" alt="Example 1 sur la fiche d’exercice de Muse Atlas · Tone-pattern closure" loading="lazy" decoding="async">
-        <figcaption>Example 1 sur la fiche d’exercice de Muse Atlas · Tone-pattern closure <a href="/assets/identity/practice/tone-pattern-closure.png">Ouvrir la capture en taille réelle · Strophe de la fiche · Chute par l’intonation <span aria-hidden="true">↗</span></a></figcaption></figure></div></div>
         <div class="method-actions"><a href="/muse-atlas/fr/rhyme-library/#method-tone-pattern-closure">Voir cette fiche dans la bibliothèque de rimes</a>
         <a href="#choose-method">Choisir une autre méthode</a></div></section><section class="method-lesson" data-rhyme-method="syllabic-symmetry" aria-labelledby="method-syllabic-symmetry">
         <h2 id="method-syllabic-symmetry" tabindex="-1">Symétrie syllabique</h2>
-        <p class="method-choice">Nom dans l’application · <span lang="en">Syllabic symmetry</span></p>
+
         <p>Donne le même nombre de syllabes à tes vers. Lis-les à voix haute pour entendre l’équilibre.</p>
-        <div class="method-pair"><div class="method-version"><h3>Premier jet</h3>
-          <div class="method-lines method-before" lang="en">The morning travels over the open field;
-the cattle slowly raise their heavy heads;
-a person pulls the wooden gate open;
-there is no need for anyone to explain it.</div></div><div class="method-version"><h3>Strophe de la fiche</h3>
-          <div class="method-lines method-after" lang="en">Morning comes across the field;
-cattle lift their heavy heads;
-someone opens up the gate;
-nothing needs to be explained.</div></div></div>
-        <p class="step-purpose"><strong>Ce qui change.</strong> <span class="method-change">À la lecture, les quatre vers anglais comptent sept syllabes chacun. Essaie de garder la même pulsation quand tu passes du champ au portail.</span></p>
-        <div class="method-pair method-photos"><div data-method-version="before"><figure class="manual-shot" style="--shot-width: 1198px">
-        <img src="/assets/rhyme-drafts/syllabic-symmetry.png" width="1198" height="1326" alt="Le premier jet et l’exemple de la fiche dans Write · Syllabic symmetry" loading="lazy" decoding="async">
-        <figcaption>Le premier jet et l’exemple de la fiche dans Write · Syllabic symmetry <a href="/assets/rhyme-drafts/syllabic-symmetry.png">Ouvrir la capture en taille réelle · Premier jet · Symétrie syllabique <span aria-hidden="true">↗</span></a></figcaption></figure></div><div data-method-version="after"><figure class="manual-shot" style="--shot-width: 1053px">
-        <img src="/assets/identity/practice/syllabic-symmetry.png" width="1053" height="531" alt="Example 1 sur la fiche d’exercice de Muse Atlas · Syllabic symmetry" loading="lazy" decoding="async">
-        <figcaption>Example 1 sur la fiche d’exercice de Muse Atlas · Syllabic symmetry <a href="/assets/identity/practice/syllabic-symmetry.png">Ouvrir la capture en taille réelle · Strophe de la fiche · Symétrie syllabique <span aria-hidden="true">↗</span></a></figcaption></figure></div></div>
         <div class="method-actions"><a href="/muse-atlas/fr/rhyme-library/#method-syllabic-symmetry">Voir cette fiche dans la bibliothèque de rimes</a>
         <a href="#choose-method">Choisir une autre méthode</a></div></section><section class="method-lesson" data-rhyme-method="parallelism" aria-labelledby="method-parallelism">
         <h2 id="method-parallelism" tabindex="-1">Parallélisme</h2>
-        <p class="method-choice">Nom dans l’application · <span lang="en">Parallelism</span></p>
+
         <p>Fais du second vers un miroir, une réponse ou un prolongement du premier. Lis les deux comme une seule pensée.</p>
-        <div class="method-pair"><div class="method-version"><h3>Premier jet</h3>
-          <div class="method-lines method-before" lang="en">The river never requests that the stone move aside.
-Nor does the stone demand that the river remain.</div></div><div class="method-version"><h3>Strophe de la fiche</h3>
-          <div class="method-lines method-after" lang="en">The river does not ask the stone to move.
-The stone does not ask the river to stay.</div></div></div>
-        <p class="step-purpose"><strong>Ce qui change.</strong> <span class="method-change">Les deux vers reprennent « The … does not ask the … to … », puis échangent la rivière et la pierre. Cette construction te fait entendre « move » et « stay » comme deux gestes qui se répondent.</span></p>
-        <div class="method-pair method-photos"><div data-method-version="before"><figure class="manual-shot" style="--shot-width: 1198px">
-        <img src="/assets/rhyme-drafts/parallelism.png" width="1198" height="884" alt="Le premier jet et l’exemple de la fiche dans Write · Parallelism" loading="lazy" decoding="async">
-        <figcaption>Le premier jet et l’exemple de la fiche dans Write · Parallelism <a href="/assets/rhyme-drafts/parallelism.png">Ouvrir la capture en taille réelle · Premier jet · Parallélisme <span aria-hidden="true">↗</span></a></figcaption></figure></div><div data-method-version="after"><figure class="manual-shot" style="--shot-width: 1053px">
-        <img src="/assets/identity/practice/parallelism.png" width="1053" height="443" alt="Example 1 sur la fiche d’exercice de Muse Atlas · Parallelism" loading="lazy" decoding="async">
-        <figcaption>Example 1 sur la fiche d’exercice de Muse Atlas · Parallelism <a href="/assets/identity/practice/parallelism.png">Ouvrir la capture en taille réelle · Strophe de la fiche · Parallélisme <span aria-hidden="true">↗</span></a></figcaption></figure></div></div>
         <div class="method-actions"><a href="/muse-atlas/fr/rhyme-library/#method-parallelism">Voir cette fiche dans la bibliothèque de rimes</a>
         <a href="#choose-method">Choisir une autre méthode</a></div></section><section class="method-lesson" data-rhyme-method="tonal-echo-speech-shaped-closure" aria-labelledby="method-tonal-echo-speech-shaped-closure">
         <h2 id="method-tonal-echo-speech-shaped-closure" tabindex="-1">Écho d’intonation ou chute parlée</h2>
-        <p class="method-choice">Nom dans l’application · <span lang="en">Tonal echo / speech-shaped closure</span></p>
+
         <p>Lis une fin comme une question en suspens et l’autre comme une affirmation. Écoute la courbe de la voix.</p>
-        <div class="method-pair"><div class="method-version"><h3>Premier jet</h3>
-          <div class="method-lines method-before" lang="en">Could the water already be hot?
-Yes, the water has reached a boil.
-Do you think the bread remains warm?
-Yes, it has kept its warmth.</div></div><div class="method-version"><h3>Strophe de la fiche</h3>
-          <div class="method-lines method-after" lang="en">Is the water boiling?
-The water&#x27;s boiling.
-Is the bread still warm?
-The bread is warm.</div></div></div>
-        <p class="step-purpose"><strong>Ce qui change.</strong> <span class="method-change">La question et la réponse reprennent presque les mêmes mots à propos de l’eau, puis du pain. Lis chaque question en laissant la voix en suspens, puis fais-la retomber pour la réponse.</span></p>
-        <div class="method-pair method-photos"><div data-method-version="before"><figure class="manual-shot" style="--shot-width: 1198px">
-        <img src="/assets/rhyme-drafts/tonal-echo-speech-shaped-closure.png" width="1198" height="1326" alt="Le premier jet et l’exemple de la fiche dans Write · Tonal echo / speech-shaped closure" loading="lazy" decoding="async">
-        <figcaption>Le premier jet et l’exemple de la fiche dans Write · Tonal echo / speech-shaped closure <a href="/assets/rhyme-drafts/tonal-echo-speech-shaped-closure.png">Ouvrir la capture en taille réelle · Premier jet · Écho d’intonation ou chute parlée <span aria-hidden="true">↗</span></a></figcaption></figure></div><div data-method-version="after"><figure class="manual-shot" style="--shot-width: 1053px">
-        <img src="/assets/identity/practice/tonal-echo-speech-shaped-closure.png" width="1053" height="567" alt="Example 1 sur la fiche d’exercice de Muse Atlas · Tonal echo / speech-shaped closure" loading="lazy" decoding="async">
-        <figcaption>Example 1 sur la fiche d’exercice de Muse Atlas · Tonal echo / speech-shaped closure <a href="/assets/identity/practice/tonal-echo-speech-shaped-closure.png">Ouvrir la capture en taille réelle · Strophe de la fiche · Écho d’intonation ou chute parlée <span aria-hidden="true">↗</span></a></figcaption></figure></div></div>
         <div class="method-actions"><a href="/muse-atlas/fr/rhyme-library/#method-tonal-echo-speech-shaped-closure">Voir cette fiche dans la bibliothèque de rimes</a>
         <a href="#choose-method">Choisir une autre méthode</a></div></section><section class="method-lesson" data-rhyme-method="semantic-pairing" aria-labelledby="method-semantic-pairing">
         <h2 id="method-semantic-pairing" tabindex="-1">Deux vers liés par le sens</h2>
-        <p class="method-choice">Nom dans l’application · <span lang="en">semantic pairing</span></p>
+
         <p>Reprends l’idée du premier vers dans le deuxième. Donne-lui une autre image, change de point de vue ou mène-la à son terme.</p>
-        <div class="method-pair"><div class="method-version"><h3>Premier jet</h3>
-          <div class="method-lines method-before" lang="en">Someone put the bread out before dawn.
-We found breakfast waiting when we woke.</div></div><div class="method-version"><h3>Strophe de la fiche</h3>
-          <div class="method-lines method-after" lang="en">The bread is on the table before anyone is up.
-Somebody loved us earlier than we knew.</div></div></div>
-        <p class="step-purpose"><strong>Ce qui change.</strong> <span class="method-change">Le pain reste sur la table avant le réveil. « Somebody loved us earlier than we knew » te fait relire ce geste comme une marque d’affection.</span></p>
-        <div class="method-pair method-photos"><div data-method-version="before"><figure class="manual-shot" style="--shot-width: 1198px">
-        <img src="/assets/rhyme-drafts/semantic-pairing.png" width="1198" height="884" alt="Le premier jet et l’exemple de la fiche dans Write · semantic pairing" loading="lazy" decoding="async">
-        <figcaption>Le premier jet et l’exemple de la fiche dans Write · semantic pairing <a href="/assets/rhyme-drafts/semantic-pairing.png">Ouvrir la capture en taille réelle · Premier jet · Deux vers liés par le sens <span aria-hidden="true">↗</span></a></figcaption></figure></div><div data-method-version="after"><figure class="manual-shot" style="--shot-width: 1053px">
-        <img src="/assets/identity/practice/semantic-pairing.png" width="1053" height="443" alt="Example 1 sur la fiche d’exercice de Muse Atlas · semantic pairing" loading="lazy" decoding="async">
-        <figcaption>Example 1 sur la fiche d’exercice de Muse Atlas · semantic pairing <a href="/assets/identity/practice/semantic-pairing.png">Ouvrir la capture en taille réelle · Strophe de la fiche · Deux vers liés par le sens <span aria-hidden="true">↗</span></a></figcaption></figure></div></div>
         <div class="method-actions"><a href="/muse-atlas/fr/rhyme-library/#method-semantic-pairing">Voir cette fiche dans la bibliothèque de rimes</a>
         <a href="#choose-method">Choisir une autre méthode</a></div></section><section class="method-lesson" data-rhyme-method="mirrored-syntax" aria-labelledby="method-mirrored-syntax">
         <h2 id="method-mirrored-syntax" tabindex="-1">Syntaxe en miroir</h2>
-        <p class="method-choice">Nom dans l’application · <span lang="en">mirrored syntax</span></p>
+
         <p>Reprends la construction du premier vers dans le deuxième. Essaie d’inverser l’ordre de ses éléments.</p>
-        <div class="method-pair"><div class="method-version"><h3>Premier jet</h3>
-          <div class="method-lines method-before" lang="en">My hands are cold beside warm bread.
-The room is warm when cold news arrives.</div></div><div class="method-version"><h3>Strophe de la fiche</h3>
-          <div class="method-lines method-after" lang="en">Cold hands, warm bread.
-Warm room, cold news.</div></div></div>
-        <p class="step-purpose"><strong>Ce qui change.</strong> <span class="method-change">Deux groupes courts se répondent dans chaque vers. Les mots « cold » et « warm » changent d’ordre, et le froid passe des mains à la nouvelle qu’on apprend.</span></p>
-        <div class="method-pair method-photos"><div data-method-version="before"><figure class="manual-shot" style="--shot-width: 1198px">
-        <img src="/assets/rhyme-drafts/mirrored-syntax.png" width="1198" height="912" alt="Le premier jet et l’exemple de la fiche dans Write · mirrored syntax" loading="lazy" decoding="async">
-        <figcaption>Le premier jet et l’exemple de la fiche dans Write · mirrored syntax <a href="/assets/rhyme-drafts/mirrored-syntax.png">Ouvrir la capture en taille réelle · Premier jet · Syntaxe en miroir <span aria-hidden="true">↗</span></a></figcaption></figure></div><div data-method-version="after"><figure class="manual-shot" style="--shot-width: 1053px">
-        <img src="/assets/identity/practice/mirrored-syntax.png" width="1053" height="483" alt="Example 1 sur la fiche d’exercice de Muse Atlas · mirrored syntax" loading="lazy" decoding="async">
-        <figcaption>Example 1 sur la fiche d’exercice de Muse Atlas · mirrored syntax <a href="/assets/identity/practice/mirrored-syntax.png">Ouvrir la capture en taille réelle · Strophe de la fiche · Syntaxe en miroir <span aria-hidden="true">↗</span></a></figcaption></figure></div></div>
         <div class="method-actions"><a href="/muse-atlas/fr/rhyme-library/#method-mirrored-syntax">Voir cette fiche dans la bibliothèque de rimes</a>
         <a href="#choose-method">Choisir une autre méthode</a></div></section><section class="method-lesson" data-rhyme-method="contrast-pairing" aria-labelledby="method-contrast-pairing">
         <h2 id="method-contrast-pairing" tabindex="-1">Deux vers en contraste</h2>
-        <p class="method-choice">Nom dans l’application · <span lang="en">contrast-pairing</span></p>
+
         <p>Oppose le deuxième vers au premier. Fais jouer la tension entre leurs images.</p>
-        <div class="method-pair"><div class="method-version"><h3>Premier jet</h3>
-          <div class="method-lines method-before" lang="en">A wealthy man owns many keys.
-A poor man faces many locked doors.</div></div><div class="method-version"><h3>Strophe de la fiche</h3>
-          <div class="method-lines method-after" lang="en">The rich man counts his keys.
-The poor man counts his doors.</div></div></div>
-        <p class="step-purpose"><strong>Ce qui change.</strong> <span class="method-change">Le même verbe, « counts », ouvre la comparaison entre les clés du riche et les portes du pauvre. Les objets te disent ce que l’un possède et ce que l’autre doit franchir.</span></p>
-        <div class="method-pair method-photos"><div data-method-version="before"><figure class="manual-shot" style="--shot-width: 1198px">
-        <img src="/assets/rhyme-drafts/contrast-pairing.png" width="1198" height="928" alt="Le premier jet et l’exemple de la fiche dans Write · contrast-pairing" loading="lazy" decoding="async">
-        <figcaption>Le premier jet et l’exemple de la fiche dans Write · contrast-pairing <a href="/assets/rhyme-drafts/contrast-pairing.png">Ouvrir la capture en taille réelle · Premier jet · Deux vers en contraste <span aria-hidden="true">↗</span></a></figcaption></figure></div><div data-method-version="after"><figure class="manual-shot" style="--shot-width: 1053px">
-        <img src="/assets/identity/practice/contrast-pairing.png" width="1053" height="443" alt="Example 1 sur la fiche d’exercice de Muse Atlas · contrast-pairing" loading="lazy" decoding="async">
-        <figcaption>Example 1 sur la fiche d’exercice de Muse Atlas · contrast-pairing <a href="/assets/identity/practice/contrast-pairing.png">Ouvrir la capture en taille réelle · Strophe de la fiche · Deux vers en contraste <span aria-hidden="true">↗</span></a></figcaption></figure></div></div>
         <div class="method-actions"><a href="/muse-atlas/fr/rhyme-library/#method-contrast-pairing">Voir cette fiche dans la bibliothèque de rimes</a>
         <a href="#choose-method">Choisir une autre méthode</a></div></section><section class="method-lesson" data-rhyme-method="tonal-cadence-closure" aria-labelledby="method-tonal-cadence-closure">
         <h2 id="method-tonal-cadence-closure" tabindex="-1">Chute par la cadence</h2>
-        <p class="method-choice">Nom dans l’application · <span lang="en">tonal cadence closure</span></p>
+
         <p>Laisse la cadence parlée du dernier vers signaler à l’oreille que le passage est terminé.</p>
-        <div class="method-pair"><div class="method-version"><h3>Premier jet</h3>
-          <div class="method-lines method-before" lang="en">Lanterns swing along the alley.
-Voices continue without stopping.
-One person sings above them.
-Silence follows.</div></div><div class="method-version"><h3>Strophe de la fiche</h3>
-          <div class="method-lines method-after" lang="en">The lanterns swinging in the alley,
-the voices going on forever,
-and then the one voice, singing,
-and then none.</div></div></div>
-        <p class="step-purpose"><strong>Ce qui change.</strong> <span class="method-change">Les trois premiers vers restent en suspens, puis « and then » revient dans le très court « and then none ». Essaie de laisser retomber ta voix sur « none ».</span></p>
-        <div class="method-pair method-photos"><div data-method-version="before"><figure class="manual-shot" style="--shot-width: 1198px">
-        <img src="/assets/rhyme-drafts/tonal-cadence-closure.png" width="1198" height="1296" alt="Le premier jet et l’exemple de la fiche dans Write · tonal cadence closure" loading="lazy" decoding="async">
-        <figcaption>Le premier jet et l’exemple de la fiche dans Write · tonal cadence closure <a href="/assets/rhyme-drafts/tonal-cadence-closure.png">Ouvrir la capture en taille réelle · Premier jet · Chute par la cadence <span aria-hidden="true">↗</span></a></figcaption></figure></div><div data-method-version="after"><figure class="manual-shot" style="--shot-width: 1053px">
-        <img src="/assets/identity/practice/tonal-cadence-closure.png" width="1053" height="531" alt="Example 1 sur la fiche d’exercice de Muse Atlas · tonal cadence closure" loading="lazy" decoding="async">
-        <figcaption>Example 1 sur la fiche d’exercice de Muse Atlas · tonal cadence closure <a href="/assets/identity/practice/tonal-cadence-closure.png">Ouvrir la capture en taille réelle · Strophe de la fiche · Chute par la cadence <span aria-hidden="true">↗</span></a></figcaption></figure></div></div>
         <div class="method-actions"><a href="/muse-atlas/fr/rhyme-library/#method-tonal-cadence-closure">Voir cette fiche dans la bibliothèque de rimes</a>
         <a href="#choose-method">Choisir une autre méthode</a></div></section><section class="method-lesson" data-rhyme-method="syllabic-balance" aria-labelledby="method-syllabic-balance">
         <h2 id="method-syllabic-balance" tabindex="-1">Équilibre syllabique</h2>
-        <p class="method-choice">Nom dans l’application · <span lang="en">syllabic balance</span></p>
+
         <p>Donne le même nombre de syllabes aux deux vers d’une paire. La paire suivante peut avoir une autre longueur.</p>
-        <div class="method-pair"><div class="method-version"><h3>Premier jet</h3>
-          <div class="method-lines method-before" lang="en">The cold makes the kettle tick;
-a grey square fills the window.
-No one has risen yet.
-No one will be late today.</div></div><div class="method-version"><h3>Strophe de la fiche</h3>
-          <div class="method-lines method-after" lang="en">The kettle ticks against the cold;
-the window holds a square of grey.
-Nobody&#x27;s up.
-Nobody&#x27;s late.</div></div></div>
-        <p class="step-purpose"><strong>Ce qui change.</strong> <span class="method-change">Les deux premiers vers comptent huit syllabes chacun, et « Nobody&#x27;s up » et « Nobody&#x27;s late » en comptent quatre chacun. La seconde paire raccourcit la lecture tout en équilibrant ses deux vers.</span></p>
-        <div class="method-pair method-photos"><div data-method-version="before"><figure class="manual-shot" style="--shot-width: 1198px">
-        <img src="/assets/rhyme-drafts/syllabic-balance.png" width="1198" height="1296" alt="Le premier jet et l’exemple de la fiche dans Write · syllabic balance" loading="lazy" decoding="async">
-        <figcaption>Le premier jet et l’exemple de la fiche dans Write · syllabic balance <a href="/assets/rhyme-drafts/syllabic-balance.png">Ouvrir la capture en taille réelle · Premier jet · Équilibre syllabique <span aria-hidden="true">↗</span></a></figcaption></figure></div><div data-method-version="after"><figure class="manual-shot" style="--shot-width: 1053px">
-        <img src="/assets/identity/practice/syllabic-balance.png" width="1053" height="531" alt="Example 1 sur la fiche d’exercice de Muse Atlas · syllabic balance" loading="lazy" decoding="async">
-        <figcaption>Example 1 sur la fiche d’exercice de Muse Atlas · syllabic balance <a href="/assets/identity/practice/syllabic-balance.png">Ouvrir la capture en taille réelle · Strophe de la fiche · Équilibre syllabique <span aria-hidden="true">↗</span></a></figcaption></figure></div></div>
         <div class="method-actions"><a href="/muse-atlas/fr/rhyme-library/#method-syllabic-balance">Voir cette fiche dans la bibliothèque de rimes</a>
         <a href="#choose-method">Choisir une autre méthode</a></div></section><section class="method-lesson" data-rhyme-method="moraic-symmetry" aria-labelledby="method-moraic-symmetry">
         <h2 id="method-moraic-symmetry" tabindex="-1">Vers de même longueur en mores</h2>
-        <p class="method-choice">Nom dans l’application · <span lang="en">moraic symmetry</span></p>
+
         <p>Dans certaines langues, la more sert à mesurer le poids des syllabes. Si tu écris dans une de ces langues, essaie de donner le même nombre de mores à deux vers.</p>
-        <div class="method-pair"><div class="method-version"><h3>Premier jet</h3>
-          <div class="method-lines method-before" lang="en">Rain strikes the metal roof.
-The dog refuses to step outside.
-We drink tea and wait a long time.</div></div><div class="method-version"><h3>Strophe de la fiche</h3>
-          <div class="method-lines method-after" lang="en">Rain on the tin roof;
-the dog decides not to go out;
-tea, and the long wait.</div></div></div>
-        <p class="step-purpose"><strong>Ce qui change.</strong> <span class="method-change">À voix haute, ces vers anglais comptent cinq, huit et cinq syllabes. Écoute le poids de « tin roof », « go out » et « long wait » à la fin des vers, en gardant le compte en mores pour une langue qui s’y prête.</span></p>
-        <div class="method-pair method-photos"><div data-method-version="before"><figure class="manual-shot" style="--shot-width: 1198px">
-        <img src="/assets/rhyme-drafts/moraic-symmetry.png" width="1198" height="1076" alt="Le premier jet et l’exemple de la fiche dans Write · moraic symmetry" loading="lazy" decoding="async">
-        <figcaption>Le premier jet et l’exemple de la fiche dans Write · moraic symmetry <a href="/assets/rhyme-drafts/moraic-symmetry.png">Ouvrir la capture en taille réelle · Premier jet · Vers de même longueur en mores <span aria-hidden="true">↗</span></a></figcaption></figure></div><div data-method-version="after"><figure class="manual-shot" style="--shot-width: 1053px">
-        <img src="/assets/identity/practice/moraic-symmetry.png" width="1053" height="524" alt="Example 1 sur la fiche d’exercice de Muse Atlas · moraic symmetry" loading="lazy" decoding="async">
-        <figcaption>Example 1 sur la fiche d’exercice de Muse Atlas · moraic symmetry <a href="/assets/identity/practice/moraic-symmetry.png">Ouvrir la capture en taille réelle · Strophe de la fiche · Vers de même longueur en mores <span aria-hidden="true">↗</span></a></figcaption></figure></div></div>
         <div class="method-actions"><a href="/muse-atlas/fr/rhyme-library/#method-moraic-symmetry">Voir cette fiche dans la bibliothèque de rimes</a>
         <a href="#choose-method">Choisir une autre méthode</a></div></section><section class="method-lesson" data-rhyme-method="tonal-echo" aria-labelledby="method-tonal-echo">
         <h2 id="method-tonal-echo" tabindex="-1">Écho d’intonation</h2>
-        <p class="method-choice">Nom dans l’application · <span lang="en">tonal echo</span></p>
+
         <p>Donne au second vers les mêmes montées et descentes qu’au premier. Change les mots et écoute la voix se répondre.</p>
-        <div class="method-pair"><div class="method-version"><h3>Premier jet</h3>
-          <div class="method-lines method-before" lang="en">Who is knocking at the door?
-A person has brought us wood.</div></div><div class="method-version"><h3>Strophe de la fiche</h3>
-          <div class="method-lines method-after" lang="en">WHO is at the DOOR?
-SOMEbody with WOOD.</div></div></div>
-        <p class="step-purpose"><strong>Ce qui change.</strong> <span class="method-change">Les capitales placent « WHO » et « DOOR » aux mêmes endroits que « SOME » et « WOOD » dans la réponse. Essaie de donner aux deux vers une intonation voisine en appuyant sur ces syllabes.</span></p>
-        <div class="method-pair method-photos"><div data-method-version="before"><figure class="manual-shot" style="--shot-width: 1198px">
-        <img src="/assets/rhyme-drafts/tonal-echo.png" width="1198" height="928" alt="Le premier jet et l’exemple de la fiche dans Write · tonal echo" loading="lazy" decoding="async">
-        <figcaption>Le premier jet et l’exemple de la fiche dans Write · tonal echo <a href="/assets/rhyme-drafts/tonal-echo.png">Ouvrir la capture en taille réelle · Premier jet · Écho d’intonation <span aria-hidden="true">↗</span></a></figcaption></figure></div><div data-method-version="after"><figure class="manual-shot" style="--shot-width: 1053px">
-        <img src="/assets/identity/practice/tonal-echo.png" width="1053" height="479" alt="Example 1 sur la fiche d’exercice de Muse Atlas · tonal echo" loading="lazy" decoding="async">
-        <figcaption>Example 1 sur la fiche d’exercice de Muse Atlas · tonal echo <a href="/assets/identity/practice/tonal-echo.png">Ouvrir la capture en taille réelle · Strophe de la fiche · Écho d’intonation <span aria-hidden="true">↗</span></a></figcaption></figure></div></div>
         <div class="method-actions"><a href="/muse-atlas/fr/rhyme-library/#method-tonal-echo">Voir cette fiche dans la bibliothèque de rimes</a>
         <a href="#choose-method">Choisir une autre méthode</a></div></section><section class="method-lesson" data-rhyme-method="speech-shaped-closure" aria-labelledby="method-speech-shaped-closure">
         <h2 id="method-speech-shaped-closure" tabindex="-1">Une chute dictée par la voix</h2>
-        <p class="method-choice">Nom dans l’application · <span lang="en">speech-shaped closure</span></p>
+
         <p>Prononce le dernier vers comme une phrase achevée. Laisse la voix retomber pour marquer la fin.</p>
-        <div class="method-pair"><div class="method-version"><h3>Premier jet</h3>
-          <div class="method-lines method-before" lang="en">We planted beans in the old patch.
-We cut a ditch toward the river.
-That was all the work we had to do that day.</div></div><div class="method-version"><h3>Strophe de la fiche</h3>
-          <div class="method-lines method-after" lang="en">We planted the beans where the old ones grew.
-We dug the ditch to the river.
-And that was the work.</div></div></div>
-        <p class="step-purpose"><strong>Ce qui change.</strong> <span class="method-change">« And that was the work » remplace la longue explication de fin. Dis cette courte phrase comme une conclusion après les deux gestes, planter puis creuser.</span></p>
-        <div class="method-pair method-photos"><div data-method-version="before"><figure class="manual-shot" style="--shot-width: 1198px">
-        <img src="/assets/rhyme-drafts/speech-shaped-closure.png" width="1198" height="1104" alt="Le premier jet et l’exemple de la fiche dans Write · speech-shaped closure" loading="lazy" decoding="async">
-        <figcaption>Le premier jet et l’exemple de la fiche dans Write · speech-shaped closure <a href="/assets/rhyme-drafts/speech-shaped-closure.png">Ouvrir la capture en taille réelle · Premier jet · Une chute dictée par la voix <span aria-hidden="true">↗</span></a></figcaption></figure></div><div data-method-version="after"><figure class="manual-shot" style="--shot-width: 1053px">
-        <img src="/assets/identity/practice/speech-shaped-closure.png" width="1053" height="488" alt="Example 1 sur la fiche d’exercice de Muse Atlas · speech-shaped closure" loading="lazy" decoding="async">
-        <figcaption>Example 1 sur la fiche d’exercice de Muse Atlas · speech-shaped closure <a href="/assets/identity/practice/speech-shaped-closure.png">Ouvrir la capture en taille réelle · Strophe de la fiche · Une chute dictée par la voix <span aria-hidden="true">↗</span></a></figcaption></figure></div></div>
         <div class="method-actions"><a href="/muse-atlas/fr/rhyme-library/#method-speech-shaped-closure">Voir cette fiche dans la bibliothèque de rimes</a>
         <a href="#choose-method">Choisir une autre méthode</a></div></section><section class="method-lesson" data-rhyme-method="drum-language-adjacent-echoing" aria-labelledby="method-drum-language-adjacent-echoing">
         <h2 id="method-drum-language-adjacent-echoing" tabindex="-1">Écho du rythme d’une phrase</h2>
-        <p class="method-choice">Nom dans l’application · <span lang="en">drum-language-adjacent echoing</span></p>
+
         <p>Dis un vers, puis reprends ses pulsations et ses accents avec d’autres mots.</p>
-        <div class="method-pair"><div class="method-version"><h3>Premier jet</h3>
-          <div class="method-lines method-before" lang="en">Carry the bucket down to the well.
-Tell all the children the thing you heard.</div></div><div class="method-version"><h3>Strophe de la fiche</h3>
-          <div class="method-lines method-after" lang="en">TAKE the BUCKet TO the WELL.
-TELL the CHILDren WHAT you HEARD.</div></div></div>
-        <p class="step-purpose"><strong>Ce qui change.</strong> <span class="method-change">Les capitales marquent quatre appuis dans chaque vers, de « TAKE » à « WELL » et de « TELL » à « HEARD ». Bats ces appuis en disant les nouveaux mots pour entendre le rythme qu’ils partagent.</span></p>
-        <div class="method-pair method-photos"><div data-method-version="before"><figure class="manual-shot" style="--shot-width: 1198px">
-        <img src="/assets/rhyme-drafts/drum-language-adjacent-echoing.png" width="1198" height="928" alt="Le premier jet et l’exemple de la fiche dans Write · drum-language-adjacent echoing" loading="lazy" decoding="async">
-        <figcaption>Le premier jet et l’exemple de la fiche dans Write · drum-language-adjacent echoing <a href="/assets/rhyme-drafts/drum-language-adjacent-echoing.png">Ouvrir la capture en taille réelle · Premier jet · Écho du rythme d’une phrase <span aria-hidden="true">↗</span></a></figcaption></figure></div><div data-method-version="after"><figure class="manual-shot" style="--shot-width: 1053px">
-        <img src="/assets/identity/practice/drum-language-adjacent-echoing.png" width="1053" height="479" alt="Example 1 sur la fiche d’exercice de Muse Atlas · drum-language-adjacent echoing" loading="lazy" decoding="async">
-        <figcaption>Example 1 sur la fiche d’exercice de Muse Atlas · drum-language-adjacent echoing <a href="/assets/identity/practice/drum-language-adjacent-echoing.png">Ouvrir la capture en taille réelle · Strophe de la fiche · Écho du rythme d’une phrase <span aria-hidden="true">↗</span></a></figcaption></figure></div></div>
         <div class="method-actions"><a href="/muse-atlas/fr/rhyme-library/#method-drum-language-adjacent-echoing">Voir cette fiche dans la bibliothèque de rimes</a>
         <a href="#choose-method">Choisir une autre méthode</a></div></section>
             <nav class="method-more" aria-label="Explorer un autre objectif">
                 <a href="/manual/fr/rhyme/#methods">← Explorer un autre objectif</a>
-                <a href="/muse-atlas/fr/rhyme-library/#verse-workshop">Essaie deux lectures de ta strophe <span aria-hidden="true">↗</span></a>
+                <a href="/muse-atlas/fr/rhyme-library/#verse-workshop">Essaie deux lectures de ta strophe</a>
             </nav></article></div>
     </main>
     <footer class="site-footer">
@@ -307,6 +131,8 @@ TELL the CHILDren WHAT you HEARD.</div></div></div>
             <a class="brand" href="/muse-atlas/fr/"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>Muse Atlas</span></a>
             <nav aria-label="Navigation de pied de page">
                 <a href="/fr/">Signalspan</a>
+                <a href="/muse-atlas/fr/">Présentation</a>
+                <a href="/muse-atlas/fr/exercises/">Exercices</a>
                 <a href="/manual/fr/">Mode d’emploi</a>
                 <a href="/blog/" hreflang="en">Blog (en anglais)</a>
             </nav>

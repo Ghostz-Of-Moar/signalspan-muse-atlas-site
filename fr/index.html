@@ -2,17 +2,19 @@
 <html lang="fr">
 <head>
     <meta charset="utf-8">
-    <meta name="color-scheme" content="dark">
+    <meta name="color-scheme" content="dark light">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="text-scale" content="scale">
-    <meta name="theme-color" content="#10131a">
+    <meta name="theme-color" content="#1a1524" media="(prefers-color-scheme: dark)">
+    <meta name="theme-color" content="#f4f2f7" media="(prefers-color-scheme: light)">
+    <link rel="expect" href="#page-title" blocking="render" media="(prefers-reduced-motion: no-preference)">
     <title>Signalspan</title>
-    <meta name="description" content="Signalspan est le studio qui crée nos logiciels, à commencer par Muse Atlas, l’Almanach de la chanson. Une application Mac pour celles et ceux qui écrivent des chansons, des poèmes et travaillent les mots.">
+    <meta name="description" content="Signalspan réunit nos produits, dont Muse Atlas, l’almanach de la chanson.">
     <link rel="canonical" href="https://signalspan.app/fr/">
     <meta property="og:site_name" content="Signalspan">
     <meta property="og:type" content="website">
     <meta property="og:title" content="Signalspan">
-    <meta property="og:description" content="Signalspan est le studio qui crée nos logiciels, à commencer par Muse Atlas, l’Almanach de la chanson. Une application Mac pour celles et ceux qui écrivent des chansons, des poèmes et travaillent les mots.">
+    <meta property="og:description" content="Signalspan réunit nos produits, dont Muse Atlas, l’almanach de la chanson.">
     <meta property="og:url" content="https://signalspan.app/fr/">
 
     <link rel="alternate" hreflang="en" href="https://signalspan.app/">
@@ -30,13 +32,15 @@
             <a class="brand" href="/fr/"><span>Signalspan</span></a>
             <nav aria-label="Navigation principale"><a class="nav-link" href="/muse-atlas/fr/">Muse Atlas</a><a class="nav-link" href="/account/" hreflang="en">Compte</a></nav>
         </div>
+
     </header>
-    <main>
+    <main class="site-folio">
+        <p class="translation-note">Traduction provisoire, en attente d’une relecture humaine. (version préliminaire)</p>
 
         <section class="shell index-head identity-head" aria-labelledby="page-title">
             <nav class="language-nav" aria-label="Langue de la page"><ul><li><a href="/" lang="en" hreflang="en">English</a></li><li><a href="/es/" lang="es" hreflang="es">Español</a></li><li><a href="/fr/" lang="fr" hreflang="fr" aria-current="page">Français</a></li></ul></nav>
             <h1 id="page-title" tabindex="-1">Signalspan</h1>
-            <p class="deck">Signalspan est le studio qui crée nos logiciels, à commencer par Muse Atlas, l’Almanach de la chanson.</p><p class="identity-detail">Notre première application est un atelier pour écrire des paroles et des poèmes. Prends un vers, place-le dans un autre couplet et relis-le à voix haute. Est-ce qu’il raconte encore la même chose ?</p><div class="actions"><a class="button primary" href="/muse-atlas/fr/">Découvre Muse Atlas</a></div>
+            <p class="deck">Découvre nos logiciels, à commencer par Muse Atlas.</p>
         </section>
         <section class="shell feature identity-products" aria-labelledby="products-title">
             <h2 id="products-title">Produits</h2>
@@ -44,7 +48,7 @@
                 <div>
                     <h3>Muse Atlas</h3>
                     <p class="identity-almanac">L’almanach de la chanson</p>
-                    <p class="identity-detail">Une application Mac pour celles et ceux qui écrivent des chansons, des poèmes et travaillent les mots. Garde le vers auquel tu tiens. Change le couplet qui l’entoure, déplace le refrain ou laisse le dernier mot à une autre voix. Compare tes versions et emporte en répétition les paroles et les indications que tu as choisies.</p><p class="platform-status"><strong>Version préliminaire pour Mac</strong><span>Bientôt sur mobile, PC Windows et Linux.</span></p>
+                    <p class="identity-detail">Un traitement de texte procédural pour les auteurs de chansons et les poètes. Écris quelques vers, choisis une règle et découvre ce que tes propres mots peuvent dire d’autre.</p>
                 </div>
                 <a class="button secondary" href="/muse-atlas/fr/">Découvrir Muse Atlas</a>
             </div>

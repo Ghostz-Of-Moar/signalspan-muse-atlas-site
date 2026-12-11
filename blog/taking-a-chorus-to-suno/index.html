@@ -2,10 +2,12 @@
 <html lang="en">
 <head>
     <meta charset="utf-8">
-    <meta name="color-scheme" content="dark">
+    <meta name="color-scheme" content="dark light">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="text-scale" content="scale">
-    <meta name="theme-color" content="#14120f">
+    <meta name="theme-color" content="#1a1524" media="(prefers-color-scheme: dark)">
+    <meta name="theme-color" content="#f4f2f7" media="(prefers-color-scheme: light)">
+    <link rel="expect" href="#page-title" blocking="render" media="(prefers-reduced-motion: no-preference)">
     <title>Taking a chorus to Suno · Muse Atlas</title>
     <meta name="description" content="Muse Atlas prepares the words and directions. You decide whether to give them to Suno to hear a musical sketch.">
     <link rel="canonical" href="https://signalspan.app/blog/taking-a-chorus-to-suno/">
@@ -19,21 +21,21 @@
 
     <link rel="icon" type="image/png" href="/assets/favicon.png">
     <link rel="stylesheet" href="/styles.css">
+    <link rel="stylesheet" href="/identity.css">
     <link rel="stylesheet" href="/blog/writer-decides.css">
-
 </head>
 <body>
     <a class="skip-link" href="#page-title">Skip to content</a>
     <header class="site-header">
         <div class="shell header-inner">
             <a class="brand" href="/muse-atlas/"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>Muse Atlas</span></a>
-            <nav class="product-navigation" aria-label="Main navigation"><a class="nav-link" href="/muse-atlas/">Overview</a><a class="nav-link" href="/muse-atlas/exercises/">Exercises</a><a class="nav-link" href="/manual/">Manual</a><a class="nav-link is-active" href="/blog/" aria-current="location">Blog</a></nav>
+            <nav aria-label="Main navigation"><a class="nav-link" href="/muse-atlas/">Overview</a><a class="nav-link" href="/muse-atlas/exercises/">Exercises</a><a class="nav-link" href="/manual/">Manual</a><a class="nav-link is-active" href="/blog/">Blog</a></nav>
         </div>
-    </header>
-    <div class="product-context"><div class="shell"><strong>Blog</strong><span>Essays from the creator of Muse Atlas on privacy, writing tools and creative choice.</span></div></div>
-    <main>
 
-        <div class="shell article-shell">
+    </header>
+    <main class="site-folio">
+
+<div class="shell article-shell">
             <a class="back-link" href="/blog/"><span aria-hidden="true">←</span> Blog</a>
             <article class="writer-essay" aria-labelledby="page-title">
                 <header class="article-head">
@@ -46,19 +48,22 @@
 <p>Read <strong>Reviewed Style</strong> separately. This is where a direction such as “One close voice for the first line of the chorus. Drums enter on the second line” belongs. <strong>Reviewed Exclude</strong> holds things you want left out, such as handclaps. Each field has its own copy button. Keep a personal note about why a line matters out of all three fields if it has no job in the sketch.</p>
 <p>If everyone who contributed agrees to this use, open Create in Suno and choose Custom. Paste the words into Lyrics. Paste the directions you want into the matching style and exclusion fields. You have now shared that text with Suno. Choosing Create there asks Suno to generate audio. The export in Muse Atlas itself makes no recording. Before sending unreleased work, check Suno’s terms and privacy notice. Check what your plan allows before using a generated recording commercially.</p>
 <p>When you listen, I’d give the singer the first word. Could she hear who the opening line was addressed to? Did the drums come in where you asked? Suno may miss a cue. It may also give you an entrance you hadn’t considered. Either way, the thing I’d bring back to rehearsal is the decision you made after listening. Sometimes that fits in one pencil mark above the second line.</p></div>
-                <ul class="writer-references" aria-label="Article resources"><li><a href="https://signalspan.app/manual/export-a-song/">Muse Atlas export guide</a></li>
+                <ul class="writer-references" aria-label="Article resources"><li><a href="/manual/export-a-song/">Muse Atlas export guide</a></li>
 <li><a href="https://help.suno.com/en/articles/2415873">Suno Custom mode</a></li>
 <li><a href="https://suno.com/terms">Suno terms</a></li>
 <li><a href="https://suno.com/privacy">Suno privacy notice</a></li></ul>
                 <nav class="writer-series" aria-labelledby="series-links"><h2 id="series-links">The writer decides</h2><ol><li><a href="/blog/who-gets-to-see-your-lyrics/">Who gets to see your lyrics?</a></li><li><a href="/blog/who-gets-the-rain/">Who gets the rain?</a></li><li><a href="/blog/who-gets-to-write-the-last-line/">Who gets to write the last line?</a></li><li><a href="/blog/a-second-reading-on-your-own-mac/">A second reading on your own Mac</a></li><li><span aria-current="page">Taking a chorus to Suno</span></li></ol></nav>
             </article>
         </div>
+
     </main>
     <footer class="site-footer">
         <div class="shell footer-inner">
             <a class="brand" href="/muse-atlas/"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>Muse Atlas</span></a>
             <nav aria-label="Footer navigation">
                 <a href="/">Signalspan</a>
+                <a href="/muse-atlas/">Overview</a>
+                <a href="/muse-atlas/exercises/">Exercises</a>
                 <a href="/manual/">Manual</a>
                 <a href="/blog/">Blog</a>
             </nav>

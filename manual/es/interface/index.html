@@ -2,10 +2,12 @@
 <html lang="es">
 <head>
     <meta charset="utf-8">
-    <meta name="color-scheme" content="dark">
+    <meta name="color-scheme" content="dark light">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="text-scale" content="scale">
-    <meta name="theme-color" content="#14120f">
+    <meta name="theme-color" content="#1a1524" media="(prefers-color-scheme: dark)">
+    <meta name="theme-color" content="#f4f2f7" media="(prefers-color-scheme: light)">
+    <link rel="expect" href="#page-title" blocking="render" media="(prefers-reduced-motion: no-preference)">
     <title>Conoce la ventana de la canción · Muse Atlas</title>
     <meta name="description" content="Empieza en Write. Localiza tus versos en la hoja, abre una lección de rima y sigue un estribillo desde el mapa de la canción hasta una copia de la letra.">
     <link rel="canonical" href="https://signalspan.app/manual/es/interface/">
@@ -22,7 +24,7 @@
     <link rel="alternate" hreflang="x-default" href="https://signalspan.app/manual/interface/">
     <link rel="icon" type="image/png" href="/assets/favicon.png">
     <link rel="stylesheet" href="/styles.css">
-
+    <link rel="stylesheet" href="/identity.css">
     <link rel="stylesheet" href="/handbook.css">
 </head>
 <body>
@@ -30,11 +32,12 @@
     <header class="site-header">
         <div class="shell header-inner">
             <a class="brand" href="/muse-atlas/es/"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>Muse Atlas</span></a>
-            <nav class="product-navigation" aria-label="Navegación principal"><a class="nav-link" href="/muse-atlas/es/">Presentación</a><a class="nav-link" href="/muse-atlas/es/exercises/">Ejercicios</a><a class="nav-link is-active" href="/manual/es/" aria-current="location">Manual</a><a class="nav-link" href="/blog/" hreflang="en">Blog (en inglés)</a></nav>
+            <nav aria-label="Navegación principal"><a class="nav-link" href="/muse-atlas/es/">Inicio</a><a class="nav-link" href="/muse-atlas/es/exercises/">Ejercicios</a><a class="nav-link is-active" href="/manual/es/">Manual de uso</a><a class="nav-link" href="/blog/" hreflang="en">Blog (en inglés)</a></nav>
         </div>
+
     </header>
-    <div class="product-context"><div class="shell"><strong>Manual</strong><span>Lee este capítulo con Muse Atlas abierto en tu Mac para conocer los controles y seguir los pasos con un borrador.</span></div></div>
-    <main>
+    <main class="site-folio">
+
 
         <div class="shell article-shell manual-article">
             <div class="manual-toolbar">
@@ -45,7 +48,8 @@
                     <h1 id="page-title" tabindex="-1">Conoce la ventana de la canción</h1>
                     <p class="deck">Empieza en Write. Localiza tus versos en la hoja, abre una lección de rima y sigue un estribillo desde el mapa de la canción hasta una copia de la letra.</p>
                     <p class="manual-scope">Las capturas muestran la aplicación para Mac en inglés. Las instrucciones conservan los nombres de los controles que verás en pantalla.</p>
-                    <p class="translation-note">Traducción preliminar, pendiente de revisión humana.</p></header>
+                    <p class="translation-note">Traducción preliminar, pendiente de revisión humana. (vista previa)</p></header>
+
                 <div class="article-layout"><nav class="toc" aria-label="En esta página">
         <p class="eyebrow">En esta página</p><ul><li><a href="#read-the-writing-sheet">Localiza tu sección en Write</a></li><li><a href="#find-the-song-views">Localiza las vistas de la canción</a></li><li><a href="#open-the-song-map">Encuentra el estribillo en el mapa</a></li><li><a href="#locate-a-performance-cue">Busca una indicación en el mapa de la canción</a></li><li><a href="#open-a-plain-lyric-sheet">Abre una copia de la letra</a></li><li><a href="#exercise">Pruébalo con tus propias palabras</a></li></ul>
     </nav>
@@ -55,38 +59,38 @@
             <p class="step-purpose"><strong>Por qué te ayuda.</strong> La fila superior te lleva a otras vistas de la misma canción. El panel de la derecha muestra sus secciones. En el ejemplo, la sección 01 se llama Chorus y el segundo verso termina en «roam».</p>
             <figure class="manual-shot" style="--shot-width: 1280px">
         <img src="/assets/manual-chapters/interface-write-workspace.png" width="1280" height="850" alt="Ventana de Mac con Write seleccionado junto a Rhyme, Arrange, Rework y Export. En la hoja aparecen Chorus y dos versos numerados. A la derecha, Song order muestra Chorus." loading="lazy" decoding="async">
-        <figcaption><span aria-hidden="true">Ventana de Mac con Write seleccionado junto a Rhyme, Arrange, Rework y Export. En la hoja aparecen Chorus y dos versos numerados. A la derecha, Song order muestra Chorus.</span> <a href="/assets/manual-chapters/interface-write-workspace.png">Abrir la captura a tamaño completo <span aria-hidden="true">↗</span></a></figcaption></figure>
+        <figcaption><span aria-hidden="true">Ventana de Mac con Write seleccionado junto a Rhyme, Arrange, Rework y Export. En la hoja aparecen Chorus y dos versos numerados. A la derecha, Song order muestra Chorus.</span> <a href="/assets/manual-chapters/interface-write-workspace.png">Abrir la captura a tamaño completo<span class="sr-only"> · Ventana de Mac con Write seleccionado junto a Rhyme, Arrange, Rework y Export. En la hoja aparecen Chorus y dos versos numerados. A la derecha, Song order muestra Chorus.</span></a></figcaption></figure>
             </section><section data-manual-step="find-the-song-views" aria-labelledby="find-the-song-views">
             <h2 id="find-the-song-views" tabindex="-1">Localiza las vistas de la canción</h2>
-            <p class="chapter-action">En la fila superior, elige <strong lang="en">Rhyme</strong>. Dentro de esa vista, pulsa <strong lang="en">Practise</strong>. Selecciona <strong lang="en">Couplets</strong> en <strong lang="en">Rhyme method</strong>. Lee las dos parejas de palabras que riman al final de los versos de Example 1.</p>
-            <p class="step-purpose"><strong>Por qué te ayuda.</strong> La fila superior te lleva de una vista a otra. La fila de abajo te permite elegir qué hacer en esa vista. En el ejemplo, «dog» rima con «fog» y «till» con «still».</p>
-            <figure class="manual-shot" style="--shot-width: 1280px">
-        <img src="/assets/identity/native-practice.png" width="1280" height="850" alt="La ventana de Mac muestra Write, Rhyme, Arrange, Rework y Export en la fila superior. Están seleccionados Rhyme y su pestaña Practise. El ejemplo Couplets señala dog, fog, till y still." loading="lazy" decoding="async">
-        <figcaption><span aria-hidden="true">La ventana de Mac muestra Write, Rhyme, Arrange, Rework y Export en la fila superior. Están seleccionados Rhyme y su pestaña Practise. El ejemplo Couplets señala dog, fog, till y still.</span> <a href="/assets/identity/native-practice.png">Abrir la captura a tamaño completo <span aria-hidden="true">↗</span></a></figcaption></figure>
+            <p class="chapter-action">En la fila superior, elige <strong lang="en">Rhyme</strong>. Elige <strong lang="en">Map</strong> y lee las letras junto a los versos.</p>
+            <p class="step-purpose"><strong>Por qué te ayuda.</strong> La fila superior te lleva de una vista a otra. La fila de abajo te permite elegir qué hacer en esa vista.</p>
+            <figure class="manual-shot" style="--shot-width: 1488px">
+        <img src="/assets/identity/rhyme-map-verse.png" width="1488" height="587" alt="La estrofa tiene un esquema A B B A. Cada verso tiene ocho sílabas." loading="lazy" decoding="async">
+        <figcaption><span aria-hidden="true">La estrofa tiene un esquema A B B A. Cada verso tiene ocho sílabas.</span> <a href="/assets/identity/rhyme-map-verse.png">Abrir la captura a tamaño completo<span class="sr-only"> · La estrofa tiene un esquema A B B A. Cada verso tiene ocho sílabas.</span></a></figcaption></figure>
             </section><section data-manual-step="open-the-song-map" aria-labelledby="open-the-song-map">
             <h2 id="open-the-song-map" tabindex="-1">Encuentra el estribillo en el mapa</h2>
             <p class="chapter-action">Elige <strong lang="en">Arrange</strong> en la fila superior y después <strong lang="en">Song Map</strong>. Busca la tarjeta <strong lang="en">Song</strong> y la tarjeta de la sección que lleva el nombre de tu estribillo. Selecciona la de la sección. En el ejemplo se lee «Section 1», «Chorus» y «2 lines».</p>
             <p class="step-purpose"><strong>Por qué te ayuda.</strong> La tarjeta de la sección indica qué parte de la canción estás viendo. Unas líneas la unen a sus etiquetas. Aquí, una identifica el estribillo y otra contiene una indicación para quien canta.</p>
             <figure class="manual-shot" style="--shot-width: 1280px">
         <img src="/assets/manual-chapters/interface-song-map.png" width="1280" height="850" alt="En la ventana están seleccionados Arrange y Song Map. Debajo de Song, la tarjeta Section 1 aparece resaltada y muestra Chorus y dos versos. A su izquierda se conectan Structure y Performance." loading="lazy" decoding="async">
-        <figcaption><span aria-hidden="true">En la ventana están seleccionados Arrange y Song Map. Debajo de Song, la tarjeta Section 1 aparece resaltada y muestra Chorus y dos versos. A su izquierda se conectan Structure y Performance.</span> <a href="/assets/manual-chapters/interface-song-map.png">Abrir la captura a tamaño completo <span aria-hidden="true">↗</span></a></figcaption></figure>
+        <figcaption><span aria-hidden="true">En la ventana están seleccionados Arrange y Song Map. Debajo de Song, la tarjeta Section 1 aparece resaltada y muestra Chorus y dos versos. A su izquierda se conectan Structure y Performance.</span> <a href="/assets/manual-chapters/interface-song-map.png">Abrir la captura a tamaño completo<span class="sr-only"> · En la ventana están seleccionados Arrange y Song Map. Debajo de Song, la tarjeta Section 1 aparece resaltada y muestra Chorus y dos versos. A su izquierda se conectan Structure y Performance.</span></a></figcaption></figure>
             </section><section data-manual-step="locate-a-performance-cue" aria-labelledby="locate-a-performance-cue">
             <h2 id="locate-a-performance-cue" tabindex="-1">Busca una indicación en el mapa de la canción</h2>
             <p class="chapter-action">Elige <strong lang="en">Arrange</strong> y después <strong lang="en">Song Map</strong>. Si has guardado un canto con un estribillo, selecciona su tarjeta <strong lang="en">Performance</strong> y pulsa Retorno. En el panel que se abre, localiza <strong lang="en">Bracket text</strong> encima de <strong lang="en">Words for this section</strong>.</p>
             <p class="step-purpose"><strong>Por qué te ayuda.</strong> El campo superior contiene la indicación para quien canta. El inferior contiene la letra. En este estribillo, el último «you» entre paréntesis marca la entrada de otra voz.</p>
             <figure class="manual-shot" style="--shot-width: 741px">
         <img src="/assets/identity/builder-keep-fields.png" width="741" height="538" alt="En el panel de Performance, el texto de Bracket text acaba en «/ (you)». Debajo, Words for this section muestra los dos versos." loading="lazy" decoding="async">
-        <figcaption><span aria-hidden="true">En el panel de Performance, el texto de Bracket text acaba en «/ (you)». Debajo, Words for this section muestra los dos versos.</span> <a href="/assets/identity/builder-keep-fields.png">Abrir la captura a tamaño completo <span aria-hidden="true">↗</span></a></figcaption></figure>
+        <figcaption><span aria-hidden="true">En el panel de Performance, el texto de Bracket text acaba en «/ (you)». Debajo, Words for this section muestra los dos versos.</span> <a href="/assets/identity/builder-keep-fields.png">Abrir la captura a tamaño completo<span class="sr-only"> · En el panel de Performance, el texto de Bracket text acaba en «/ (you)». Debajo, Words for this section muestra los dos versos.</span></a></figcaption></figure>
             </section><section data-manual-step="open-a-plain-lyric-sheet" aria-labelledby="open-a-plain-lyric-sheet">
             <h2 id="open-a-plain-lyric-sheet" tabindex="-1">Abre una copia de la letra</h2>
             <p class="chapter-action">Pulsa <strong lang="en">Save</strong>. Abre <strong lang="en">Export</strong> y elige <strong lang="en">Lyrics</strong>. Despliega <strong lang="en">Lyrics kind and sections</strong>. En <strong lang="en">Export document</strong>, elige <strong lang="en">Plain lyrics — your words and section headings</strong>. En <strong lang="en">Destination</strong>, selecciona <strong lang="en">Writing only (no music service)</strong>. Lee el nombre de la sección y los versos en <strong lang="en">Reviewed Lyrics export</strong>. Para volver a editar, pulsa <strong lang="en">Write</strong> en la fila superior.</p>
             <p class="step-purpose"><strong>Por qué te ayuda.</strong> Aquí puedes comprobar qué leerá la otra persona. En el ejemplo, el título «Chorus» aparece encima de los dos versos guardados.</p>
             <figure class="manual-shot" style="--shot-width: 551px">
         <img src="/assets/identity/builder-worked-plain.png" width="551" height="341" alt="En Destination está seleccionada la opción Writing only (no music service). En Reviewed Lyrics export se lee Chorus, seguido de los dos versos del ejemplo." loading="lazy" decoding="async">
-        <figcaption><span aria-hidden="true">En Destination está seleccionada la opción Writing only (no music service). En Reviewed Lyrics export se lee Chorus, seguido de los dos versos del ejemplo.</span> <a href="/assets/identity/builder-worked-plain.png">Abrir la captura a tamaño completo <span aria-hidden="true">↗</span></a></figcaption></figure>
+        <figcaption><span aria-hidden="true">En Destination está seleccionada la opción Writing only (no music service). En Reviewed Lyrics export se lee Chorus, seguido de los dos versos del ejemplo.</span> <a href="/assets/identity/builder-worked-plain.png">Abrir la captura a tamaño completo<span class="sr-only"> · En Destination está seleccionada la opción Writing only (no music service). En Reviewed Lyrics export se lee Chorus, seguido de los dos versos del ejemplo.</span></a></figcaption></figure>
             </section><section class="chapter-practice" aria-labelledby="exercise">
         <h2 id="exercise">Pruébalo con tus propias palabras</h2>
-        <p>Elige un verso en la hoja. Búscalo en otra vista y vuelve a Write. Ahora que lo has visto en contexto, ¿qué detalle cambiarías?</p></section><ul class="guide-adjacent"><li><a href="/manual/es/collect-words/"><span>Guía anterior</span>Prueba tres verbos y guarda un verso <span aria-hidden="true">↗</span></a></li><li><a href="/manual/es/genre-selection/"><span>Guía siguiente</span>Elige un género para tu canción <span aria-hidden="true">↗</span></a></li></ul></div>
+        <p>Elige un verso en la hoja. Búscalo en otra vista y vuelve a Write. Ahora que lo has visto en contexto, ¿qué detalle cambiarías?</p></section><ul class="guide-adjacent"><li><a href="/manual/es/collect-words/"><span>Guía anterior:</span>Prueba tres verbos y guarda un verso</a></li><li><a href="/manual/es/genre-selection/"><span>Guía siguiente:</span>Elige un género para tu canción</a></li></ul></div>
                 </div></article></div>
     </main>
     <footer class="site-footer">
@@ -94,6 +98,8 @@
             <a class="brand" href="/muse-atlas/es/"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>Muse Atlas</span></a>
             <nav aria-label="Navegación del pie de página">
                 <a href="/es/">Signalspan</a>
+                <a href="/muse-atlas/es/">Inicio</a>
+                <a href="/muse-atlas/es/exercises/">Ejercicios</a>
                 <a href="/manual/es/">Manual de uso</a>
                 <a href="/blog/" hreflang="en">Blog (en inglés)</a>
             </nav>

@@ -1,6 +1,6 @@
 .ar-commission {
-    --commission-paper: #281f17;
-    --commission-selected: #36271a;
+    --commission-paper: var(--panel);
+    --commission-selected: var(--held);
     margin-block: 1rem clamp(3rem, 8vw, 7rem);
     padding-block: clamp(1.5rem, 4vw, 3rem) 0;
     border-block-start: 1px solid var(--accent);
@@ -229,7 +229,7 @@
     border: 1px solid var(--accent);
     border-radius: var(--radius-small);
     background: var(--accent);
-    color: var(--ink);
+    color: var(--page);
     font: inherit;
     font-weight: 700;
     cursor: pointer;

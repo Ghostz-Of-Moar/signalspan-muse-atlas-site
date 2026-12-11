@@ -1,5 +1,4 @@
 .own-studio {
-    --answer-color: #99d9cf;
     margin: 1.5rem 0 2.2rem;
     padding: clamp(1rem, 2.8vw, 2rem);
     border: 1px solid var(--line);

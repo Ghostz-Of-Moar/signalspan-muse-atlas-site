@@ -2,10 +2,12 @@
 <html lang="en">
 <head>
     <meta charset="utf-8">
-    <meta name="color-scheme" content="dark">
+    <meta name="color-scheme" content="dark light">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="text-scale" content="scale">
-    <meta name="theme-color" content="#14120f">
+    <meta name="theme-color" content="#1a1524" media="(prefers-color-scheme: dark)">
+    <meta name="theme-color" content="#f4f2f7" media="(prefers-color-scheme: light)">
+    <link rel="expect" href="#page-title" blocking="render" media="(prefers-reduced-motion: no-preference)">
     <title>Make a refrain stick · Muse Atlas</title>
     <meta name="description" content="Bring back a word, a phrase, or a whole line. Change what the listener hears around it.">
     <link rel="canonical" href="https://signalspan.app/manual/rhyme/hook/">
@@ -22,7 +24,7 @@
     <link rel="alternate" hreflang="x-default" href="https://signalspan.app/manual/rhyme/hook/">
     <link rel="icon" type="image/png" href="/assets/favicon.png">
     <link rel="stylesheet" href="/styles.css">
-
+    <link rel="stylesheet" href="/identity.css">
     <link rel="stylesheet" href="/rhyme-language-targets.css">
     <link rel="stylesheet" href="/handbook.css">
 </head>
@@ -31,11 +33,12 @@
     <header class="site-header">
         <div class="shell header-inner">
             <a class="brand" href="/muse-atlas/"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>Muse Atlas</span></a>
-            <nav class="product-navigation" aria-label="Main navigation"><a class="nav-link" href="/muse-atlas/">Overview</a><a class="nav-link" href="/muse-atlas/exercises/">Exercises</a><a class="nav-link is-active" href="/manual/" aria-current="location">Manual</a><a class="nav-link" href="/blog/">Blog</a></nav>
+            <nav aria-label="Main navigation"><a class="nav-link" href="/muse-atlas/">Overview</a><a class="nav-link" href="/muse-atlas/exercises/">Exercises</a><a class="nav-link is-active" href="/manual/">Manual</a><a class="nav-link" href="/blog/">Blog</a></nav>
         </div>
+
     </header>
-    <div class="product-context"><div class="shell"><strong>Manual</strong><span>Use this chapter alongside Muse Atlas on your Mac to learn the controls and try the steps on a draft.</span></div></div>
-    <main>
+    <main class="site-folio">
+
 
         <div class="shell article-shell manual-article rhyme-field-guide">
           <div class="manual-toolbar">
@@ -44,438 +47,108 @@
           <article aria-labelledby="page-title">
             <header class="article-head"><h1 id="page-title" tabindex="-1">Make a refrain stick</h1>
                 <p class="deck">Bring back a word, a phrase, or a whole line. Change what the listener hears around it.</p></header>
-            <div class="method-intro"><p>In Muse Atlas, open Rhyme, choose Practise, and select the method by its English name. Read Example 1, then try the change in your own words.</p><p>Read the two versions aloud. Each first draft was written for this manual. The second version is the English example on the Muse Atlas practice card. Look for the change you could make in your own verse.</p></div>
             <nav class="method-menu" aria-labelledby="choose-method">
                 <h2 id="choose-method" tabindex="-1">Choose a method</h2>
-                <ul role="list"><li><a href="#method-refrain-rhyme">Refrain rhyme</a></li><li><a href="#method-hook-based-rhyme">Hook-based rhyme</a></li><li><a href="#method-floating-refrain-structure">Floating refrain structure</a></li><li><a href="#method-improvised-rhyme-around-a-refrain">Improvised rhyme around a refrain</a></li><li><a href="#method-cyclic-hook-pattern">Cyclic hook pattern</a></li><li><a href="#method-hook-laddering">Hook laddering</a></li><li><a href="#method-delayed-hook-return">Delayed hook return</a></li><li><a href="#method-title-hook-carry">Title-hook carry</a></li><li><a href="#method-chorus-anchor-rhyme">Chorus-anchor rhyme</a></li><li><a href="#method-refrain-weighted-verse">Refrain-weighted verse</a></li><li><a href="#method-floating-refrain">Floating refrain</a></li><li><a href="#method-repeated-terminal-phrase">Repeated terminal phrase</a></li><li><a href="#method-invocation-refrain">Invocation refrain</a></li><li><a href="#method-refrain-with-variable-verse-endings">Refrain with variable verse endings</a></li><li><a href="#method-improvised-lines-around-a-fixed-refrain">Improvised lines around a fixed refrain</a></li><li><a href="#method-trance-return-closure">Trance-return closure</a></li><li><a href="#method-incremental-repetition-fixed-ending">Incremental repetition (keep the ending fixed)</a></li><li><a href="#method-cyclical-hook-escalation">Cyclical hook escalation</a></li><li><a href="#method-cyclic-hook-with-answer-phrase">Cyclic hook with answer phrase</a></li></ul></nav>
+                <ul role="list"><li><a href="#method-refrain-rhyme">Refrain rhyme</a></li><li><a href="#method-hook-based-rhyme">Hook-based rhyme</a></li><li><a href="#method-floating-refrain-structure">Let the refrain set the verse lengths</a></li><li><a href="#method-improvised-rhyme-around-a-refrain">Improvised rhyme around a refrain</a></li><li><a href="#method-cyclic-hook-pattern">Cyclic hook pattern</a></li><li><a href="#method-hook-laddering">Hook laddering</a></li><li><a href="#method-delayed-hook-return">Delayed hook return</a></li><li><a href="#method-title-hook-carry">Title-hook carry</a></li><li><a href="#method-chorus-anchor-rhyme">Chorus-anchor rhyme</a></li><li><a href="#method-refrain-weighted-verse">Refrain-weighted verse</a></li><li><a href="#method-floating-refrain">Move a fixed refrain within the verse</a></li><li><a href="#method-repeated-terminal-phrase">End each line with the same words</a></li><li><a href="#method-invocation-refrain">Invocation refrain</a></li><li><a href="#method-refrain-with-variable-verse-endings">Refrain with variable verse endings</a></li><li><a href="#method-improvised-lines-around-a-fixed-refrain">Improvised lines around a fixed refrain</a></li><li><a href="#method-trance-return-closure">Trance-return closure</a></li><li><a href="#method-incremental-repetition-fixed-ending">Incremental repetition (keep the ending fixed)</a></li><li><a href="#method-cyclical-hook-escalation">Cyclical hook escalation</a></li><li><a href="#method-cyclic-hook-with-answer-phrase">Cyclic hook with answer phrase</a></li></ul></nav>
             <section class="method-lesson" data-rhyme-method="refrain-rhyme" aria-labelledby="method-refrain-rhyme">
         <h2 id="method-refrain-rhyme" tabindex="-1">Refrain rhyme</h2>
-        <p class="method-choice">App method · <span lang="en">Refrain rhyme</span></p>
+
         <p>Write a chorus with recognizable end sounds. Bring those sounds back after each changing verse.</p>
-        <div class="method-pair"><div class="method-version"><h3>First draft</h3>
-          <div class="method-lines method-before" lang="en">Verse: I caught the first bus to my job.
-Verse: The glass was misted; the driver cursed.
-Chorus: Please come back; the kettle is ready.
-Chorus: Come back before the daylight fades.
-Verse: I passed my stop and walked behind.
-Verse: Every shop was closed beneath a dark sky.</div></div><div class="method-version"><h3>Practice card verse</h3>
-          <div class="method-lines method-after" lang="en">Verse: I took the early bus to work.
-Verse: The windows fogged, the driver swore.
-Chorus: Come home, come home, the kettle&#x27;s on.
-Chorus: Come home before the light is gone.
-Verse: I missed my stop, I walked it back.
-Verse: The shops were shut, the sky was black.
-Chorus: Come home, come home, the kettle&#x27;s on.
-Chorus: Come home before the light is gone.</div></div></div>
-        <p class="step-purpose"><strong>What changes.</strong> <span class="method-change">A missed stop changes the trip, but the chorus still offers the same kettle and the same invitation. Listen for “on” and “gone” each time the two lines come around.</span></p>
-        <div class="method-pair method-photos"><div data-method-version="before"><figure class="manual-shot" style="--shot-width: 1198px">
-        <img src="/assets/rhyme-drafts/refrain-rhyme.png" width="1198" height="1888" alt="The teaching draft and practice example in Write · Refrain rhyme" loading="lazy" decoding="async">
-        <figcaption>The teaching draft and practice example in Write · Refrain rhyme <a href="/assets/rhyme-drafts/refrain-rhyme.png">Open full-size screenshot · First draft · Refrain rhyme <span aria-hidden="true">↗</span></a></figcaption></figure></div><div data-method-version="after"><figure class="manual-shot" style="--shot-width: 1053px">
-        <img src="/assets/identity/practice/refrain-rhyme.png" width="1053" height="710" alt="Example 1 on the Muse Atlas practice card · Refrain rhyme" loading="lazy" decoding="async">
-        <figcaption>Example 1 on the Muse Atlas practice card · Refrain rhyme <a href="/assets/identity/practice/refrain-rhyme.png">Open full-size screenshot · Practice card verse · Refrain rhyme <span aria-hidden="true">↗</span></a></figcaption></figure></div></div>
         <div class="method-actions"><a href="/muse-atlas/rhyme-library/#method-refrain-rhyme">Open this practice entry in the rhyme library</a>
         <a href="#choose-method">Choose another method</a></div></section><section class="method-lesson" data-rhyme-method="hook-based-rhyme" aria-labelledby="method-hook-based-rhyme">
         <h2 id="method-hook-based-rhyme" tabindex="-1">Hook-based rhyme</h2>
-        <p class="method-choice">App method · <span lang="en">Hook-based rhyme</span></p>
+
         <p>Give the title line or hook the strongest rhyme. Let the verse endings roam.</p>
-        <div class="method-pair"><div class="method-version"><h3>First draft</h3>
-          <div class="method-lines method-before" lang="en">Verse: My keys stay inside an old coffee tin.
-Verse: My promises are kept in another place.
-Hook: Phone me after your plane arrives.
-Hook: Phone me; I will know what you mean.</div></div><div class="method-version"><h3>Practice card verse</h3>
-          <div class="method-lines method-after" lang="en">Verse: I keep my keys in a coffee tin.
-Verse: I keep my promises somewhere else.
-Hook: Call me when you land.
-Hook: Call me, I&#x27;ll understand.</div></div></div>
-        <p class="step-purpose"><strong>What changes.</strong> <span class="method-change">The coffee tin and the speaker’s promises can end on different sounds. Save the close rhyme for “land” and “understand,” where both lines begin with the request “Call me.”</span></p>
-        <div class="method-pair method-photos"><div data-method-version="before"><figure class="manual-shot" style="--shot-width: 1198px">
-        <img src="/assets/rhyme-drafts/hook-based-rhyme.png" width="1198" height="1312" alt="The teaching draft and practice example in Write · Hook-based rhyme" loading="lazy" decoding="async">
-        <figcaption>The teaching draft and practice example in Write · Hook-based rhyme <a href="/assets/rhyme-drafts/hook-based-rhyme.png">Open full-size screenshot · First draft · Hook-based rhyme <span aria-hidden="true">↗</span></a></figcaption></figure></div><div data-method-version="after"><figure class="manual-shot" style="--shot-width: 1053px">
-        <img src="/assets/identity/practice/hook-based-rhyme.png" width="1053" height="495" alt="Example 1 on the Muse Atlas practice card · Hook-based rhyme" loading="lazy" decoding="async">
-        <figcaption>Example 1 on the Muse Atlas practice card · Hook-based rhyme <a href="/assets/identity/practice/hook-based-rhyme.png">Open full-size screenshot · Practice card verse · Hook-based rhyme <span aria-hidden="true">↗</span></a></figcaption></figure></div></div>
         <div class="method-actions"><a href="/muse-atlas/rhyme-library/#method-hook-based-rhyme">Open this practice entry in the rhyme library</a>
         <a href="#choose-method">Choose another method</a></div></section><section class="method-lesson" data-rhyme-method="floating-refrain-structure" aria-labelledby="method-floating-refrain-structure">
-        <h2 id="method-floating-refrain-structure" tabindex="-1">Floating refrain structure</h2>
-        <p class="method-choice">App method · <span lang="en">Floating refrain structure</span></p>
+        <h2 id="method-floating-refrain-structure" tabindex="-1">Let the refrain set the verse lengths</h2>
+
         <p>Let the verses take different lengths. Return to the same refrain when the thought calls for it.</p>
-        <div class="method-pair"><div class="method-version"><h3>First draft</h3>
-          <div class="method-lines method-before" lang="en">The well runs deep, and our bucket is small.
-My brother trusts the rope.
-We descend to fetch water anyway.
-The sleeping village lies under stars like salt.
-We still descend.
-The bucket comes back cold and filled.</div></div><div class="method-version"><h3>Practice card verse</h3>
-          <div class="method-lines method-after" lang="en">Verse: The well is deep and the bucket&#x27;s small.
-Verse: My brother says the rope will hold.
-Refrain: Still, we go down for the water.
-Verse: The village sleeps, the dogs don&#x27;t bark.
-Verse: The stars are thick as salt tonight.
-Refrain: Still, we go down for the water.
-Verse: The bucket rises, cold and full.
-Refrain: Still, we go down for the water.</div></div></div>
-        <p class="step-purpose"><strong>What changes.</strong> <span class="method-change">“Still, we go down for the water” comes after two lines, then two more, then just one. Try that last return sooner, while the cold, full bucket is still in the reader’s hand.</span></p>
-        <div class="method-pair method-photos"><div data-method-version="before"><figure class="manual-shot" style="--shot-width: 1198px">
-        <img src="/assets/rhyme-drafts/floating-refrain-structure.png" width="1198" height="1902" alt="The teaching draft and practice example in Write · Floating refrain structure" loading="lazy" decoding="async">
-        <figcaption>The teaching draft and practice example in Write · Floating refrain structure <a href="/assets/rhyme-drafts/floating-refrain-structure.png">Open full-size screenshot · First draft · Floating refrain structure <span aria-hidden="true">↗</span></a></figcaption></figure></div><div data-method-version="after"><figure class="manual-shot" style="--shot-width: 1053px">
-        <img src="/assets/identity/practice/floating-refrain-structure.png" width="1053" height="674" alt="Example 1 on the Muse Atlas practice card · Floating refrain structure" loading="lazy" decoding="async">
-        <figcaption>Example 1 on the Muse Atlas practice card · Floating refrain structure <a href="/assets/identity/practice/floating-refrain-structure.png">Open full-size screenshot · Practice card verse · Floating refrain structure <span aria-hidden="true">↗</span></a></figcaption></figure></div></div>
         <div class="method-actions"><a href="/muse-atlas/rhyme-library/#method-floating-refrain-structure">Open this practice entry in the rhyme library</a>
         <a href="#choose-method">Choose another method</a></div></section><section class="method-lesson" data-rhyme-method="improvised-rhyme-around-a-refrain" aria-labelledby="method-improvised-rhyme-around-a-refrain">
         <h2 id="method-improvised-rhyme-around-a-refrain" tabindex="-1">Improvised rhyme around a refrain</h2>
-        <p class="method-choice">App method · <span lang="en">Improvised rhyme around a refrain</span></p>
+
         <p>Keep one return line fixed. Improvise the length, sound and shape of the lines that lead to it.</p>
-        <div class="method-pair"><div class="method-version"><h3>First draft</h3>
-          <div class="method-lines method-before" lang="en">Verse: Someone forgot the gate; naturally the goats escaped.
-Verse: My uncle yelled while everyone on the road laughed.
-Return: The moon rose over us again.
-Verse: Rain followed, unless that happened later in the week.</div></div><div class="method-version"><h3>Practice card verse</h3>
-          <div class="method-lines method-after" lang="en">Verse: Somebody left the gate open; the goats, well, you can guess.
-Verse: My uncle shouting, the whole road laughing.
-Return: But the moon came up, and the moon came up.
-Verse: And then the rain, I think, or maybe that was Thursday.
-Return: But the moon came up, and the moon came up.</div></div></div>
-        <p class="step-purpose"><strong>What changes.</strong> <span class="method-change">Listen to the uncle shouting and the speaker losing track of Thursday. Each detour finds its way back to “But the moon came up, and the moon came up,” so the telling can wander.</span></p>
-        <div class="method-pair method-photos"><div data-method-version="before"><figure class="manual-shot" style="--shot-width: 1198px">
-        <img src="/assets/rhyme-drafts/improvised-rhyme-around-a-refrain.png" width="1198" height="1668" alt="The teaching draft and practice example in Write · Improvised rhyme around a refrain" loading="lazy" decoding="async">
-        <figcaption>The teaching draft and practice example in Write · Improvised rhyme around a refrain <a href="/assets/rhyme-drafts/improvised-rhyme-around-a-refrain.png">Open full-size screenshot · First draft · Improvised rhyme around a refrain <span aria-hidden="true">↗</span></a></figcaption></figure></div><div data-method-version="after"><figure class="manual-shot" style="--shot-width: 1053px">
-        <img src="/assets/identity/practice/improvised-rhyme-around-a-refrain.png" width="1053" height="576" alt="Example 1 on the Muse Atlas practice card · Improvised rhyme around a refrain" loading="lazy" decoding="async">
-        <figcaption>Example 1 on the Muse Atlas practice card · Improvised rhyme around a refrain <a href="/assets/identity/practice/improvised-rhyme-around-a-refrain.png">Open full-size screenshot · Practice card verse · Improvised rhyme around a refrain <span aria-hidden="true">↗</span></a></figcaption></figure></div></div>
         <div class="method-actions"><a href="/muse-atlas/rhyme-library/#method-improvised-rhyme-around-a-refrain">Open this practice entry in the rhyme library</a>
         <a href="#choose-method">Choose another method</a></div></section><section class="method-lesson" data-rhyme-method="cyclic-hook-pattern" aria-labelledby="method-cyclic-hook-pattern">
         <h2 id="method-cyclic-hook-pattern" tabindex="-1">Cyclic hook pattern</h2>
-        <p class="method-choice">App method · <span lang="en">Cyclic hook pattern</span></p>
+
         <p>Repeat the same short hook on each cycle. Change the interjection between passes.</p>
-        <div class="method-pair"><div class="method-version"><h3>First draft</h3>
-          <div class="method-lines method-before" lang="en">Hook: Keep your feet moving.
-Call: The drum urges us onward.
-Hook: Keep moving your feet.
-Call: The night asks us to slow down.</div></div><div class="method-version"><h3>Practice card verse</h3>
-          <div class="method-lines method-after" lang="en">Hook: Move your feet, move your feet.
-Call: The drum says go.
-Hook: Move your feet, move your feet.
-Call: The night says slow.
-Hook: Move your feet, move your feet.</div></div></div>
-        <p class="step-purpose"><strong>What changes.</strong> <span class="method-change">“Keep your feet moving” used to change on its return. Now “Move your feet, move your feet” stays put while the drum says “go” and the night says “slow.”</span></p>
-        <div class="method-pair method-photos"><div data-method-version="before"><figure class="manual-shot" style="--shot-width: 1198px">
-        <img src="/assets/rhyme-drafts/cyclic-hook-pattern.png" width="1198" height="1438" alt="The teaching draft and practice example in Write · Cyclic hook pattern" loading="lazy" decoding="async">
-        <figcaption>The teaching draft and practice example in Write · Cyclic hook pattern <a href="/assets/rhyme-drafts/cyclic-hook-pattern.png">Open full-size screenshot · First draft · Cyclic hook pattern <span aria-hidden="true">↗</span></a></figcaption></figure></div><div data-method-version="after"><figure class="manual-shot" style="--shot-width: 1053px">
-        <img src="/assets/identity/practice/cyclic-hook-pattern.png" width="1053" height="576" alt="Example 1 on the Muse Atlas practice card · Cyclic hook pattern" loading="lazy" decoding="async">
-        <figcaption>Example 1 on the Muse Atlas practice card · Cyclic hook pattern <a href="/assets/identity/practice/cyclic-hook-pattern.png">Open full-size screenshot · Practice card verse · Cyclic hook pattern <span aria-hidden="true">↗</span></a></figcaption></figure></div></div>
         <div class="method-actions"><a href="/muse-atlas/rhyme-library/#method-cyclic-hook-pattern">Open this practice entry in the rhyme library</a>
         <a href="#choose-method">Choose another method</a></div></section><section class="method-lesson" data-rhyme-method="hook-laddering" aria-labelledby="method-hook-laddering">
         <h2 id="method-hook-laddering" tabindex="-1">Hook laddering</h2>
-        <p class="method-choice">App method · <span lang="en">hook laddering</span></p>
+
         <p>Add a word or clause to the hook each time it returns. Save the full phrase for the last pass.</p>
-        <div class="method-pair"><div class="method-version"><h3>First draft</h3>
-          <div class="method-lines method-before" lang="en">Hook: Please return before summer ends.
-Verse: I never repaired the broken porch light.
-Hook: Please return before summer ends.
-Verse: I let the yard grow wild.
-Hook: Please return before summer ends.</div></div><div class="method-version"><h3>Practice card verse</h3>
-          <div class="method-lines method-after" lang="en">Hook 1: Come back.
-Verse: The porch light&#x27;s broken; I never fixed it.
-Hook 2: Come back, come back to me.
-Verse: The yard&#x27;s gone wild; I let it.
-Hook 3: Come back, come back to me before the summer&#x27;s gone.</div></div></div>
-        <p class="step-purpose"><strong>What changes.</strong> <span class="method-change">The first draft makes the whole plea on every return. The card starts with “Come back,” adds “to me,” and saves “before the summer&#x27;s gone” for the last pass, so the deadline comes as news.</span></p>
-        <div class="method-pair method-photos"><div data-method-version="before"><figure class="manual-shot" style="--shot-width: 1198px">
-        <img src="/assets/rhyme-drafts/hook-laddering.png" width="1198" height="1564" alt="The teaching draft and practice example in Write · hook laddering" loading="lazy" decoding="async">
-        <figcaption>The teaching draft and practice example in Write · hook laddering <a href="/assets/rhyme-drafts/hook-laddering.png">Open full-size screenshot · First draft · Hook laddering <span aria-hidden="true">↗</span></a></figcaption></figure></div><div data-method-version="after"><figure class="manual-shot" style="--shot-width: 1053px">
-        <img src="/assets/identity/practice/hook-laddering.png" width="1053" height="641" alt="Example 1 on the Muse Atlas practice card · hook laddering" loading="lazy" decoding="async">
-        <figcaption>Example 1 on the Muse Atlas practice card · hook laddering <a href="/assets/identity/practice/hook-laddering.png">Open full-size screenshot · Practice card verse · Hook laddering <span aria-hidden="true">↗</span></a></figcaption></figure></div></div>
         <div class="method-actions"><a href="/muse-atlas/rhyme-library/#method-hook-laddering">Open this practice entry in the rhyme library</a>
         <a href="#choose-method">Choose another method</a></div></section><section class="method-lesson" data-rhyme-method="delayed-hook-return" aria-labelledby="method-delayed-hook-return">
         <h2 id="method-delayed-hook-return" tabindex="-1">Delayed hook return</h2>
-        <p class="method-choice">App method · <span lang="en">delayed hook return</span></p>
+
         <p>State the hook early. Hold it back through several lines so its return changes the weight of the words.</p>
-        <div class="method-pair"><div class="method-version"><h3>First draft</h3>
-          <div class="method-lines method-before" lang="en">Don&#x27;t wake the house.
-The third stair is the loudest.
-I know which boards make noise.
-Your dark room has an open door.
-Don&#x27;t wake the house.</div></div><div class="method-version"><h3>Practice card verse</h3>
-          <div class="method-lines method-after" lang="en">Hook: Don&#x27;t wake the house.
-Verse: The stairs are loud; the third one&#x27;s worst.
-Verse: I know the map of every board.
-Verse: Your door&#x27;s ajar, your light is off.
-Bridge: I stand there longer than I should.
-Hook (return): Don&#x27;t wake the house.</div></div></div>
-        <p class="step-purpose"><strong>What changes.</strong> <span class="method-change">A new line, “I stand there longer than I should,” makes the speaker wait at the door. When “Don&#x27;t wake the house” comes back, what are they afraid of waking?</span></p>
-        <div class="method-pair method-photos"><div data-method-version="before"><figure class="manual-shot" style="--shot-width: 1198px">
-        <img src="/assets/rhyme-drafts/delayed-hook-return.png" width="1198" height="1600" alt="The teaching draft and practice example in Write · delayed hook return" loading="lazy" decoding="async">
-        <figcaption>The teaching draft and practice example in Write · delayed hook return <a href="/assets/rhyme-drafts/delayed-hook-return.png">Open full-size screenshot · First draft · Delayed hook return <span aria-hidden="true">↗</span></a></figcaption></figure></div><div data-method-version="after"><figure class="manual-shot" style="--shot-width: 1053px">
-        <img src="/assets/identity/practice/delayed-hook-return.png" width="1053" height="621" alt="Example 1 on the Muse Atlas practice card · delayed hook return" loading="lazy" decoding="async">
-        <figcaption>Example 1 on the Muse Atlas practice card · delayed hook return <a href="/assets/identity/practice/delayed-hook-return.png">Open full-size screenshot · Practice card verse · Delayed hook return <span aria-hidden="true">↗</span></a></figcaption></figure></div></div>
         <div class="method-actions"><a href="/muse-atlas/rhyme-library/#method-delayed-hook-return">Open this practice entry in the rhyme library</a>
         <a href="#choose-method">Choose another method</a></div></section><section class="method-lesson" data-rhyme-method="title-hook-carry" aria-labelledby="method-title-hook-carry">
         <h2 id="method-title-hook-carry" tabindex="-1">Title-hook carry</h2>
-        <p class="method-choice">App method · <span lang="en">title-hook carry</span></p>
+
         <p>Carry the title phrase from the chorus into a verse or a bridge. Hear what the new context does to it.</p>
-        <div class="method-pair"><div class="method-version"><h3>First draft</h3>
-          <div class="method-lines method-before" lang="en">Verse: I saved the coins in a jar.
-Verse: The jar remains while people go.
-Pre-chorus: Count the coins twice.
-Chorus: Time stays.
-Chorus: It stays after everyone leaves.</div></div><div class="method-version"><h3>Practice card verse</h3>
-          <div class="method-lines method-after" lang="en">Verse: I kept the small change in a jar.
-Verse: The jar&#x27;s still there, and that&#x27;s the trouble with time.
-Pre-chorus: Count it twice, that&#x27;s the trouble with time.
-Chorus: That&#x27;s the trouble with time: it stays.
-Chorus: It stays when everybody leaves.</div></div></div>
-        <p class="step-purpose"><strong>What changes.</strong> <span class="method-change">The first draft leaves its coins behind when the chorus starts. On the card “that&#x27;s the trouble with time” travels from the jar, through the counting, into the chorus, giving the title a place you can picture.</span></p>
-        <div class="method-pair method-photos"><div data-method-version="before"><figure class="manual-shot" style="--shot-width: 1198px">
-        <img src="/assets/rhyme-drafts/title-hook-carry.png" width="1198" height="1624" alt="The teaching draft and practice example in Write · title-hook carry" loading="lazy" decoding="async">
-        <figcaption>The teaching draft and practice example in Write · title-hook carry <a href="/assets/rhyme-drafts/title-hook-carry.png">Open full-size screenshot · First draft · Title-hook carry <span aria-hidden="true">↗</span></a></figcaption></figure></div><div data-method-version="after"><figure class="manual-shot" style="--shot-width: 1053px">
-        <img src="/assets/identity/practice/title-hook-carry.png" width="1053" height="576" alt="Example 1 on the Muse Atlas practice card · title-hook carry" loading="lazy" decoding="async">
-        <figcaption>Example 1 on the Muse Atlas practice card · title-hook carry <a href="/assets/identity/practice/title-hook-carry.png">Open full-size screenshot · Practice card verse · Title-hook carry <span aria-hidden="true">↗</span></a></figcaption></figure></div></div>
         <div class="method-actions"><a href="/muse-atlas/rhyme-library/#method-title-hook-carry">Open this practice entry in the rhyme library</a>
         <a href="#choose-method">Choose another method</a></div></section><section class="method-lesson" data-rhyme-method="chorus-anchor-rhyme" aria-labelledby="method-chorus-anchor-rhyme">
         <h2 id="method-chorus-anchor-rhyme" tabindex="-1">Chorus-anchor rhyme</h2>
-        <p class="method-choice">App method · <span lang="en">chorus-anchor rhyme</span></p>
+
         <p>Choose a pair of chorus lines that return together while the verses change. Read their last words aloud to decide how close you want the echo.</p>
-        <div class="method-pair"><div class="method-version"><h3>First draft</h3>
-          <div class="method-lines method-before" lang="en">Verse: The radio plays in the kitchen.
-Verse: Someone is cooking at the stove.
-Chorus: I think we’ll be fine by morning.
-Verse: Bills hang on the fridge.
-Verse: The dog chewed one.
-Chorus: Give it another day. We’ll manage.</div></div><div class="method-version"><h3>Practice card verse</h3>
-          <div class="method-lines method-after" lang="en">Verse: The kitchen radio is on.
-Verse: Somebody&#x27;s frying something.
-Chorus: We&#x27;ll be alright by morning.
-Chorus: We&#x27;ll be alright, I&#x27;m calling it.
-Verse: The bills are on the fridge.
-Verse: The dog has eaten one.
-Chorus: We&#x27;ll be alright by morning.
-Chorus: We&#x27;ll be alright, I&#x27;m calling it.</div></div></div>
-        <p class="step-purpose"><strong>What changes.</strong> <span class="method-change">The first draft changes its promise when the bills appear, but on the card the same two chorus lines return in full. “Morning” and “calling it” make a loose echo when spoken.</span></p>
-        <div class="method-pair method-photos"><div data-method-version="before"><figure class="manual-shot" style="--shot-width: 1198px">
-        <img src="/assets/rhyme-drafts/chorus-anchor-rhyme.png" width="1198" height="1962" alt="The teaching draft and practice example in Write · chorus-anchor rhyme" loading="lazy" decoding="async">
-        <figcaption>The teaching draft and practice example in Write · chorus-anchor rhyme <a href="/assets/rhyme-drafts/chorus-anchor-rhyme.png">Open full-size screenshot · First draft · Chorus-anchor rhyme <span aria-hidden="true">↗</span></a></figcaption></figure></div><div data-method-version="after"><figure class="manual-shot" style="--shot-width: 1053px">
-        <img src="/assets/identity/practice/chorus-anchor-rhyme.png" width="1053" height="710" alt="Example 1 on the Muse Atlas practice card · chorus-anchor rhyme" loading="lazy" decoding="async">
-        <figcaption>Example 1 on the Muse Atlas practice card · chorus-anchor rhyme <a href="/assets/identity/practice/chorus-anchor-rhyme.png">Open full-size screenshot · Practice card verse · Chorus-anchor rhyme <span aria-hidden="true">↗</span></a></figcaption></figure></div></div>
         <div class="method-actions"><a href="/muse-atlas/rhyme-library/#method-chorus-anchor-rhyme">Open this practice entry in the rhyme library</a>
         <a href="#choose-method">Choose another method</a></div></section><section class="method-lesson" data-rhyme-method="refrain-weighted-verse" aria-labelledby="method-refrain-weighted-verse">
         <h2 id="method-refrain-weighted-verse" tabindex="-1">Refrain-weighted verse</h2>
-        <p class="method-choice">App method · <span lang="en">refrain-weighted verse</span></p>
+
         <p>Let a refrain line recur inside the verse, perhaps every second or third line.</p>
-        <div class="method-pair"><div class="method-version"><h3>First draft</h3>
-          <div class="method-lines method-before" lang="en">The bus arrived late.
-The rain began.
-I dropped one glove.
-I refuse to return.</div></div><div class="method-version"><h3>Practice card verse</h3>
-          <div class="method-lines method-after" lang="en">The bus was late.
-Refrain: I&#x27;m not going back.
-The rain came on.
-Refrain: I&#x27;m not going back.
-I lost a glove.
-Refrain: I&#x27;m not going back.</div></div></div>
-        <p class="step-purpose"><strong>What changes.</strong> <span class="method-change">The first draft waits until its last line to say “I refuse to return.” On the card “I&#x27;m not going back” follows the bus, the rain and the lost glove. Each nuisance gets a turn at testing the same decision.</span></p>
-        <div class="method-pair method-photos"><div data-method-version="before"><figure class="manual-shot" style="--shot-width: 1198px">
-        <img src="/assets/rhyme-drafts/refrain-weighted-verse.png" width="1198" height="1548" alt="The teaching draft and practice example in Write · refrain-weighted verse" loading="lazy" decoding="async">
-        <figcaption>The teaching draft and practice example in Write · refrain-weighted verse <a href="/assets/rhyme-drafts/refrain-weighted-verse.png">Open full-size screenshot · First draft · Refrain-weighted verse <span aria-hidden="true">↗</span></a></figcaption></figure></div><div data-method-version="after"><figure class="manual-shot" style="--shot-width: 1053px">
-        <img src="/assets/identity/practice/refrain-weighted-verse.png" width="1053" height="621" alt="Example 1 on the Muse Atlas practice card · refrain-weighted verse" loading="lazy" decoding="async">
-        <figcaption>Example 1 on the Muse Atlas practice card · refrain-weighted verse <a href="/assets/identity/practice/refrain-weighted-verse.png">Open full-size screenshot · Practice card verse · Refrain-weighted verse <span aria-hidden="true">↗</span></a></figcaption></figure></div></div>
         <div class="method-actions"><a href="/muse-atlas/rhyme-library/#method-refrain-weighted-verse">Open this practice entry in the rhyme library</a>
         <a href="#choose-method">Choose another method</a></div></section><section class="method-lesson" data-rhyme-method="floating-refrain" aria-labelledby="method-floating-refrain">
-        <h2 id="method-floating-refrain" tabindex="-1">Floating refrain</h2>
-        <p class="method-choice">App method · <span lang="en">floating refrain</span></p>
+        <h2 id="method-floating-refrain" tabindex="-1">Move a fixed refrain within the verse</h2>
+
         <p>Move a fixed refrain between the start, middle or end of a passage. Vary the distance between returns.</p>
-        <div class="method-pair"><div class="method-version"><h3>First draft</h3>
-          <div class="method-lines method-before" lang="en">The open gate has never changed.
-Dogs sleep in the dust.
-The old road still reaches the well.
-The water tastes like iron and rain.
-Nothing has changed.</div></div><div class="method-version"><h3>Practice card verse</h3>
-          <div class="method-lines method-after" lang="en">The gate is open, as it always was.
-The dogs are sleeping in the dust.
-As it always was, the road runs to the well.
-As it always was.
-The water tastes of iron and of rain.</div></div></div>
-        <p class="step-purpose"><strong>What changes.</strong> <span class="method-change">“As it always was” moves from the end of the gate line to the start of the road line, then takes a whole line for itself. Try placing the same phrase in all three spots.</span></p>
-        <div class="method-pair method-photos"><div data-method-version="before"><figure class="manual-shot" style="--shot-width: 1198px">
-        <img src="/assets/rhyme-drafts/floating-refrain.png" width="1198" height="1562" alt="The teaching draft and practice example in Write · floating refrain" loading="lazy" decoding="async">
-        <figcaption>The teaching draft and practice example in Write · floating refrain <a href="/assets/rhyme-drafts/floating-refrain.png">Open full-size screenshot · First draft · Floating refrain <span aria-hidden="true">↗</span></a></figcaption></figure></div><div data-method-version="after"><figure class="manual-shot" style="--shot-width: 1053px">
-        <img src="/assets/identity/practice/floating-refrain.png" width="1053" height="576" alt="Example 1 on the Muse Atlas practice card · floating refrain" loading="lazy" decoding="async">
-        <figcaption>Example 1 on the Muse Atlas practice card · floating refrain <a href="/assets/identity/practice/floating-refrain.png">Open full-size screenshot · Practice card verse · Floating refrain <span aria-hidden="true">↗</span></a></figcaption></figure></div></div>
         <div class="method-actions"><a href="/muse-atlas/rhyme-library/#method-floating-refrain">Open this practice entry in the rhyme library</a>
         <a href="#choose-method">Choose another method</a></div></section><section class="method-lesson" data-rhyme-method="repeated-terminal-phrase" aria-labelledby="method-repeated-terminal-phrase">
-        <h2 id="method-repeated-terminal-phrase" tabindex="-1">Repeated terminal phrase</h2>
-        <p class="method-choice">App method · <span lang="en">repeated terminal phrase</span></p>
+        <h2 id="method-repeated-terminal-phrase" tabindex="-1">End each line with the same words</h2>
+
         <p>Close each line with exactly the same phrase. Let the words before it change.</p>
-        <div class="method-pair"><div class="method-version"><h3>First draft</h3>
-          <div class="method-lines method-before" lang="en">That year we grew beans by the fence.
-That year the late rain lingered.
-That year my brother learned the truck.
-That year we never named our loss.</div></div><div class="method-version"><h3>Practice card verse</h3>
-          <div class="method-lines method-after" lang="en">We planted beans along the fence, that year.
-The rain came late and stayed too long, that year.
-My brother learned to drive the truck, that year.
-Nobody said the word for what we lost, that year.</div></div></div>
-        <p class="step-purpose"><strong>What changes.</strong> <span class="method-change">The first draft starts each memory with “That year.” On the card the date comes last, so the beans, the rain and the driving lesson each have a moment before the memory closes.</span></p>
-        <div class="method-pair method-photos"><div data-method-version="before"><figure class="manual-shot" style="--shot-width: 1198px">
-        <img src="/assets/rhyme-drafts/repeated-terminal-phrase.png" width="1198" height="1312" alt="The teaching draft and practice example in Write · repeated terminal phrase" loading="lazy" decoding="async">
-        <figcaption>The teaching draft and practice example in Write · repeated terminal phrase <a href="/assets/rhyme-drafts/repeated-terminal-phrase.png">Open full-size screenshot · First draft · Repeated terminal phrase <span aria-hidden="true">↗</span></a></figcaption></figure></div><div data-method-version="after"><figure class="manual-shot" style="--shot-width: 1053px">
-        <img src="/assets/identity/practice/repeated-terminal-phrase.png" width="1053" height="567" alt="Example 1 on the Muse Atlas practice card · repeated terminal phrase" loading="lazy" decoding="async">
-        <figcaption>Example 1 on the Muse Atlas practice card · repeated terminal phrase <a href="/assets/identity/practice/repeated-terminal-phrase.png">Open full-size screenshot · Practice card verse · Repeated terminal phrase <span aria-hidden="true">↗</span></a></figcaption></figure></div></div>
         <div class="method-actions"><a href="/muse-atlas/rhyme-library/#method-repeated-terminal-phrase">Open this practice entry in the rhyme library</a>
         <a href="#choose-method">Choose another method</a></div></section><section class="method-lesson" data-rhyme-method="invocation-refrain" aria-labelledby="method-invocation-refrain">
         <h2 id="method-invocation-refrain" tabindex="-1">Invocation refrain</h2>
-        <p class="method-choice">App method · <span lang="en">invocation refrain</span></p>
+
         <p>Use a name or a direct call as the refrain between changing verse lines.</p>
-        <div class="method-pair"><div class="method-version"><h3>First draft</h3>
-          <div class="method-lines method-before" lang="en">River, I call to you.
-You swept away the bridge but left its stones.
-River, hear me.
-You took my brother&#x27;s boat, then returned it.
-River, I call again.</div></div><div class="method-version"><h3>Practice card verse</h3>
-          <div class="method-lines method-after" lang="en">Invocation: O river, river.
-You took the bridge and left the stones.
-Invocation: O river, river.
-You took my brother&#x27;s boat and gave it back.
-Invocation: O river, river.</div></div></div>
-        <p class="step-purpose"><strong>What changes.</strong> <span class="method-change">Say “O river, river” after the lost bridge, then after the boat is given back. The speaker uses the same name to call to the river for two different reasons.</span></p>
-        <div class="method-pair method-photos"><div data-method-version="before"><figure class="manual-shot" style="--shot-width: 1198px">
-        <img src="/assets/rhyme-drafts/invocation-refrain.png" width="1198" height="1518" alt="The teaching draft and practice example in Write · invocation refrain" loading="lazy" decoding="async">
-        <figcaption>The teaching draft and practice example in Write · invocation refrain <a href="/assets/rhyme-drafts/invocation-refrain.png">Open full-size screenshot · First draft · Invocation refrain <span aria-hidden="true">↗</span></a></figcaption></figure></div><div data-method-version="after"><figure class="manual-shot" style="--shot-width: 1053px">
-        <img src="/assets/identity/practice/invocation-refrain.png" width="1053" height="576" alt="Example 1 on the Muse Atlas practice card · invocation refrain" loading="lazy" decoding="async">
-        <figcaption>Example 1 on the Muse Atlas practice card · invocation refrain <a href="/assets/identity/practice/invocation-refrain.png">Open full-size screenshot · Practice card verse · Invocation refrain <span aria-hidden="true">↗</span></a></figcaption></figure></div></div>
         <div class="method-actions"><a href="/muse-atlas/rhyme-library/#method-invocation-refrain">Open this practice entry in the rhyme library</a>
         <a href="#choose-method">Choose another method</a></div></section><section class="method-lesson" data-rhyme-method="refrain-with-variable-verse-endings" aria-labelledby="method-refrain-with-variable-verse-endings">
         <h2 id="method-refrain-with-variable-verse-endings" tabindex="-1">Refrain with variable verse endings</h2>
-        <p class="method-choice">App method · <span lang="en">refrain with variable verse endings</span></p>
+
         <p>Hold the refrain still. Give each verse line its own unrhymed ending.</p>
-        <div class="method-pair"><div class="method-version"><h3>First draft</h3>
-          <div class="method-lines method-before" lang="en">The seven o’clock bus goes by our gate.
-The driver doesn’t see us where we wait.
-We remain.
-New owners put their name above the door.
-We queue for bread we used to like much more.
-We remain.</div></div><div class="method-version"><h3>Practice card verse</h3>
-          <div class="method-lines method-after" lang="en">Verse: The bus goes by at seven.
-Verse: The driver never looks.
-Refrain: We&#x27;re still here.
-Verse: The bakery changed hands.
-Verse: The bread is worse, the queue is longer.
-Refrain: We&#x27;re still here.</div></div></div>
-        <p class="step-purpose"><strong>What changes.</strong> <span class="method-change">The first draft pairs “gate” with “wait” and “door” with “more.” The card lets the verse lines end on “seven,” “looks,” “hands” and “longer,” leaving only “We&#x27;re still here” to return.</span></p>
-        <div class="method-pair method-photos"><div data-method-version="before"><figure class="manual-shot" style="--shot-width: 1198px">
-        <img src="/assets/rhyme-drafts/refrain-with-variable-verse-endings.png" width="1198" height="1754" alt="The teaching draft and practice example in Write · refrain with variable verse endings" loading="lazy" decoding="async">
-        <figcaption>The teaching draft and practice example in Write · refrain with variable verse endings <a href="/assets/rhyme-drafts/refrain-with-variable-verse-endings.png">Open full-size screenshot · First draft · Refrain with variable verse endings <span aria-hidden="true">↗</span></a></figcaption></figure></div><div data-method-version="after"><figure class="manual-shot" style="--shot-width: 1053px">
-        <img src="/assets/identity/practice/refrain-with-variable-verse-endings.png" width="1053" height="621" alt="Example 1 on the Muse Atlas practice card · refrain with variable verse endings" loading="lazy" decoding="async">
-        <figcaption>Example 1 on the Muse Atlas practice card · refrain with variable verse endings <a href="/assets/identity/practice/refrain-with-variable-verse-endings.png">Open full-size screenshot · Practice card verse · Refrain with variable verse endings <span aria-hidden="true">↗</span></a></figcaption></figure></div></div>
         <div class="method-actions"><a href="/muse-atlas/rhyme-library/#method-refrain-with-variable-verse-endings">Open this practice entry in the rhyme library</a>
         <a href="#choose-method">Choose another method</a></div></section><section class="method-lesson" data-rhyme-method="improvised-lines-around-a-fixed-refrain" aria-labelledby="method-improvised-lines-around-a-fixed-refrain">
         <h2 id="method-improvised-lines-around-a-fixed-refrain" tabindex="-1">Improvised lines around a fixed refrain</h2>
-        <p class="method-choice">App method · <span lang="en">improvised lines around a fixed refrain</span></p>
+
         <p>Improvise the lines between returns. Let their number, length and sound vary each time.</p>
-        <div class="method-pair"><div class="method-version"><h3>First draft</h3>
-          <div class="method-lines method-before" lang="en">Bring the lamp.
-Past the second bridge the road was dark and dogs barked nearby.
-Bring the lamp.
-We heard a voice, perhaps wind moving through wires, and could not decide.
-Bring the lamp.</div></div><div class="method-version"><h3>Practice card verse</h3>
-          <div class="method-lines method-after" lang="en">Refrain: Bring the lamp.
-(possible improvised line) The road was black past the second bridge, and the dogs.
-Refrain: Bring the lamp.
-(possible improvised line) Somebody singing.
-(possible improvised line) Somebody singing, I think, or the wind in the wires.
-(possible improvised line) We couldn&#x27;t tell.
-Refrain: Bring the lamp.</div></div></div>
-        <p class="step-purpose"><strong>What changes.</strong> <span class="method-change">Count the lines between calls of “Bring the lamp.” The second gap gives the speaker room for “Somebody singing,” a second guess about the wind, and finally “We couldn&#x27;t tell.”</span></p>
-        <div class="method-pair method-photos"><div data-method-version="before"><figure class="manual-shot" style="--shot-width: 1198px">
-        <img src="/assets/rhyme-drafts/improvised-lines-around-a-fixed-refrain.png" width="1198" height="1908" alt="The teaching draft and practice example in Write · improvised lines around a fixed refrain" loading="lazy" decoding="async">
-        <figcaption>The teaching draft and practice example in Write · improvised lines around a fixed refrain <a href="/assets/rhyme-drafts/improvised-lines-around-a-fixed-refrain.png">Open full-size screenshot · First draft · Improvised lines around a fixed refrain <span aria-hidden="true">↗</span></a></figcaption></figure></div><div data-method-version="after"><figure class="manual-shot" style="--shot-width: 1053px">
-        <img src="/assets/identity/practice/improvised-lines-around-a-fixed-refrain.png" width="1053" height="665" alt="Example 1 on the Muse Atlas practice card · improvised lines around a fixed refrain" loading="lazy" decoding="async">
-        <figcaption>Example 1 on the Muse Atlas practice card · improvised lines around a fixed refrain <a href="/assets/identity/practice/improvised-lines-around-a-fixed-refrain.png">Open full-size screenshot · Practice card verse · Improvised lines around a fixed refrain <span aria-hidden="true">↗</span></a></figcaption></figure></div></div>
         <div class="method-actions"><a href="/muse-atlas/rhyme-library/#method-improvised-lines-around-a-fixed-refrain">Open this practice entry in the rhyme library</a>
         <a href="#choose-method">Choose another method</a></div></section><section class="method-lesson" data-rhyme-method="trance-return-closure" aria-labelledby="method-trance-return-closure">
         <h2 id="method-trance-return-closure" tabindex="-1">Trance-return closure</h2>
-        <p class="method-choice">App method · <span lang="en">trance-return closure</span></p>
-        <p>Close with several returns of the refrain. Shorten or thin each pass until the ending feels earned.</p>
-        <div class="method-pair"><div class="method-version"><h3>First draft</h3>
-          <div class="method-lines method-before" lang="en">The drums are quiet, but we still dance.
-Turn until the morning comes.
-Turn until the morning comes.</div></div><div class="method-version"><h3>Practice card verse</h3>
-          <div class="method-lines method-after" lang="en">Verse: The drums have stopped; the feet have not.
-Refrain: Turn, turn, until the morning.
-Refrain: Turn, turn, until the morning.
-Refrain: Turn, turn, until the morning.
-Refrain: Turn, turn.
-Refrain: Turn.</div></div></div>
-        <p class="step-purpose"><strong>What changes.</strong> <span class="method-change">The card repeats “Turn, turn, until the morning” three times, then takes away the morning and finally one “turn.” The feet can finish what the drums have stopped.</span></p>
-        <div class="method-pair method-photos"><div data-method-version="before"><figure class="manual-shot" style="--shot-width: 1198px">
-        <img src="/assets/rhyme-drafts/trance-return-closure.png" width="1198" height="1452" alt="The teaching draft and practice example in Write · trance-return closure" loading="lazy" decoding="async">
-        <figcaption>The teaching draft and practice example in Write · trance-return closure <a href="/assets/rhyme-drafts/trance-return-closure.png">Open full-size screenshot · First draft · Trance-return closure <span aria-hidden="true">↗</span></a></figcaption></figure></div><div data-method-version="after"><figure class="manual-shot" style="--shot-width: 1053px">
-        <img src="/assets/identity/practice/trance-return-closure.png" width="1053" height="621" alt="Example 1 on the Muse Atlas practice card · trance-return closure" loading="lazy" decoding="async">
-        <figcaption>Example 1 on the Muse Atlas practice card · trance-return closure <a href="/assets/identity/practice/trance-return-closure.png">Open full-size screenshot · Practice card verse · Trance-return closure <span aria-hidden="true">↗</span></a></figcaption></figure></div></div>
+
+        <p>Shorten each return until the line has said all it needs to.</p>
         <div class="method-actions"><a href="/muse-atlas/rhyme-library/#method-trance-return-closure">Open this practice entry in the rhyme library</a>
         <a href="#choose-method">Choose another method</a></div></section><section class="method-lesson" data-rhyme-method="incremental-repetition-fixed-ending" aria-labelledby="method-incremental-repetition-fixed-ending">
         <h2 id="method-incremental-repetition-fixed-ending" tabindex="-1">Incremental repetition (keep the ending fixed)</h2>
-        <p class="method-choice">App method · <span lang="en">incremental repetition</span></p>
+
         <p>Keep the end of a line fixed. Change something near its start on each return.</p>
-        <div class="method-pair"><div class="method-version"><h3>First draft</h3>
-          <div class="method-lines method-before" lang="en">We reached the field early.
-We reached the field hungry.
-We sang as we reached the field.
-I reached the field by myself.</div></div><div class="method-version"><h3>Practice card verse</h3>
-          <div class="method-lines method-after" lang="en">Early, we went to the field.
-Hungry, we went to the field.
-Singing, we went to the field.
-Alone, I went to the field.</div></div></div>
-        <p class="step-purpose"><strong>What changes.</strong> <span class="method-change">The card saves “to the field” for every ending. Listen for “we” in the first three lines, then for “Alone, I went” in the last. The speaker now makes the same trip alone.</span></p>
-        <div class="method-pair method-photos"><div data-method-version="before"><figure class="manual-shot" style="--shot-width: 1198px">
-        <img src="/assets/rhyme-drafts/incremental-repetition-fixed-ending.png" width="1198" height="1326" alt="The teaching draft and practice example in Write · incremental repetition" loading="lazy" decoding="async">
-        <figcaption>The teaching draft and practice example in Write · incremental repetition <a href="/assets/rhyme-drafts/incremental-repetition-fixed-ending.png">Open full-size screenshot · First draft · Incremental repetition (keep the ending fixed) <span aria-hidden="true">↗</span></a></figcaption></figure></div><div data-method-version="after"><figure class="manual-shot" style="--shot-width: 1053px">
-        <img src="/assets/identity/practice/incremental-repetition-fixed-ending.png" width="1053" height="531" alt="Example 1 on the Muse Atlas practice card · incremental repetition" loading="lazy" decoding="async">
-        <figcaption>Example 1 on the Muse Atlas practice card · incremental repetition <a href="/assets/identity/practice/incremental-repetition-fixed-ending.png">Open full-size screenshot · Practice card verse · Incremental repetition (keep the ending fixed) <span aria-hidden="true">↗</span></a></figcaption></figure></div></div>
         <div class="method-actions"><a href="/muse-atlas/rhyme-library/#method-incremental-repetition-fixed-ending">Open this practice entry in the rhyme library</a>
         <a href="#choose-method">Choose another method</a></div></section><section class="method-lesson" data-rhyme-method="cyclical-hook-escalation" aria-labelledby="method-cyclical-hook-escalation">
         <h2 id="method-cyclical-hook-escalation" tabindex="-1">Cyclical hook escalation</h2>
-        <p class="method-choice">App method · <span lang="en">cyclical hook escalation</span></p>
+
         <p>Keep bringing the hook back to the same spot. Try a stronger verb on each pass, then see what one extra word does at the end.</p>
-        <div class="method-pair"><div class="method-version"><h3>First draft</h3>
-          <div class="method-lines method-before" lang="en">Keep walking.
-Keep working.
-Keep pushing.
-Finish it now.</div></div><div class="method-version"><h3>Practice card verse</h3>
-          <div class="method-lines method-after" lang="en">Hook: Walk it.
-Hook: Work it.
-Hook: Burn it.
-Hook: Burn it down.</div></div></div>
-        <p class="step-purpose"><strong>What changes.</strong> <span class="method-change">Try “Walk it,” then “Work it,” then “Burn it” in the same slot. When the words come back one more time, “down” gives the last pass an extra syllable and somewhere to land.</span></p>
-        <div class="method-pair method-photos"><div data-method-version="before"><figure class="manual-shot" style="--shot-width: 1198px">
-        <img src="/assets/rhyme-drafts/cyclical-hook-escalation.png" width="1198" height="1312" alt="The teaching draft and practice example in Write · cyclical hook escalation" loading="lazy" decoding="async">
-        <figcaption>The teaching draft and practice example in Write · cyclical hook escalation <a href="/assets/rhyme-drafts/cyclical-hook-escalation.png">Open full-size screenshot · First draft · Cyclical hook escalation <span aria-hidden="true">↗</span></a></figcaption></figure></div><div data-method-version="after"><figure class="manual-shot" style="--shot-width: 1053px">
-        <img src="/assets/identity/practice/cyclical-hook-escalation.png" width="1053" height="531" alt="Example 1 on the Muse Atlas practice card · cyclical hook escalation" loading="lazy" decoding="async">
-        <figcaption>Example 1 on the Muse Atlas practice card · cyclical hook escalation <a href="/assets/identity/practice/cyclical-hook-escalation.png">Open full-size screenshot · Practice card verse · Cyclical hook escalation <span aria-hidden="true">↗</span></a></figcaption></figure></div></div>
         <div class="method-actions"><a href="/muse-atlas/rhyme-library/#method-cyclical-hook-escalation">Open this practice entry in the rhyme library</a>
         <a href="#choose-method">Choose another method</a></div></section><section class="method-lesson" data-rhyme-method="cyclic-hook-with-answer-phrase" aria-labelledby="method-cyclic-hook-with-answer-phrase">
         <h2 id="method-cyclic-hook-with-answer-phrase" tabindex="-1">Cyclic hook with answer phrase</h2>
-        <p class="method-choice">App method · <span lang="en">cyclic hook with answer phrase</span></p>
+
         <p>Return to the hook on every cycle. Give the group a short fixed phrase to answer it.</p>
-        <div class="method-pair"><div class="method-version"><h3>First draft</h3>
-          <div class="method-lines method-before" lang="en">Raise it high.
-Take it to the top.
-Lift it once more.
-Do not stop halfway.</div></div><div class="method-version"><h3>Practice card verse</h3>
-          <div class="method-lines method-after" lang="en">Hook: Lift it up.
-Answer: All the way.
-Hook: Lift it up.
-Answer: All the way.
-Hook: Lift it up.
-Answer: All the way.</div></div></div>
-        <p class="step-purpose"><strong>What changes.</strong> <span class="method-change">Give one person “Lift it up” and another “All the way” for three rounds. How soon can a third person join the answer?</span></p>
-        <div class="method-pair method-photos"><div data-method-version="before"><figure class="manual-shot" style="--shot-width: 1198px">
-        <img src="/assets/rhyme-drafts/cyclic-hook-with-answer-phrase.png" width="1198" height="1548" alt="The teaching draft and practice example in Write · cyclic hook with answer phrase" loading="lazy" decoding="async">
-        <figcaption>The teaching draft and practice example in Write · cyclic hook with answer phrase <a href="/assets/rhyme-drafts/cyclic-hook-with-answer-phrase.png">Open full-size screenshot · First draft · Cyclic hook with answer phrase <span aria-hidden="true">↗</span></a></figcaption></figure></div><div data-method-version="after"><figure class="manual-shot" style="--shot-width: 1053px">
-        <img src="/assets/identity/practice/cyclic-hook-with-answer-phrase.png" width="1053" height="621" alt="Example 1 on the Muse Atlas practice card · cyclic hook with answer phrase" loading="lazy" decoding="async">
-        <figcaption>Example 1 on the Muse Atlas practice card · cyclic hook with answer phrase <a href="/assets/identity/practice/cyclic-hook-with-answer-phrase.png">Open full-size screenshot · Practice card verse · Cyclic hook with answer phrase <span aria-hidden="true">↗</span></a></figcaption></figure></div></div>
         <div class="method-actions"><a href="/muse-atlas/rhyme-library/#method-cyclic-hook-with-answer-phrase">Open this practice entry in the rhyme library</a>
         <a href="#choose-method">Choose another method</a></div></section>
             <nav class="method-more" aria-label="Explore another writing goal">
                 <a href="/manual/rhyme/#methods">← Explore another writing goal</a>
-                <a href="/muse-atlas/rhyme-library/#verse-workshop">Try two readings on your verse <span aria-hidden="true">↗</span></a>
+                <a href="/muse-atlas/rhyme-library/#verse-workshop">Try two readings on your verse</a>
             </nav></article></div>
     </main>
     <footer class="site-footer">
@@ -483,6 +156,8 @@ Answer: All the way.</div></div></div>
             <a class="brand" href="/muse-atlas/"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>Muse Atlas</span></a>
             <nav aria-label="Footer navigation">
                 <a href="/">Signalspan</a>
+                <a href="/muse-atlas/">Overview</a>
+                <a href="/muse-atlas/exercises/">Exercises</a>
                 <a href="/manual/">Manual</a>
                 <a href="/blog/">Blog</a>
             </nav>

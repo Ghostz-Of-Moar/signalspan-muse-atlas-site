@@ -86,12 +86,10 @@
 
         function revealFragment(hash) {
             const target = document.getElementById(hash.slice(1));
-            if (target && library.contains(target) && target.closest("[data-rhyme-group]") &&
-                    target.closest("[hidden]")) {
-                resetFilters();
-                return target;
-            }
-            return null;
+            if (!target || !library.contains(target) || !target.closest("[data-rhyme-group]")) return null;
+            target.closest("details").open = true;
+            if (target.closest("[hidden]")) resetFilters();
+            return target;
         }
 
         query.addEventListener("input", () => update(true));
@@ -116,7 +114,8 @@
 
         function restoreFilters() {
             update();
-            revealFragment(location.hash);
+            const target = revealFragment(location.hash);
+            if (target) target.scrollIntoView();
         }
 
         window.addEventListener("pageshow", restoreFilters);

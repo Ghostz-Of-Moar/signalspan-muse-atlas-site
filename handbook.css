@@ -38,9 +38,6 @@
     .chapter-card-copy { padding-inline: clamp(.45rem, 3vw, .8rem); }
     .chapter-card h3 { font-size: 1.15rem; }
 }
-@media (prefers-reduced-motion: no-preference) {
-    .chapter-card { transition: border-color .15s ease; }
-}
 
 /* Rhyme method navigation and the paired teaching verses. */
 .method-goals, .method-menu ul { list-style: none; margin: 1.2rem 0 0; padding: 0; display: grid; gap: .8rem; }

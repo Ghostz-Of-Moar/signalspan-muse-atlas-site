@@ -2,40 +2,43 @@
 <html lang="en">
 <head>
     <meta charset="utf-8">
-    <meta name="color-scheme" content="dark">
+    <meta name="color-scheme" content="dark light">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="text-scale" content="scale">
-    <meta name="theme-color" content="#14120f">
-    <title>Browser writing exercises · Muse Atlas</title>
+    <meta name="theme-color" content="#1a1524" media="(prefers-color-scheme: dark)">
+    <meta name="theme-color" content="#f4f2f7" media="(prefers-color-scheme: light)">
+    <link rel="expect" href="#page-title" blocking="render" media="(prefers-reduced-motion: no-preference)">
+    <title>Writing exercises · Muse Atlas</title>
     <meta name="description" content="Try a change to a lyric, poem or song arrangement. Bring a few lines of your own or start with an example.">
     <link rel="canonical" href="https://signalspan.app/muse-atlas/exercises/">
     <meta property="og:site_name" content="Muse Atlas">
     <meta property="og:type" content="website">
-    <meta property="og:title" content="Browser writing exercises · Muse Atlas">
+    <meta property="og:title" content="Writing exercises · Muse Atlas">
     <meta property="og:description" content="Try a change to a lyric, poem or song arrangement. Bring a few lines of your own or start with an example.">
     <meta property="og:url" content="https://signalspan.app/muse-atlas/exercises/">
+    <meta property="og:image" content="https://signalspan.app/assets/recording-desk.webp">
+    <meta property="og:image:alt" content="A cassette and loose magnetic tape on a dark recording desk">
     <link rel="alternate" hreflang="en" href="https://signalspan.app/muse-atlas/exercises/">
     <link rel="alternate" hreflang="es" href="https://signalspan.app/muse-atlas/es/exercises/">
     <link rel="alternate" hreflang="fr" href="https://signalspan.app/muse-atlas/fr/exercises/">
     <link rel="alternate" hreflang="x-default" href="https://signalspan.app/muse-atlas/exercises/">
     <link rel="icon" type="image/png" href="/assets/favicon.png">
     <link rel="stylesheet" href="/styles.css">
+    <link rel="stylesheet" href="/identity.css">
     <link rel="stylesheet" href="/exercise-index.css">
 </head>
-<body class="exercise-index">
+<body class="identity-exercises">
     <a class="skip-link" href="#page-title">Skip to content</a>
     <header class="site-header">
         <div class="shell header-inner">
             <a class="brand" href="/muse-atlas/"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>Muse Atlas</span></a>
-            <nav class="product-navigation" aria-label="Muse Atlas navigation">
-                <a class="nav-link" href="/muse-atlas/">Overview</a>
-                <a class="nav-link is-active" href="/muse-atlas/exercises/" aria-current="page">Exercises</a>
-                <a class="nav-link" href="/manual/">Manual</a>
-                <a class="nav-link" href="/blog/">Blog</a>
-            </nav>
+            <nav aria-label="Main navigation"><a class="nav-link" href="/muse-atlas/">Overview</a><a class="nav-link is-active" href="/muse-atlas/exercises/" aria-current="page">Exercises</a><a class="nav-link" href="/manual/">Manual</a><a class="nav-link" href="/blog/">Blog</a></nav>
         </div>
+
     </header>
-    <main class="shell">
+    <main class="site-folio">
+
+<div class="shell">
         <div class="exercise-intro">
             <nav class="language-nav" aria-label="Page language">
                 <ul>
@@ -44,7 +47,7 @@
                     <li><a href="/muse-atlas/fr/exercises/" lang="fr" hreflang="fr">Français</a></li>
                 </ul>
             </nav>
-            <h1 id="page-title" tabindex="-1">Browser writing exercises</h1>
+            <h1 id="page-title" tabindex="-1">Writing exercises</h1>
             <p>Try a change to a lyric, poem or song arrangement. Bring a few lines of your own or start with an example.</p>
         </div>
         <div class="exercise-directory">
@@ -97,15 +100,19 @@
         </div>
         <section class="exercise-context" aria-labelledby="exercise-context-title">
             <h2 id="exercise-context-title">About these exercises</h2>
-            <p>Each exercise opens in your browser. Use the Muse Atlas app for Mac to develop a full draft, arrange sections and export a lyric sheet. <a href="/muse-atlas/tour/">Explore Muse Atlas for Mac</a>.</p>
+            <p>Use the Muse Atlas app for Mac to develop a full draft, arrange sections and export a lyric sheet. <a href="/muse-atlas/tour/">Explore Muse Atlas for Mac</a>.</p>
             <p><a href="/">Signalspan</a> makes Muse Atlas, the Songwriter’s Almanac.</p>
         </section>
+    </div>
+
     </main>
     <footer class="site-footer">
         <div class="shell footer-inner">
             <a class="brand" href="/muse-atlas/"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>Muse Atlas</span></a>
             <nav aria-label="Footer navigation">
                 <a href="/">Signalspan</a>
+                <a href="/muse-atlas/">Overview</a>
+                <a href="/muse-atlas/exercises/">Exercises</a>
                 <a href="/manual/">Manual</a>
                 <a href="/blog/">Blog</a>
             </nav>

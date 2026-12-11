@@ -2,10 +2,12 @@
 <html lang="en">
 <head>
     <meta charset="utf-8">
-    <meta name="color-scheme" content="dark">
+    <meta name="color-scheme" content="dark light">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="text-scale" content="scale">
-    <meta name="theme-color" content="#14120f">
+    <meta name="theme-color" content="#1a1524" media="(prefers-color-scheme: dark)">
+    <meta name="theme-color" content="#f4f2f7" media="(prefers-color-scheme: light)">
+    <link rel="expect" href="#page-title" blocking="render" media="(prefers-reduced-motion: no-preference)">
     <title>Set the order of your song · Muse Atlas</title>
     <meta name="description" content="Preview the section order. Try bringing back a chorus after a verse.">
     <link rel="canonical" href="https://signalspan.app/manual/arrange-a-song/">
@@ -22,7 +24,7 @@
     <link rel="alternate" hreflang="x-default" href="https://signalspan.app/manual/arrange-a-song/">
     <link rel="icon" type="image/png" href="/assets/favicon.png">
     <link rel="stylesheet" href="/styles.css">
-
+    <link rel="stylesheet" href="/identity.css">
     <link rel="stylesheet" href="/handbook.css">
 </head>
 <body>
@@ -30,11 +32,12 @@
     <header class="site-header">
         <div class="shell header-inner">
             <a class="brand" href="/muse-atlas/"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>Muse Atlas</span></a>
-            <nav class="product-navigation" aria-label="Main navigation"><a class="nav-link" href="/muse-atlas/">Overview</a><a class="nav-link" href="/muse-atlas/exercises/">Exercises</a><a class="nav-link is-active" href="/manual/" aria-current="location">Manual</a><a class="nav-link" href="/blog/">Blog</a></nav>
+            <nav aria-label="Main navigation"><a class="nav-link" href="/muse-atlas/">Overview</a><a class="nav-link" href="/muse-atlas/exercises/">Exercises</a><a class="nav-link is-active" href="/manual/">Manual</a><a class="nav-link" href="/blog/">Blog</a></nav>
         </div>
+
     </header>
-    <div class="product-context"><div class="shell"><strong>Manual</strong><span>Use this chapter alongside Muse Atlas on your Mac to learn the controls and try the steps on a draft.</span></div></div>
-    <main>
+    <main class="site-folio">
+
 
         <div class="shell article-shell manual-article">
             <div class="manual-toolbar">
@@ -46,7 +49,7 @@
                     <h1 id="page-title" tabindex="-1">Set the order of your song</h1>
                     <p class="deck">Use a draft with two verses and a chorus. A verse can move the story forward. A chorus can bring the listener back to the main idea.</p>
 
-                    <p class="manual-scope">The screenshots show the English interface in the December 3, 2026 preview build.</p>
+                    <p class="manual-scope">The screenshots show the Mac app in English.</p>
 
                 </header>
                 <div class="article-layout">
@@ -63,7 +66,7 @@
              alt="The Song order dialog compares the current sequence with a suggested order that starts with the chorus." loading="lazy" decoding="async">
         <figcaption>
             Chorus first moves the chorus before the first verse in the suggested order.
-            <a href="/assets/manual/arrange-a-song.png">Open full-size screenshot <span aria-hidden="true">↗</span></a>
+            <a href="/assets/manual/arrange-a-song.png">Open full-size screenshot<span class="sr-only"> · The Song order dialog compares the current sequence with a suggested order that starts with the chorus.</span></a>
         </figcaption>
     </figure>
             <p class="step-purpose"><strong>Why it helps.</strong> Read the chorus first and ask what you now expect the verse to explain.</p>
@@ -76,7 +79,7 @@
              alt="The suggested order shows a linked chorus after the second verse alongside the linked repeat settings." loading="lazy" decoding="async">
         <figcaption>
             One linked chorus returns after the second verse. The first chorus already follows the first verse.
-            <a href="/assets/manual/arrange-a-song-repeat.png">Open full-size screenshot <span aria-hidden="true">↗</span></a>
+            <a href="/assets/manual/arrange-a-song-repeat.png">Open full-size screenshot<span class="sr-only"> · The suggested order shows a linked chorus after the second verse alongside the linked repeat settings.</span></a>
         </figcaption>
     </figure>
             <p class="step-result">A linked return uses the words and directions of its source chorus. Edit the source to update its linked returns.</p><p class="step-purpose"><strong>Why it helps.</strong> Read the chorus after the second verse and listen for the words that carry more weight this time.</p>
@@ -86,10 +89,11 @@
             <ol><li>Read the suggested order again. Choose <strong>Keep order</strong>.</li><li>Check for <strong>Kept new order</strong>.</li><li>Choose <strong>Close Song order</strong>, then <strong>Save</strong>.</li></ol>
             <figure class="manual-shot" style="--shot-width: 964px">
         <img src="/assets/manual-chapters/starting-arrangement-kept.png" width="964" height="594" alt="Current song order lists Verse, Chorus, Verse 2 and a linked Chorus. The dialog says “Kept new order”." loading="lazy" decoding="async">
-        <figcaption>The linked chorus now follows Verse 2 in Current song order. Close the dialog and save the song. <a href="/assets/manual-chapters/starting-arrangement-kept.png">Open full-size screenshot <span aria-hidden="true">↗</span></a></figcaption></figure>
+        <figcaption>The linked chorus now follows Verse 2 in Current song order. Close the dialog and save the song. <a href="/assets/manual-chapters/starting-arrangement-kept.png">Open full-size screenshot<span class="sr-only"> · Current song order lists Verse, Chorus, Verse 2 and a linked Chorus. The dialog says “Kept new order”.</span></a></figcaption></figure>
             <p class="step-result">In a whole-song export, check that the preview includes the linked chorus.</p><p class="step-purpose"><strong>Why it helps.</strong> Choose the order that gives the song the ending you want the listener to remember.</p>
         </section>
-                        <ul class="guide-adjacent"><li><a href="/manual/phrase-a-line/"><span>Previous guide</span>Place words against the beat <span aria-hidden="true">↗</span></a></li><li><a href="/manual/export-a-song/"><span>Next guide</span>Export a song <span aria-hidden="true">↗</span></a></li></ul>
+
+                        <ul class="guide-adjacent"><li><a href="/manual/phrase-a-line/"><span>Previous guide:</span>Place words against the beat</a></li><li><a href="/manual/export-a-song/"><span>Next guide:</span>Export a song</a></li></ul>
                     </div>
                 </div>
             </article>
@@ -100,6 +104,8 @@
             <a class="brand" href="/muse-atlas/"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>Muse Atlas</span></a>
             <nav aria-label="Footer navigation">
                 <a href="/">Signalspan</a>
+                <a href="/muse-atlas/">Overview</a>
+                <a href="/muse-atlas/exercises/">Exercises</a>
                 <a href="/manual/">Manual</a>
                 <a href="/blog/">Blog</a>
             </nav>

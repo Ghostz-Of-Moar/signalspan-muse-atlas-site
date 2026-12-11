@@ -10,7 +10,7 @@
 }
 .vc-live, .vc-add, .vc-settings, .vc-step, .vc-demo, .vc-figure { min-width: 0; }
 .vc-original {
-  background: #1a211d;
+  background: var(--chain-original);
   border-left: 3px solid var(--bowl-mint);
   padding: .5rem 1rem;
   margin-block: 1.3rem;
@@ -41,8 +41,8 @@
   background: transparent; border: 0; padding: .45rem .1rem;
   min-height: 2.75rem; font: inherit; text-decoration: underline; text-underline-offset: .2em;
 }
-.vc button:disabled { cursor: default; color: #b1a693; text-decoration: none; }
-.vc .button:disabled { background: #423a32; }
+.vc button:disabled, .vc .button:disabled:hover { cursor: default; color: var(--chain-disabled-ink); text-decoration: none; }
+.vc .button:disabled { background: var(--chain-disabled-panel); }
 #vc-list { list-style: none; margin: 0; padding: 0; display: grid; gap: .85rem; }
 .vc-step {
   padding: clamp(1rem,2.2vw,1.5rem);
@@ -56,10 +56,10 @@
 .vc-step h4 { margin: 0; font-size: .93rem; color: var(--bowl-dim); }
 .vc-step > div:has(.vc-in) { margin-top: .65rem; }
 .vc-in { margin: .3rem 0; color: var(--bowl-ink); }
-.vc-text { border-left: 2px solid #877664; padding: .64rem .8rem; margin: .4rem 0; color: var(--bowl-paper); background: #191a17; }
+.vc-text { border-left: 2px solid #877664; padding: .64rem .8rem; margin: .4rem 0; color: var(--bowl-paper); background: var(--chain-draft); }
 .vc-out { border-color: var(--bowl-mint); background: var(--bowl-reading); }
 .vc-detail, .vc-error { white-space: pre-line; }
-.vc-error { color: #ffcf9f; border-left: 2px solid #d7a269; padding-left: .7rem; }
+.vc-error { color: var(--chain-error); border-left: 2px solid #d7a269; padding-left: .7rem; }
 .vc-timing > div { overflow: auto; max-height: 18rem; max-width: 100%; }
 .vc-timing table { border-collapse: collapse; }
 .vc-timing :is(th,td) { border-bottom: 1px solid var(--bowl-border); padding: .37rem .5rem; text-align: start; }
@@ -79,11 +79,8 @@
 .vc-parallel { margin-block: 2rem 1rem; }
 .vc :focus-visible { outline: 3px solid var(--bowl-mint); outline-offset: 3px; }
 .vc :is(button,summary,a):hover { color: var(--bowl-paper); }
-.vc .button.primary:hover { color: #191612; }
-@media (prefers-reduced-motion: no-preference) {
-  .vc .vc-step { transition: border-color 140ms ease-out; }
-  .vc .vc-step:focus-within { border-color: var(--bowl-mint); }
-}
+.vc .button.primary:not(:disabled):hover { color: var(--chain-primary-hover); }
+
 @media (max-width: 47em) {
   .vc-picker, .vc-pair, .vc-example, .vc-proof-pair, .vc-fields { grid-template-columns: minmax(0,1fr); }
   .vc-picker .button { justify-self: start; }
@@ -93,5 +90,5 @@
 .vc-diff { display: inline-flex; align-items: center; gap: .5rem; margin-top: .85rem; cursor: pointer; }
 .bowl-lab .vc-diff input { width: 1.1em; height: 1.1em; accent-color: var(--bowl-mint); }
 #vc-key, .vc-scope { font-size: .93rem; line-height: 1.55; max-width: 74ch; color: var(--bowl-dim); margin: .36rem 0; }
-.vc-highlight .vc-removed { text-decoration: underline dotted #e8b47f; text-underline-offset: .18em; }
+.vc-highlight .vc-removed { text-decoration: underline dotted var(--chain-edit-mark); text-underline-offset: .18em; }
 .vc-highlight .vc-added { text-decoration: underline solid var(--bowl-mint); text-underline-offset: .18em; }

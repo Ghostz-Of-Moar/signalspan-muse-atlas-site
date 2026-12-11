@@ -2,10 +2,12 @@
 <html lang="en">
 <head>
     <meta charset="utf-8">
-    <meta name="color-scheme" content="dark">
+    <meta name="color-scheme" content="dark light">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="text-scale" content="scale">
-    <meta name="theme-color" content="#14120f">
+    <meta name="theme-color" content="#1a1524" media="(prefers-color-scheme: dark)">
+    <meta name="theme-color" content="#f4f2f7" media="(prefers-color-scheme: light)">
+    <link rel="expect" href="#page-title" blocking="render" media="(prefers-reduced-motion: no-preference)">
     <title>Rework one line · Muse Atlas</title>
     <meta name="description" content="Compare a suggested treatment with your original line before you keep it.">
     <link rel="canonical" href="https://signalspan.app/manual/rework-a-line/">
@@ -22,7 +24,7 @@
     <link rel="alternate" hreflang="x-default" href="https://signalspan.app/manual/rework-a-line/">
     <link rel="icon" type="image/png" href="/assets/favicon.png">
     <link rel="stylesheet" href="/styles.css">
-
+    <link rel="stylesheet" href="/identity.css">
     <link rel="stylesheet" href="/handbook.css">
 </head>
 <body>
@@ -30,11 +32,12 @@
     <header class="site-header">
         <div class="shell header-inner">
             <a class="brand" href="/muse-atlas/"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>Muse Atlas</span></a>
-            <nav class="product-navigation" aria-label="Main navigation"><a class="nav-link" href="/muse-atlas/">Overview</a><a class="nav-link" href="/muse-atlas/exercises/">Exercises</a><a class="nav-link is-active" href="/manual/" aria-current="location">Manual</a><a class="nav-link" href="/blog/">Blog</a></nav>
+            <nav aria-label="Main navigation"><a class="nav-link" href="/muse-atlas/">Overview</a><a class="nav-link" href="/muse-atlas/exercises/">Exercises</a><a class="nav-link is-active" href="/manual/">Manual</a><a class="nav-link" href="/blog/">Blog</a></nav>
         </div>
+
     </header>
-    <div class="product-context"><div class="shell"><strong>Manual</strong><span>Use this chapter alongside Muse Atlas on your Mac to learn the controls and try the steps on a draft.</span></div></div>
-    <main>
+    <main class="site-folio">
+
 
         <div class="shell article-shell manual-article">
             <div class="manual-toolbar">
@@ -46,7 +49,7 @@
                     <h1 id="page-title" tabindex="-1">Rework one line</h1>
                     <p class="deck">Start with a line you have saved. Pick one thing to improve, such as where you breathe or which word carries the emphasis.</p>
 
-                    <p class="manual-scope">The screenshots show the English interface in the December 3, 2026 preview build.</p>
+                    <p class="manual-scope">The screenshots show the Mac app in English.</p>
 
                 </header>
                 <div class="article-layout">
@@ -63,7 +66,7 @@
              alt="Suggestion settings show Restrained, Offer word alternatives, and the typed replacement." loading="lazy" decoding="async">
         <figcaption>
             Set the amount of change and enter your alternative before you look for suggestions.
-            <a href="/assets/manual/rework-a-line-setup.png">Open full-size screenshot <span aria-hidden="true">↗</span></a>
+            <a href="/assets/manual/rework-a-line-setup.png">Open full-size screenshot<span class="sr-only"> · Suggestion settings show Restrained, Offer word alternatives, and the typed replacement.</span></a>
         </figcaption>
     </figure>
             <p class="step-result">For a poetry exercise, read the line aloud and mark the word you want to land. Use that word to judge each version.</p><p class="step-purpose"><strong>Why it helps.</strong> Find the part that feels hard to sing so you know where to revise.</p>
@@ -76,7 +79,7 @@
              alt="The Rework comparison shows the original and proposed words side by side." loading="lazy" decoding="async">
         <figcaption>
             Read the full comparison before you choose whether to use your alternative.
-            <a href="/assets/manual/rework-a-line.png">Open full-size screenshot <span aria-hidden="true">↗</span></a>
+            <a href="/assets/manual/rework-a-line.png">Open full-size screenshot<span class="sr-only"> · The Rework comparison shows the original and proposed words side by side.</span></a>
         </figcaption>
     </figure>
             <p class="step-result">Ask whether the new line shows the same image and sounds like the same speaker.</p><p class="step-purpose"><strong>Why it helps.</strong> Listen for whether the dryer’s rhythm or the memory of someone’s words comes through more strongly.</p>
@@ -86,10 +89,11 @@
             <ol><li>Choose <strong>Keep Review your exact word alternative</strong>. If the app accepts it, choose <strong>Save</strong>.</li><li>If you see <strong>Coach</strong>, choose how to keep the change. To stay on Coach, return to <strong>Write</strong> and replace the original line yourself. Press <strong>Tab</strong>, then choose <strong>Save</strong>.</li><li>To keep the suggestion inside Rework, leave the original line in place. Open <strong>More actions</strong>, then <strong>Settings…</strong>. Under <strong>Assistants</strong>, choose <strong>Lines</strong>.</li><li>After choosing Lines, return to <strong>Rework</strong>. Choose <strong>Find suggestions</strong> and select <strong>Review your exact word alternative</strong>. Choose <strong>Keep Review your exact word alternative</strong>, then <strong>Save</strong>.</li></ol>
             <figure class="manual-shot" style="--shot-width: 664px">
         <img src="/assets/manual-chapters/starting-rework-lines.png" width="664" height="410" alt="The Assistants settings show Coach, Word picks and Lines. Lines is selected." loading="lazy" decoding="async">
-        <figcaption>Choose Lines to accept a line in Rework. You can also keep Coach and type your revision in Write. <a href="/assets/manual-chapters/starting-rework-lines.png">Open full-size screenshot <span aria-hidden="true">↗</span></a></figcaption></figure>
+        <figcaption>Choose Lines to accept a line in Rework. You can also keep Coach and type your revision in Write. <a href="/assets/manual-chapters/starting-rework-lines.png">Open full-size screenshot<span class="sr-only"> · The Assistants settings show Coach, Word picks and Lines. Lines is selected.</span></a></figcaption></figure>
             <p class="step-purpose"><strong>Why it helps.</strong> Read the line you kept with the one before it to hear what it changes in the verse.</p>
         </section>
-                        <ul class="guide-adjacent"><li><a href="/manual/first-draft/"><span>Previous guide</span>Write and save your first draft <span aria-hidden="true">↗</span></a></li><li><a href="/manual/phrase-a-line/"><span>Next guide</span>Place words against the beat <span aria-hidden="true">↗</span></a></li></ul>
+
+                        <ul class="guide-adjacent"><li><a href="/manual/first-draft/"><span>Previous guide:</span>Write and save your first draft</a></li><li><a href="/manual/phrase-a-line/"><span>Next guide:</span>Place words against the beat</a></li></ul>
                     </div>
                 </div>
             </article>
@@ -100,6 +104,8 @@
             <a class="brand" href="/muse-atlas/"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>Muse Atlas</span></a>
             <nav aria-label="Footer navigation">
                 <a href="/">Signalspan</a>
+                <a href="/muse-atlas/">Overview</a>
+                <a href="/muse-atlas/exercises/">Exercises</a>
                 <a href="/manual/">Manual</a>
                 <a href="/blog/">Blog</a>
             </nav>

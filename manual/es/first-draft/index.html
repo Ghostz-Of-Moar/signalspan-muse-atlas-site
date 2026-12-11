@@ -2,10 +2,12 @@
 <html lang="es">
 <head>
     <meta charset="utf-8">
-    <meta name="color-scheme" content="dark">
+    <meta name="color-scheme" content="dark light">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="text-scale" content="scale">
-    <meta name="theme-color" content="#14120f">
+    <meta name="theme-color" content="#1a1524" media="(prefers-color-scheme: dark)">
+    <meta name="theme-color" content="#f4f2f7" media="(prefers-color-scheme: light)">
+    <link rel="expect" href="#page-title" blocking="render" media="(prefers-reduced-motion: no-preference)">
     <title>Escribe y guarda tu primer borrador · Muse Atlas</title>
     <meta name="description" content="Escribe dos líneas. Ponle un título al borrador y guárdalo.">
     <link rel="canonical" href="https://signalspan.app/manual/es/first-draft/">
@@ -22,7 +24,7 @@
     <link rel="alternate" hreflang="x-default" href="https://signalspan.app/manual/first-draft/">
     <link rel="icon" type="image/png" href="/assets/favicon.png">
     <link rel="stylesheet" href="/styles.css">
-
+    <link rel="stylesheet" href="/identity.css">
     <link rel="stylesheet" href="/handbook.css">
 </head>
 <body>
@@ -30,11 +32,12 @@
     <header class="site-header">
         <div class="shell header-inner">
             <a class="brand" href="/muse-atlas/es/"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>Muse Atlas</span></a>
-            <nav class="product-navigation" aria-label="Navegación principal"><a class="nav-link" href="/muse-atlas/es/">Presentación</a><a class="nav-link" href="/muse-atlas/es/exercises/">Ejercicios</a><a class="nav-link is-active" href="/manual/es/" aria-current="location">Manual</a><a class="nav-link" href="/blog/" hreflang="en">Blog (en inglés)</a></nav>
+            <nav aria-label="Navegación principal"><a class="nav-link" href="/muse-atlas/es/">Inicio</a><a class="nav-link" href="/muse-atlas/es/exercises/">Ejercicios</a><a class="nav-link is-active" href="/manual/es/">Manual de uso</a><a class="nav-link" href="/blog/" hreflang="en">Blog (en inglés)</a></nav>
         </div>
+
     </header>
-    <div class="product-context"><div class="shell"><strong>Manual</strong><span>Lee este capítulo con Muse Atlas abierto en tu Mac para conocer los controles y seguir los pasos con un borrador.</span></div></div>
-    <main>
+    <main class="site-folio">
+
 
         <div class="shell article-shell manual-article">
             <div class="manual-toolbar">
@@ -47,7 +50,7 @@
                     <p class="deck">Empieza con una imagen concreta. Puedes seguir estos pasos para una estrofa, un poema breve o dos líneas que quieras conservar.</p>
 
                     <p class="manual-scope">Las capturas muestran la interfaz en inglés de la versión preliminar del 3 de diciembre de 2026.</p>
-                    <p class="translation-note">Traducción preliminar, pendiente de revisión humana.</p>
+                    <p class="translation-note">Traducción preliminar, pendiente de revisión humana. (vista previa)</p>
                 </header>
                 <div class="article-layout">
                     <nav class="toc" aria-label="En esta página">
@@ -63,7 +66,7 @@
              alt="La vista Write muestra dos líneas de ejemplo en la estrofa seleccionada." loading="lazy" decoding="async">
         <figcaption>
             La hoja de texto de Write muestra las palabras de la estrofa seleccionada.
-            <a href="/assets/manual/first-draft.png">Abrir la captura a tamaño completo <span aria-hidden="true">↗</span></a>
+            <a href="/assets/manual/first-draft.png">Abrir la captura a tamaño completo<span class="sr-only"> · La vista Write muestra dos líneas de ejemplo en la estrofa seleccionada.</span></a>
         </figcaption>
     </figure>
             <p class="step-result">Comprueba que el texto ocupe dos líneas. Si quieres crear tu propia imagen, elige un objeto que puedas ver y dale una acción.</p><p class="step-purpose"><strong>Por qué te ayuda.</strong> ¿Qué ambiente crea ese calcetín que gira en la lavandería al amanecer?</p>
@@ -73,7 +76,7 @@
             <ol><li>Haz una pausa y pulsa <strong lang="en">Tab</strong> (Tabulador) para salir del campo de escritura.</li><li>Lee las dos líneas en la estrofa.</li></ol>
             <figure class="manual-shot" style="--shot-width: 1032px">
         <img src="/assets/manual-chapters/starting-draft-checked.png" width="1032" height="210" alt="Dos líneas de la letra muestran «The laundromat is blue at dawn» y «One wet sock spins with the light on»." loading="lazy" decoding="async">
-        <figcaption>Después de pulsar Tab, lee las dos líneas de la estrofa. La segunda empieza por «One wet sock». <a href="/assets/manual-chapters/starting-draft-checked.png">Abrir la captura a tamaño completo <span aria-hidden="true">↗</span></a></figcaption></figure>
+        <figcaption>Después de pulsar Tab, lee las dos líneas de la estrofa. La segunda empieza por «One wet sock». <a href="/assets/manual-chapters/starting-draft-checked.png">Abrir la captura a tamaño completo<span class="sr-only"> · Dos líneas de la letra muestran «The laundromat is blue at dawn» y «One wet sock spins with the light on».</span></a></figcaption></figure>
             <p class="step-result">Cuando veas las dos líneas, pasa al guardado.</p><p class="step-purpose"><strong>Por qué te ayuda.</strong> En el salto de verso, fíjate en el momento en que tu atención pasa de la sala al calcetín.</p>
         </section><section aria-labelledby="save">
 
@@ -84,12 +87,13 @@
              alt="La vista Write muestra el título Laundromat at Dawn y la confirmación Saved en la barra superior." loading="lazy" decoding="async">
         <figcaption>
             Después de guardar, comprueba el título y las dos líneas al volver a abrir el borrador.
-            <a href="/assets/manual/first-draft-saved.png">Abrir la captura a tamaño completo <span aria-hidden="true">↗</span></a>
+            <a href="/assets/manual/first-draft-saved.png">Abrir la captura a tamaño completo<span class="sr-only"> · La vista Write muestra el título Laundromat at Dawn y la confirmación Saved en la barra superior.</span></a>
         </figcaption>
     </figure>
             <p class="step-purpose"><strong>Por qué te ayuda.</strong> Cuando vuelvas al borrador, usa el título para decidir qué detalle seguir en el próximo verso.</p>
         </section>
-                        <ul class="guide-adjacent"><li><a href="/manual/es/rework-a-line/"><span>Guía siguiente</span>Revisa una línea <span aria-hidden="true">↗</span></a></li></ul>
+
+                        <ul class="guide-adjacent"><li><a href="/manual/es/rework-a-line/"><span>Guía siguiente:</span>Revisa una línea</a></li></ul>
                     </div>
                 </div>
             </article>
@@ -100,6 +104,8 @@
             <a class="brand" href="/muse-atlas/es/"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>Muse Atlas</span></a>
             <nav aria-label="Navegación del pie de página">
                 <a href="/es/">Signalspan</a>
+                <a href="/muse-atlas/es/">Inicio</a>
+                <a href="/muse-atlas/es/exercises/">Ejercicios</a>
                 <a href="/manual/es/">Manual de uso</a>
                 <a href="/blog/" hreflang="en">Blog (en inglés)</a>
             </nav>

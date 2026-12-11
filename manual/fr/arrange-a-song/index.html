@@ -2,10 +2,12 @@
 <html lang="fr">
 <head>
     <meta charset="utf-8">
-    <meta name="color-scheme" content="dark">
+    <meta name="color-scheme" content="dark light">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="text-scale" content="scale">
-    <meta name="theme-color" content="#14120f">
+    <meta name="theme-color" content="#1a1524" media="(prefers-color-scheme: dark)">
+    <meta name="theme-color" content="#f4f2f7" media="(prefers-color-scheme: light)">
+    <link rel="expect" href="#page-title" blocking="render" media="(prefers-reduced-motion: no-preference)">
     <title>Mets les sections de ta chanson dans l’ordre · Muse Atlas</title>
     <meta name="description" content="Vérifie l’ordre des sections. Essaie de faire revenir un refrain après un couplet.">
     <link rel="canonical" href="https://signalspan.app/manual/fr/arrange-a-song/">
@@ -22,7 +24,7 @@
     <link rel="alternate" hreflang="x-default" href="https://signalspan.app/manual/arrange-a-song/">
     <link rel="icon" type="image/png" href="/assets/favicon.png">
     <link rel="stylesheet" href="/styles.css">
-
+    <link rel="stylesheet" href="/identity.css">
     <link rel="stylesheet" href="/handbook.css">
 </head>
 <body>
@@ -30,11 +32,12 @@
     <header class="site-header">
         <div class="shell header-inner">
             <a class="brand" href="/muse-atlas/fr/"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>Muse Atlas</span></a>
-            <nav class="product-navigation" aria-label="Navigation principale"><a class="nav-link" href="/muse-atlas/fr/">Présentation</a><a class="nav-link" href="/muse-atlas/fr/exercises/">Exercices</a><a class="nav-link is-active" href="/manual/fr/" aria-current="location">Manuel</a><a class="nav-link" href="/blog/" hreflang="en">Blog (en anglais)</a></nav>
+            <nav aria-label="Navigation principale"><a class="nav-link" href="/muse-atlas/fr/">Présentation</a><a class="nav-link" href="/muse-atlas/fr/exercises/">Exercices</a><a class="nav-link is-active" href="/manual/fr/">Mode d’emploi</a><a class="nav-link" href="/blog/" hreflang="en">Blog (en anglais)</a></nav>
         </div>
+
     </header>
-    <div class="product-context"><div class="shell"><strong>Manuel</strong><span>Lis ce chapitre avec Muse Atlas ouvert sur ton Mac pour découvrir les commandes et suivre les étapes sur un brouillon.</span></div></div>
-    <main>
+    <main class="site-folio">
+
 
         <div class="shell article-shell manual-article">
             <div class="manual-toolbar">
@@ -47,7 +50,7 @@
                     <p class="deck">Prends un brouillon avec deux couplets et un refrain. Un couplet peut faire avancer l’histoire. Un refrain peut ramener le public à l’idée principale.</p>
 
                     <p class="manual-scope">Les captures montrent l’interface en anglais de la version de prévisualisation du 3 décembre 2026.</p>
-                    <p class="translation-note">Traduction provisoire, en attente d’une relecture humaine.</p>
+                    <p class="translation-note">Traduction provisoire, en attente d’une relecture humaine. (version préliminaire)</p>
                 </header>
                 <div class="article-layout">
                     <nav class="toc" aria-label="Sur cette page">
@@ -63,7 +66,7 @@
              alt="La fenêtre Song order compare l’ordre actuel à une proposition qui commence par le refrain." loading="lazy" decoding="async">
         <figcaption>
             L’option Chorus first place le refrain au début de l’ordre proposé.
-            <a href="/assets/manual/arrange-a-song.png">Ouvrir la capture en taille réelle <span aria-hidden="true">↗</span></a>
+            <a href="/assets/manual/arrange-a-song.png">Ouvrir la capture en taille réelle<span class="sr-only"> · La fenêtre Song order compare l’ordre actuel à une proposition qui commence par le refrain.</span></a>
         </figcaption>
     </figure>
             <p class="step-purpose"><strong>Pourquoi c’est utile.</strong> Lis d’abord le refrain et demande-toi ce que tu veux comprendre en entendant le couplet qui suit.</p>
@@ -76,7 +79,7 @@
              alt="L’ordre proposé affiche un retour lié du refrain après le deuxième couplet, à côté des options de répétition." loading="lazy" decoding="async">
         <figcaption>
             Le retour lié apparaît après le deuxième couplet. Le refrain d’origine suit déjà le premier couplet.
-            <a href="/assets/manual/arrange-a-song-repeat.png">Ouvrir la capture en taille réelle <span aria-hidden="true">↗</span></a>
+            <a href="/assets/manual/arrange-a-song-repeat.png">Ouvrir la capture en taille réelle<span class="sr-only"> · L’ordre proposé affiche un retour lié du refrain après le deuxième couplet, à côté des options de répétition.</span></a>
         </figcaption>
     </figure>
             <p class="step-result">Un retour lié reprend les mots et les indications du refrain d’origine. Modifie le refrain d’origine pour mettre à jour ses retours.</p><p class="step-purpose"><strong>Pourquoi c’est utile.</strong> Lis le refrain après le deuxième couplet et écoute quels mots prennent plus de poids cette fois.</p>
@@ -86,10 +89,11 @@
             <ol><li>Relis l’ordre proposé et choisis <strong lang="en">Keep order</strong>.</li><li>Vérifie que <strong lang="en">Kept new order</strong> s’affiche.</li><li>Choisis <strong lang="en">Close Song order</strong>, puis <strong lang="en">Save</strong>.</li></ol>
             <figure class="manual-shot" style="--shot-width: 964px">
         <img src="/assets/manual-chapters/starting-arrangement-kept.png" width="964" height="594" alt="Current song order affiche Verse, Chorus, Verse 2 et une reprise liée de Chorus. La fenêtre indique « Kept new order »." loading="lazy" decoding="async">
-        <figcaption>Le refrain lié suit maintenant Verse 2 dans Current song order. Ferme la fenêtre et enregistre la chanson. <a href="/assets/manual-chapters/starting-arrangement-kept.png">Ouvrir la capture en taille réelle <span aria-hidden="true">↗</span></a></figcaption></figure>
+        <figcaption>Le refrain lié suit maintenant Verse 2 dans Current song order. Ferme la fenêtre et enregistre la chanson. <a href="/assets/manual-chapters/starting-arrangement-kept.png">Ouvrir la capture en taille réelle<span class="sr-only"> · Current song order affiche Verse, Chorus, Verse 2 et une reprise liée de Chorus. La fenêtre indique « Kept new order ».</span></a></figcaption></figure>
             <p class="step-result">Quand tu exportes la chanson entière, vérifie que l’aperçu inclut les retours liés que tu as gardés.</p><p class="step-purpose"><strong>Pourquoi c’est utile.</strong> Choisis l’ordre qui donne à ta chanson la fin dont tu aimerais qu’on se souvienne.</p>
         </section>
-                        <ul class="guide-adjacent"><li><a href="/manual/fr/phrase-a-line/"><span>Guide précédent</span>Place les mots sur le rythme <span aria-hidden="true">↗</span></a></li><li><a href="/manual/fr/export-a-song/"><span>Guide suivant</span>Exporte une chanson <span aria-hidden="true">↗</span></a></li></ul>
+
+                        <ul class="guide-adjacent"><li><a href="/manual/fr/phrase-a-line/"><span>Guide précédent:</span>Place les mots sur le rythme</a></li><li><a href="/manual/fr/export-a-song/"><span>Guide suivant:</span>Exporte une chanson</a></li></ul>
                     </div>
                 </div>
             </article>
@@ -100,6 +104,8 @@
             <a class="brand" href="/muse-atlas/fr/"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>Muse Atlas</span></a>
             <nav aria-label="Navigation de pied de page">
                 <a href="/fr/">Signalspan</a>
+                <a href="/muse-atlas/fr/">Présentation</a>
+                <a href="/muse-atlas/fr/exercises/">Exercices</a>
                 <a href="/manual/fr/">Mode d’emploi</a>
                 <a href="/blog/" hreflang="en">Blog (en anglais)</a>
             </nav>

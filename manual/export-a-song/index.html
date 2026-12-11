@@ -2,10 +2,12 @@
 <html lang="en">
 <head>
     <meta charset="utf-8">
-    <meta name="color-scheme" content="dark">
+    <meta name="color-scheme" content="dark light">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="text-scale" content="scale">
-    <meta name="theme-color" content="#14120f">
+    <meta name="theme-color" content="#1a1524" media="(prefers-color-scheme: dark)">
+    <meta name="theme-color" content="#f4f2f7" media="(prefers-color-scheme: light)">
+    <link rel="expect" href="#page-title" blocking="render" media="(prefers-reduced-motion: no-preference)">
     <title>Export a song · Muse Atlas</title>
     <meta name="description" content="Check the lyrics and directions. Copy the fields you want to share.">
     <link rel="canonical" href="https://signalspan.app/manual/export-a-song/">
@@ -22,7 +24,7 @@
     <link rel="alternate" hreflang="x-default" href="https://signalspan.app/manual/export-a-song/">
     <link rel="icon" type="image/png" href="/assets/favicon.png">
     <link rel="stylesheet" href="/styles.css">
-
+    <link rel="stylesheet" href="/identity.css">
     <link rel="stylesheet" href="/handbook.css">
 </head>
 <body>
@@ -30,11 +32,12 @@
     <header class="site-header">
         <div class="shell header-inner">
             <a class="brand" href="/muse-atlas/"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>Muse Atlas</span></a>
-            <nav class="product-navigation" aria-label="Main navigation"><a class="nav-link" href="/muse-atlas/">Overview</a><a class="nav-link" href="/muse-atlas/exercises/">Exercises</a><a class="nav-link is-active" href="/manual/" aria-current="location">Manual</a><a class="nav-link" href="/blog/">Blog</a></nav>
+            <nav aria-label="Main navigation"><a class="nav-link" href="/muse-atlas/">Overview</a><a class="nav-link" href="/muse-atlas/exercises/">Exercises</a><a class="nav-link is-active" href="/manual/">Manual</a><a class="nav-link" href="/blog/">Blog</a></nav>
         </div>
+
     </header>
-    <div class="product-context"><div class="shell"><strong>Manual</strong><span>Use this chapter alongside Muse Atlas on your Mac to learn the controls and try the steps on a draft.</span></div></div>
-    <main>
+    <main class="site-folio">
+
 
         <div class="shell article-shell manual-article">
             <div class="manual-toolbar">
@@ -46,7 +49,7 @@
                     <h1 id="page-title" tabindex="-1">Export a song</h1>
                     <p class="deck">Make a copy of your work for a co-writer or another app. Muse Atlas does not make music. Start with a saved draft.</p>
 
-                    <p class="manual-scope">The screenshots show the English interface in the December 3, 2026 preview build.</p>
+                    <p class="manual-scope">The screenshots show the Mac app in English.</p>
 
                 </header>
                 <div class="article-layout">
@@ -60,7 +63,7 @@
             <ol><li>Open <strong>Export</strong> and choose <strong>Lyrics</strong>.</li><li>Open <strong>Lyrics kind and sections</strong>. Under <strong>Export document</strong>, choose <strong>Plain lyrics — your words and section headings</strong>.</li><li>Under <strong>Export scope</strong>, choose <strong>All sections</strong> for the full song. For one section, choose <strong>Selected section (partial)</strong> and check the selection.</li></ol>
             <figure class="manual-shot" style="--shot-width: 2116px">
         <img src="/assets/manual-chapters/starting-export-scope.png" width="2116" height="498" alt="Lyrics kind and sections is open. Export document is set to Plain lyrics and Export scope to Selected section (partial)." loading="lazy" decoding="async">
-        <figcaption>Check the section name above Export document. To share the whole song, choose All sections in Export scope. <a href="/assets/manual-chapters/starting-export-scope.png">Open full-size screenshot <span aria-hidden="true">↗</span></a></figcaption></figure>
+        <figcaption>Check the section name above Export document. To share the whole song, choose All sections in Export scope. <a href="/assets/manual-chapters/starting-export-scope.png">Open full-size screenshot<span class="sr-only"> · Lyrics kind and sections is open. Export document is set to Plain lyrics and Export scope to Selected section (partial).</span></a></figcaption></figure>
             <p class="step-purpose"><strong>Why it helps.</strong> Share one section if you want a co-writer to focus on a line that still needs work.</p>
         </section><section aria-labelledby="review">
 
@@ -71,7 +74,7 @@
              alt="The Export workspace shows the preview of the lyrics and the available copy controls." loading="lazy" decoding="async">
         <figcaption>
             Read the reviewed lyrics before you copy them. Use the written directions separately.
-            <a href="/assets/manual/export-a-song.png">Open full-size screenshot <span aria-hidden="true">↗</span></a>
+            <a href="/assets/manual/export-a-song.png">Open full-size screenshot<span class="sr-only"> · The Export workspace shows the preview of the lyrics and the available copy controls.</span></a>
         </figcaption>
     </figure>
             <p class="step-purpose"><strong>Why it helps.</strong> Read the export straight through to hear whether the story is clear from the lyrics alone.</p>
@@ -84,12 +87,13 @@
              alt="The Export workspace shows the separate writing plan, Reviewed Style, and Reviewed Exclude fields." loading="lazy" decoding="async">
         <figcaption>
             Copy the written directions into their own fields when the destination provides them.
-            <a href="/assets/manual/export-a-song-destination.png">Open full-size screenshot <span aria-hidden="true">↗</span></a>
+            <a href="/assets/manual/export-a-song-destination.png">Open full-size screenshot<span class="sr-only"> · The Export workspace shows the separate writing plan, Reviewed Style, and Reviewed Exclude fields.</span></a>
         </figcaption>
     </figure>
             <p class="step-result">The <strong>Reviewed Style</strong> and <strong>Reviewed Exclude</strong> fields are separate from the lyrics. Use their own copy buttons if you need them.</p><p class="step-purpose"><strong>Why it helps.</strong> Use the text copy to ask a co-writer where they would take a breath before rehearsal.</p>
         </section>
-                        <ul class="guide-adjacent"><li><a href="/manual/arrange-a-song/"><span>Previous guide</span>Set the order of your song <span aria-hidden="true">↗</span></a></li><li><a href="/manual/poem-refrain/"><span>Next guide</span>Write a refrain that changes meaning <span aria-hidden="true">↗</span></a></li></ul>
+
+                        <ul class="guide-adjacent"><li><a href="/manual/arrange-a-song/"><span>Previous guide:</span>Set the order of your song</a></li><li><a href="/manual/poem-refrain/"><span>Next guide:</span>Write a refrain that changes meaning</a></li></ul>
                     </div>
                 </div>
             </article>
@@ -100,6 +104,8 @@
             <a class="brand" href="/muse-atlas/"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>Muse Atlas</span></a>
             <nav aria-label="Footer navigation">
                 <a href="/">Signalspan</a>
+                <a href="/muse-atlas/">Overview</a>
+                <a href="/muse-atlas/exercises/">Exercises</a>
                 <a href="/manual/">Manual</a>
                 <a href="/blog/">Blog</a>
             </nav>

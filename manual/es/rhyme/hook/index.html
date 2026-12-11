@@ -2,10 +2,12 @@
 <html lang="es">
 <head>
     <meta charset="utf-8">
-    <meta name="color-scheme" content="dark">
+    <meta name="color-scheme" content="dark light">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="text-scale" content="scale">
-    <meta name="theme-color" content="#14120f">
+    <meta name="theme-color" content="#1a1524" media="(prefers-color-scheme: dark)">
+    <meta name="theme-color" content="#f4f2f7" media="(prefers-color-scheme: light)">
+    <link rel="expect" href="#page-title" blocking="render" media="(prefers-reduced-motion: no-preference)">
     <title>Haz que el estribillo se quede en el oído · Muse Atlas</title>
     <meta name="description" content="Repite una palabra, una frase o un verso entero. Cambia lo que se oye a su alrededor.">
     <link rel="canonical" href="https://signalspan.app/manual/es/rhyme/hook/">
@@ -22,7 +24,7 @@
     <link rel="alternate" hreflang="x-default" href="https://signalspan.app/manual/rhyme/hook/">
     <link rel="icon" type="image/png" href="/assets/favicon.png">
     <link rel="stylesheet" href="/styles.css">
-
+    <link rel="stylesheet" href="/identity.css">
     <link rel="stylesheet" href="/rhyme-language-targets.css">
     <link rel="stylesheet" href="/handbook.css">
 </head>
@@ -31,11 +33,12 @@
     <header class="site-header">
         <div class="shell header-inner">
             <a class="brand" href="/muse-atlas/es/"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>Muse Atlas</span></a>
-            <nav class="product-navigation" aria-label="Navegación principal"><a class="nav-link" href="/muse-atlas/es/">Presentación</a><a class="nav-link" href="/muse-atlas/es/exercises/">Ejercicios</a><a class="nav-link is-active" href="/manual/es/" aria-current="location">Manual</a><a class="nav-link" href="/blog/" hreflang="en">Blog (en inglés)</a></nav>
+            <nav aria-label="Navegación principal"><a class="nav-link" href="/muse-atlas/es/">Inicio</a><a class="nav-link" href="/muse-atlas/es/exercises/">Ejercicios</a><a class="nav-link is-active" href="/manual/es/">Manual de uso</a><a class="nav-link" href="/blog/" hreflang="en">Blog (en inglés)</a></nav>
         </div>
+
     </header>
-    <div class="product-context"><div class="shell"><strong>Manual</strong><span>Lee este capítulo con Muse Atlas abierto en tu Mac para conocer los controles y seguir los pasos con un borrador.</span></div></div>
-    <main>
+    <main class="site-folio">
+        <p class="translation-note">Traducción preliminar, pendiente de revisión humana. (vista previa)</p>
 
         <div class="shell article-shell manual-article rhyme-field-guide">
           <div class="manual-toolbar">
@@ -44,438 +47,108 @@
           <article aria-labelledby="page-title">
             <header class="article-head"><h1 id="page-title" tabindex="-1">Haz que el estribillo se quede en el oído</h1>
                 <p class="deck">Repite una palabra, una frase o un verso entero. Cambia lo que se oye a su alrededor.</p></header>
-            <div class="method-intro"><p>En Muse Atlas, abre Rhyme, elige Practise y busca el método por su nombre en inglés. Lee Example 1 y prueba el recurso con tus propias palabras.</p><p>Lee las dos versiones en voz alta. Cada primer borrador se escribió para este manual. La segunda versión es el ejemplo en inglés de la ficha de Muse Atlas. Fíjate en qué podrías cambiar en tu propia estrofa.</p></div>
             <nav class="method-menu" aria-labelledby="choose-method">
                 <h2 id="choose-method" tabindex="-1">Elige un método</h2>
                 <ul role="list"><li><a href="#method-refrain-rhyme">Rima del estribillo</a></li><li><a href="#method-hook-based-rhyme">Rima en la frase gancho</a></li><li><a href="#method-floating-refrain-structure">Estructura con estribillo flotante</a></li><li><a href="#method-improvised-rhyme-around-a-refrain">Improvisación en torno a un estribillo</a></li><li><a href="#method-cyclic-hook-pattern">Ciclo de la frase gancho</a></li><li><a href="#method-hook-laddering">Frase gancho que crece</a></li><li><a href="#method-delayed-hook-return">Regreso tardío de la frase gancho</a></li><li><a href="#method-title-hook-carry">El título como frase gancho</a></li><li><a href="#method-chorus-anchor-rhyme">Rima fija en el estribillo</a></li><li><a href="#method-refrain-weighted-verse">Estrofa marcada por el estribillo</a></li><li><a href="#method-floating-refrain">Estribillo flotante</a></li><li><a href="#method-repeated-terminal-phrase">Frase final repetida</a></li><li><a href="#method-invocation-refrain">Estribillo de invocación</a></li><li><a href="#method-refrain-with-variable-verse-endings">Estribillo fijo y versos sin rima</a></li><li><a href="#method-improvised-lines-around-a-fixed-refrain">Versos improvisados con estribillo fijo</a></li><li><a href="#method-trance-return-closure">Cierre por vueltas del estribillo</a></li><li><a href="#method-incremental-repetition-fixed-ending">Repetición progresiva con final fijo</a></li><li><a href="#method-cyclical-hook-escalation">Frase gancho de intensidad creciente</a></li><li><a href="#method-cyclic-hook-with-answer-phrase">Frase gancho cíclica con respuesta</a></li></ul></nav>
             <section class="method-lesson" data-rhyme-method="refrain-rhyme" aria-labelledby="method-refrain-rhyme">
         <h2 id="method-refrain-rhyme" tabindex="-1">Rima del estribillo</h2>
-        <p class="method-choice">Nombre en la aplicación · <span lang="en">Refrain rhyme</span></p>
+
         <p>Escribe un estribillo con rimas fáciles de reconocer. Recupéralas después de cada estrofa.</p>
-        <div class="method-pair"><div class="method-version"><h3>Primer borrador</h3>
-          <div class="method-lines method-before" lang="en">Verse: I caught the first bus to my job.
-Verse: The glass was misted; the driver cursed.
-Chorus: Please come back; the kettle is ready.
-Chorus: Come back before the daylight fades.
-Verse: I passed my stop and walked behind.
-Verse: Every shop was closed beneath a dark sky.</div></div><div class="method-version"><h3>Ejemplo de la ficha de práctica</h3>
-          <div class="method-lines method-after" lang="en">Verse: I took the early bus to work.
-Verse: The windows fogged, the driver swore.
-Chorus: Come home, come home, the kettle&#x27;s on.
-Chorus: Come home before the light is gone.
-Verse: I missed my stop, I walked it back.
-Verse: The shops were shut, the sky was black.
-Chorus: Come home, come home, the kettle&#x27;s on.
-Chorus: Come home before the light is gone.</div></div></div>
-        <p class="step-purpose"><strong>Qué cambia.</strong> <span class="method-change">«Come home» vuelve al principio del estribillo. Sus versos cierran en «on» y «gone» después de cada estrofa. Prueba a decirlos en voz alta para oír cuánto se acercan en tu pronunciación.</span></p>
-        <div class="method-pair method-photos"><div data-method-version="before"><figure class="manual-shot" style="--shot-width: 1198px">
-        <img src="/assets/rhyme-drafts/refrain-rhyme.png" width="1198" height="1888" alt="El borrador y el ejemplo de la ficha en Write · Refrain rhyme" loading="lazy" decoding="async">
-        <figcaption>El borrador y el ejemplo de la ficha en Write · Refrain rhyme <a href="/assets/rhyme-drafts/refrain-rhyme.png">Abrir la captura a tamaño completo · Primer borrador · Rima del estribillo <span aria-hidden="true">↗</span></a></figcaption></figure></div><div data-method-version="after"><figure class="manual-shot" style="--shot-width: 1053px">
-        <img src="/assets/identity/practice/refrain-rhyme.png" width="1053" height="710" alt="Example 1 en la ficha de práctica de Muse Atlas · Refrain rhyme" loading="lazy" decoding="async">
-        <figcaption>Example 1 en la ficha de práctica de Muse Atlas · Refrain rhyme <a href="/assets/identity/practice/refrain-rhyme.png">Abrir la captura a tamaño completo · Ejemplo de la ficha de práctica · Rima del estribillo <span aria-hidden="true">↗</span></a></figcaption></figure></div></div>
         <div class="method-actions"><a href="/muse-atlas/es/rhyme-library/#method-refrain-rhyme">Ver esta ficha en la biblioteca de rimas</a>
         <a href="#choose-method">Elegir otro método</a></div></section><section class="method-lesson" data-rhyme-method="hook-based-rhyme" aria-labelledby="method-hook-based-rhyme">
         <h2 id="method-hook-based-rhyme" tabindex="-1">Rima en la frase gancho</h2>
-        <p class="method-choice">Nombre en la aplicación · <span lang="en">Hook-based rhyme</span></p>
+
         <p>Reserva la rima que más destaque para el verso del título o para la frase gancho. Deja libres los finales de la estrofa.</p>
-        <div class="method-pair"><div class="method-version"><h3>Primer borrador</h3>
-          <div class="method-lines method-before" lang="en">Verse: My keys stay inside an old coffee tin.
-Verse: My promises are kept in another place.
-Hook: Phone me after your plane arrives.
-Hook: Phone me; I will know what you mean.</div></div><div class="method-version"><h3>Ejemplo de la ficha de práctica</h3>
-          <div class="method-lines method-after" lang="en">Verse: I keep my keys in a coffee tin.
-Verse: I keep my promises somewhere else.
-Hook: Call me when you land.
-Hook: Call me, I&#x27;ll understand.</div></div></div>
-        <p class="step-purpose"><strong>Qué cambia.</strong> <span class="method-change">Los finales «tin» y «else» dejan suelta la estrofa. En la frase gancho, «Call me» abre dos versos que cierran con «land/understand». La rima queda donde vuelve la invitación.</span></p>
-        <div class="method-pair method-photos"><div data-method-version="before"><figure class="manual-shot" style="--shot-width: 1198px">
-        <img src="/assets/rhyme-drafts/hook-based-rhyme.png" width="1198" height="1312" alt="El borrador y el ejemplo de la ficha en Write · Hook-based rhyme" loading="lazy" decoding="async">
-        <figcaption>El borrador y el ejemplo de la ficha en Write · Hook-based rhyme <a href="/assets/rhyme-drafts/hook-based-rhyme.png">Abrir la captura a tamaño completo · Primer borrador · Rima en la frase gancho <span aria-hidden="true">↗</span></a></figcaption></figure></div><div data-method-version="after"><figure class="manual-shot" style="--shot-width: 1053px">
-        <img src="/assets/identity/practice/hook-based-rhyme.png" width="1053" height="495" alt="Example 1 en la ficha de práctica de Muse Atlas · Hook-based rhyme" loading="lazy" decoding="async">
-        <figcaption>Example 1 en la ficha de práctica de Muse Atlas · Hook-based rhyme <a href="/assets/identity/practice/hook-based-rhyme.png">Abrir la captura a tamaño completo · Ejemplo de la ficha de práctica · Rima en la frase gancho <span aria-hidden="true">↗</span></a></figcaption></figure></div></div>
         <div class="method-actions"><a href="/muse-atlas/es/rhyme-library/#method-hook-based-rhyme">Ver esta ficha en la biblioteca de rimas</a>
         <a href="#choose-method">Elegir otro método</a></div></section><section class="method-lesson" data-rhyme-method="floating-refrain-structure" aria-labelledby="method-floating-refrain-structure">
         <h2 id="method-floating-refrain-structure" tabindex="-1">Estructura con estribillo flotante</h2>
-        <p class="method-choice">Nombre en la aplicación · <span lang="en">Floating refrain structure</span></p>
+
         <p>Varía la extensión de las estrofas. Vuelve al mismo estribillo cuando lo pida la idea.</p>
-        <div class="method-pair"><div class="method-version"><h3>Primer borrador</h3>
-          <div class="method-lines method-before" lang="en">The well runs deep, and our bucket is small.
-My brother trusts the rope.
-We descend to fetch water anyway.
-The sleeping village lies under stars like salt.
-We still descend.
-The bucket comes back cold and filled.</div></div><div class="method-version"><h3>Ejemplo de la ficha de práctica</h3>
-          <div class="method-lines method-after" lang="en">Verse: The well is deep and the bucket&#x27;s small.
-Verse: My brother says the rope will hold.
-Refrain: Still, we go down for the water.
-Verse: The village sleeps, the dogs don&#x27;t bark.
-Verse: The stars are thick as salt tonight.
-Refrain: Still, we go down for the water.
-Verse: The bucket rises, cold and full.
-Refrain: Still, we go down for the water.</div></div></div>
-        <p class="step-purpose"><strong>Qué cambia.</strong> <span class="method-change">La revisión vuelve a «Still, we go down for the water» después de dos versos, luego de otros dos y al final tras uno solo. Esos tramos desiguales permiten que el estribillo responda a la duda, la noche y el éxito justo cuando se completa cada idea.</span></p>
-        <div class="method-pair method-photos"><div data-method-version="before"><figure class="manual-shot" style="--shot-width: 1198px">
-        <img src="/assets/rhyme-drafts/floating-refrain-structure.png" width="1198" height="1902" alt="El borrador y el ejemplo de la ficha en Write · Floating refrain structure" loading="lazy" decoding="async">
-        <figcaption>El borrador y el ejemplo de la ficha en Write · Floating refrain structure <a href="/assets/rhyme-drafts/floating-refrain-structure.png">Abrir la captura a tamaño completo · Primer borrador · Estructura con estribillo flotante <span aria-hidden="true">↗</span></a></figcaption></figure></div><div data-method-version="after"><figure class="manual-shot" style="--shot-width: 1053px">
-        <img src="/assets/identity/practice/floating-refrain-structure.png" width="1053" height="674" alt="Example 1 en la ficha de práctica de Muse Atlas · Floating refrain structure" loading="lazy" decoding="async">
-        <figcaption>Example 1 en la ficha de práctica de Muse Atlas · Floating refrain structure <a href="/assets/identity/practice/floating-refrain-structure.png">Abrir la captura a tamaño completo · Ejemplo de la ficha de práctica · Estructura con estribillo flotante <span aria-hidden="true">↗</span></a></figcaption></figure></div></div>
         <div class="method-actions"><a href="/muse-atlas/es/rhyme-library/#method-floating-refrain-structure">Ver esta ficha en la biblioteca de rimas</a>
         <a href="#choose-method">Elegir otro método</a></div></section><section class="method-lesson" data-rhyme-method="improvised-rhyme-around-a-refrain" aria-labelledby="method-improvised-rhyme-around-a-refrain">
         <h2 id="method-improvised-rhyme-around-a-refrain" tabindex="-1">Improvisación en torno a un estribillo</h2>
-        <p class="method-choice">Nombre en la aplicación · <span lang="en">Improvised rhyme around a refrain</span></p>
+
         <p>Elige un verso que siempre vuelva igual. Improvisa los versos que conducen a él. Prueba a variar su longitud, su sonido y su forma.</p>
-        <div class="method-pair"><div class="method-version"><h3>Primer borrador</h3>
-          <div class="method-lines method-before" lang="en">Verse: Someone forgot the gate; naturally the goats escaped.
-Verse: My uncle yelled while everyone on the road laughed.
-Return: The moon rose over us again.
-Verse: Rain followed, unless that happened later in the week.</div></div><div class="method-version"><h3>Ejemplo de la ficha de práctica</h3>
-          <div class="method-lines method-after" lang="en">Verse: Somebody left the gate open; the goats, well, you can guess.
-Verse: My uncle shouting, the whole road laughing.
-Return: But the moon came up, and the moon came up.
-Verse: And then the rain, I think, or maybe that was Thursday.
-Return: But the moon came up, and the moon came up.</div></div></div>
-        <p class="step-purpose"><strong>Qué cambia.</strong> <span class="method-change">La revisión conserva entradas sueltas y conversacionales —«well, you can guess» y «or maybe that was Thursday»—, pero fija «But the moon came up, and the moon came up» como regreso. La línea invariable da un ciclo fiable a la anécdota errante sin obligar a igualar longitudes ni sonidos alrededor.</span></p>
-        <div class="method-pair method-photos"><div data-method-version="before"><figure class="manual-shot" style="--shot-width: 1198px">
-        <img src="/assets/rhyme-drafts/improvised-rhyme-around-a-refrain.png" width="1198" height="1668" alt="El borrador y el ejemplo de la ficha en Write · Improvised rhyme around a refrain" loading="lazy" decoding="async">
-        <figcaption>El borrador y el ejemplo de la ficha en Write · Improvised rhyme around a refrain <a href="/assets/rhyme-drafts/improvised-rhyme-around-a-refrain.png">Abrir la captura a tamaño completo · Primer borrador · Improvisación en torno a un estribillo <span aria-hidden="true">↗</span></a></figcaption></figure></div><div data-method-version="after"><figure class="manual-shot" style="--shot-width: 1053px">
-        <img src="/assets/identity/practice/improvised-rhyme-around-a-refrain.png" width="1053" height="576" alt="Example 1 en la ficha de práctica de Muse Atlas · Improvised rhyme around a refrain" loading="lazy" decoding="async">
-        <figcaption>Example 1 en la ficha de práctica de Muse Atlas · Improvised rhyme around a refrain <a href="/assets/identity/practice/improvised-rhyme-around-a-refrain.png">Abrir la captura a tamaño completo · Ejemplo de la ficha de práctica · Improvisación en torno a un estribillo <span aria-hidden="true">↗</span></a></figcaption></figure></div></div>
         <div class="method-actions"><a href="/muse-atlas/es/rhyme-library/#method-improvised-rhyme-around-a-refrain">Ver esta ficha en la biblioteca de rimas</a>
         <a href="#choose-method">Elegir otro método</a></div></section><section class="method-lesson" data-rhyme-method="cyclic-hook-pattern" aria-labelledby="method-cyclic-hook-pattern">
         <h2 id="method-cyclic-hook-pattern" tabindex="-1">Ciclo de la frase gancho</h2>
-        <p class="method-choice">Nombre en la aplicación · <span lang="en">Cyclic hook pattern</span></p>
+
         <p>Repite la misma frase gancho en cada vuelta. Intercala una exclamación breve y cámbiala cada vez.</p>
-        <div class="method-pair"><div class="method-version"><h3>Primer borrador</h3>
-          <div class="method-lines method-before" lang="en">Hook: Keep your feet moving.
-Call: The drum urges us onward.
-Hook: Keep moving your feet.
-Call: The night asks us to slow down.</div></div><div class="method-version"><h3>Ejemplo de la ficha de práctica</h3>
-          <div class="method-lines method-after" lang="en">Hook: Move your feet, move your feet.
-Call: The drum says go.
-Hook: Move your feet, move your feet.
-Call: The night says slow.
-Hook: Move your feet, move your feet.</div></div></div>
-        <p class="step-purpose"><strong>Qué cambia.</strong> <span class="method-change">La revisión hace que cada ciclo vuelva al gancho doble e idéntico «Move your feet, move your feet», mientras alternan «The drum says go» y «The night says slow». La orden fija permanece estable aunque la señal circundante invierta la velocidad.</span></p>
-        <div class="method-pair method-photos"><div data-method-version="before"><figure class="manual-shot" style="--shot-width: 1198px">
-        <img src="/assets/rhyme-drafts/cyclic-hook-pattern.png" width="1198" height="1438" alt="El borrador y el ejemplo de la ficha en Write · Cyclic hook pattern" loading="lazy" decoding="async">
-        <figcaption>El borrador y el ejemplo de la ficha en Write · Cyclic hook pattern <a href="/assets/rhyme-drafts/cyclic-hook-pattern.png">Abrir la captura a tamaño completo · Primer borrador · Ciclo de la frase gancho <span aria-hidden="true">↗</span></a></figcaption></figure></div><div data-method-version="after"><figure class="manual-shot" style="--shot-width: 1053px">
-        <img src="/assets/identity/practice/cyclic-hook-pattern.png" width="1053" height="576" alt="Example 1 en la ficha de práctica de Muse Atlas · Cyclic hook pattern" loading="lazy" decoding="async">
-        <figcaption>Example 1 en la ficha de práctica de Muse Atlas · Cyclic hook pattern <a href="/assets/identity/practice/cyclic-hook-pattern.png">Abrir la captura a tamaño completo · Ejemplo de la ficha de práctica · Ciclo de la frase gancho <span aria-hidden="true">↗</span></a></figcaption></figure></div></div>
         <div class="method-actions"><a href="/muse-atlas/es/rhyme-library/#method-cyclic-hook-pattern">Ver esta ficha en la biblioteca de rimas</a>
         <a href="#choose-method">Elegir otro método</a></div></section><section class="method-lesson" data-rhyme-method="hook-laddering" aria-labelledby="method-hook-laddering">
         <h2 id="method-hook-laddering" tabindex="-1">Frase gancho que crece</h2>
-        <p class="method-choice">Nombre en la aplicación · <span lang="en">hook laddering</span></p>
+
         <p>Añade una palabra o una frase breve al gancho en cada vuelta. Guarda la versión completa para el final.</p>
-        <div class="method-pair"><div class="method-version"><h3>Primer borrador</h3>
-          <div class="method-lines method-before" lang="en">Hook: Please return before summer ends.
-Verse: I never repaired the broken porch light.
-Hook: Please return before summer ends.
-Verse: I let the yard grow wild.
-Hook: Please return before summer ends.</div></div><div class="method-version"><h3>Ejemplo de la ficha de práctica</h3>
-          <div class="method-lines method-after" lang="en">Hook 1: Come back.
-Verse: The porch light&#x27;s broken; I never fixed it.
-Hook 2: Come back, come back to me.
-Verse: The yard&#x27;s gone wild; I let it.
-Hook 3: Come back, come back to me before the summer&#x27;s gone.</div></div></div>
-        <p class="step-purpose"><strong>Qué cambia.</strong> <span class="method-change">En vez de mostrar toda la súplica de una vez, la revisión amplía “Come back” a “Come back, come back to me” y al final añade “before the summer&#x27;s gone”; cada regreso carga una parte mayor de la petición.</span></p>
-        <div class="method-pair method-photos"><div data-method-version="before"><figure class="manual-shot" style="--shot-width: 1198px">
-        <img src="/assets/rhyme-drafts/hook-laddering.png" width="1198" height="1564" alt="El borrador y el ejemplo de la ficha en Write · hook laddering" loading="lazy" decoding="async">
-        <figcaption>El borrador y el ejemplo de la ficha en Write · hook laddering <a href="/assets/rhyme-drafts/hook-laddering.png">Abrir la captura a tamaño completo · Primer borrador · Frase gancho que crece <span aria-hidden="true">↗</span></a></figcaption></figure></div><div data-method-version="after"><figure class="manual-shot" style="--shot-width: 1053px">
-        <img src="/assets/identity/practice/hook-laddering.png" width="1053" height="641" alt="Example 1 en la ficha de práctica de Muse Atlas · hook laddering" loading="lazy" decoding="async">
-        <figcaption>Example 1 en la ficha de práctica de Muse Atlas · hook laddering <a href="/assets/identity/practice/hook-laddering.png">Abrir la captura a tamaño completo · Ejemplo de la ficha de práctica · Frase gancho que crece <span aria-hidden="true">↗</span></a></figcaption></figure></div></div>
         <div class="method-actions"><a href="/muse-atlas/es/rhyme-library/#method-hook-laddering">Ver esta ficha en la biblioteca de rimas</a>
         <a href="#choose-method">Elegir otro método</a></div></section><section class="method-lesson" data-rhyme-method="delayed-hook-return" aria-labelledby="method-delayed-hook-return">
         <h2 id="method-delayed-hook-return" tabindex="-1">Regreso tardío de la frase gancho</h2>
-        <p class="method-choice">Nombre en la aplicación · <span lang="en">delayed hook return</span></p>
+
         <p>Presenta pronto la frase gancho. Deja pasar varios versos antes de repetirla. ¿Pesan más sus palabras cuando vuelven?</p>
-        <div class="method-pair"><div class="method-version"><h3>Primer borrador</h3>
-          <div class="method-lines method-before" lang="en">Don&#x27;t wake the house.
-The third stair is the loudest.
-I know which boards make noise.
-Your dark room has an open door.
-Don&#x27;t wake the house.</div></div><div class="method-version"><h3>Ejemplo de la ficha de práctica</h3>
-          <div class="method-lines method-after" lang="en">Hook: Don&#x27;t wake the house.
-Verse: The stairs are loud; the third one&#x27;s worst.
-Verse: I know the map of every board.
-Verse: Your door&#x27;s ajar, your light is off.
-Bridge: I stand there longer than I should.
-Hook (return): Don&#x27;t wake the house.</div></div></div>
-        <p class="step-purpose"><strong>Qué cambia.</strong> <span class="method-change">La revisión retrasa el segundo “Don&#x27;t wake the house” hasta después de tres detalles y de la confesión del puente, “I stand there longer than I should”; la misma advertencia carga entonces con la vacilación del hablante.</span></p>
-        <div class="method-pair method-photos"><div data-method-version="before"><figure class="manual-shot" style="--shot-width: 1198px">
-        <img src="/assets/rhyme-drafts/delayed-hook-return.png" width="1198" height="1600" alt="El borrador y el ejemplo de la ficha en Write · delayed hook return" loading="lazy" decoding="async">
-        <figcaption>El borrador y el ejemplo de la ficha en Write · delayed hook return <a href="/assets/rhyme-drafts/delayed-hook-return.png">Abrir la captura a tamaño completo · Primer borrador · Regreso tardío de la frase gancho <span aria-hidden="true">↗</span></a></figcaption></figure></div><div data-method-version="after"><figure class="manual-shot" style="--shot-width: 1053px">
-        <img src="/assets/identity/practice/delayed-hook-return.png" width="1053" height="621" alt="Example 1 en la ficha de práctica de Muse Atlas · delayed hook return" loading="lazy" decoding="async">
-        <figcaption>Example 1 en la ficha de práctica de Muse Atlas · delayed hook return <a href="/assets/identity/practice/delayed-hook-return.png">Abrir la captura a tamaño completo · Ejemplo de la ficha de práctica · Regreso tardío de la frase gancho <span aria-hidden="true">↗</span></a></figcaption></figure></div></div>
         <div class="method-actions"><a href="/muse-atlas/es/rhyme-library/#method-delayed-hook-return">Ver esta ficha en la biblioteca de rimas</a>
         <a href="#choose-method">Elegir otro método</a></div></section><section class="method-lesson" data-rhyme-method="title-hook-carry" aria-labelledby="method-title-hook-carry">
         <h2 id="method-title-hook-carry" tabindex="-1">El título como frase gancho</h2>
-        <p class="method-choice">Nombre en la aplicación · <span lang="en">title-hook carry</span></p>
+
         <p>Toma la frase del estribillo que da título a la canción y pruébala en una estrofa o en el puente. Escucha qué cambia con el contexto.</p>
-        <div class="method-pair"><div class="method-version"><h3>Primer borrador</h3>
-          <div class="method-lines method-before" lang="en">Verse: I saved the coins in a jar.
-Verse: The jar remains while people go.
-Pre-chorus: Count the coins twice.
-Chorus: Time stays.
-Chorus: It stays after everyone leaves.</div></div><div class="method-version"><h3>Ejemplo de la ficha de práctica</h3>
-          <div class="method-lines method-after" lang="en">Verse: I kept the small change in a jar.
-Verse: The jar&#x27;s still there, and that&#x27;s the trouble with time.
-Pre-chorus: Count it twice, that&#x27;s the trouble with time.
-Chorus: That&#x27;s the trouble with time: it stays.
-Chorus: It stays when everybody leaves.</div></div></div>
-        <p class="step-purpose"><strong>Qué cambia.</strong> <span class="method-change">La revisión introduce primero “that&#x27;s the trouble with time” en la línea del frasco, la repite en el preestribillo y luego abre con ella el estribillo; la frase titular adquiere un problema concreto antes de convertirse en gancho.</span></p>
-        <div class="method-pair method-photos"><div data-method-version="before"><figure class="manual-shot" style="--shot-width: 1198px">
-        <img src="/assets/rhyme-drafts/title-hook-carry.png" width="1198" height="1624" alt="El borrador y el ejemplo de la ficha en Write · title-hook carry" loading="lazy" decoding="async">
-        <figcaption>El borrador y el ejemplo de la ficha en Write · title-hook carry <a href="/assets/rhyme-drafts/title-hook-carry.png">Abrir la captura a tamaño completo · Primer borrador · El título como frase gancho <span aria-hidden="true">↗</span></a></figcaption></figure></div><div data-method-version="after"><figure class="manual-shot" style="--shot-width: 1053px">
-        <img src="/assets/identity/practice/title-hook-carry.png" width="1053" height="576" alt="Example 1 en la ficha de práctica de Muse Atlas · title-hook carry" loading="lazy" decoding="async">
-        <figcaption>Example 1 en la ficha de práctica de Muse Atlas · title-hook carry <a href="/assets/identity/practice/title-hook-carry.png">Abrir la captura a tamaño completo · Ejemplo de la ficha de práctica · El título como frase gancho <span aria-hidden="true">↗</span></a></figcaption></figure></div></div>
         <div class="method-actions"><a href="/muse-atlas/es/rhyme-library/#method-title-hook-carry">Ver esta ficha en la biblioteca de rimas</a>
         <a href="#choose-method">Elegir otro método</a></div></section><section class="method-lesson" data-rhyme-method="chorus-anchor-rhyme" aria-labelledby="method-chorus-anchor-rhyme">
         <h2 id="method-chorus-anchor-rhyme" tabindex="-1">Rima fija en el estribillo</h2>
-        <p class="method-choice">Nombre en la aplicación · <span lang="en">chorus-anchor rhyme</span></p>
+
         <p>Elige dos palabras que rimen en el estribillo. Conserva ambas aunque cambien las estrofas que lo rodean.</p>
-        <div class="method-pair"><div class="method-version"><h3>Primer borrador</h3>
-          <div class="method-lines method-before" lang="en">Verse: The radio plays in the kitchen.
-Verse: Someone is cooking at the stove.
-Chorus: I think we’ll be fine by morning.
-Verse: Bills hang on the fridge.
-Verse: The dog chewed one.
-Chorus: Give it another day. We’ll manage.</div></div><div class="method-version"><h3>Ejemplo de la ficha de práctica</h3>
-          <div class="method-lines method-after" lang="en">Verse: The kitchen radio is on.
-Verse: Somebody&#x27;s frying something.
-Chorus: We&#x27;ll be alright by morning.
-Chorus: We&#x27;ll be alright, I&#x27;m calling it.
-Verse: The bills are on the fridge.
-Verse: The dog has eaten one.
-Chorus: We&#x27;ll be alright by morning.
-Chorus: We&#x27;ll be alright, I&#x27;m calling it.</div></div></div>
-        <p class="step-purpose"><strong>Qué cambia.</strong> <span class="method-change">En el borrador cambia lo que se promete cuando aparecen las facturas. En la tarjeta vuelven los dos versos completos del estribillo. «Morning» y «calling» se acercan de oído antes del «it» final.</span></p>
-        <div class="method-pair method-photos"><div data-method-version="before"><figure class="manual-shot" style="--shot-width: 1198px">
-        <img src="/assets/rhyme-drafts/chorus-anchor-rhyme.png" width="1198" height="1962" alt="El borrador y el ejemplo de la ficha en Write · chorus-anchor rhyme" loading="lazy" decoding="async">
-        <figcaption>El borrador y el ejemplo de la ficha en Write · chorus-anchor rhyme <a href="/assets/rhyme-drafts/chorus-anchor-rhyme.png">Abrir la captura a tamaño completo · Primer borrador · Rima fija en el estribillo <span aria-hidden="true">↗</span></a></figcaption></figure></div><div data-method-version="after"><figure class="manual-shot" style="--shot-width: 1053px">
-        <img src="/assets/identity/practice/chorus-anchor-rhyme.png" width="1053" height="710" alt="Example 1 en la ficha de práctica de Muse Atlas · chorus-anchor rhyme" loading="lazy" decoding="async">
-        <figcaption>Example 1 en la ficha de práctica de Muse Atlas · chorus-anchor rhyme <a href="/assets/identity/practice/chorus-anchor-rhyme.png">Abrir la captura a tamaño completo · Ejemplo de la ficha de práctica · Rima fija en el estribillo <span aria-hidden="true">↗</span></a></figcaption></figure></div></div>
         <div class="method-actions"><a href="/muse-atlas/es/rhyme-library/#method-chorus-anchor-rhyme">Ver esta ficha en la biblioteca de rimas</a>
         <a href="#choose-method">Elegir otro método</a></div></section><section class="method-lesson" data-rhyme-method="refrain-weighted-verse" aria-labelledby="method-refrain-weighted-verse">
         <h2 id="method-refrain-weighted-verse" tabindex="-1">Estrofa marcada por el estribillo</h2>
-        <p class="method-choice">Nombre en la aplicación · <span lang="en">refrain-weighted verse</span></p>
+
         <p>Recupera un verso del estribillo dentro de la estrofa, por ejemplo cada dos o tres versos.</p>
-        <div class="method-pair"><div class="method-version"><h3>Primer borrador</h3>
-          <div class="method-lines method-before" lang="en">The bus arrived late.
-The rain began.
-I dropped one glove.
-I refuse to return.</div></div><div class="method-version"><h3>Ejemplo de la ficha de práctica</h3>
-          <div class="method-lines method-after" lang="en">The bus was late.
-Refrain: I&#x27;m not going back.
-The rain came on.
-Refrain: I&#x27;m not going back.
-I lost a glove.
-Refrain: I&#x27;m not going back.</div></div></div>
-        <p class="step-purpose"><strong>Qué cambia.</strong> <span class="method-change">La revisión coloca “I&#x27;m not going back” después de cada incidente breve —el autobús tardío, la lluvia, el guante perdido—, de modo que los contratiempos cotidianos chocan una y otra vez con la decisión mayor del hablante.</span></p>
-        <div class="method-pair method-photos"><div data-method-version="before"><figure class="manual-shot" style="--shot-width: 1198px">
-        <img src="/assets/rhyme-drafts/refrain-weighted-verse.png" width="1198" height="1548" alt="El borrador y el ejemplo de la ficha en Write · refrain-weighted verse" loading="lazy" decoding="async">
-        <figcaption>El borrador y el ejemplo de la ficha en Write · refrain-weighted verse <a href="/assets/rhyme-drafts/refrain-weighted-verse.png">Abrir la captura a tamaño completo · Primer borrador · Estrofa marcada por el estribillo <span aria-hidden="true">↗</span></a></figcaption></figure></div><div data-method-version="after"><figure class="manual-shot" style="--shot-width: 1053px">
-        <img src="/assets/identity/practice/refrain-weighted-verse.png" width="1053" height="621" alt="Example 1 en la ficha de práctica de Muse Atlas · refrain-weighted verse" loading="lazy" decoding="async">
-        <figcaption>Example 1 en la ficha de práctica de Muse Atlas · refrain-weighted verse <a href="/assets/identity/practice/refrain-weighted-verse.png">Abrir la captura a tamaño completo · Ejemplo de la ficha de práctica · Estrofa marcada por el estribillo <span aria-hidden="true">↗</span></a></figcaption></figure></div></div>
         <div class="method-actions"><a href="/muse-atlas/es/rhyme-library/#method-refrain-weighted-verse">Ver esta ficha en la biblioteca de rimas</a>
         <a href="#choose-method">Elegir otro método</a></div></section><section class="method-lesson" data-rhyme-method="floating-refrain" aria-labelledby="method-floating-refrain">
         <h2 id="method-floating-refrain" tabindex="-1">Estribillo flotante</h2>
-        <p class="method-choice">Nombre en la aplicación · <span lang="en">floating refrain</span></p>
+
         <p>Prueba el mismo estribillo al principio, en medio o al final de un pasaje. Cambia la distancia entre una aparición y la siguiente.</p>
-        <div class="method-pair"><div class="method-version"><h3>Primer borrador</h3>
-          <div class="method-lines method-before" lang="en">The open gate has never changed.
-Dogs sleep in the dust.
-The old road still reaches the well.
-The water tastes like iron and rain.
-Nothing has changed.</div></div><div class="method-version"><h3>Ejemplo de la ficha de práctica</h3>
-          <div class="method-lines method-after" lang="en">The gate is open, as it always was.
-The dogs are sleeping in the dust.
-As it always was, the road runs to the well.
-As it always was.
-The water tastes of iron and of rain.</div></div></div>
-        <p class="step-purpose"><strong>Qué cambia.</strong> <span class="method-change">La revisión desplaza “as it always was” del final de la línea 1 al comienzo de la 3 y luego lo deja solo en la 4; las distancias cambiantes hacen que la frase fija enmarque de modo distinto la puerta, el camino y el pozo.</span></p>
-        <div class="method-pair method-photos"><div data-method-version="before"><figure class="manual-shot" style="--shot-width: 1198px">
-        <img src="/assets/rhyme-drafts/floating-refrain.png" width="1198" height="1562" alt="El borrador y el ejemplo de la ficha en Write · floating refrain" loading="lazy" decoding="async">
-        <figcaption>El borrador y el ejemplo de la ficha en Write · floating refrain <a href="/assets/rhyme-drafts/floating-refrain.png">Abrir la captura a tamaño completo · Primer borrador · Estribillo flotante <span aria-hidden="true">↗</span></a></figcaption></figure></div><div data-method-version="after"><figure class="manual-shot" style="--shot-width: 1053px">
-        <img src="/assets/identity/practice/floating-refrain.png" width="1053" height="576" alt="Example 1 en la ficha de práctica de Muse Atlas · floating refrain" loading="lazy" decoding="async">
-        <figcaption>Example 1 en la ficha de práctica de Muse Atlas · floating refrain <a href="/assets/identity/practice/floating-refrain.png">Abrir la captura a tamaño completo · Ejemplo de la ficha de práctica · Estribillo flotante <span aria-hidden="true">↗</span></a></figcaption></figure></div></div>
         <div class="method-actions"><a href="/muse-atlas/es/rhyme-library/#method-floating-refrain">Ver esta ficha en la biblioteca de rimas</a>
         <a href="#choose-method">Elegir otro método</a></div></section><section class="method-lesson" data-rhyme-method="repeated-terminal-phrase" aria-labelledby="method-repeated-terminal-phrase">
         <h2 id="method-repeated-terminal-phrase" tabindex="-1">Frase final repetida</h2>
-        <p class="method-choice">Nombre en la aplicación · <span lang="en">repeated terminal phrase</span></p>
+
         <p>Termina cada verso con la misma frase. Cambia las palabras que la preceden.</p>
-        <div class="method-pair"><div class="method-version"><h3>Primer borrador</h3>
-          <div class="method-lines method-before" lang="en">That year we grew beans by the fence.
-That year the late rain lingered.
-That year my brother learned the truck.
-That year we never named our loss.</div></div><div class="method-version"><h3>Ejemplo de la ficha de práctica</h3>
-          <div class="method-lines method-after" lang="en">We planted beans along the fence, that year.
-The rain came late and stayed too long, that year.
-My brother learned to drive the truck, that year.
-Nobody said the word for what we lost, that year.</div></div></div>
-        <p class="step-purpose"><strong>Qué cambia.</strong> <span class="method-change">La revisión traslada el idéntico “that year” de cuatro comienzos a cuatro finales; las judías, la lluvia, la conducción y la pérdida sin nombre llegan así al mismo cierre retrospectivo.</span></p>
-        <div class="method-pair method-photos"><div data-method-version="before"><figure class="manual-shot" style="--shot-width: 1198px">
-        <img src="/assets/rhyme-drafts/repeated-terminal-phrase.png" width="1198" height="1312" alt="El borrador y el ejemplo de la ficha en Write · repeated terminal phrase" loading="lazy" decoding="async">
-        <figcaption>El borrador y el ejemplo de la ficha en Write · repeated terminal phrase <a href="/assets/rhyme-drafts/repeated-terminal-phrase.png">Abrir la captura a tamaño completo · Primer borrador · Frase final repetida <span aria-hidden="true">↗</span></a></figcaption></figure></div><div data-method-version="after"><figure class="manual-shot" style="--shot-width: 1053px">
-        <img src="/assets/identity/practice/repeated-terminal-phrase.png" width="1053" height="567" alt="Example 1 en la ficha de práctica de Muse Atlas · repeated terminal phrase" loading="lazy" decoding="async">
-        <figcaption>Example 1 en la ficha de práctica de Muse Atlas · repeated terminal phrase <a href="/assets/identity/practice/repeated-terminal-phrase.png">Abrir la captura a tamaño completo · Ejemplo de la ficha de práctica · Frase final repetida <span aria-hidden="true">↗</span></a></figcaption></figure></div></div>
         <div class="method-actions"><a href="/muse-atlas/es/rhyme-library/#method-repeated-terminal-phrase">Ver esta ficha en la biblioteca de rimas</a>
         <a href="#choose-method">Elegir otro método</a></div></section><section class="method-lesson" data-rhyme-method="invocation-refrain" aria-labelledby="method-invocation-refrain">
         <h2 id="method-invocation-refrain" tabindex="-1">Estribillo de invocación</h2>
-        <p class="method-choice">Nombre en la aplicación · <span lang="en">invocation refrain</span></p>
+
         <p>Usa un nombre o una llamada directa como estribillo entre versos que cambian.</p>
-        <div class="method-pair"><div class="method-version"><h3>Primer borrador</h3>
-          <div class="method-lines method-before" lang="en">River, I call to you.
-You swept away the bridge but left its stones.
-River, hear me.
-You took my brother&#x27;s boat, then returned it.
-River, I call again.</div></div><div class="method-version"><h3>Ejemplo de la ficha de práctica</h3>
-          <div class="method-lines method-after" lang="en">Invocation: O river, river.
-You took the bridge and left the stones.
-Invocation: O river, river.
-You took my brother&#x27;s boat and gave it back.
-Invocation: O river, river.</div></div></div>
-        <p class="step-purpose"><strong>Qué cambia.</strong> <span class="method-change">La revisión fija cada llamada como “O river, river” entre las acusaciones cambiantes sobre el puente y la barca; el nombre duplicado da al hablante una forma estable de dirigirse a una fuerza imprevisible.</span></p>
-        <div class="method-pair method-photos"><div data-method-version="before"><figure class="manual-shot" style="--shot-width: 1198px">
-        <img src="/assets/rhyme-drafts/invocation-refrain.png" width="1198" height="1518" alt="El borrador y el ejemplo de la ficha en Write · invocation refrain" loading="lazy" decoding="async">
-        <figcaption>El borrador y el ejemplo de la ficha en Write · invocation refrain <a href="/assets/rhyme-drafts/invocation-refrain.png">Abrir la captura a tamaño completo · Primer borrador · Estribillo de invocación <span aria-hidden="true">↗</span></a></figcaption></figure></div><div data-method-version="after"><figure class="manual-shot" style="--shot-width: 1053px">
-        <img src="/assets/identity/practice/invocation-refrain.png" width="1053" height="576" alt="Example 1 en la ficha de práctica de Muse Atlas · invocation refrain" loading="lazy" decoding="async">
-        <figcaption>Example 1 en la ficha de práctica de Muse Atlas · invocation refrain <a href="/assets/identity/practice/invocation-refrain.png">Abrir la captura a tamaño completo · Ejemplo de la ficha de práctica · Estribillo de invocación <span aria-hidden="true">↗</span></a></figcaption></figure></div></div>
         <div class="method-actions"><a href="/muse-atlas/es/rhyme-library/#method-invocation-refrain">Ver esta ficha en la biblioteca de rimas</a>
         <a href="#choose-method">Elegir otro método</a></div></section><section class="method-lesson" data-rhyme-method="refrain-with-variable-verse-endings" aria-labelledby="method-refrain-with-variable-verse-endings">
         <h2 id="method-refrain-with-variable-verse-endings" tabindex="-1">Estribillo fijo y versos sin rima</h2>
-        <p class="method-choice">Nombre en la aplicación · <span lang="en">refrain with variable verse endings</span></p>
+
         <p>Fija el estribillo. Dale a cada verso de la estrofa un final libre, sin rima.</p>
-        <div class="method-pair"><div class="method-version"><h3>Primer borrador</h3>
-          <div class="method-lines method-before" lang="en">The seven o’clock bus goes by our gate.
-The driver doesn’t see us where we wait.
-We remain.
-New owners put their name above the door.
-We queue for bread we used to like much more.
-We remain.</div></div><div class="method-version"><h3>Ejemplo de la ficha de práctica</h3>
-          <div class="method-lines method-after" lang="en">Verse: The bus goes by at seven.
-Verse: The driver never looks.
-Refrain: We&#x27;re still here.
-Verse: The bakery changed hands.
-Verse: The bread is worse, the queue is longer.
-Refrain: We&#x27;re still here.</div></div></div>
-        <p class="step-purpose"><strong>Qué cambia.</strong> <span class="method-change">El borrador empareja «gate/wait» y «door/more». En la tarjeta, «seven», «looks», «hands» y «longer» dan finales libres a las estrofas. El estribillo «We&#x27;re still here» vuelve intacto.</span></p>
-        <div class="method-pair method-photos"><div data-method-version="before"><figure class="manual-shot" style="--shot-width: 1198px">
-        <img src="/assets/rhyme-drafts/refrain-with-variable-verse-endings.png" width="1198" height="1754" alt="El borrador y el ejemplo de la ficha en Write · refrain with variable verse endings" loading="lazy" decoding="async">
-        <figcaption>El borrador y el ejemplo de la ficha en Write · refrain with variable verse endings <a href="/assets/rhyme-drafts/refrain-with-variable-verse-endings.png">Abrir la captura a tamaño completo · Primer borrador · Estribillo fijo y versos sin rima <span aria-hidden="true">↗</span></a></figcaption></figure></div><div data-method-version="after"><figure class="manual-shot" style="--shot-width: 1053px">
-        <img src="/assets/identity/practice/refrain-with-variable-verse-endings.png" width="1053" height="621" alt="Example 1 en la ficha de práctica de Muse Atlas · refrain with variable verse endings" loading="lazy" decoding="async">
-        <figcaption>Example 1 en la ficha de práctica de Muse Atlas · refrain with variable verse endings <a href="/assets/identity/practice/refrain-with-variable-verse-endings.png">Abrir la captura a tamaño completo · Ejemplo de la ficha de práctica · Estribillo fijo y versos sin rima <span aria-hidden="true">↗</span></a></figcaption></figure></div></div>
         <div class="method-actions"><a href="/muse-atlas/es/rhyme-library/#method-refrain-with-variable-verse-endings">Ver esta ficha en la biblioteca de rimas</a>
         <a href="#choose-method">Elegir otro método</a></div></section><section class="method-lesson" data-rhyme-method="improvised-lines-around-a-fixed-refrain" aria-labelledby="method-improvised-lines-around-a-fixed-refrain">
         <h2 id="method-improvised-lines-around-a-fixed-refrain" tabindex="-1">Versos improvisados con estribillo fijo</h2>
-        <p class="method-choice">Nombre en la aplicación · <span lang="en">improvised lines around a fixed refrain</span></p>
+
         <p>Improvisa entre las vueltas del estribillo. Varía el número de versos, su extensión y su sonido.</p>
-        <div class="method-pair"><div class="method-version"><h3>Primer borrador</h3>
-          <div class="method-lines method-before" lang="en">Bring the lamp.
-Past the second bridge the road was dark and dogs barked nearby.
-Bring the lamp.
-We heard a voice, perhaps wind moving through wires, and could not decide.
-Bring the lamp.</div></div><div class="method-version"><h3>Ejemplo de la ficha de práctica</h3>
-          <div class="method-lines method-after" lang="en">Refrain: Bring the lamp.
-(possible improvised line) The road was black past the second bridge, and the dogs.
-Refrain: Bring the lamp.
-(possible improvised line) Somebody singing.
-(possible improvised line) Somebody singing, I think, or the wind in the wires.
-(possible improvised line) We couldn&#x27;t tell.
-Refrain: Bring the lamp.</div></div></div>
-        <p class="step-purpose"><strong>Qué cambia.</strong> <span class="method-change">La revisión mantiene fijo “Bring the lamp”, pero divide el material intermedio en una larga línea del camino, el breve “Somebody singing”, una duda ampliada y “We couldn&#x27;t tell”. Las extensiones desiguales dejan margen para variar lo que ocurre entre cada regreso.</span></p>
-        <div class="method-pair method-photos"><div data-method-version="before"><figure class="manual-shot" style="--shot-width: 1198px">
-        <img src="/assets/rhyme-drafts/improvised-lines-around-a-fixed-refrain.png" width="1198" height="1908" alt="El borrador y el ejemplo de la ficha en Write · improvised lines around a fixed refrain" loading="lazy" decoding="async">
-        <figcaption>El borrador y el ejemplo de la ficha en Write · improvised lines around a fixed refrain <a href="/assets/rhyme-drafts/improvised-lines-around-a-fixed-refrain.png">Abrir la captura a tamaño completo · Primer borrador · Versos improvisados con estribillo fijo <span aria-hidden="true">↗</span></a></figcaption></figure></div><div data-method-version="after"><figure class="manual-shot" style="--shot-width: 1053px">
-        <img src="/assets/identity/practice/improvised-lines-around-a-fixed-refrain.png" width="1053" height="665" alt="Example 1 en la ficha de práctica de Muse Atlas · improvised lines around a fixed refrain" loading="lazy" decoding="async">
-        <figcaption>Example 1 en la ficha de práctica de Muse Atlas · improvised lines around a fixed refrain <a href="/assets/identity/practice/improvised-lines-around-a-fixed-refrain.png">Abrir la captura a tamaño completo · Ejemplo de la ficha de práctica · Versos improvisados con estribillo fijo <span aria-hidden="true">↗</span></a></figcaption></figure></div></div>
         <div class="method-actions"><a href="/muse-atlas/es/rhyme-library/#method-improvised-lines-around-a-fixed-refrain">Ver esta ficha en la biblioteca de rimas</a>
         <a href="#choose-method">Elegir otro método</a></div></section><section class="method-lesson" data-rhyme-method="trance-return-closure" aria-labelledby="method-trance-return-closure">
         <h2 id="method-trance-return-closure" tabindex="-1">Cierre por vueltas del estribillo</h2>
-        <p class="method-choice">Nombre en la aplicación · <span lang="en">trance-return closure</span></p>
+
         <p>Cierra con varias vueltas del estribillo. Acorta o aligera cada una hasta llegar al final.</p>
-        <div class="method-pair"><div class="method-version"><h3>Primer borrador</h3>
-          <div class="method-lines method-before" lang="en">The drums are quiet, but we still dance.
-Turn until the morning comes.
-Turn until the morning comes.</div></div><div class="method-version"><h3>Ejemplo de la ficha de práctica</h3>
-          <div class="method-lines method-after" lang="en">Verse: The drums have stopped; the feet have not.
-Refrain: Turn, turn, until the morning.
-Refrain: Turn, turn, until the morning.
-Refrain: Turn, turn, until the morning.
-Refrain: Turn, turn.
-Refrain: Turn.</div></div></div>
-        <p class="step-purpose"><strong>Qué cambia.</strong> <span class="method-change">La revisión hace volver tres veces «Turn, turn, until the morning» y luego lo reduce a «Turn, turn» y, al final, «Turn». El estribillo menguante resuelve por sustracción el contraste entre los tambores quietos y los pies que siguen.</span></p>
-        <div class="method-pair method-photos"><div data-method-version="before"><figure class="manual-shot" style="--shot-width: 1198px">
-        <img src="/assets/rhyme-drafts/trance-return-closure.png" width="1198" height="1452" alt="El borrador y el ejemplo de la ficha en Write · trance-return closure" loading="lazy" decoding="async">
-        <figcaption>El borrador y el ejemplo de la ficha en Write · trance-return closure <a href="/assets/rhyme-drafts/trance-return-closure.png">Abrir la captura a tamaño completo · Primer borrador · Cierre por vueltas del estribillo <span aria-hidden="true">↗</span></a></figcaption></figure></div><div data-method-version="after"><figure class="manual-shot" style="--shot-width: 1053px">
-        <img src="/assets/identity/practice/trance-return-closure.png" width="1053" height="621" alt="Example 1 en la ficha de práctica de Muse Atlas · trance-return closure" loading="lazy" decoding="async">
-        <figcaption>Example 1 en la ficha de práctica de Muse Atlas · trance-return closure <a href="/assets/identity/practice/trance-return-closure.png">Abrir la captura a tamaño completo · Ejemplo de la ficha de práctica · Cierre por vueltas del estribillo <span aria-hidden="true">↗</span></a></figcaption></figure></div></div>
         <div class="method-actions"><a href="/muse-atlas/es/rhyme-library/#method-trance-return-closure">Ver esta ficha en la biblioteca de rimas</a>
         <a href="#choose-method">Elegir otro método</a></div></section><section class="method-lesson" data-rhyme-method="incremental-repetition-fixed-ending" aria-labelledby="method-incremental-repetition-fixed-ending">
         <h2 id="method-incremental-repetition-fixed-ending" tabindex="-1">Repetición progresiva con final fijo</h2>
-        <p class="method-choice">Nombre en la aplicación · <span lang="en">incremental repetition</span></p>
+
         <p>Mantén fijo el final del verso. Cambia algo cerca del principio en cada vuelta.</p>
-        <div class="method-pair"><div class="method-version"><h3>Primer borrador</h3>
-          <div class="method-lines method-before" lang="en">We reached the field early.
-We reached the field hungry.
-We sang as we reached the field.
-I reached the field by myself.</div></div><div class="method-version"><h3>Ejemplo de la ficha de práctica</h3>
-          <div class="method-lines method-after" lang="en">Early, we went to the field.
-Hungry, we went to the field.
-Singing, we went to the field.
-Alone, I went to the field.</div></div></div>
-        <p class="step-purpose"><strong>Qué cambia.</strong> <span class="method-change">«Went to the field» termina los cuatro versos. El comienzo cambia de «Early» a «Hungry», «Singing» y «Alone». En el último, el cambio de «we» a «I» deja a quien habla a solas en el mismo lugar.</span></p>
-        <div class="method-pair method-photos"><div data-method-version="before"><figure class="manual-shot" style="--shot-width: 1198px">
-        <img src="/assets/rhyme-drafts/incremental-repetition-fixed-ending.png" width="1198" height="1326" alt="El borrador y el ejemplo de la ficha en Write · incremental repetition" loading="lazy" decoding="async">
-        <figcaption>El borrador y el ejemplo de la ficha en Write · incremental repetition <a href="/assets/rhyme-drafts/incremental-repetition-fixed-ending.png">Abrir la captura a tamaño completo · Primer borrador · Repetición progresiva con final fijo <span aria-hidden="true">↗</span></a></figcaption></figure></div><div data-method-version="after"><figure class="manual-shot" style="--shot-width: 1053px">
-        <img src="/assets/identity/practice/incremental-repetition-fixed-ending.png" width="1053" height="531" alt="Example 1 en la ficha de práctica de Muse Atlas · incremental repetition" loading="lazy" decoding="async">
-        <figcaption>Example 1 en la ficha de práctica de Muse Atlas · incremental repetition <a href="/assets/identity/practice/incremental-repetition-fixed-ending.png">Abrir la captura a tamaño completo · Ejemplo de la ficha de práctica · Repetición progresiva con final fijo <span aria-hidden="true">↗</span></a></figcaption></figure></div></div>
         <div class="method-actions"><a href="/muse-atlas/es/rhyme-library/#method-incremental-repetition-fixed-ending">Ver esta ficha en la biblioteca de rimas</a>
         <a href="#choose-method">Elegir otro método</a></div></section><section class="method-lesson" data-rhyme-method="cyclical-hook-escalation" aria-labelledby="method-cyclical-hook-escalation">
         <h2 id="method-cyclical-hook-escalation" tabindex="-1">Frase gancho de intensidad creciente</h2>
-        <p class="method-choice">Nombre en la aplicación · <span lang="en">cyclical hook escalation</span></p>
+
         <p>Mantén la frase gancho en el mismo sitio y con la misma extensión. En cada vuelta, cambia una palabra por otra más intensa.</p>
-        <div class="method-pair"><div class="method-version"><h3>Primer borrador</h3>
-          <div class="method-lines method-before" lang="en">Keep walking.
-Keep working.
-Keep pushing.
-Finish it now.</div></div><div class="method-version"><h3>Ejemplo de la ficha de práctica</h3>
-          <div class="method-lines method-after" lang="en">Hook: Walk it.
-Hook: Work it.
-Hook: Burn it.
-Hook: Burn it down.</div></div></div>
-        <p class="step-purpose"><strong>Qué cambia.</strong> <span class="method-change">El gancho conserva el marco compacto de verbo más «it», mientras los verbos suben de «Walk» a «Work» y «Burn». Solo la última vuelta se amplía a «Burn it down», de modo que la palabra añadida funciona como cima y no como variación rutinaria.</span></p>
-        <div class="method-pair method-photos"><div data-method-version="before"><figure class="manual-shot" style="--shot-width: 1198px">
-        <img src="/assets/rhyme-drafts/cyclical-hook-escalation.png" width="1198" height="1312" alt="El borrador y el ejemplo de la ficha en Write · cyclical hook escalation" loading="lazy" decoding="async">
-        <figcaption>El borrador y el ejemplo de la ficha en Write · cyclical hook escalation <a href="/assets/rhyme-drafts/cyclical-hook-escalation.png">Abrir la captura a tamaño completo · Primer borrador · Frase gancho de intensidad creciente <span aria-hidden="true">↗</span></a></figcaption></figure></div><div data-method-version="after"><figure class="manual-shot" style="--shot-width: 1053px">
-        <img src="/assets/identity/practice/cyclical-hook-escalation.png" width="1053" height="531" alt="Example 1 en la ficha de práctica de Muse Atlas · cyclical hook escalation" loading="lazy" decoding="async">
-        <figcaption>Example 1 en la ficha de práctica de Muse Atlas · cyclical hook escalation <a href="/assets/identity/practice/cyclical-hook-escalation.png">Abrir la captura a tamaño completo · Ejemplo de la ficha de práctica · Frase gancho de intensidad creciente <span aria-hidden="true">↗</span></a></figcaption></figure></div></div>
         <div class="method-actions"><a href="/muse-atlas/es/rhyme-library/#method-cyclical-hook-escalation">Ver esta ficha en la biblioteca de rimas</a>
         <a href="#choose-method">Elegir otro método</a></div></section><section class="method-lesson" data-rhyme-method="cyclic-hook-with-answer-phrase" aria-labelledby="method-cyclic-hook-with-answer-phrase">
         <h2 id="method-cyclic-hook-with-answer-phrase" tabindex="-1">Frase gancho cíclica con respuesta</h2>
-        <p class="method-choice">Nombre en la aplicación · <span lang="en">cyclic hook with answer phrase</span></p>
+
         <p>Recupera la frase gancho en cada vuelta. Dale al grupo una respuesta corta y fija.</p>
-        <div class="method-pair"><div class="method-version"><h3>Primer borrador</h3>
-          <div class="method-lines method-before" lang="en">Raise it high.
-Take it to the top.
-Lift it once more.
-Do not stop halfway.</div></div><div class="method-version"><h3>Ejemplo de la ficha de práctica</h3>
-          <div class="method-lines method-after" lang="en">Hook: Lift it up.
-Answer: All the way.
-Hook: Lift it up.
-Answer: All the way.
-Hook: Lift it up.
-Answer: All the way.</div></div></div>
-        <p class="step-purpose"><strong>Qué cambia.</strong> <span class="method-change">Ahora quedan fijos ambos lados: cada «Lift it up» recibe «All the way». Tres ciclos exactos vuelven inseparable la respuesta del gancho, en vez de ofrecer una instrucción nueva cada vez.</span></p>
-        <div class="method-pair method-photos"><div data-method-version="before"><figure class="manual-shot" style="--shot-width: 1198px">
-        <img src="/assets/rhyme-drafts/cyclic-hook-with-answer-phrase.png" width="1198" height="1548" alt="El borrador y el ejemplo de la ficha en Write · cyclic hook with answer phrase" loading="lazy" decoding="async">
-        <figcaption>El borrador y el ejemplo de la ficha en Write · cyclic hook with answer phrase <a href="/assets/rhyme-drafts/cyclic-hook-with-answer-phrase.png">Abrir la captura a tamaño completo · Primer borrador · Frase gancho cíclica con respuesta <span aria-hidden="true">↗</span></a></figcaption></figure></div><div data-method-version="after"><figure class="manual-shot" style="--shot-width: 1053px">
-        <img src="/assets/identity/practice/cyclic-hook-with-answer-phrase.png" width="1053" height="621" alt="Example 1 en la ficha de práctica de Muse Atlas · cyclic hook with answer phrase" loading="lazy" decoding="async">
-        <figcaption>Example 1 en la ficha de práctica de Muse Atlas · cyclic hook with answer phrase <a href="/assets/identity/practice/cyclic-hook-with-answer-phrase.png">Abrir la captura a tamaño completo · Ejemplo de la ficha de práctica · Frase gancho cíclica con respuesta <span aria-hidden="true">↗</span></a></figcaption></figure></div></div>
         <div class="method-actions"><a href="/muse-atlas/es/rhyme-library/#method-cyclic-hook-with-answer-phrase">Ver esta ficha en la biblioteca de rimas</a>
         <a href="#choose-method">Elegir otro método</a></div></section>
             <nav class="method-more" aria-label="Explorar otro objetivo">
                 <a href="/manual/es/rhyme/#methods">← Explorar otro objetivo</a>
-                <a href="/muse-atlas/es/rhyme-library/#verse-workshop">Prueba dos lecturas de tu estrofa <span aria-hidden="true">↗</span></a>
+                <a href="/muse-atlas/es/rhyme-library/#verse-workshop">Prueba dos lecturas de tu estrofa</a>
             </nav></article></div>
     </main>
     <footer class="site-footer">
@@ -483,6 +156,8 @@ Answer: All the way.</div></div></div>
             <a class="brand" href="/muse-atlas/es/"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>Muse Atlas</span></a>
             <nav aria-label="Navegación del pie de página">
                 <a href="/es/">Signalspan</a>
+                <a href="/muse-atlas/es/">Inicio</a>
+                <a href="/muse-atlas/es/exercises/">Ejercicios</a>
                 <a href="/manual/es/">Manual de uso</a>
                 <a href="/blog/" hreflang="en">Blog (en inglés)</a>
             </nav>

@@ -2,10 +2,12 @@
 <html lang="es">
 <head>
     <meta charset="utf-8">
-    <meta name="color-scheme" content="dark">
+    <meta name="color-scheme" content="dark light">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="text-scale" content="scale">
-    <meta name="theme-color" content="#14120f">
+    <meta name="theme-color" content="#1a1524" media="(prefers-color-scheme: dark)">
+    <meta name="theme-color" content="#f4f2f7" media="(prefers-color-scheme: light)">
+    <link rel="expect" href="#page-title" blocking="render" media="(prefers-reduced-motion: no-preference)">
     <title>Ordena las secciones y reparte las voces · Muse Atlas</title>
     <meta name="description" content="Mira el orden de las secciones en el mapa de la canción. Luego usa un diagrama de flujo para leer el mismo dúo de la cocina en dos órdenes distintos.">
     <link rel="canonical" href="https://signalspan.app/manual/es/flowcharts/">
@@ -22,7 +24,7 @@
     <link rel="alternate" hreflang="x-default" href="https://signalspan.app/manual/flowcharts/">
     <link rel="icon" type="image/png" href="/assets/favicon.png">
     <link rel="stylesheet" href="/styles.css">
-
+    <link rel="stylesheet" href="/identity.css">
     <link rel="stylesheet" href="/handbook.css">
 </head>
 <body>
@@ -30,11 +32,12 @@
     <header class="site-header">
         <div class="shell header-inner">
             <a class="brand" href="/muse-atlas/es/"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>Muse Atlas</span></a>
-            <nav class="product-navigation" aria-label="Navegación principal"><a class="nav-link" href="/muse-atlas/es/">Presentación</a><a class="nav-link" href="/muse-atlas/es/exercises/">Ejercicios</a><a class="nav-link is-active" href="/manual/es/" aria-current="location">Manual</a><a class="nav-link" href="/blog/" hreflang="en">Blog (en inglés)</a></nav>
+            <nav aria-label="Navegación principal"><a class="nav-link" href="/muse-atlas/es/">Inicio</a><a class="nav-link" href="/muse-atlas/es/exercises/">Ejercicios</a><a class="nav-link is-active" href="/manual/es/">Manual de uso</a><a class="nav-link" href="/blog/" hreflang="en">Blog (en inglés)</a></nav>
         </div>
+
     </header>
-    <div class="product-context"><div class="shell"><strong>Manual</strong><span>Lee este capítulo con Muse Atlas abierto en tu Mac para conocer los controles y seguir los pasos con un borrador.</span></div></div>
-    <main>
+    <main class="site-folio">
+
 
         <div class="shell article-shell manual-article">
             <div class="manual-toolbar">
@@ -45,7 +48,8 @@
                     <h1 id="page-title" tabindex="-1">Ordena las secciones y reparte las voces</h1>
                     <p class="deck">Mira el orden de las secciones en el mapa de la canción. Luego usa un diagrama de flujo para leer el mismo dúo de la cocina en dos órdenes distintos.</p>
                     <p class="manual-scope">Las capturas muestran la aplicación para Mac en inglés. Las instrucciones conservan los nombres de los controles que verás en pantalla.</p>
-                    <p class="translation-note">Traducción preliminar, pendiente de revisión humana.</p></header>
+                    <p class="translation-note">Traducción preliminar, pendiente de revisión humana. (vista previa)</p></header>
+
                 <div class="article-layout"><nav class="toc" aria-label="En esta página">
         <p class="eyebrow">En esta página</p><ul><li><a href="#find-the-chorus">Localiza el estribillo en el mapa</a></li><li><a href="#assign-two-voices">Reparte los versos entre las dos voces</a></li><li><a href="#alternate-the-replies">Dale una respuesta a cada pregunta</a></li><li><a href="#delay-the-first-answer">Retrasa la entrada de la segunda voz</a></li><li><a href="#compare-an-ending">Compara un verso con el de otra estrofa</a></li><li><a href="#exercise">Pruébalo con tus propias palabras</a></li></ul>
     </nav>
@@ -55,38 +59,38 @@
             <p class="step-purpose"><strong>Por qué te ayuda.</strong> Lee el estribillo después de la primera estrofa. ¿Qué sabe ya quien escucha cuando empieza el estribillo? Reserva para la segunda estrofa los detalles que puedan esperar.</p>
             <figure class="manual-shot" style="--shot-width: 700px">
         <img src="/assets/identity/entry-song-map.png" width="700" height="1125" alt="El mapa de la canción muestra Verse, Chorus y Verse 2 en ese orden." loading="lazy" decoding="async">
-        <figcaption><span aria-hidden="true">El mapa de la canción muestra Verse, Chorus y Verse 2 en ese orden.</span> <a href="/assets/identity/entry-song-map.png">Abrir la captura a tamaño completo <span aria-hidden="true">↗</span></a></figcaption></figure>
+        <figcaption><span aria-hidden="true">El mapa de la canción muestra Verse, Chorus y Verse 2 en ese orden.</span> <a href="/assets/identity/entry-song-map.png">Abrir la captura a tamaño completo<span class="sr-only"> · El mapa de la canción muestra Verse, Chorus y Verse 2 en ese orden.</span></a></figcaption></figure>
             </section><section data-manual-step="assign-two-voices" aria-labelledby="assign-two-voices">
             <h2 id="assign-two-voices" tabindex="-1">Reparte los versos entre las dos voces</h2>
             <p class="chapter-action">En <strong lang="en">Write</strong>, escribe dos preguntas y dos respuestas en una misma sección. En <strong lang="en">Arrange</strong>, abre <strong lang="en">Writing steps</strong> y elige <strong lang="en">Call and answer</strong>. Selecciona esa sección. Asigna las preguntas a <strong lang="en">Call</strong> y las respuestas a <strong lang="en">Answer</strong>. Pulsa <strong lang="en">Start flow</strong> y después <strong lang="en">Save</strong>.</p>
             <p class="step-purpose"><strong>Por qué te ayuda.</strong> En el dúo de la cocina, una voz pregunta si alguien dejó la luz encendida. La otra recuerda cuándo se apagó la bombilla. Lee cada parte por separado para ver qué sabe cada persona.</p>
             <figure class="manual-shot" style="--shot-width: 1220px">
         <img src="/assets/identity/entry-pick-voices.png" width="1220" height="1148" alt="El formulario Call and answer asigna los dos primeros versos del dúo a Call y los dos últimos a Answer." loading="lazy" decoding="async">
-        <figcaption><span aria-hidden="true">El formulario Call and answer asigna los dos primeros versos del dúo a Call y los dos últimos a Answer.</span> <a href="/assets/identity/entry-pick-voices.png">Abrir la captura a tamaño completo <span aria-hidden="true">↗</span></a></figcaption></figure>
+        <figcaption><span aria-hidden="true">El formulario Call and answer asigna los dos primeros versos del dúo a Call y los dos últimos a Answer.</span> <a href="/assets/identity/entry-pick-voices.png">Abrir la captura a tamaño completo<span class="sr-only"> · El formulario Call and answer asigna los dos primeros versos del dúo a Call y los dos últimos a Answer.</span></a></figcaption></figure>
             </section><section data-manual-step="alternate-the-replies" aria-labelledby="alternate-the-replies">
             <h2 id="alternate-the-replies" tabindex="-1">Dale una respuesta a cada pregunta</h2>
             <p class="chapter-action">Elige <strong lang="en">Join</strong> y abre <strong lang="en">Settings</strong>. En <strong lang="en">Join order</strong>, selecciona <strong lang="en">Alternate</strong>. Pulsa <strong lang="en">Update settings</strong>, luego <strong lang="en">Save</strong> y <strong lang="en">Cook output</strong>. Lee <strong lang="en">After</strong>. A la pregunta sobre la luz del pasillo le sigue «Until the bulb went dark».</p>
             <p class="step-purpose"><strong>Por qué te ayuda.</strong> Lee los cuatro versos con otra persona. Cuando la primera respuesta llega enseguida, ¿te suena a charla de cocina o al comienzo de una discusión?</p>
             <figure class="manual-shot" style="--shot-width: 780px">
         <img src="/assets/identity/flow-alternating-detail.png" width="780" height="548" alt="Before agrupa las dos preguntas. En After, la respuesta sobre la bombilla sigue a la pregunta sobre la luz y la de la sopa sigue a la segunda pregunta." loading="lazy" decoding="async">
-        <figcaption><span aria-hidden="true">Before agrupa las dos preguntas. En After, la respuesta sobre la bombilla sigue a la pregunta sobre la luz y la de la sopa sigue a la segunda pregunta.</span> <a href="/assets/identity/flow-alternating-detail.png">Abrir la captura a tamaño completo <span aria-hidden="true">↗</span></a></figcaption></figure>
+        <figcaption><span aria-hidden="true">Before agrupa las dos preguntas. En After, la respuesta sobre la bombilla sigue a la pregunta sobre la luz y la de la sopa sigue a la segunda pregunta.</span> <a href="/assets/identity/flow-alternating-detail.png">Abrir la captura a tamaño completo<span class="sr-only"> · Before agrupa las dos preguntas. En After, la respuesta sobre la bombilla sigue a la pregunta sobre la luz y la de la sopa sigue a la segunda pregunta.</span></a></figcaption></figure>
             </section><section data-manual-step="delay-the-first-answer" aria-labelledby="delay-the-first-answer">
             <h2 id="delay-the-first-answer" tabindex="-1">Retrasa la entrada de la segunda voz</h2>
             <p class="chapter-action">Vuelve a <strong lang="en">Join</strong> y abre <strong lang="en">Settings</strong>. En <strong lang="en">Join order</strong>, elige <strong lang="en">First one, then the other</strong>. Pulsa <strong lang="en">Update settings</strong>, luego <strong lang="en">Save</strong> y <strong lang="en">Cook output</strong>. En <strong lang="en">After</strong>, ahora aparecen las dos preguntas antes de la primera respuesta.</p>
             <p class="step-purpose"><strong>Por qué te ayuda.</strong> Lee las dos preguntas de un tirón. ¿La espera hace que la segunda voz parezca reacia a contestar? Quédate con el orden que dé al silencio el peso que buscas.</p>
             <figure class="manual-shot" style="--shot-width: 780px">
         <img src="/assets/identity/flow-grouped-detail.png" width="780" height="548" alt="En After aparecen las dos preguntas del dúo y después las respuestas sobre la bombilla y la sopa." loading="lazy" decoding="async">
-        <figcaption><span aria-hidden="true">En After aparecen las dos preguntas del dúo y después las respuestas sobre la bombilla y la sopa.</span> <a href="/assets/identity/flow-grouped-detail.png">Abrir la captura a tamaño completo <span aria-hidden="true">↗</span></a></figcaption></figure>
+        <figcaption><span aria-hidden="true">En After aparecen las dos preguntas del dúo y después las respuestas sobre la bombilla y la sopa.</span> <a href="/assets/identity/flow-grouped-detail.png">Abrir la captura a tamaño completo<span class="sr-only"> · En After aparecen las dos preguntas del dúo y después las respuestas sobre la bombilla y la sopa.</span></a></figcaption></figure>
             </section><section data-manual-step="compare-an-ending" aria-labelledby="compare-an-ending">
             <h2 id="compare-an-ending" tabindex="-1">Compara un verso con el de otra estrofa</h2>
             <p class="chapter-action">Para comparar verso por verso, abre <strong lang="en">Writing steps</strong> en <strong lang="en">Arrange</strong> y elige <strong lang="en">Compare verses</strong>. Pulsa <strong lang="en">Save</strong> y después <strong lang="en">Cook output</strong>. Selecciona la sección de referencia. En el ejemplo, elige <strong lang="en">Closing</strong> y lee el segundo verso en <strong lang="en">Line ending</strong>.</p>
             <p class="step-purpose"><strong>Por qué te ayuda.</strong> Un verso termina en «ash» y el otro en «red». Di cada palabra como cierre. ¿Quieres acabar con un color o con lo que dejó el fuego?</p>
             <figure class="manual-shot" style="--shot-width: 1944px">
         <img src="/assets/identity/verse-comparison.png" width="1944" height="149" alt="Para el segundo verso, la comparación muestra dos palabras frente a una y los finales «ash» y «red». Ambas filas indican Different." loading="lazy" decoding="async">
-        <figcaption><span aria-hidden="true">Para el segundo verso, la comparación muestra dos palabras frente a una y los finales «ash» y «red». Ambas filas indican Different.</span> <a href="/assets/identity/verse-comparison.png">Abrir la captura a tamaño completo <span aria-hidden="true">↗</span></a></figcaption></figure>
+        <figcaption><span aria-hidden="true">Para el segundo verso, la comparación muestra dos palabras frente a una y los finales «ash» y «red». Ambas filas indican Different.</span> <a href="/assets/identity/verse-comparison.png">Abrir la captura a tamaño completo<span class="sr-only"> · Para el segundo verso, la comparación muestra dos palabras frente a una y los finales «ash» y «red». Ambas filas indican Different.</span></a></figcaption></figure>
             </section><section class="chapter-practice" aria-labelledby="exercise">
         <h2 id="exercise">Pruébalo con tus propias palabras</h2>
-        <p>Dale dos preguntas a una voz y dos respuestas a la otra. Lee el diálogo con una respuesta después de cada pregunta. Luego léelo con las dos preguntas antes de las respuestas. ¿Dónde pesa más el silencio?</p><a class="section-link" href="/muse-atlas/es/creative-tools/#try-flowchart">Prueba el ejercicio en la web <span aria-hidden="true">↗</span></a></section><ul class="guide-adjacent"><li><a href="/manual/es/rhyme/"><span>Guía anterior</span>Cómo trabajar la rima en una estrofa <span aria-hidden="true">↗</span></a></li><li><a href="/manual/es/chants/"><span>Guía siguiente</span>Crea un canto a partir de un verso del estribillo <span aria-hidden="true">↗</span></a></li></ul></div>
+        <p>Dale dos preguntas a una voz y dos respuestas a la otra. Lee el diálogo con una respuesta después de cada pregunta. Luego léelo con las dos preguntas antes de las respuestas. ¿Dónde pesa más el silencio?</p><a class="section-link" href="/muse-atlas/es/creative-tools/#try-flowchart">Prueba el ejercicio en la web</a></section><ul class="guide-adjacent"><li><a href="/manual/es/rhyme/"><span>Guía anterior:</span>Cómo trabajar la rima en una estrofa</a></li><li><a href="/manual/es/chants/"><span>Guía siguiente:</span>Crea un canto a partir de un verso del estribillo</a></li></ul></div>
                 </div></article></div>
     </main>
     <footer class="site-footer">
@@ -94,6 +98,8 @@
             <a class="brand" href="/muse-atlas/es/"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>Muse Atlas</span></a>
             <nav aria-label="Navegación del pie de página">
                 <a href="/es/">Signalspan</a>
+                <a href="/muse-atlas/es/">Inicio</a>
+                <a href="/muse-atlas/es/exercises/">Ejercicios</a>
                 <a href="/manual/es/">Manual de uso</a>
                 <a href="/blog/" hreflang="en">Blog (en inglés)</a>
             </nav>

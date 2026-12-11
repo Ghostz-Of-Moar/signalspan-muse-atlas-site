@@ -2,10 +2,12 @@
 <html lang="es">
 <head>
     <meta charset="utf-8">
-    <meta name="color-scheme" content="dark">
+    <meta name="color-scheme" content="dark light">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="text-scale" content="scale">
-    <meta name="theme-color" content="#14120f">
+    <meta name="theme-color" content="#1a1524" media="(prefers-color-scheme: dark)">
+    <meta name="theme-color" content="#f4f2f7" media="(prefers-color-scheme: light)">
+    <link rel="expect" href="#page-title" blocking="render" media="(prefers-reduced-motion: no-preference)">
     <title>¿Qué herramienta de escritura le va mejor a tu borrador? · Muse Atlas</title>
     <meta name="description" content="Compara Muse Atlas con siete herramientas para letras de canciones, poesía y música. Prueba dos lecturas de los mismos tres fragmentos y busca una herramienta para la parte del borrador que se te resiste.">
     <link rel="canonical" href="https://signalspan.app/muse-atlas/es/compare/">
@@ -30,11 +32,12 @@
     <header class="site-header">
         <div class="shell header-inner">
             <a class="brand" href="/muse-atlas/es/"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>Muse Atlas</span></a>
-            <nav class="product-navigation" aria-label="Navegación principal"><a class="nav-link is-active" href="/muse-atlas/es/" aria-current="location">Presentación</a><a class="nav-link" href="/muse-atlas/es/exercises/">Ejercicios</a><a class="nav-link" href="/manual/es/">Manual</a><a class="nav-link" href="/blog/" hreflang="en">Blog (en inglés)</a></nav>
+            <nav aria-label="Navegación principal"><a class="nav-link is-active" href="/muse-atlas/es/">Inicio</a><a class="nav-link" href="/muse-atlas/es/exercises/">Ejercicios</a><a class="nav-link" href="/manual/es/">Manual de uso</a><a class="nav-link" href="/blog/" hreflang="en">Blog (en inglés)</a></nav>
         </div>
+
     </header>
-    <div class="product-context"><div class="shell"><strong>Presentación</strong><span>Prueba dos lecturas de los mismos fragmentos en el navegador y compara herramientas para seguir con tu borrador.</span></div></div>
-    <main>
+    <main class="site-folio">
+        <p class="translation-note">Traducción preliminar, pendiente de revisión humana. (vista previa)</p>
 
         <section class="shell index-head identity-head" aria-labelledby="page-title">
             <nav class="language-nav" aria-label="Idioma de la página"><ul><li><a href="/muse-atlas/compare/" lang="en" hreflang="en">English</a></li><li><a href="/muse-atlas/es/compare/" lang="es" hreflang="es" aria-current="page">Español</a></li><li><a href="/muse-atlas/fr/compare/" lang="fr" hreflang="fr">Français</a></li></ul></nav>
@@ -69,34 +72,31 @@
         <p class="craft-purpose">Cambia el orden de los fragmentos y escucha qué imagen abre la escena y cuál le da el giro.</p><ol><li>En <span lang="en">Shape</span>, elige <span lang="en">Build from marked fragments</span>. Para el ejercicio del billete de vuelta, marca los tres fragmentos sobre el transbordador, el sombrero y el río.</li><li>Exige que aparezcan los tres fragmentos y deja el sombrero en el medio. Cambia las uniones para empezar por quien viaja en el transbordador y luego por el río. Compara las dos vistas previas.</li></ol><div class="app-walk-figures"><figure class="manual-shot" style="--shot-width:948px">
         <img src="/assets/identity/return-fare.png" width="948" height="443" alt="En el resultado, el pasajero va primero, el sombrero queda en medio y el río tiene la última palabra." loading="lazy" decoding="async">
         <figcaption>Versión para Mac en inglés · En el resultado, el pasajero va primero, el sombrero queda en medio y el río tiene la última palabra.
-        <a href="/assets/identity/return-fare.png">Abrir la captura a tamaño completo</a></figcaption></figure></div></div></div>
+        <a href="/assets/identity/return-fare.png">Abrir la captura a tamaño completo<span class="sr-only"> · En el resultado, el pasajero va primero, el sombrero queda en medio y el río tiene la última palabra.</span></a></figcaption></figure></div></div></div>
         </div>
         <section class="shell feature compare-section" id="writer-problems" aria-labelledby="problems-title">
             <h2 id="problems-title">¿Dónde se te atasca el borrador?</h2><p class="compare-lead">En un procesador de textos basado en reglas, puedes decidir qué palabras se quedan, cuáles se pueden mover y si el resultado merece un lugar en el borrador. Elige un problema que reconozcas.</p>
             <details class="comparison-problem" id="problem-starting">
             <summary>Tengo un tema. Todavía no sé qué decir sobre él.</summary>
-            <p>El duelo es un tema. Alguien que seca dos veces la misma tapa azul ya es una escena. Empieza con una pregunta de la biblioteca «Dichos». También puedes llevar a tu borrador un verso del soneto 18 con su referencia. En el ejercicio de la biblioteca, los brotes de Shakespeare se convierten en un pétalo rosa pegado a un billete de autobús. ¿Qué llevaría tu pasajero en el bolsillo?</p>
+            <p>El duelo es un tema. Alguien seca dos veces la misma tapa azul: eso es una escena. Lleva un verso del Soneto 18 a tu borrador con su fuente. ¿Qué llevaría tu pasajero en el bolsillo?</p>
             <div class="app-walk" data-walk="compare-starting">
         <strong class="app-walk-title">En Muse Atlas</strong>
-        <p class="craft-purpose">Ten a mano la pregunta, el pasaje y su referencia mientras escribes una respuesta con tu propia voz.</p><ol><li>Para partir de una pregunta, abre <span lang="en">Sayings</span>, busca <span lang="en">grief</span> (duelo) y elige <span lang="en">Start from this idea</span>. Lee la pregunta en el plan de escritura de tu sección.</li><li>Abre <span lang="en">Books</span>. Elige Shakespeare, selecciona <span lang="en">Short fragments</span> y busca <span lang="en">darling buds</span>.</li><li>Abre el resultado y lee <span lang="en">Book and location</span>. Guarda la referencia con el pasaje. Vuelve a la hoja para escribir tu verso.</li></ol><div class="app-walk-figures"><figure class="manual-shot" style="--shot-width:1334px">
-        <img src="/assets/identity/sayings-job-card.png" width="1334" height="330" alt="La ficha de Sayings identifica el libro de Job y propone una pregunta para el ejercicio de escritura." loading="lazy" decoding="async">
-        <figcaption>Versión para Mac en inglés · La ficha de Sayings identifica el libro de Job y propone una pregunta para el ejercicio de escritura.
-        <a href="/assets/identity/sayings-job-card.png">Abrir la captura a tamaño completo</a></figcaption></figure><figure class="manual-shot" style="--shot-width:1118px">
+        <p class="craft-purpose">Ten a mano la pregunta, el pasaje y su referencia mientras escribes una respuesta con tu propia voz.</p><ol><li>Abre <span lang="en">Books</span>. Elige Shakespeare, selecciona <span lang="en">Short fragments</span> y busca <span lang="en">darling buds</span>.</li><li>Abre el resultado y lee <span lang="en">Book and location</span>. Guarda la referencia con el pasaje. Vuelve a la hoja para escribir tu verso.</li></ol><div class="app-walk-figures"><figure class="manual-shot" style="--shot-width:1118px">
         <img src="/assets/identity/sonnet-to-lyric.png" width="1118" height="285" alt="El verso propuesto dice «A pink petal sticks to your bus ticket». Debajo figura la fuente: Sonnets, soneto 18, verso 3." loading="lazy" decoding="async">
         <figcaption>Versión para Mac en inglés · Al guardar y volver a abrir el borrador, el verso del pétalo seguía acompañado de la referencia al soneto.
-        <a href="/assets/identity/sonnet-to-lyric.png">Abrir la captura a tamaño completo</a></figcaption></figure></div></div>
+        <a href="/assets/identity/sonnet-to-lyric.png">Abrir la captura a tamaño completo<span class="sr-only"> · El verso propuesto dice «A pink petal sticks to your bus ticket». Debajo figura la fuente: Sonnets, soneto 18, verso 3.</span></a></figcaption></figure></div></div>
             <div class="actions"><a class="section-link" href="/muse-atlas/es/creative-tools/#libraries">Lee la fuente y el verso que salió de ella</a></div></details><details class="comparison-problem" id="problem-rhyme">
             <summary>La rima funciona. Se adivina desde lejos.</summary>
-            <p>Lee «<span lang="en">The brass key taps the glass once more</span>». La llave de latón vuelve a golpear el cristal. «<span lang="en">Brass</span>» y «<span lang="en">glass</span>» ya se responden antes del final del verso. En la estrofa completa, cambia la última palabra. Pon «<span lang="en">wall</span>» (pared) en lugar de «<span lang="en">door</span>» (puerta). Pierdes la rima exacta con «<span lang="en">more</span>». Se conserva el eco de «<span lang="en">brass</span>» con «<span lang="en">glass</span>» y los cuatro versos siguen teniendo ocho sílabas en inglés. Tú decides si quieres que esa puerta cierre del todo. La sección de práctica reúne 108 métodos de rima y 570 ejemplos. Al combinar métodos, la aplicación puede comprobar 24 de forma total o parcial. En los otros 84, tú juzgas el resultado de oído.</p>
+            <p>Lee «<span lang="en">The brass key taps the glass once more</span>». La llave de latón vuelve a golpear el cristal. «<span lang="en">Brass</span>» y «<span lang="en">glass</span>» ya se responden antes del final del verso. En la estrofa completa, cambia la última palabra. Pon «<span lang="en">wall</span>» (pared) en lugar de «<span lang="en">door</span>» (puerta). Pierdes la rima exacta con «<span lang="en">more</span>». Se conserva el eco de «<span lang="en">brass</span>» con «<span lang="en">glass</span>» y los cuatro versos siguen teniendo ocho sílabas en inglés. Tú decides si quieres que esa puerta cierre del todo.</p>
             <div class="app-walk" data-walk="compare-rhyme">
         <strong class="app-walk-title">En Muse Atlas</strong>
         <p class="craft-purpose">Probar un reemplazo dentro de la estrofa revela qué relaciones sonoras sobreviven a la revisión.</p><ol><li>Escribe los cuatro versos en la hoja. Abre <span lang="en">Rhyme</span> y elige <span lang="en">Sounds</span> para examinar los sonidos de los versos.</li><li>Para leer un método y su ejemplo, elige <span lang="en">Practise</span>. Elige <span lang="en">Combine</span> para comprobar las rimas internas y finales que la aplicación puede verificar en tus versos.</li><li>Vuelve a la hoja y cambia <span lang="en">door</span> por <span lang="en">wall</span>. Comprueba si se mantiene el eco entre <span lang="en">brass</span> y <span lang="en">glass</span>.</li></ol><div class="app-walk-figures"><figure class="manual-shot" style="--shot-width:1488px">
         <img src="/assets/identity/rhyme-map-verse.png" width="1488" height="587" alt="La estrofa tiene un esquema A B B A. Cada verso tiene ocho sílabas." loading="lazy" decoding="async">
         <figcaption>Versión para Mac en inglés · La estrofa tiene un esquema A B B A. Cada verso tiene ocho sílabas.
-        <a href="/assets/identity/rhyme-map-verse.png">Abrir la captura a tamaño completo</a></figcaption></figure><figure class="manual-shot" style="--shot-width:1488px">
+        <a href="/assets/identity/rhyme-map-verse.png">Abrir la captura a tamaño completo<span class="sr-only"> · La estrofa tiene un esquema A B B A. Cada verso tiene ocho sílabas.</span></a></figcaption></figure><figure class="manual-shot" style="--shot-width:1488px">
         <img src="/assets/identity/map-internal.png" width="1488" height="417" alt="Internal rhyme enlaza «brass» y «glass» dentro del primer verso." loading="lazy" decoding="async">
         <figcaption>Versión para Mac en inglés · Internal rhyme enlaza «brass» y «glass» dentro del primer verso.
-        <a href="/assets/identity/map-internal.png">Abrir la captura a tamaño completo</a></figcaption></figure></div></div>
+        <a href="/assets/identity/map-internal.png">Abrir la captura a tamaño completo<span class="sr-only"> · Internal rhyme enlaza «brass» y «glass» dentro del primer verso.</span></a></figcaption></figure></div></div>
             <div class="actions"><a class="section-link" href="/muse-atlas/es/#rhyme-proof-title">Cambia la última palabra</a><a class="section-link" href="/muse-atlas/es/rhyme-library/">Explora 108 métodos de rima</a></div></details><details class="comparison-problem" id="problem-chorus">
             <summary>El estribillo significa lo mismo cada vez que vuelve.</summary>
             <p>Conserva la frase que da gancho al estribillo. Dale una regla distinta a cada repetición. En el ejercicio de forma de canción, a «<span lang="en">Return</span>» (vuelve) se le suma «<span lang="en">again</span>» (otra vez). Primero una vez, luego dos y al final tres. Lee los tres estribillos seguidos. ¿En qué momento empieza a sonar a súplica pedirle a alguien que se quede?</p>
@@ -107,12 +107,12 @@
              alt="El orden propuesto añade una repetición vinculada del estribillo después de la segunda estrofa y muestra las opciones de repetición." loading="lazy" decoding="async">
         <figcaption>
             La repetición vinculada aparece después de la segunda estrofa. El estribillo original ya sigue a la primera estrofa.
-            <a href="/assets/manual/arrange-a-song-repeat.png">Abrir la captura a tamaño completo <span aria-hidden="true">↗</span></a>
+            <a href="/assets/manual/arrange-a-song-repeat.png">Abrir la captura a tamaño completo<span class="sr-only"> · El orden propuesto añade una repetición vinculada del estribillo después de la segunda estrofa y muestra las opciones de repetición.</span></a>
         </figcaption>
     </figure><figure class="manual-shot" style="--shot-width:405px">
         <img src="/assets/identity/recipe-trajectory-controls.png" width="405" height="480" alt="En los ajustes de la receta, Passes empieza en 1 y termina en 3." loading="lazy" decoding="async">
         <figcaption>Versión para Mac en inglés · En los ajustes de la receta, Passes empieza en 1 y termina en 3.
-        <a href="/assets/identity/recipe-trajectory-controls.png">Abrir la captura a tamaño completo</a></figcaption></figure></div></div>
+        <a href="/assets/identity/recipe-trajectory-controls.png">Abrir la captura a tamaño completo<span class="sr-only"> · En los ajustes de la receta, Passes empieza en 1 y termina en 3.</span></a></figcaption></figure></div></div>
             <div class="actions"><a class="section-link" href="/muse-atlas/es/tour/#form">Sigue las tres apariciones del estribillo</a><a class="section-link" href="/muse-atlas/es/revision-desk/#chorus">Prueba el cambio en la mesa de revisión</a></div></details><details class="comparison-problem" id="problem-voices">
             <summary>Mis dos personajes hablan por turnos. Nunca se sorprenden.</summary>
             <p>Pon dos preguntas y dos respuestas en un diagrama de «Pasos de escritura». Alterna las voces. La primera respuesta le da valor a quien acaba de llegar para volver a preguntar. Pon primero las dos preguntas y el silencio después de la primera cambia la escena. Los cuatro versos siguen siendo los tuyos. Solo cambia el orden de las voces.</p>
@@ -121,7 +121,7 @@
         <p class="craft-purpose">Reordena las preguntas y las respuestas para oír quién escucha, quién toma la iniciativa y quién se queda con la última palabra.</p><ol><li>En <span lang="en">Arrange</span>, abre <span lang="en">Writing steps</span> y elige <span lang="en">Call and answer</span>. Pon las preguntas en <span lang="en">Call</span> y las respuestas en <span lang="en">Answer</span>.</li><li>Selecciona <span lang="en">Join</span>. En <span lang="en">Join order</span>, cambia <span lang="en">Alternate</span> por <span lang="en">First one, then the other</span>. Elige <span lang="en">Cook output</span> y compara los cuatro versos.</li></ol><div class="app-walk-figures"><figure class="manual-shot" style="--shot-width:1220px">
         <img src="/assets/identity/flowchart-join.png" width="1220" height="718" alt="El paso Join tiene un control de orden llamado Join order. Aquí está seleccionado «First one, then the other»." loading="lazy" decoding="async">
         <figcaption>Versión para Mac en inglés · El paso Join tiene un control de orden llamado Join order. Aquí está seleccionado «First one, then the other».
-        <a href="/assets/identity/flowchart-join.png">Abrir la captura a tamaño completo</a></figcaption></figure></div></div>
+        <a href="/assets/identity/flowchart-join.png">Abrir la captura a tamaño completo<span class="sr-only"> · El paso Join tiene un control de orden llamado Join order. Aquí está seleccionado «First one, then the other».</span></a></figcaption></figure></div></div>
             <div class="actions"><a class="section-link" href="/muse-atlas/es/creative-tools/#flowchart">Prueba las dos voces en el diagrama</a></div></details><details class="comparison-problem" id="problem-phrasing">
             <summary>En el papel funciona. Cuando digo el verso, nadie me sigue.</summary>
             <p>Para un canto con el público, conserva dos palabras enteras y prueba «Eco». Lee los sonidos escritos a alguien al otro lado de la mesa. ¿Qué palabra puede devolverte? Para una sola voz, acorta «<span lang="en">brass</span>» en «<span lang="en">leave brass key</span>». Te queda casi un pulso de silencio y «<span lang="en">key</span>» sigue entrando a tiempo. Al público le hace falta algo que pueda corear. A quien canta a solas tal vez le haga falta espacio para dudar.</p>
@@ -130,10 +130,10 @@
         <p class="craft-purpose">Prueba qué puede corear un grupo y cuánto silencio necesita quien canta a solas.</p><ol><li>Para un grupo, usa <span lang="en">Make a chant from this</span> con un verso en inglés. Pon 2 en <span lang="en">Words kept whole</span> y prueba <span lang="en">Echo</span>. Lee <span lang="en">Sung spelling</span> en voz alta.</li><li>Para una sola voz, usa <span lang="en">Fit revised words to timing</span> en <span lang="en">Shape</span>. Pon <span lang="en">Fill available interval</span> al 50 %. Compara el silencio antes de <span lang="en">key</span> con el intervalo completo.</li></ol><div class="app-walk-figures"><figure class="manual-shot" style="--shot-width:576px">
         <img src="/assets/identity/chant-for-the-chorus.png" width="576" height="748" alt="En la pantalla aparecen el verso «Morning keeps the river bright» y el canto «rr IH the river», seguido de «river» en una línea aparte. El botón permite guardar la indicación en el estribillo." loading="lazy" decoding="async">
         <figcaption>Versión para Mac en inglés · La vista previa muestra cómo escribir y decir el canto con un eco. El verso original sigue disponible para la voz principal.
-        <a href="/assets/identity/chant-for-the-chorus.png">Abrir la captura a tamaño completo</a></figcaption></figure><figure class="manual-shot" style="--shot-width:405px">
+        <a href="/assets/identity/chant-for-the-chorus.png">Abrir la captura a tamaño completo<span class="sr-only"> · En la pantalla aparecen el verso «Morning keeps the river bright» y el canto «rr IH the river», seguido de «river» en una línea aparte. El botón permite guardar la indicación en el estribillo.</span></a></figcaption></figure><figure class="manual-shot" style="--shot-width:405px">
         <img src="/assets/identity/timing-refit-controls.png" width="405" height="709" alt="Los controles ajustan el ritmo escrito en el ejercicio Timing refit." loading="lazy" decoding="async">
         <figcaption>Versión para Mac en inglés · Los controles ajustan el ritmo escrito en el ejercicio Timing refit.
-        <a href="/assets/identity/timing-refit-controls.png">Abrir la captura a tamaño completo</a></figcaption></figure></div></div>
+        <a href="/assets/identity/timing-refit-controls.png">Abrir la captura a tamaño completo<span class="sr-only"> · Los controles ajustan el ritmo escrito en el ejercicio Timing refit.</span></a></figcaption></figure></div></div>
             <div class="actions"><a class="section-link" href="/muse-atlas/es/creative-tools/#chant">Prueba el canto para el público</a><a class="section-link" href="/muse-atlas/es/writing-room/#breath">Prueba la pausa de una sola voz</a></div></details><details class="comparison-problem" id="problem-revision">
             <summary>Cambiamos el verso. ¿Qué versión oyó quien va a cantar?</summary>
             <p>En el primer borrador dice «<span lang="en">The letter waits by the bell</span>» (la carta espera junto a la campana). La nota para quien canta pide tomar aire después de «<span lang="en">letter</span>». En el borrador siguiente, la carta arde y las palabras se enlazan. Vuelve a abrir la primera nota de escucha para recuperar la palabra y la indicación de esa versión. Llévala al ensayo y pruébala junto a la nueva.</p>
@@ -142,14 +142,15 @@
         <p class="craft-purpose">Lee la letra anterior junto con su indicación para ver si el cambio afecta a la intención o solo a las palabras.</p><ol><li>En <span lang="en">Export</span>, elige <span lang="en">Project</span>. Abre <span lang="en">Result references and listening notes</span>.</li><li>Abre la nota anterior. Compara <span lang="en">Lyrics at that point</span> y <span lang="en">Style at that point</span> con las palabras y la indicación actuales.</li></ol><div class="app-walk-figures"><figure class="manual-shot" style="--shot-width:840px">
         <img src="/assets/identity/rehearsal-note-comparison.png" width="840" height="472" alt="Cada una de las dos notas de escucha conserva su letra y la indicación para cantarla." loading="lazy" decoding="async">
         <figcaption>Versión para Mac en inglés · Cada una de las dos notas de escucha conserva su letra y la indicación para cantarla.
-        <a href="/assets/identity/rehearsal-note-comparison.png">Abrir la captura a tamaño completo</a></figcaption></figure></div></div>
+        <a href="/assets/identity/rehearsal-note-comparison.png">Abrir la captura a tamaño completo<span class="sr-only"> · Cada una de las dos notas de escucha conserva su letra y la indicación para cantarla.</span></a></figcaption></figure></div></div>
             <div class="actions"><a class="section-link" href="/muse-atlas/es/tour/#handoff">Lee las dos indicaciones para el ensayo</a><a class="section-link" href="/muse-atlas/es/revision-desk/#rehearsal">Prueba el cambio en la mesa de revisión</a></div></details>
         </section>
         <section class="shell feature compare-section" id="other-tools" aria-labelledby="makers-title">
             <h2 id="makers-title">¿Qué quieres llevarte de esta sesión?</h2><p class="compare-lead">Una palabra más precisa, una segunda voz en el papel y una grabación para tu banda sirven para cosas distintas. Descubre para qué sirve cada herramienta y qué tiene en común con Muse Atlas.</p>
+
             <article class="comparison-maker" id="tool-masterwriter" aria-labelledby="name-masterwriter">
             <div><h3 id="name-masterwriter">MasterWriter</h3><p class="comparison-purpose">Una palabra mejor para este verso</p></div>
-            <div><p>MasterWriter pone rimas, frases y familias de palabras junto al borrador. Puedes limitar la búsqueda por sílabas y comparar versiones de la letra. Pruébalo cuando busques opciones para una palabra que se te resiste. Si ya tienes las palabras y quieres cambiar cuáles riman entre sí, prueba el eco interno de Muse Atlas que viste arriba.</p><div class="actions">
+            <div><p>MasterWriter pone rimas, frases y familias de palabras junto al borrador. Puedes conservar distintas versiones de la letra. Pruébalo cuando busques opciones para una palabra que se te resiste. Si ya tienes las palabras y quieres cambiar cuáles riman entre sí, prueba el eco interno de Muse Atlas que viste arriba.</p><div class="actions">
             <a class="section-link" href="https://masterwriter.com/songwriters/" hreflang="en">Visita el sitio oficial · MasterWriter</a>
             </div></div></article><article class="comparison-maker" id="tool-lyricstudio" aria-labelledby="name-lyricstudio">
             <div><h3 id="name-lyricstudio">LyricStudio</h3><p class="comparison-purpose">Una sugerencia para el verso siguiente</p></div>
@@ -169,45 +170,17 @@
             <a class="section-link" href="https://www.literatureandlatte.com/scrivener/overview" hreflang="en">Visita el sitio oficial · Scrivener</a>
             </div></div></article><article class="comparison-maker" id="tool-hookpad" aria-labelledby="name-hookpad">
             <div><h3 id="name-hookpad">Hookpad 3 Creator</h3><p class="comparison-purpose">Un acorde o una melodía que pueda oír</p></div>
-            <div><p>Hookpad 3 Creator te permite escribir y escuchar acordes y melodías, ordenar partes y colocar la letra debajo de la melodía. Úsalo para oír un cambio de armonía. En Muse Atlas puedes anotar cuándo entra una palabra con respecto a un cambio de acorde escrito. Prueba después el fraseo con tu propia voz.</p><div class="actions">
+            <div><p>Hookpad 3 Creator te permite escribir y escuchar acordes y melodías, ordenar partes y colocar la letra debajo de la melodía. En Muse Atlas puedes poner un verso en una cuadrícula de tiempos, marcar la respiración y la palabra que acentúas, y probarlo con tu propia voz. No se reproduce sonido. El ritmo queda por escrito.</p><div class="actions">
             <a class="section-link" href="https://www.hooktheory.com/hookpad-3-creator" hreflang="en">Visita el sitio oficial · Hookpad 3 Creator</a>
-            <a class="section-link" href="/muse-atlas/es/tour/#phrasing">Prueba el cambio de acorde escrito</a></div></div></article><article class="comparison-maker" id="tool-suno" aria-labelledby="name-suno">
+            <a class="section-link" href="/muse-atlas/es/tour/#phrasing">Prueba el ritmo escrito</a></div></div></article><article class="comparison-maker" id="tool-suno" aria-labelledby="name-suno">
             <div><h3 id="name-suno">Suno</h3><p class="comparison-purpose">Una maqueta de canción que pueda reproducir</p></div>
             <div><p>Suno puede poner música y voz a tu letra. También puedes describir la pista instrumental que buscas. Úsalo si lo que necesitas ahora es una grabación. En Muse Atlas trabajas en la escritura y la revisión. Lleva a la próxima sesión la letra en el orden de la canción y las indicaciones escritas para quien va a cantar. La interpretación corre por tu cuenta.</p><div class="actions">
             <a class="section-link" href="https://suno.com/tools/ai-music-generator" hreflang="en">Visita el sitio oficial · Suno</a>
             </div></div></article>
         </section>
-        <div class="shell compare-proof compare-footer">
-            <div><section class="writing-demo" data-demo="meter" aria-labelledby="meter-title">
-        <h3 id="meter-title">¿Qué te da una sílaba más?</h3>
-        <fieldset hidden>
-            <legend>Elige el número de sílabas</legend>
-            <div class="demo-choices"><label><input type="radio" name="meter" value="0" checked><span>4 sílabas</span></label><label><input type="radio" name="meter" value="1"><span>5 sílabas</span></label></div>
-        </fieldset>
-        <div class="demo-readings"><div data-result>
-            <p class="demo-variant">4 sílabas</p>
-            <blockquote lang="en"><p>we see <em>bright</em> light</p></blockquote>
-            <p class="demo-note">Con «bright», la luz brilla con intensidad. El verso inglés tiene las cuatro sílabas que pediste.</p>
-        </div><div data-result>
-            <p class="demo-variant">5 sílabas</p>
-            <blockquote lang="en"><p>we see <em>golden</em> light</p></blockquote>
-            <p class="demo-note">Con «golden», la luz se vuelve dorada y tienes una sílaba más que cantar. ¿Cuál de las dos luces va mejor con esta estrofa?</p>
-        </div></div>
-    </section></div><div class="compare-source"><p>Prueba otra decisión sobre el papel. Lee el verso en voz alta y pon en el centro una palabra con una sílaba más.</p>
-            <div class="app-walk" data-walk="home-meter">
-        <strong class="app-walk-title">En Muse Atlas</strong>
-        <p class="craft-purpose">Prueba una palabra con una sílaba más y escucha qué cambia en el acento y la fluidez del verso.</p><ol><li>En Carry Light, abre la estrofa en Write. En Word treatments, elige Fit to a syllable count.</li><li>En Syllables to land on, prueba primero 4 y luego 5. En Exact result verás cómo la misma lista de palabras da «bright» o «golden».</li></ol><div class="app-walk-figures"><figure class="manual-shot" style="--shot-width:452px">
-        <img src="/assets/identity/meter-four-control.png" width="452" height="209" alt="El control Syllables to land on está en 4 sílabas." loading="lazy" decoding="async">
-        <figcaption>Versión para Mac en inglés · Syllables to land on fija la longitud que debe alcanzar el verso.
-        <a href="/assets/identity/meter-four-control.png">Abrir la captura a tamaño completo</a></figcaption></figure><figure class="manual-shot" style="--shot-width:455px">
-        <img src="/assets/identity/meter-result.png" width="455" height="260" alt="La lista contiene «bright» y «golden». El resultado de cuatro sílabas dice «we see bright light»." loading="lazy" decoding="async">
-        <figcaption>Versión para Mac en inglés · La lista contiene «bright» y «golden». El resultado de cuatro sílabas dice «we see bright light».
-        <a href="/assets/identity/meter-result.png">Abrir la captura a tamaño completo</a></figcaption></figure><figure class="manual-shot" style="--shot-width:1104px">
-        <img src="/assets/identity/meter-five.png" width="1104" height="531" alt="La versión de cinco sílabas usa «golden» en lugar de «bright»." loading="lazy" decoding="async">
-        <figcaption>Versión para Mac en inglés · La versión de cinco sílabas usa «golden» en lugar de «bright».
-        <a href="/assets/identity/meter-five.png">Abrir la captura a tamaño completo</a></figcaption></figure></div></div>
-            <div class="actions"><a class="section-link" href="/muse-atlas/es/">Conoce Muse Atlas</a>
-            <a class="section-link" href="/manual/es/">Consulta el manual de uso</a></div></div>
+        <div class="shell feature">
+            <div class="actions"><a class="section-link" href="/muse-atlas/es/#meter-title">Conoce Muse Atlas</a>
+            <a class="section-link" href="/manual/es/">Consulta el manual de uso</a></div>
         </div>
     </main>
     <footer class="site-footer">
@@ -215,6 +188,8 @@
             <a class="brand" href="/muse-atlas/es/"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>Muse Atlas</span></a>
             <nav aria-label="Navegación del pie de página">
                 <a href="/es/">Signalspan</a>
+                <a href="/muse-atlas/es/">Inicio</a>
+                <a href="/muse-atlas/es/exercises/">Ejercicios</a>
                 <a href="/manual/es/">Manual de uso</a>
                 <a href="/blog/" hreflang="en">Blog (en inglés)</a>
             </nav>

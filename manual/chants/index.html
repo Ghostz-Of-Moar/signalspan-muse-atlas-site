@@ -2,10 +2,12 @@
 <html lang="en">
 <head>
     <meta charset="utf-8">
-    <meta name="color-scheme" content="dark">
+    <meta name="color-scheme" content="dark light">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="text-scale" content="scale">
-    <meta name="theme-color" content="#14120f">
+    <meta name="theme-color" content="#1a1524" media="(prefers-color-scheme: dark)">
+    <meta name="theme-color" content="#f4f2f7" media="(prefers-color-scheme: light)">
+    <link rel="expect" href="#page-title" blocking="render" media="(prefers-reduced-motion: no-preference)">
     <title>Build a chant from one chorus line · Muse Atlas</title>
     <meta name="description" content="Use the sounds in “I’ll leave you room to roam” to write a part for two voices. Say each version aloud before you keep a cue for the singer.">
     <link rel="canonical" href="https://signalspan.app/manual/chants/">
@@ -22,7 +24,7 @@
     <link rel="alternate" hreflang="x-default" href="https://signalspan.app/manual/chants/">
     <link rel="icon" type="image/png" href="/assets/favicon.png">
     <link rel="stylesheet" href="/styles.css">
-
+    <link rel="stylesheet" href="/identity.css">
     <link rel="stylesheet" href="/handbook.css">
 </head>
 <body>
@@ -30,11 +32,12 @@
     <header class="site-header">
         <div class="shell header-inner">
             <a class="brand" href="/muse-atlas/"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>Muse Atlas</span></a>
-            <nav class="product-navigation" aria-label="Main navigation"><a class="nav-link" href="/muse-atlas/">Overview</a><a class="nav-link" href="/muse-atlas/exercises/">Exercises</a><a class="nav-link is-active" href="/manual/" aria-current="location">Manual</a><a class="nav-link" href="/blog/">Blog</a></nav>
+            <nav aria-label="Main navigation"><a class="nav-link" href="/muse-atlas/">Overview</a><a class="nav-link" href="/muse-atlas/exercises/">Exercises</a><a class="nav-link is-active" href="/manual/">Manual</a><a class="nav-link" href="/blog/">Blog</a></nav>
         </div>
+
     </header>
-    <div class="product-context"><div class="shell"><strong>Manual</strong><span>Use this chapter alongside Muse Atlas on your Mac to learn the controls and try the steps on a draft.</span></div></div>
-    <main>
+    <main class="site-folio">
+
 
         <div class="shell article-shell manual-article">
             <div class="manual-toolbar">
@@ -46,6 +49,7 @@
                     <p class="deck">Use the sounds in “I’ll leave you room to roam” to write a part for two voices. Say each version aloud before you keep a cue for the singer.</p>
                     <p class="manual-scope">The screenshots show the Mac app in English. The instructions use its on-screen control names.</p>
                     </header>
+
                 <div class="article-layout"><nav class="toc" aria-label="On this page">
         <p class="eyebrow">On this page</p><ul><li><a href="#hear-the-vowel">Find a vowel to hold</a></li><li><a href="#keep-two-words">Bring two words back</a></li><li><a href="#add-an-echo">Add one echo</a></li><li><a href="#answer-the-line">Give the last word to a second voice</a></li><li><a href="#keep-the-singers-cue">Keep the cue with the chorus</a></li><li><a href="#exercise">Try it with your own words</a></li></ul>
     </nav>
@@ -55,38 +59,38 @@
             <p class="step-purpose"><strong>Why it helps.</strong> In the example, “OO” comes back three times. Try holding that vowel as you move from one sound to the next.</p>
             <figure class="manual-shot" style="--shot-width: 542px">
         <img src="/assets/identity/builder-chant-sounds.png" width="542" height="209" alt="Your line shows “I’ll leave you room to roam”. Sung spelling reads “yuh OO rr OO mm tuh OO”." loading="lazy" decoding="async">
-        <figcaption><span aria-hidden="true">Your line shows “I’ll leave you room to roam”. Sung spelling reads “yuh OO rr OO mm tuh OO”.</span> <a href="/assets/identity/builder-chant-sounds.png">Open full-size screenshot <span aria-hidden="true">↗</span></a></figcaption></figure>
+        <figcaption><span aria-hidden="true">Your line shows “I’ll leave you room to roam”. Sung spelling reads “yuh OO rr OO mm tuh OO”.</span> <a href="/assets/identity/builder-chant-sounds.png">Open full-size screenshot<span class="sr-only"> · Your line shows “I’ll leave you room to roam”. Sung spelling reads “yuh OO rr OO mm tuh OO”.</span></a></figcaption></figure>
             </section><section data-manual-step="keep-two-words" aria-labelledby="keep-two-words">
             <h2 id="keep-two-words" tabindex="-1">Bring two words back</h2>
             <p class="chapter-action">Set <strong>Words kept whole</strong> to <strong>2</strong>. Read the new <strong>Sung spelling</strong> in one breath. In this example it ends with “leave you”.</p>
             <p class="step-purpose"><strong>Why it helps.</strong> Two clear words give the listener something to catch on the first pass. Say the line again and listen for “you”.</p>
             <figure class="manual-shot" style="--shot-width: 542px">
         <img src="/assets/identity/builder-chant-whole.png" width="542" height="209" alt="Below the source line, Sung spelling reads “yuh OO leave you” on one line." loading="lazy" decoding="async">
-        <figcaption><span aria-hidden="true">Below the source line, Sung spelling reads “yuh OO leave you” on one line.</span> <a href="/assets/identity/builder-chant-whole.png">Open full-size screenshot <span aria-hidden="true">↗</span></a></figcaption></figure>
+        <figcaption><span aria-hidden="true">Below the source line, Sung spelling reads “yuh OO leave you” on one line.</span> <a href="/assets/identity/builder-chant-whole.png">Open full-size screenshot<span class="sr-only"> · Below the source line, Sung spelling reads “yuh OO leave you” on one line.</span></a></figcaption></figure>
             </section><section data-manual-step="add-an-echo" aria-labelledby="add-an-echo">
             <h2 id="add-an-echo" tabindex="-1">Add one echo</h2>
             <p class="chapter-action">In <strong>Advanced settings</strong>, open <strong>Steps</strong>. Choose <strong>Echo</strong> in <strong>Next step</strong>, then choose <strong>Add step</strong>. Leave <strong>Amount</strong> at 1 and check that <strong>Echo</strong> is selected.</p>
             <p class="step-purpose"><strong>Why it helps.</strong> Chant comes first. A single echo gives the second voice one entrance, right after the last word.</p>
             <figure class="manual-shot" style="--shot-width: 545px">
         <img src="/assets/identity/builder-chant-step.png" width="545" height="308" alt="Steps shows Chant first and a checked Echo second. The Amount slider reads 1." loading="lazy" decoding="async">
-        <figcaption><span aria-hidden="true">Steps shows Chant first and a checked Echo second. The Amount slider reads 1.</span> <a href="/assets/identity/builder-chant-step.png">Open full-size screenshot <span aria-hidden="true">↗</span></a></figcaption></figure>
+        <figcaption><span aria-hidden="true">Steps shows Chant first and a checked Echo second. The Amount slider reads 1.</span> <a href="/assets/identity/builder-chant-step.png">Open full-size screenshot<span class="sr-only"> · Steps shows Chant first and a checked Echo second. The Amount slider reads 1.</span></a></figcaption></figure>
             </section><section data-manual-step="answer-the-line" aria-labelledby="answer-the-line">
             <h2 id="answer-the-line" tabindex="-1">Give the last word to a second voice</h2>
             <p class="chapter-action">Read the two lines under <strong>Sung spelling</strong>. Say “yuh OO leave you” in the lead voice. Have a second voice answer with the “you” on the next line.</p>
             <p class="step-purpose"><strong>Why it helps.</strong> Try the answer after a short pause. You can hear whether the reply fits before the next lyric.</p>
             <figure class="manual-shot" style="--shot-width: 542px">
         <img src="/assets/identity/builder-chant-echo.png" width="542" height="230" alt="Sung spelling shows “yuh OO leave you” on the first line and “you” alone on the second." loading="lazy" decoding="async">
-        <figcaption><span aria-hidden="true">Sung spelling shows “yuh OO leave you” on the first line and “you” alone on the second.</span> <a href="/assets/identity/builder-chant-echo.png">Open full-size screenshot <span aria-hidden="true">↗</span></a></figcaption></figure>
+        <figcaption><span aria-hidden="true">Sung spelling shows “yuh OO leave you” on the first line and “you” alone on the second.</span> <a href="/assets/identity/builder-chant-echo.png">Open full-size screenshot<span class="sr-only"> · Sung spelling shows “yuh OO leave you” on the first line and “you” alone on the second.</span></a></figcaption></figure>
             </section><section data-manual-step="keep-the-singers-cue" aria-labelledby="keep-the-singers-cue">
             <h2 id="keep-the-singers-cue" tabindex="-1">Keep the cue with the chorus</h2>
-            <p class="chapter-action">Choose <strong>Keep in Chorus</strong>, then <strong>Save</strong>. In <strong>Arrange</strong>, open <strong>Song Map</strong>. Select the <strong>Performance</strong> card and press Return. Read the cue in <strong>Bracket text</strong> and the lyrics in <strong>Words for this section</strong>.</p>
+            <p class="chapter-action">Choose <strong>Keep in Chorus</strong>, then <strong>Save locally (Ctrl/⌘ S)</strong>. In <strong>Arrange</strong>, open <strong>Song Map</strong>. Select the <strong>Performance</strong> card and press Return. Read the cue in <strong>Bracket text</strong> and the lyrics in <strong>Words for this section</strong>.</p>
             <p class="step-purpose"><strong>Why it helps.</strong> The parentheses mark the answering “you”. At rehearsal, the singer can see that entrance above the two lines of the chorus.</p>
             <figure class="manual-shot" style="--shot-width: 741px">
         <img src="/assets/identity/builder-keep-fields.png" width="741" height="538" alt="Bracket text shows “Chant motif: Y UW1 leave you / (you)”. Words for this section contains both lines of the porch-light chorus." loading="lazy" decoding="async">
-        <figcaption><span aria-hidden="true">Bracket text shows “Chant motif: Y UW1 leave you / (you)”. Words for this section contains both lines of the porch-light chorus.</span> <a href="/assets/identity/builder-keep-fields.png">Open full-size screenshot <span aria-hidden="true">↗</span></a></figcaption></figure>
+        <figcaption><span aria-hidden="true">Bracket text shows “Chant motif: Y UW1 leave you / (you)”. Words for this section contains both lines of the porch-light chorus.</span> <a href="/assets/identity/builder-keep-fields.png">Open full-size screenshot<span class="sr-only"> · Bracket text shows “Chant motif: Y UW1 leave you / (you)”. Words for this section contains both lines of the porch-light chorus.</span></a></figcaption></figure>
             </section><section class="chapter-practice" aria-labelledby="exercise">
         <h2 id="exercise">Try it with your own words</h2>
-        <p>Give one person the whole line and a second voice the last word. Try it once as a friend’s answer and once as a crowd’s reply. Which voice belongs in your chorus?</p><a class="section-link" href="/muse-atlas/creative-tools/#try-chant">Try the website exercise <span aria-hidden="true">↗</span></a></section><ul class="guide-adjacent"><li><a href="/manual/flowcharts/"><span>Previous guide</span>Arrange sections and route two voices <span aria-hidden="true">↗</span></a></li><li><a href="/manual/libraries/"><span>Next guide</span>Find a starting point in the libraries <span aria-hidden="true">↗</span></a></li></ul></div>
+        <p>Give one person the whole line and a second voice the last word. Try it once as a friend’s answer and once as a crowd’s reply. Which voice belongs in your chorus?</p><a class="section-link" href="/muse-atlas/creative-tools/#try-chant">Try the website exercise</a></section><ul class="guide-adjacent"><li><a href="/manual/flowcharts/"><span>Previous guide:</span>Arrange sections and give two voices their turns</a></li><li><a href="/manual/libraries/"><span>Next guide:</span>Find a starting point in the libraries</a></li></ul></div>
                 </div></article></div>
     </main>
     <footer class="site-footer">
@@ -94,6 +98,8 @@
             <a class="brand" href="/muse-atlas/"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>Muse Atlas</span></a>
             <nav aria-label="Footer navigation">
                 <a href="/">Signalspan</a>
+                <a href="/muse-atlas/">Overview</a>
+                <a href="/muse-atlas/exercises/">Exercises</a>
                 <a href="/manual/">Manual</a>
                 <a href="/blog/">Blog</a>
             </nav>

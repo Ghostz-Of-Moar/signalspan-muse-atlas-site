@@ -1,23 +1,4 @@
-.identity-home {
-    --background: #10131a;
-    --panel: #1a1f29;
-    --text: #f0f3f8;
-    --muted: #c0cbdb;
-    --accent: #adccff;
-    --accent-hover: #d8e8ff;
-    --line: #3b495e;
-    --line-strong: #7284a0;
-    --panel-hover: #222938;
-    --matte: #0b0e13;
-    --ink: #0d1626;
-    background:
-        radial-gradient(58rem 30rem at 8% -9rem, color-mix(in oklab, var(--accent) 13%, transparent), transparent 72%)
-        no-repeat var(--background);
-    color: var(--text);
-    display: flex;
-    flex-direction: column;
-    min-block-size: 100vh;
-}
+.identity-home { display: flex; flex-direction: column; min-block-size: 100vh; }
 
 .identity-home .brand,
 .identity-home h1 {
@@ -75,42 +56,16 @@ These rules sit near the top of the file. Later page rules stay as they were.
 /* Panels share one corner and one shadow. */
 .identity-product, .identity-example, .writing-demo { border-radius: var(--radius); }
 .writing-demo { box-shadow: var(--shadow-plate); }
-.identity-product { transition: border-color var(--dur-base) ease-out, background-color var(--dur-base) ease-out; }
 .identity-product:hover, .identity-product:focus-within { border-color: var(--accent); background: var(--panel-hover); }
-@media (hover: hover) and (prefers-reduced-motion: no-preference) {
-    .identity-product {
-        transition: border-color var(--dur-base) ease-out, background-color var(--dur-base) ease-out,
-            box-shadow var(--dur-base) ease-out, translate var(--dur-base) var(--ease-enter);
-    }
-    .identity-product:hover { translate: 0 -4px; box-shadow: var(--shadow-plate); }
-}
 
 /* Choices in a writing demo: the chosen reading holds a warm fill. */
 .demo-choices label {
     position: relative;
     border-radius: var(--radius-small);
-    transition: border-color var(--dur-base) ease-out, background-color var(--dur-base) ease-out, color var(--dur-base) ease-out;
 }
 .demo-choices label:has(input:checked) { background: color-mix(in oklab, var(--accent) 13%, transparent); }
 
 /* The first demo on a page invites one try: the reading not yet chosen gives three clear rings, then rests. */
-@media (prefers-reduced-motion: no-preference) {
-    .identity-head .demo-ready:not(.demo-used) .demo-choices label:not(:has(input:checked))::after {
-        content: "";
-        position: absolute;
-        inset: -1px;
-        border: 2px solid var(--accent);
-        border-radius: inherit;
-        opacity: 0;
-        pointer-events: none;
-        animation: demo-invite 1400ms var(--ease-enter) 1700ms 3;
-    }
-}
-@keyframes demo-invite {
-    0% { opacity: 0; scale: 1; }
-    20% { opacity: 1; scale: 1; }
-    100% { opacity: 0; scale: 1.14 1.5; }
-}
 
 /* Links that sit side by side keep a clear gap. The sentence between them keeps a full row. */
 .rhyme-invite { display: flex; flex-wrap: wrap; column-gap: 1.5rem; }
@@ -409,31 +364,10 @@ These rules sit near the top of the file. Later page rules stay as they were.
 .demo-note { color: var(--muted); max-inline-size: 52ch; }
 .demo-variant { margin-block-start: 1rem; font-weight: 650; }
 .demo-ready .demo-variant { display: none; }
-@media (prefers-reduced-motion: no-preference) {
-    /* A new reading arrives line by line. The words that changed stay lit for a moment. */
-    .demo-used [data-result]:not([hidden]) blockquote p { animation: reading-in 420ms var(--ease-enter) backwards; }
-    .demo-used [data-result]:not([hidden]) blockquote p:nth-child(2) { animation-delay: 90ms; }
-    .demo-used [data-result]:not([hidden]) blockquote p:nth-child(3) { animation-delay: 180ms; }
-    .demo-used [data-result]:not([hidden]) blockquote p:nth-child(n + 4) { animation-delay: 270ms; }
-    .demo-used [data-result]:not([hidden]) .demo-note { animation: reading-in 420ms var(--ease-enter) 220ms backwards; }
-    .demo-used [data-result]:not([hidden]) blockquote em { animation: word-lit 1100ms ease-out 200ms backwards; }
-    .demo-choices label:active { transform: translateY(2px) scale(0.97); }
 
-    /* "Who gets the light?": the lines hold still and the two endings trade places. */
-    [data-demo="endings"].demo-used [data-result]:not([hidden]) blockquote p { animation: none; }
-    [data-demo="endings"].demo-used [data-result]:not([hidden]) blockquote p:first-child em {
-        animation: ending-rises 680ms var(--ease-move) backwards, word-lit 1400ms ease-out 400ms backwards;
-    }
-    [data-demo="endings"].demo-used [data-result]:not([hidden]) blockquote p:last-child em {
-        animation: ending-falls 680ms var(--ease-move) backwards, word-lit 1400ms ease-out 400ms backwards;
-    }
-}
 [data-demo="endings"] .demo-readings em { display: inline-block; }
 .demo-readings em { border-radius: 0.14em; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
-@keyframes reading-in { from { opacity: 0; transform: translateY(1rem); } }
-@keyframes word-lit { from { background-color: color-mix(in oklab, var(--accent) 42%, transparent); } }
-@keyframes ending-rises { from { opacity: 0.2; transform: translateY(1.28em); } }
-@keyframes ending-falls { from { opacity: 0.2; transform: translateY(-1.28em); } }
+
 @media (forced-colors: active) {
     .demo-choices label:has(input:checked), .demo-choices label:focus-within { outline: 2px solid Highlight; }
 }
@@ -696,30 +630,6 @@ These rules sit near the top of the file. Later page rules stay as they were.
     .identity-home .identity-head { padding-block: clamp(2.5rem, 5vw, 4rem); }
 }
 
-.product-introduction, .product-value, .product-lead, .mac-example { min-inline-size: 0; }
-.product-introduction, .product-value { display: grid; gap: clamp(1.5rem, 4vw, 4rem); align-items: start; }
-.product-lead .studio-credit { display: inline-block; color: var(--muted); font: 600 .95rem/1.5 var(--sans); text-underline-offset: .22em; }
-.product-lead h1 { margin-block-start: .35rem; }
-.product-lead .deck { margin-block: .9rem .55rem; }
-.product-lead .identity-detail { max-inline-size: 55ch; margin: 0; line-height: 1.55; }
-.actions.product-actions { margin-block: 1.2rem .85rem; }
-.product-actions a { max-inline-size: 100%; white-space: normal; }
-.platform-status { display: flex; align-items: baseline; flex-wrap: wrap; gap: .1em .65em; color: var(--muted); font: .94rem/1.5 var(--sans); margin-block: .65rem 0; }
-.platform-status strong { color: var(--text); }
-.mac-example { margin: 0; }
-.mac-example img { display: block; inline-size: 100%; block-size: auto; border-radius: .35rem; border: 1px solid var(--line-strong); }
-.mac-example a { display: block; cursor: zoom-in; }
-.mac-example figcaption { color: var(--muted); font-size: .98rem; line-height: 1.5; margin-block-start: .55rem; }
-.product-value { border-block-start: 1px solid var(--line); padding-block: clamp(2rem, 5vw, 4.5rem); }
-.product-reasons h2 { max-inline-size: 22ch; font: 500 clamp(1.75rem, 3.5vw, 3rem)/1.12 var(--serif); }
-.product-reasons h3 { font: 500 1.35rem/1.25 var(--serif); margin: 1.3rem 0 .35rem; }
-.product-reasons p { max-inline-size: 56ch; color: var(--muted); line-height: 1.6; }
-.product-reasons .actions, .identity-home .identity-head .actions { margin-block-start: 1rem; }
-.identity-home .identity-head .identity-detail { max-inline-size: 48ch; }
-@media (min-width: 58em) {
-    .product-introduction, .product-value { grid-template-columns: minmax(0,1fr) minmax(0,1fr); }
-}
-
 /* Song parts in the product overview and Verse Workshop. */
 .song-parts-directory,
 .song-parts-guide,
@@ -795,3 +705,414 @@ These rules sit near the top of the file. Later page rules stay as they were.
 .song-parts-ending { border-inline-start: 2px solid var(--accent); padding-inline-start: .9rem; }
 .song-parts-ending { margin-block: 2rem 0; }
 .workshop-rehearsal { padding-block-end: 1.75rem; }
+
+/* Almanac paper, ink, and pencil marks */
+:root {
+    color-scheme: dark light;
+    --page: #1a1524;
+    --panel: #231d30;
+    --ink: #efe8f3;
+    --muted: #b9aec6;
+    --rule: #4a3f5c;
+    --edge: #8f82a6;
+    --rhyme-a: #e0b866;
+    --rhyme-b: #86cbc6;
+    --rhyme-c: #e59aa8;
+    --focus: #ffd98a;
+    --held: #3a2f4a;
+    --accent: #d3c4ed;
+    --accent-hover: #efe8f3;
+    --background: var(--page);
+    --text: var(--ink);
+    --line: var(--rule);
+    --line-strong: var(--edge);
+    --panel-hover: var(--held);
+    --matte: #17121e;
+    --measure: 40rem;
+    --folio-margin: 8.5rem;
+    --folio-gap: clamp(1rem, 0.5rem + 2vw, 2.25rem);
+    --folio-pad: clamp(1rem, 0.5rem + 2vw, 2rem);
+}
+
+@media (prefers-color-scheme: light) {
+    :root {
+        --page: #f4f2f7;
+        --panel: #ebe7f0;
+        --ink: #211a2c;
+        --muted: #574c66;
+        --rule: #c9c1d4;
+        --edge: #6e6380;
+        --rhyme-a: #7a5508;
+        --rhyme-b: #17625d;
+        --rhyme-c: #9a3048;
+        --focus: #5b2bb5;
+        --held: #e1d8eb;
+        --accent: #563888;
+        --accent-hover: #392354;
+        --matte: #e4ddec;
+    }
+}
+
+/* Component roles keep their original dark colors and use the Almanac colors in light mode. */
+:root {
+    --tutorial-note: #d2c8b9;
+    --bowl-paper: #fff1da;
+    --bowl-ink: #e8e1d5;
+    --bowl-dim: #c4b9a9;
+    --bowl-gold: #edb979;
+    --bowl-mint: #a7d4bd;
+    --bowl-border: #5e5344;
+    --bowl-panel: #201e1a;
+    --bowl-reading: #18241f;
+    --bowl-field: #151714;
+    --bowl-field-edge: #887967;
+    --chain-original: #1a211d;
+    --chain-draft: #191a17;
+    --chain-disabled-ink: #b1a693;
+    --chain-disabled-panel: #423a32;
+    --chain-error: #ffcf9f;
+    --chain-primary-hover: #191612;
+    --chain-edit-mark: #e8b47f;
+    --verse-ink: #f4e5cf;
+    --verse-paper: #211d19;
+    --verse-quiet: #d2c6b8;
+    --verse-field: #191715;
+    --verse-button: #302922;
+    --verse-edge: #89786a;
+    --verse-focus: #f8cf87;
+    --verse-divider: #66574a;
+    --verse-first: #f3c98f;
+    --verse-second: #ace0cf;
+    --verse-selected-ink: #171512;
+    --verse-link-hover: #372e25;
+    --rhyme-second: #aed8c8;
+    --take-b: #acd3bc;
+    --answer-color: #99d9cf;
+}
+
+@media (prefers-color-scheme: light) {
+    :root {
+        --tutorial-note: var(--muted);
+        --bowl-paper: var(--ink);
+        --bowl-ink: var(--ink);
+        --bowl-dim: var(--muted);
+        --bowl-gold: var(--accent);
+        --bowl-mint: var(--rhyme-b);
+        --bowl-border: var(--rule);
+        --bowl-panel: var(--panel);
+        --bowl-reading: var(--panel);
+        --bowl-field: var(--page);
+        --bowl-field-edge: var(--edge);
+        --chain-original: var(--panel);
+        --chain-draft: var(--page);
+        --chain-disabled-ink: var(--muted);
+        --chain-disabled-panel: var(--held);
+        --chain-error: var(--rhyme-c);
+        --chain-primary-hover: var(--page);
+        --chain-edit-mark: var(--rhyme-a);
+        --verse-ink: var(--ink);
+        --verse-paper: var(--panel);
+        --verse-quiet: var(--muted);
+        --verse-field: var(--page);
+        --verse-button: var(--panel);
+        --verse-edge: var(--edge);
+        --verse-focus: var(--focus);
+        --verse-divider: var(--rule);
+        --verse-first: var(--rhyme-a);
+        --verse-second: var(--rhyme-b);
+        --verse-selected-ink: var(--page);
+        --verse-link-hover: var(--held);
+        --rhyme-second: var(--rhyme-b);
+        --take-b: var(--rhyme-b);
+        --answer-color: var(--rhyme-b);
+    }
+}
+
+.button.primary, .button.primary:hover { color: var(--page); }
+:focus-visible { outline: 2px solid var(--focus); outline-offset: 0.2rem; }
+a:hover { text-decoration-thickness: 0.12em; }
+
+.site-folio {
+    --folio-columns: [margin text] minmax(0, 1fr) [aside end];
+    display: grid;
+    grid-template-columns: var(--folio-columns);
+    gap: 0 var(--folio-gap);
+    inline-size: min(100%, 88rem);
+    margin-inline: auto;
+    padding-inline: var(--folio-pad);
+}
+.site-folio > * {
+    grid-column: text / end;
+    min-inline-size: 0;
+}
+.site-folio > .shell {
+    inline-size: 100%;
+    max-inline-size: none;
+}
+.site-folio :is(.prose, .method-lesson > p) {
+    max-inline-size: var(--measure);
+}
+.site-folio .method-lesson { border-block-start: 1px solid var(--rule); }
+
+.almanac-opening, .almanac-block, .almanac-guide-head {
+    border-block-end: 1px solid var(--rule);
+    padding-block: clamp(1.5rem, 0.8rem + 2.4vw, 3.25rem);
+}
+.almanac-opening h1, .almanac-guide-head h1 {
+    font-family: var(--serif);
+    font-size: clamp(2.4rem, 1.4rem + 3.6vw, 5.25rem);
+    max-inline-size: 20ch;
+    line-height: 1.1;
+    text-wrap: balance;
+}
+.almanac-opening h1 { margin-block: 0 0.9rem; }
+.almanac-opening .deck { margin-block: 0; }
+.almanac-opening > .almanac-sheet { margin-block: 1.15rem 0; }
+.almanac-opening .language-nav { margin-block-start: 1rem; }
+.almanac-block h2 { font-size: clamp(1.6rem, 1.2rem + 1.5vw, 2.6rem); }
+.almanac-block > :is(p, ul, ol), .almanac-guide-head > p {
+    max-inline-size: var(--measure);
+}
+.almanac-block > * + *, .almanac-opening > figure ~ p, .almanac-opening > p + p {
+    margin-block-start: 0.9rem;
+}
+.almanac-block :is(ol, ul) li + li { margin-block-start: 0.5rem; }
+
+.almanac-margin-note, .almanac-provenance {
+    color: var(--muted);
+    font-size: 0.875rem;
+}
+.almanac-dates {
+    display: grid;
+    gap: 0;
+    margin: 0;
+}
+.almanac-dates > div {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    border-block-start: 1px solid var(--rule);
+    padding-block: 0.85rem;
+}
+.almanac-dates dt { color: var(--muted); font-weight: 650; }
+.almanac-dates dd { margin: 0; max-inline-size: var(--measure); }
+
+.almanac-sheet {
+    max-inline-size: calc(var(--measure) + 3.75rem);
+    margin-inline: 0;
+    padding: clamp(0.85rem, 0.65rem + 1vw, 1.8rem);
+    border: 1px solid var(--rule);
+    border-radius: 0.2rem;
+    background: var(--panel);
+}
+.almanac-sheet figcaption { color: var(--text); }
+.almanac-verse {
+    list-style: none;
+    padding: 0;
+    margin: 0.75rem 0;
+    font: 1.1875rem / 1.55 var(--serif);
+}
+.almanac-verse li {
+    display: grid;
+    grid-template-columns: 1.65rem minmax(0, 1fr);
+    gap: 0.65rem;
+    align-items: baseline;
+}
+.almanac-verse .mark { font-style: italic; text-align: center; }
+.almanac-verse [data-r="A"] { color: var(--rhyme-a); }
+.almanac-verse [data-r="B"] { color: var(--rhyme-b); }
+.almanac-verse [data-r="C"] { color: var(--rhyme-c); }
+.almanac-verse .end {
+    text-decoration: underline;
+    text-decoration-thickness: 0.055em;
+    text-underline-offset: 0.19em;
+}
+.almanac-controls {
+    border: 0;
+    padding: 0;
+    margin: 0.65rem 0 0;
+    min-inline-size: 0;
+}
+.almanac-controls legend { margin-block-end: 0.45rem; font-weight: 650; }
+.almanac-control-row { display: flex; gap: 0.48rem; flex-wrap: wrap; }
+.almanac-controls button {
+    min-block-size: 2.75rem;
+    min-inline-size: 3.4rem;
+    border: 1px solid var(--edge);
+    border-radius: 0.2rem;
+    padding: 0.25rem 0.7rem;
+    background: var(--panel);
+    color: var(--text);
+    font: inherit;
+    cursor: pointer;
+}
+.almanac-controls button:not([aria-disabled="true"], [aria-pressed="true"]):hover { background: var(--held); }
+.almanac-controls button:not([aria-disabled="true"]):active { border-color: var(--focus); }
+.almanac-controls button[aria-pressed="true"] {
+    box-shadow: inset 0 -0.17rem currentColor;
+    color: var(--page);
+    background: var(--ink);
+}
+.almanac-controls button:is(:disabled, [aria-disabled="true"]) { color: var(--muted); cursor: default; }
+.almanac-verdict { margin: 0.65rem 0 0; }
+.almanac-verdict[data-refused] {
+    border-inline-start: 2px dashed var(--rhyme-c);
+    padding-inline-start: 0.65rem;
+}
+.almanac-sheet.is-refused .almanac-verse { border-inline-start: 1px dashed var(--rhyme-c); }
+.almanac-provenance { margin: 0.4rem 0 0; }
+.almanac-table {
+    max-inline-size: 100%;
+    overflow-x: auto;
+}
+.almanac-table table {
+    border-collapse: collapse;
+    text-align: start;
+    max-inline-size: var(--measure);
+}
+.almanac-table :is(th, td) {
+    border-block-end: 1px solid var(--rule);
+    padding: 0.65rem;
+    vertical-align: top;
+    text-align: start;
+}
+.almanac-reading {
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    font: 1.08rem / 1.55 var(--serif);
+    margin: 0;
+}
+.almanac-spelling { font-family: var(--serif); font-weight: 600; }
+.almanac-reading code { font-family: var(--mono); }
+.almanac-structure {
+    font-family: var(--sans);
+    border-inline-start: 1px solid var(--edge);
+    padding-inline-start: 0.8rem;
+}
+.almanac-steps { list-style: none; counter-reset: almanac-step; padding-inline-start: 0; }
+.almanac-steps > li { counter-increment: almanac-step; }
+.almanac-steps > li::before {
+    content: counter(almanac-step) ".";
+    margin-inline-end: 0.6rem;
+    color: var(--muted);
+    font-family: var(--serif);
+    font-style: italic;
+}
+.almanac-steps li :is(p, blockquote) { margin-block-end: 0.65rem; }
+.almanac-reading:not(.almanac-structure) { max-inline-size: var(--measure); }
+.almanac-exercises { display: grid; padding: 0; list-style: none; max-inline-size: var(--measure); }
+.almanac-exercises details {
+    padding-block: 0.65rem;
+    border-block-start: 1px solid var(--rule);
+}
+.almanac-exercises summary { min-block-size: 2.75rem; align-content: center; }
+.almanac-readings { display: grid; gap: 1rem; }
+.almanac-readings figure { margin: 0; padding: 0.8rem; background: var(--panel); }
+.almanac-readings figcaption { margin-block-end: 0.55rem; font-weight: 650; }
+.almanac-readings figure p:last-child { margin-block-end: 0; }
+.almanac-progress { display: none; }
+
+@media (min-width: 64em) {
+    .site-folio {
+        --folio-columns: [margin] var(--folio-margin) [text] minmax(0, var(--measure)) [aside] minmax(0, 1fr) [end];
+    }
+    .site-folio > :where(.almanac-guide-head, .almanac-block, .almanac-opening) { position: relative; }
+    .site-folio > * > .almanac-margin-note {
+        position: absolute;
+        inset-inline-end: calc(100% + var(--folio-gap));
+        inline-size: var(--folio-margin);
+        margin-block: 0.5rem 0;
+        padding-inline-end: 0.6rem;
+    }
+    .almanac-dates > div {
+        grid-template-columns: var(--folio-margin) minmax(0, 1fr);
+        gap: var(--folio-gap);
+        margin-inline-start: calc(0px - var(--folio-margin) - var(--folio-gap));
+    }
+    .almanac-steps > li { position: relative; }
+    .almanac-steps > li::before {
+        position: absolute;
+        inset-inline-end: calc(100% + var(--folio-gap));
+    }
+    .almanac-readings { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (min-width: 75em) {
+    .almanac-return-grid { display: grid; grid-template-columns: minmax(0, var(--measure)) minmax(0, 1fr); gap: var(--folio-gap); align-items: start; }
+}
+@media (forced-colors: active) {
+    .almanac-verse [data-r] { color: CanvasText; }
+    .almanac-controls button[aria-pressed="true"] { border: 2px solid Highlight; color: ButtonText; }
+    .almanac-verdict[data-refused], .almanac-sheet.is-refused .almanac-verse { border-color: CanvasText; }
+    :focus-visible { outline-color: Highlight; }
+}
+
+/* M6 and M12: colour feedback also applies with reduced motion. */
+.site-folio :is(button, .button, .almanac-shelf tbody tr) {
+    transition: background-color var(--dur-fast) var(--ease-enter),
+        border-color var(--dur-fast) var(--ease-enter), color var(--dur-fast) var(--ease-enter);
+}
+.almanac-shelf tbody tr:hover { background: var(--panel); }
+
+@keyframes almanac-fade-in { from { opacity: 0; } }
+@keyframes almanac-note-in { from { opacity: 0; translate: 0 0.25rem; } }
+@keyframes almanac-return-in { from { opacity: 0; translate: 0 -0.25rem; } }
+@keyframes almanac-pencil { from { opacity: 0; scale: 1 0; } }
+@keyframes almanac-read { to { scale: 1 1; } }
+
+@media (prefers-reduced-motion: no-preference) {
+    /* M3 and M5 */
+    .almanac-verdict[data-refused] { animation: almanac-note-in var(--dur-base) var(--ease-enter); }
+    .almanac-verse .is-new { animation: almanac-return-in var(--dur-base) var(--ease-enter); }
+
+    /* M9: the header keeps its place. Do not capture or fade the page text. */
+    @view-transition { navigation: auto; }
+    :root { view-transition-name: none; }
+    .site-header { view-transition-name: site-head; }
+    ::view-transition-group(site-head), ::view-transition-old(site-head), ::view-transition-new(site-head) {
+        animation: none;
+    }
+    ::view-transition-old(site-head) { opacity: 0; }
+
+    /* M10: animate a decorative rule. The verse and letters stay visible. */
+    .almanac-sheet[data-intro] { position: relative; }
+    .almanac-sheet[data-intro]::before {
+        content: "";
+        position: absolute;
+        inset-block: 0.7rem;
+        inset-inline-start: 0;
+        inline-size: 1px;
+        background: var(--accent);
+        transform-origin: top;
+        animation: almanac-pencil var(--dur-base) var(--ease-enter) both;
+    }
+
+    /* M11 */
+    @supports ((animation-timeline: scroll()) and (animation-range: entry)) {
+        .almanac-progress {
+            display: block;
+            position: absolute;
+            inset: auto 0 0;
+            block-size: 2px;
+            background: var(--accent);
+            pointer-events: none;
+            scale: 0 1;
+            transform-origin: left center;
+            animation: almanac-read linear both;
+            animation-timeline: scroll(root block);
+        }
+    }
+}
+@media (prefers-reduced-motion: reduce) {
+    .almanac-verdict[data-refused], .almanac-verse .is-new {
+        animation: almanac-fade-in var(--dur-fast) linear;
+    }
+}
+
+.site-folio > .translation-note { margin-block: 1rem 2rem; }
+
+.almanac-reply { margin-inline-start: 2em; }
+
+.almanac-scene-index {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+    gap: .75rem 1.5rem;
+}

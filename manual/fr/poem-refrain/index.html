@@ -2,10 +2,12 @@
 <html lang="fr">
 <head>
     <meta charset="utf-8">
-    <meta name="color-scheme" content="dark">
+    <meta name="color-scheme" content="dark light">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="text-scale" content="scale">
-    <meta name="theme-color" content="#14120f">
+    <meta name="theme-color" content="#1a1524" media="(prefers-color-scheme: dark)">
+    <meta name="theme-color" content="#f4f2f7" media="(prefers-color-scheme: light)">
+    <link rel="expect" href="#page-title" blocking="render" media="(prefers-reduced-motion: no-preference)">
     <title>Écris un refrain qui change de sens · Muse Atlas</title>
     <meta name="description" content="Répète un vers au début et à la fin d’un court poème. Change une image entre les deux et relis le vers répété.">
     <link rel="canonical" href="https://signalspan.app/manual/fr/poem-refrain/">
@@ -22,7 +24,7 @@
     <link rel="alternate" hreflang="x-default" href="https://signalspan.app/manual/poem-refrain/">
     <link rel="icon" type="image/png" href="/assets/favicon.png">
     <link rel="stylesheet" href="/styles.css">
-
+    <link rel="stylesheet" href="/identity.css">
     <link rel="stylesheet" href="/handbook.css">
 </head>
 <body>
@@ -30,11 +32,12 @@
     <header class="site-header">
         <div class="shell header-inner">
             <a class="brand" href="/muse-atlas/fr/"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>Muse Atlas</span></a>
-            <nav class="product-navigation" aria-label="Navigation principale"><a class="nav-link" href="/muse-atlas/fr/">Présentation</a><a class="nav-link" href="/muse-atlas/fr/exercises/">Exercices</a><a class="nav-link is-active" href="/manual/fr/" aria-current="location">Manuel</a><a class="nav-link" href="/blog/" hreflang="en">Blog (en anglais)</a></nav>
+            <nav aria-label="Navigation principale"><a class="nav-link" href="/muse-atlas/fr/">Présentation</a><a class="nav-link" href="/muse-atlas/fr/exercises/">Exercices</a><a class="nav-link is-active" href="/manual/fr/">Mode d’emploi</a><a class="nav-link" href="/blog/" hreflang="en">Blog (en anglais)</a></nav>
         </div>
+
     </header>
-    <div class="product-context"><div class="shell"><strong>Manuel</strong><span>Lis ce chapitre avec Muse Atlas ouvert sur ton Mac pour découvrir les commandes et suivre les étapes sur un brouillon.</span></div></div>
-    <main>
+    <main class="site-folio">
+
 
         <div class="shell article-shell manual-article">
             <div class="manual-toolbar">
@@ -45,9 +48,9 @@
                 <header class="article-head">
                     <h1 id="page-title" tabindex="-1">Écris un refrain qui change de sens</h1>
                     <p class="deck">Un refrain est un vers qui revient. Dans cet exercice, les mots restent les mêmes et la scène qui les entoure change.</p>
-                    <p class="manual-scope"><a href="/manual/fr/first-draft/">Écris et enregistre ton premier brouillon <span aria-hidden="true">↗</span></a></p>
+                    <p class="manual-scope"><a href="/manual/fr/first-draft/">Écris et enregistre ton premier brouillon</a></p>
                     <p class="manual-scope">Les captures montrent l’interface en anglais de la version de prévisualisation du 3 décembre 2026.</p>
-                    <p class="translation-note">Traduction provisoire, en attente d’une relecture humaine.</p>
+                    <p class="translation-note">Traduction provisoire, en attente d’une relecture humaine. (version préliminaire)</p>
                 </header>
                 <div class="article-layout">
                     <nav class="toc" aria-label="Sur cette page">
@@ -63,7 +66,7 @@
              alt="Quatre vers dans la feuille d’écriture. Le premier et le quatrième disent en anglais « Laisse la lumière du couloir allumée. »" loading="lazy" decoding="async">
         <figcaption>
             Le refrain ouvre et ferme la strophe. Aperçu de l’application en anglais du 3 décembre 2026.
-            <a href="/assets/manual/almanac-poem-refrain.png">Ouvrir la capture en taille réelle <span aria-hidden="true">↗</span></a>
+            <a href="/assets/manual/almanac-poem-refrain.png">Ouvrir la capture en taille réelle<span class="sr-only"> · Quatre vers dans la feuille d’écriture. Le premier et le quatrième disent en anglais « Laisse la lumière du couloir allumée. »</span></a>
         </figcaption>
     </figure>
             <p class="step-purpose"><strong>Pourquoi c’est utile.</strong> Lis le premier vers comme une consigne ordinaire et écoute ce que les bottes et le bus révèlent de la personne qui parle.</p>
@@ -73,10 +76,11 @@
             <ol><li>Lis les quatre vers à voix haute. Dans le premier, la lumière peut accueillir quelqu’un. Dans le dernier, elle peut marquer le temps que quelqu’un passe à attendre.</li><li>Remplace uniquement le troisième vers par « Le dernier bus passe sans s’arrêter. » Relis la strophe. Que demande le dernier vers à présent ?</li><li>Choisis <strong lang="en">Save</strong> et attends la confirmation de l’enregistrement.</li></ol>
             <figure class="manual-shot" style="--shot-width: 1032px">
         <img src="/assets/identity/refrain-last-bus.png" width="1032" height="414" alt="La troisième ligne dit « The last bus passes without stopping. ». La première et la dernière reprennent « Leave the hall light on. »." loading="lazy" decoding="async">
-        <figcaption>Relis le dernier vers après le passage du bus. Sur quel mot appuierais-tu cette fois ? <a href="/assets/identity/refrain-last-bus.png">Ouvrir la capture en taille réelle <span aria-hidden="true">↗</span></a></figcaption></figure>
+        <figcaption>Relis le dernier vers après le passage du bus. Sur quel mot appuierais-tu cette fois ? <a href="/assets/identity/refrain-last-bus.png">Ouvrir la capture en taille réelle<span class="sr-only"> · La troisième ligne dit « The last bus passes without stopping. ». La première et la dernière reprennent « Leave the hall light on. ».</span></a></figcaption></figure>
             <p class="step-result">Tu as enregistré un poème de quatre vers. Le vers répété prend un nouveau sens grâce aux deux vers qui séparent ses deux apparitions.</p><p class="step-purpose"><strong>Pourquoi c’est utile.</strong> Au dernier vers, décide qui veille encore et pour qui la lumière reste allumée.</p>
         </section>
-                        <ul class="guide-adjacent"><li><a href="/manual/fr/export-a-song/"><span>Guide précédent</span>Exporte une chanson <span aria-hidden="true">↗</span></a></li><li><a href="/manual/fr/collect-words/"><span>Guide suivant</span>Essaie trois verbes et garde un vers <span aria-hidden="true">↗</span></a></li></ul>
+
+                        <ul class="guide-adjacent"><li><a href="/manual/fr/export-a-song/"><span>Guide précédent:</span>Exporte une chanson</a></li><li><a href="/manual/fr/collect-words/"><span>Guide suivant:</span>Essaie trois verbes et garde un vers</a></li></ul>
                     </div>
                 </div>
             </article>
@@ -87,6 +91,8 @@
             <a class="brand" href="/muse-atlas/fr/"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>Muse Atlas</span></a>
             <nav aria-label="Navigation de pied de page">
                 <a href="/fr/">Signalspan</a>
+                <a href="/muse-atlas/fr/">Présentation</a>
+                <a href="/muse-atlas/fr/exercises/">Exercices</a>
                 <a href="/manual/fr/">Mode d’emploi</a>
                 <a href="/blog/" hreflang="en">Blog (en anglais)</a>
             </nav>

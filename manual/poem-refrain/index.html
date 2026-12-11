@@ -2,10 +2,12 @@
 <html lang="en">
 <head>
     <meta charset="utf-8">
-    <meta name="color-scheme" content="dark">
+    <meta name="color-scheme" content="dark light">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="text-scale" content="scale">
-    <meta name="theme-color" content="#14120f">
+    <meta name="theme-color" content="#1a1524" media="(prefers-color-scheme: dark)">
+    <meta name="theme-color" content="#f4f2f7" media="(prefers-color-scheme: light)">
+    <link rel="expect" href="#page-title" blocking="render" media="(prefers-reduced-motion: no-preference)">
     <title>Write a refrain that changes meaning · Muse Atlas</title>
     <meta name="description" content="Repeat one line at the start and end of a short poem. Change an image in between and read what the repeated line means now.">
     <link rel="canonical" href="https://signalspan.app/manual/poem-refrain/">
@@ -22,7 +24,7 @@
     <link rel="alternate" hreflang="x-default" href="https://signalspan.app/manual/poem-refrain/">
     <link rel="icon" type="image/png" href="/assets/favicon.png">
     <link rel="stylesheet" href="/styles.css">
-
+    <link rel="stylesheet" href="/identity.css">
     <link rel="stylesheet" href="/handbook.css">
 </head>
 <body>
@@ -30,11 +32,12 @@
     <header class="site-header">
         <div class="shell header-inner">
             <a class="brand" href="/muse-atlas/"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>Muse Atlas</span></a>
-            <nav class="product-navigation" aria-label="Main navigation"><a class="nav-link" href="/muse-atlas/">Overview</a><a class="nav-link" href="/muse-atlas/exercises/">Exercises</a><a class="nav-link is-active" href="/manual/" aria-current="location">Manual</a><a class="nav-link" href="/blog/">Blog</a></nav>
+            <nav aria-label="Main navigation"><a class="nav-link" href="/muse-atlas/">Overview</a><a class="nav-link" href="/muse-atlas/exercises/">Exercises</a><a class="nav-link is-active" href="/manual/">Manual</a><a class="nav-link" href="/blog/">Blog</a></nav>
         </div>
+
     </header>
-    <div class="product-context"><div class="shell"><strong>Manual</strong><span>Use this chapter alongside Muse Atlas on your Mac to learn the controls and try the steps on a draft.</span></div></div>
-    <main>
+    <main class="site-folio">
+
 
         <div class="shell article-shell manual-article">
             <div class="manual-toolbar">
@@ -45,8 +48,8 @@
                 <header class="article-head">
                     <h1 id="page-title" tabindex="-1">Write a refrain that changes meaning</h1>
                     <p class="deck">A refrain is a line that returns. In this exercise, the words stay the same while the scene around them changes.</p>
-                    <p class="manual-scope"><a href="/manual/first-draft/">Write and save your first draft <span aria-hidden="true">↗</span></a></p>
-                    <p class="manual-scope">The screenshots show the English interface in the December 3, 2026 preview build.</p>
+                    <p class="manual-scope"><a href="/manual/first-draft/">Write and save your first draft</a></p>
+                    <p class="manual-scope">The screenshots show the Mac app in English.</p>
 
                 </header>
                 <div class="article-layout">
@@ -62,8 +65,8 @@
         <img src="/assets/manual/almanac-poem-refrain.png" width="670" height="298"
              alt="Four lines in the Sheet. Lines one and four both read “Leave the hall light on.”" loading="lazy" decoding="async">
         <figcaption>
-            The refrain begins and ends the stanza. English app preview from 3 December 2026.
-            <a href="/assets/manual/almanac-poem-refrain.png">Open full-size screenshot <span aria-hidden="true">↗</span></a>
+            The refrain begins and ends the stanza.
+            <a href="/assets/manual/almanac-poem-refrain.png">Open full-size screenshot<span class="sr-only"> · Four lines in the Sheet. Lines one and four both read “Leave the hall light on.”</span></a>
         </figcaption>
     </figure>
             <p class="step-purpose"><strong>Why it helps.</strong> Read the first line as an everyday instruction and listen for what the boots and bus suggest about the person who says it.</p>
@@ -73,10 +76,11 @@
             <ol><li>Read the four lines aloud. On the first line, the light can welcome someone home. On the last line, it can mark how long someone has waited.</li><li>Change only the third line to “The last bus passes without stopping.” Read the stanza again. What does the last line ask for now?</li><li>Choose <strong>Save</strong> and wait for the saved confirmation.</li></ol>
             <figure class="manual-shot" style="--shot-width: 1032px">
         <img src="/assets/identity/refrain-last-bus.png" width="1032" height="414" alt="The third line reads “The last bus passes without stopping.” The first and last lines both read “Leave the hall light on.”" loading="lazy" decoding="async">
-        <figcaption>Read the last line again after the bus passes. Which word would you stress this time? <a href="/assets/identity/refrain-last-bus.png">Open full-size screenshot <span aria-hidden="true">↗</span></a></figcaption></figure>
+        <figcaption>Read the last line again after the bus passes. Which word would you stress this time? <a href="/assets/identity/refrain-last-bus.png">Open full-size screenshot<span class="sr-only"> · The third line reads “The last bus passes without stopping.” The first and last lines both read “Leave the hall light on.”</span></a></figcaption></figure>
             <p class="step-result">You have a saved four-line poem. Its repeated line gathers meaning from the two lines between its first and last appearance.</p><p class="step-purpose"><strong>Why it helps.</strong> On the last line, decide who is still awake and who the light is for.</p>
         </section>
-                        <ul class="guide-adjacent"><li><a href="/manual/export-a-song/"><span>Previous guide</span>Export a song <span aria-hidden="true">↗</span></a></li><li><a href="/manual/collect-words/"><span>Next guide</span>Try three verbs and keep one line <span aria-hidden="true">↗</span></a></li></ul>
+
+                        <ul class="guide-adjacent"><li><a href="/manual/export-a-song/"><span>Previous guide:</span>Export a song</a></li><li><a href="/manual/collect-words/"><span>Next guide:</span>Try three verbs and keep one line</a></li></ul>
                     </div>
                 </div>
             </article>
@@ -87,6 +91,8 @@
             <a class="brand" href="/muse-atlas/"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>Muse Atlas</span></a>
             <nav aria-label="Footer navigation">
                 <a href="/">Signalspan</a>
+                <a href="/muse-atlas/">Overview</a>
+                <a href="/muse-atlas/exercises/">Exercises</a>
                 <a href="/manual/">Manual</a>
                 <a href="/blog/">Blog</a>
             </nav>

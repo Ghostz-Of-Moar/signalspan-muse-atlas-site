@@ -2,10 +2,12 @@
 <html lang="en">
 <head>
     <meta charset="utf-8">
-    <meta name="color-scheme" content="dark">
+    <meta name="color-scheme" content="dark light">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="text-scale" content="scale">
-    <meta name="theme-color" content="#14120f">
+    <meta name="theme-color" content="#1a1524" media="(prefers-color-scheme: dark)">
+    <meta name="theme-color" content="#f4f2f7" media="(prefers-color-scheme: light)">
+    <link rel="expect" href="#page-title" blocking="render" media="(prefers-reduced-motion: no-preference)">
     <title>Writing Room · Muse Atlas</title>
     <meta name="description" content="Try three Muse Atlas writing decisions. Echo a word in a poem, leave a rest in a lyric, and let a verse change languages halfway through.">
     <link rel="canonical" href="https://signalspan.app/muse-atlas/writing-room/">
@@ -23,6 +25,7 @@
     <link rel="icon" type="image/png" href="/assets/favicon.png">
     <link rel="stylesheet" href="/styles.css">
     <link rel="stylesheet" href="/identity.css">
+    <script src="/site.js" defer></script>
     <link rel="stylesheet" href="/photography.css">
     <script src="/writing-examples.js" defer></script>
 </head>
@@ -31,18 +34,19 @@
     <header class="site-header">
         <div class="shell header-inner">
             <a class="brand" href="/muse-atlas/"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>Muse Atlas</span></a>
-            <nav class="product-navigation" aria-label="Main navigation"><a class="nav-link" href="/muse-atlas/">Overview</a><a class="nav-link is-active" href="/muse-atlas/exercises/" aria-current="location">Exercises</a><a class="nav-link" href="/manual/">Manual</a><a class="nav-link" href="/blog/">Blog</a></nav>
+            <nav aria-label="Main navigation"><a class="nav-link is-active" href="/muse-atlas/">Overview</a><a class="nav-link" href="/muse-atlas/exercises/">Exercises</a><a class="nav-link" href="/manual/">Manual</a><a class="nav-link" href="/blog/">Blog</a></nav>
         </div>
+
     </header>
-    <div class="product-context"><div class="shell"><strong>Exercises</strong><span>Try an echo, leave a pause or change languages mid-line in a browser writing exercise.</span></div></div>
-    <main>
+    <main class="site-folio">
+
 
         <section class="shell index-head identity-head room-head" aria-labelledby="page-title">
             <nav class="language-nav" aria-label="Page language"><ul><li><a href="/muse-atlas/writing-room/" lang="en" hreflang="en" aria-current="page">English</a></li><li><a href="/muse-atlas/es/writing-room/" lang="es" hreflang="es">Español</a></li><li><a href="/muse-atlas/fr/writing-room/" lang="fr" hreflang="fr">Français</a></li></ul></nav>
             <h1 id="page-title" tabindex="-1">Writing Room</h1>
             <p class="deck">A speaker folds a letter. A singer has one word left to land. Someone at the pier is waiting for an answer. Try two readings of each scene, taken from the Muse Atlas Mac preview. Which one would you keep?</p>
-            <nav class="room-jumps" aria-label="Writing exercises"><a href="#echo">The echo</a><a href="#breath">The pause</a><a href="#relay">The reply</a></nav>
-            <a class="section-link session-shortcut" href="#writer-sessions">Four writing sessions</a>
+            <nav class="room-jumps" aria-label="Writing exercises"><a href="#echo">The echo</a><a href="#breath">The pause</a><a href="#relay">The reply</a><a href="#writer-exercises">At the writers’ desks</a></nav>
+            <a class="section-link session-shortcut" href="#writer-sessions">Writing sessions</a>
         </section>
 
         <section class="shell room-exercise" id="echo" aria-labelledby="echo-heading">
@@ -73,7 +77,7 @@
         <p class="craft-purpose">Say the tail twice and decide whether the speaker has more to say or just can’t let go.</p><ol><li>Open your draft in <span lang="en">Write</span>. Choose <span lang="en">Word treatments</span>, then <span lang="en">More treatment tools</span>. Open <span lang="en">Repeat the tail · Echo</span>.</li><li>Select the line you want to echo. Start with <span lang="en">Tail returns</span> at 1, as in the screenshot. Read the original words and the result side by side.</li><li>Set <span lang="en">Tail returns</span> to 2 and read the result aloud. Decide how much of the line you want to hear again.</li></ol><div class="app-walk-figures"><figure class="manual-shot" style="--shot-width:968px">
         <img src="/assets/identity/echo-workbench.png" width="968" height="519" alt="The Echo inspector targets “I fold the final letter” with one tail return. The three original lines and four-line result appear side by side." loading="lazy" decoding="async">
         <figcaption>Mac preview · In the Low Tide Letter exercise, Echo brings back “letter.” The plus sign shows where it entered the draft.
-        <a href="/assets/identity/echo-workbench.png">Open full-size screenshot</a></figcaption></figure></div></div></div>
+        <a href="/assets/identity/echo-workbench.png">Open full-size screenshot<span class="sr-only"> · The Echo inspector targets “I fold the final letter” with one tail return. The three original lines and four-line result appear side by side.</span></a></figcaption></figure></div></div></div>
         </section>
         <section class="shell room-exercise" id="breath" aria-labelledby="breath-heading">
             <div class="room-prompt">
@@ -92,23 +96,23 @@
         <div class="demo-readings"><div data-result>
             <p class="demo-variant">Fill the gap</p>
             <blockquote lang="en"><p>leave <em>brass</em> key</p></blockquote><div class="word-timing" aria-hidden="true"><span data-start="0" data-duration="24" style="grid-column: 1 / span 24">leave</span><span data-start="24" data-duration="48" style="grid-column: 25 / span 48">brass</span><span data-start="72" data-duration="24" style="grid-column: 73 / span 24">key</span></div>
-            <p class="demo-note">At 24 ticks per beat, “brass” fills all 48 ticks between the end of “leave” and the start of “key.” There is no rest.</p>
+            <p class="demo-note">Said at full length, “brass” fills both beats between “leave” and “key”. There is no room for a breath.</p>
         </div><div data-result>
             <p class="demo-variant">Leave a rest</p>
             <blockquote lang="en"><p>leave <em>brass</em> key</p></blockquote><div class="word-timing" aria-hidden="true"><span data-start="0" data-duration="24" style="grid-column: 1 / span 24">leave</span><span data-start="24" data-duration="25" style="grid-column: 25 / span 25">brass</span><span data-start="72" data-duration="24" style="grid-column: 73 / span 24">key</span></div>
-            <p class="demo-note">“Brass” lasts 25 ticks, just over one beat. That leaves 23 ticks of silence. “Key” still starts at tick 72.</p>
+            <p class="demo-note">“Brass” lasts just over one beat. There is just under a beat of silence before “key”, which starts in the same place.</p>
         </div></div>
     </section><div class="app-walk" data-walk="room-breath">
         <strong class="app-walk-title">In Muse Atlas</strong>
         <p class="craft-purpose">Leave a little space before “key” and see if the speaker sounds reluctant to hand it over.</p><ol><li>In the Spare Key exercise, open the verse in Write. In Word treatments, open Fit revised words to timing.</li><li>Use “leave brass key” as the revised line and “leave key” as the timed source. Set Fill available interval to 100%, then try 50%. Read the passage with a pause before “key.”</li><li>The first capture shows the interval setting. To place each piece by hand, use the Piece timing and delivery controls pictured with the heater line from the manual.</li></ol><div class="app-walk-figures"><figure class="manual-shot" style="--shot-width:405px">
         <img src="/assets/identity/timing-refit-controls.png" width="405" height="709" alt="The controls set the written timing in the Timing refit exercise." loading="lazy" decoding="async">
         <figcaption>Mac preview · The controls set the written timing in the Timing refit exercise.
-        <a href="/assets/identity/timing-refit-controls.png">Open full-size screenshot</a></figcaption></figure><figure class="manual-shot" style="--shot-width: 1440px">
+        <a href="/assets/identity/timing-refit-controls.png">Open full-size screenshot<span class="sr-only"> · The controls set the written timing in the Timing refit exercise.</span></a></figcaption></figure><figure class="manual-shot" style="--shot-width: 1440px">
         <img src="/assets/manual/phrase-a-line.png" width="1440" height="900"
              alt="The Phrasing workspace shows a timing grid for the selected line." loading="lazy" decoding="async">
         <figcaption>
             Use the Phrasing grid to compare where the words start and how long they last.
-            <a href="/assets/manual/phrase-a-line.png">Open full-size screenshot <span aria-hidden="true">↗</span></a>
+            <a href="/assets/manual/phrase-a-line.png">Open full-size screenshot<span class="sr-only"> · The Phrasing workspace shows a timing grid for the selected line.</span></a>
         </figcaption>
     </figure></div></div></div>
         </section>
@@ -140,13 +144,13 @@
         <p class="craft-purpose">Let each language have the last word once and decide which reply you want to leave hanging.</p><ol><li>Write an arrival and a reply in each language. In <span lang="en">Write</span>, open the section’s <span lang="en">Word treatments</span>, then <span lang="en">More treatment tools</span>. Open <span lang="en">Alternate aligned languages</span>.</li><li>Choose both source lines. Under <span lang="en">Matching phrases in two languages</span>, give both arrivals the same slot. Give the replies a slot of their own.</li><li>Check which languages supply the first and last phrases. Compare the order that starts with Source A with the order that starts with Source B. Read both aloud.</li></ol><div class="app-walk-figures"><figure class="manual-shot" style="--shot-width:408px">
         <img src="/assets/identity/relay-controls.png" width="408" height="348" alt="The route assigns the arrival to Source B in the Lantern Language exercise." loading="lazy" decoding="async">
         <figcaption>Mac preview · The route assigns the arrival to Source B in the Lantern Language exercise.
-        <a href="/assets/identity/relay-controls.png">Open full-size screenshot</a></figcaption></figure><figure class="manual-shot" style="--shot-width:1137px">
+        <a href="/assets/identity/relay-controls.png">Open full-size screenshot<span class="sr-only"> · The route assigns the arrival to Source B in the Lantern Language exercise.</span></a></figcaption></figure><figure class="manual-shot" style="--shot-width:1137px">
         <img src="/assets/identity/bilingual-relay.png" width="1137" height="531" alt="The Lantern Language treatment links phrases in two languages and sets the route between them." loading="lazy" decoding="async">
         <figcaption>Mac preview · The Lantern Language treatment links phrases in two languages and sets the route between them.
-        <a href="/assets/identity/bilingual-relay.png">Open full-size screenshot</a></figcaption></figure></div></div></div>
+        <a href="/assets/identity/bilingual-relay.png">Open full-size screenshot<span class="sr-only"> · The Lantern Language treatment links phrases in two languages and sets the route between them.</span></a></figcaption></figure></div></div></div>
         </section>
         <section id="writer-sessions" class="shell session-set" aria-labelledby="writer-sessions-title">
-        <h2 id="writer-sessions-title">Four writing sessions</h2><article class="writer-session" id="duet-session" data-session="duet" aria-labelledby="duet-session-title">
+        <h2 id="writer-sessions-title">Writing sessions</h2><article class="writer-session" id="duet-session" data-session="duet" aria-labelledby="duet-session-title">
             <div class="session-scene"><h3 id="duet-session-title">Picking up the last box marked KITCHEN</h3>
                 <p>Give the questions to the one who rang the bell. Give the answers to the one who wrapped the plates.</p><blockquote><p>Did you keep the hall light on?</p><p>Until the bulb went dark.</p><p>Did you leave a place for me?</p><p>Until the soup went cold.</p></blockquote></div>
             <div class="session-move"><p>In Writing steps, set Join to Alternate. That first answer gives the visitor the nerve to ask again. Choose First one, then the other. Now the visitor risks both questions before either reply comes. Those two answers land like items on a bill.</p>
@@ -157,10 +161,10 @@
         <p class="craft-purpose">Let the second singer answer right away once, then hear what changes when you make them wait.</p><ol><li>Put the two questions and the two answers in one section of <span lang="en">Write</span>. In <span lang="en">Arrange</span>, open <span lang="en">Writing steps</span> and choose <span lang="en">Call and answer</span>.</li><li>Choose that section. Assign the questions to <span lang="en">Call</span> and the replies to <span lang="en">Answer</span>. Start the flow.</li><li>Open the settings for <span lang="en">Join</span>. Set <span lang="en">Join order</span> to <span lang="en">Alternate</span> and choose <span lang="en">Update settings</span>. Choose <span lang="en">Cook output</span> to read the result.</li><li>Repeat with <span lang="en">First one, then the other</span>. Read both orders as a dialogue before you keep one.</li></ol><div class="app-walk-figures"><figure class="manual-shot" style="--shot-width:780px">
         <img src="/assets/identity/flow-alternating-detail.png" width="780" height="548" alt="The kitchen dialogue alternates the two voices. Read the four lines from top to bottom." loading="lazy" decoding="async">
         <figcaption>Mac preview · The kitchen dialogue alternates the two voices. Read the four lines from top to bottom.
-        <a href="/assets/identity/flow-alternating-detail.png">Open full-size screenshot</a></figcaption></figure><figure class="manual-shot" style="--shot-width:780px">
+        <a href="/assets/identity/flow-alternating-detail.png">Open full-size screenshot<span class="sr-only"> · The kitchen dialogue alternates the two voices. Read the four lines from top to bottom.</span></a></figcaption></figure><figure class="manual-shot" style="--shot-width:780px">
         <img src="/assets/identity/flow-grouped-detail.png" width="780" height="548" alt="Both calls now come before the two answers. The words of each voice stay the same." loading="lazy" decoding="async">
         <figcaption>Mac preview · Both calls now come before the two answers. The words of each voice stay the same.
-        <a href="/assets/identity/flow-grouped-detail.png">Open full-size screenshot</a></figcaption></figure></div></div>
+        <a href="/assets/identity/flow-grouped-detail.png">Open full-size screenshot<span class="sr-only"> · Both calls now come before the two answers. The words of each voice stay the same.</span></a></figcaption></figure></div></div>
             </div></article><article class="writer-session" id="crowd-session" data-session="crowd" aria-labelledby="crowd-session-title">
             <div class="session-scene"><h3 id="crowd-session-title">The night shift loses its bus</h3>
                 <p>At the bus shelter outside St. Anne’s, a photo shows the mayor with a pair of scissors. Tonight she faces a row of nurses in scrubs.</p><blockquote><p>Mayor — Who cut the ribbon on the midnight run?</p><p>Nurses — You did, June.</p><p>Mayor, revised — Who cut the midnight run?</p><p>Nurses — You did, June.</p></blockquote></div>
@@ -172,44 +176,678 @@
         <p class="craft-purpose">Keep “June” clear enough that someone joining the nurses for the first time knows who they mean.</p><ol><li>In the <span lang="en">Call and response (chant)</span> workshop, start with the <span lang="en">Work song</span> template. Put the call in the call section and the fixed answer in the response section.</li><li>In the <span lang="en">Sheet</span>, select the English answer line. Open <span lang="en">More line actions</span> and choose <span lang="en">Make a chant from this</span>.</li><li>Set <span lang="en">Words kept whole</span> to 2. Read <span lang="en">Sung spelling</span> aloud, then add <span lang="en">Echo</span> and read again.</li><li>Use the Keep button for your section to add the written cue. The screenshot shows <span lang="en">Keep in Chorus</span>, two whole words and the echo of “June.”</li></ol><div class="app-walk-figures"><figure class="manual-shot" style="--shot-width:1152px">
         <img src="/assets/identity/june-chant.png" width="1152" height="1592" alt="With two whole words and Echo, “June” comes back on a line of its own. Keep in Chorus saves the cue." loading="lazy" decoding="async">
         <figcaption>Mac preview · With two whole words and Echo, “June” comes back on a line of its own. Keep in Chorus saves the cue.
-        <a href="/assets/identity/june-chant.png">Open full-size screenshot</a></figcaption></figure></div></div>
-            </div></article><article class="writer-session" id="source-session" data-session="source" aria-labelledby="source-session-title">
-            <div class="session-scene"><h3 id="source-session-title">The Pike Gets Longer</h3>
-                <p>In Sayings, search for “grief” and open “Don&#x27;t explain my grief to me.” The entry draws on the Book of Job. Choose “Start from this idea.” Your section’s pending writing plan now asks, “Can the speaker stay with a grieving person without fixing anything?” Here are two lines a writer might try at the kitchen sink after a funeral.</p><blockquote><p>You should be glad you had so many years.</p><p>I dry one blue lid twice while you spread your hands.</p></blockquote></div>
-            <div class="session-move"><p>Try the Almanac lesson “Write a refrain that changes meaning.” At supper, “How big was it?” dares your uncle to add another inch. After his funeral, ask your aunt the same question over the dishes. Try this before the refrain: “Her thumb circles a chip in the gravy boat.”</p>
-                <details><summary>Try this in your draft</summary><p>Change only the line before the question. Read both versions aloud. Where does your voice change?</p></details>
-                <a class="section-link" href="/muse-atlas/creative-tools/#libraries">Explore the inspiration libraries</a>
-                <div class="app-walk" data-walk="session-source">
-        <strong class="app-walk-title">In Muse Atlas</strong>
-        <p class="craft-purpose">After the funeral, does “How big was it?” give the aunt a reason to keep talking?</p><ol><li>In <span lang="en">Search everything</span>, look for “<span lang="en">sayings</span>” and choose <span lang="en">Go to Sayings</span>. Search for “<span lang="en">grief</span>” and open “<span lang="en">Don&#x27;t explain my grief to me</span>.” Read its source in the Book of Job.</li><li>Choose <span lang="en">Start from this idea</span>. Read the question in the pending plan for the section.</li><li>In <span lang="en">Write</span>, put your own refrain before and after a few lines. Change the line just before its return. Read both versions aloud.</li></ol><div class="app-walk-figures"><figure class="manual-shot" style="--shot-width:1334px">
-        <img src="/assets/identity/sayings-job-card.png" width="1334" height="330" alt="The Sayings card identifies the Book of Job and gives a question to take into the writing exercise." loading="lazy" decoding="async">
-        <figcaption>Mac preview · The Sayings card identifies the Book of Job and gives a question to take into the writing exercise.
-        <a href="/assets/identity/sayings-job-card.png">Open full-size screenshot</a></figcaption></figure><figure class="manual-shot" style="--shot-width:2092px">
-        <img src="/assets/identity/sayings-job-pending-plan.png" width="2092" height="504" alt="The selected saying appears in the pending plan, with controls to review or keep it." loading="lazy" decoding="async">
-        <figcaption>Mac preview · The selected saying appears in the pending plan, with controls to review or keep it.
-        <a href="/assets/identity/sayings-job-pending-plan.png">Open full-size screenshot</a></figcaption></figure></div></div>
+        <a href="/assets/identity/june-chant.png">Open full-size screenshot<span class="sr-only"> · With two whole words and Echo, “June” comes back on a line of its own. Keep in Chorus saves the cue.</span></a></figcaption></figure></div></div>
             </div></article><article class="writer-session" id="mosaic-session" data-session="mosaic" aria-labelledby="mosaic-session-title">
             <div class="session-scene"><h3 id="mosaic-session-title">Return fare</h3>
-                <p>In Phrase Mosaic, mark three fragments from a line you wrote. Choose which fragment may follow each one. Keep the hat in the middle and preview the order with the ferry first. Change the joins and let the river go first.</p><blockquote><p>I wave from the ferry / with my father’s straw hat / the river waves back</p><p>the river waves back / with my father’s straw hat / I wave from the ferry</p></blockquote></div>
+                <p>In Phrase mosaic, mark three fragments from a line you wrote. Choose which fragment may follow each one. Keep the hat in the middle and preview the order with the ferry first. Change the joins and let the river go first.</p><blockquote><p>I wave from the ferry / with my father’s straw hat / the river waves back</p><p>the river waves back / with my father’s straw hat / I wave from the ferry</p></blockquote></div>
             <div class="session-move"><p>On the first crossing, the hat feels dry. On the second, I can almost smell the wet straw. There’s one passenger I start looking for.</p>
                 <details><summary>Try this in your draft</summary><p>Bring “I wave from the ferry” back as a refrain. Who could be waiting on the bank next time to make those five words a promise?</p></details>
                 <a class="section-link" href="/muse-atlas/tour/#constraints">Try Phrase Mosaic in the tour</a>
                 <div class="app-walk" data-walk="session-mosaic">
         <strong class="app-walk-title">In Muse Atlas</strong>
         <p class="craft-purpose">When the river comes first, whose head do you picture under the father’s straw hat?</p><ol><li>In <span lang="en">Write</span>, open your section’s <span lang="en">Word treatments</span>, then <span lang="en">More treatment tools</span>. Choose <span lang="en">Build from marked fragments</span>. Select a source line and mark your three fragments.</li><li>In <span lang="en">Allowed fragment pairs</span>, let the ferry lead to the hat and the hat to the river. Preview the result.</li><li>Change the allowed joins so the river starts and the ferry comes last. Keep the hat in the middle and read both orders aloud.</li></ol><div class="app-walk-figures"><figure class="manual-shot" style="--shot-width:408px">
-        <img src="/assets/identity/mosaic-controls.png" width="408" height="348" alt="From slot and To slot specify which fragment may follow another." loading="lazy" decoding="async">
-        <figcaption>Mac preview · From slot and To slot specify which fragment may follow another.
-        <a href="/assets/identity/mosaic-controls.png">Open full-size screenshot</a></figcaption></figure><figure class="manual-shot" style="--shot-width:948px">
+        <img src="/assets/identity/mosaic-controls.png" width="408" height="348" alt="Use From slot and To slot to choose which scrap may follow which." loading="lazy" decoding="async">
+        <figcaption>Mac preview · Use From slot and To slot to choose which scrap may follow which.
+        <a href="/assets/identity/mosaic-controls.png">Open full-size screenshot<span class="sr-only"> · Use From slot and To slot to choose which scrap may follow which.</span></a></figcaption></figure><figure class="manual-shot" style="--shot-width:948px">
         <img src="/assets/identity/return-fare.png" width="948" height="443" alt="The result puts the passenger first, keeps the hat in the middle and gives the last words to the river." loading="lazy" decoding="async">
         <figcaption>Mac preview · The result puts the passenger first, keeps the hat in the middle and gives the last words to the river.
-        <a href="/assets/identity/return-fare.png">Open full-size screenshot</a></figcaption></figure></div></div>
-            </div></article></section>
+        <a href="/assets/identity/return-fare.png">Open full-size screenshot<span class="sr-only"> · The result puts the passenger first, keeps the hat in the middle and gives the last words to the river.</span></a></figcaption></figure></div></div>
+            </div></article></section><section class="almanac-block" id="writer-exercises" aria-labelledby="writer-exercises-title">
+        <h2 id="writer-exercises-title">At the writers’ desks</h2>
+        <p>Open a question to read two results the tool gives. Writers ran these exercises through the engine. This is writing, not audio.</p>
+        <p>Sounds in square brackets are sound notation. The written spellings show where a voice might stretch or catch.</p>
+        <ul><li><a href="#writer-treatments">Word treatments</a></li><li><a href="#writer-rhyme">Rhyme</a></li><li><a href="#writer-templates">Song shapes</a></li><li><a href="#writer-charts">Structures and charts</a></li></ul><section id="writer-treatments"><h3>Word treatments</h3><ul class="almanac-exercises"><li><details id="w1-ex1" name="almanac-line-returns">
+        <summary>How many times can she ask?</summary>
+        <p>At 2 a.m. a bartender wants the last customer to go home. She says “put your coat on” once, then again. Repeat · Vamp copies her line and changes no word. Only the count changes.</p>
+        <p><strong>Closing Time</strong></p>
+        <p>Choose how many extra copies</p>
+        <div class="almanac-readings"><figure><figcaption>One extra copy</figcaption><blockquote class="almanac-reading">Lights are coming up, the chairs are on the tables
+We are closing, friend, put your coat on
+We are closing, friend, put your coat on
+Your cab is on the corner and the rain has stopped</blockquote><p>The plea comes back once, and then the cab line follows.</p></figure><figure><figcaption>Three extra copies</figcaption><blockquote class="almanac-reading">Lights are coming up, the chairs are on the tables
+We are closing, friend, put your coat on
+We are closing, friend, put your coat on
+We are closing, friend, put your coat on
+We are closing, friend, put your coat on
+Your cab is on the corner and the rain has stopped</blockquote><p>The plea comes back three times before the cab line. No word changed.</p></figure></div>
+        <p>Which line in your song would change if the speaker had to say it again?</p>
+        <p><a href="/muse-atlas/line-returns/">Bring a line back with a new meaning</a></p>
+    </details></li><li><details id="w1-ex2" name="almanac-line-returns">
+        <summary>What is left when the line runs out?</summary>
+        <p>A son on the phone in a flood wants his mother to come home before the road goes under. Shorten ending · Fall brings his plea back and takes words off the end.</p>
+        <p><strong>Before the River Rises</strong></p>
+        <p>Choose how far the line falls</p>
+        <div class="almanac-readings"><figure><figcaption>Level 1</figcaption><blockquote class="almanac-reading">Mama, the water is up to the second step
+Mama, come home before the river rises
+Mama, come home before the river
+I kept your supper warm on the stove</blockquote><p>One copy comes back without “rises”.</p></figure><figure><figcaption>Level 4</figcaption><blockquote class="almanac-reading">Mama, the water is up to the second step
+Mama, come home before the river rises
+Mama, come home before the river
+Mama, come home before the
+Mama, come home before
+Mama, come home
+I kept your supper warm on the stove</blockquote><p>Four copies come back, one word shorter each time, until only “Mama, come home” is left.</p></figure></div>
+        <p>Take one line of yours and remove its last words one at a time. Where does the want show?</p>
+        <p><a href="/muse-atlas/line-returns/">Bring a line back with a new meaning</a></p>
+    </details></li><li><details id="w1-ex4" name="almanac-line-returns">
+        <summary>Where does the cost land?</summary>
+        <p>A sister sold her bicycle to pay for the ferry. She wants her brother to understand what the trip cost her. Bring it back later · Return places the bicycle line again, in a different place.</p>
+        <p><strong>The Bicycle</strong></p>
+        <p>Choose where the line comes back</p>
+        <div class="almanac-readings"><figure><figcaption>Level 1</figcaption><blockquote class="almanac-reading">I sold the bicycle to pay the ferry
+I counted out the coins on the kitchen chair
+I sold the bicycle to pay the ferry
+Brother, I am coming over the water</blockquote><p>The bicycle line comes back after the coins, before the promise.</p></figure><figure><figcaption>Level 2</figcaption><blockquote class="almanac-reading">I sold the bicycle to pay the ferry
+I counted out the coins on the kitchen chair
+Brother, I am coming over the water
+I sold the bicycle to pay the ferry</blockquote><p>The bicycle line comes back after the promise, so the verse ends on it.</p></figure></div>
+        <p>Which line of yours would mean more if it came back after the promise?</p>
+        <p><a href="/muse-atlas/line-returns/">Bring a line back with a new meaning</a></p>
+    </details></li><li><details id="w1-ex5" name="almanac-line-returns">
+        <summary>Can one word sit under every reason?</summary>
+        <p>A farmer wants his grown son to stay for the harvest instead of taking the train. Hold opening puts the first word, “Stay”, at the start of the lines that follow.</p>
+        <p><strong>Stay for the Harvest</strong></p>
+        <p>Choose how many lines hold the word</p>
+        <div class="almanac-readings"><figure><figcaption>Level 1</figcaption><blockquote class="almanac-reading">Stay for the harvest, stay till the barn is full
+Stay, Your train can wait another week
+The hills will still be there in spring</blockquote><p>“Stay, Your train can wait another week”: the next line starts with “Stay”. The capital after the comma stays; the writer lowers it by hand.</p></figure><figure><figcaption>Level 3</figcaption><blockquote class="almanac-reading">Stay for the harvest, stay till the barn is full
+Stay, Your train can wait another week
+Stay, The hills will still be there in spring</blockquote><p>“Stay” starts both of the following lines. Only two lines follow, so level 3 reaches two.</p></figure></div>
+        <p>Which word in your verse could the speaker keep saying under the other lines?</p>
+        <p><a href="/muse-atlas/line-returns/">Bring a line back with a new meaning</a></p>
+    </details></li><li><details id="w1-ex6" name="almanac-line-returns">
+        <summary>Can each line pick up the last word?</summary>
+        <p>A woman wants a man who left years ago to walk up the lane tonight. She tells him what she kept ready. Carry last word · Overlap starts a line with the last word of the line before.</p>
+        <p><strong>The Gate Is Open</strong></p>
+        <p>Choose how many lines to link</p>
+        <div class="almanac-readings"><figure><figcaption>Level 1</figcaption><blockquote class="almanac-reading">I left the gate open so you would know
+know, The dog still sleeps beside your boots
+Come up the lane, the lamp is lit</blockquote><p>Only “know” carries over to the next line.</p></figure><figure><figcaption>Level 3</figcaption><blockquote class="almanac-reading">I left the gate open so you would know
+know, The dog still sleeps beside your boots
+boots, Come up the lane, the lamp is lit</blockquote><p>“know” and “boots” carry over, so the lines lead from the gate to the lamp.</p></figure></div>
+        <p>Read the last word of each of your lines. Which one could start the next line?</p>
+        <p><a href="/muse-atlas/line-returns/">Bring a line back with a new meaning</a></p>
+    </details></li><li><details id="w1-ex8" name="almanac-line-returns">
+        <summary>Which order tells the story?</summary>
+        <p>A woman writes on a frosted window to someone who never wrote back. She wants him home before winter. The Sort stage of a Word changes chain puts the same four lines in a new order.</p>
+        <p><strong>Frost on the Window</strong></p>
+        <p>Choose a sort mode</p>
+        <div class="almanac-readings"><figure><figcaption>Reverse</figcaption><blockquote class="almanac-reading">Come back before the snow
+The porch still leans the way you left it
+You never answered the letter in May
+I wrote your name on the frost of the window</blockquote><p>The verse opens on “Come back before the snow” and ends on the window.</p></figure><figure><figcaption>Last word</figcaption><blockquote class="almanac-reading">You never answered the letter in May
+The porch still leans the way you left it
+Come back before the snow
+I wrote your name on the frost of the window</blockquote><p>The verse opens on “You never answered the letter in May” and ends on the window.</p></figure></div>
+        <p>Put the lines of one of your verses in reverse order. Does it now read as a memory?</p>
+        <p><a href="/muse-atlas/line-returns/">Try another order of the lines</a></p>
+    </details></li><li><details id="w2-ex2" name="almanac-line-returns">
+        <summary>Which word is hard to say?</summary>
+        <p>A tenant writes to her landlord. When she gets to the word that scares her, her voice catches. Catch on a sound · Stutter repeats the first letter of one word.</p>
+        <p><strong>Pending</strong></p>
+        <p>Set the attack repeats</p>
+        <div class="almanac-readings"><figure><figcaption>Attack repeats 1</figcaption><blockquote class="almanac-reading">I paid the rent in pennies and the plenty never came
+I made a bed of p-pending, now I&#x27;m sending you my name</blockquote><p>“pending” catches once: “p-pending”.</p></figure><figure><figcaption>Attack repeats 3</figcaption><blockquote class="almanac-reading">I paid the rent in pennies and the plenty never came
+I made a bed of p-p-p-pending, now I&#x27;m sending you my name</blockquote><p>“pending” catches three times: “p-p-p-pending”. “sending” stays as written.</p></figure></div>
+        <p>Which word in your verse does the speaker not want to say?</p>
+        <p><a href="/muse-atlas/line-returns/">Write a held or worn word</a></p>
+    </details></li><li><details id="w2-ex3" name="almanac-line-returns">
+        <summary>When does a promise turn into a joke?</summary>
+        <p>The same tenant mocks the promise of “plenty” that never came. Run words together · Slur repeats one word and joins the copies with a hyphen.</p>
+        <p><strong>Plenty</strong></p>
+        <p>Set the extra repetitions</p>
+        <div class="almanac-readings"><figure><figcaption>Extra repetitions 1</figcaption><blockquote class="almanac-reading">I paid the rent in pennies and the plenty-plenty never came
+I made a bed of pending, now I&#x27;m sending you my name</blockquote><p>“plenty-plenty”: one extra copy.</p></figure><figure><figcaption>Extra repetitions 3</figcaption><blockquote class="almanac-reading">I paid the rent in pennies and the plenty-plenty-plenty-plenty never came
+I made a bed of pending, now I&#x27;m sending you my name</blockquote><p>“plenty-plenty-plenty-plenty”: the line gets 6 syllables longer.</p></figure></div>
+        <p>Which word in your song is a promise someone broke? Try it twice in a row.</p>
+        <p><a href="/muse-atlas/line-returns/">Write a held or worn word</a></p>
+    </details></li><li><details id="w2-ex4" name="almanac-line-returns">
+        <summary>Can one word get into every word?</summary>
+        <p>The tenant promises to pay. The word she cannot stop thinking about, “rent”, leaks into what she says. Thread a sound through the line puts the ending sound of “rent” on other words. Words in square brackets are sounds, not spellings.</p>
+        <p><strong>One More Week</strong></p>
+        <p>Set how much of the line</p>
+        <div class="almanac-readings"><figure><figcaption>How much of the line 30</figcaption><blockquote class="almanac-reading">give <code>[M IY1 N T]</code> one more week <code>[AH0 N T]</code> I will pay you <code>[B AE1 N T]</code> in full</blockquote><p>3 of 13 words take the ending of “rent”. The promise is still clear.</p></figure><figure><figcaption>How much of the line 80</figcaption><blockquote class="almanac-reading"><code>[G IH1 N T]</code> <code>[M IY1 N T]</code> <code>[W AH1 N T]</code> more <code>[W IY1 N T]</code> <code>[AH0 N T]</code> <code>[AY1 N T]</code> will <code>[P EY1 N T]</code> <code>[Y UW1 N T]</code> <code>[B AE1 N T]</code> <code>[IH0 N T]</code> full</blockquote><p>10 of 13 words take the ending of “rent”. “more”, “will” and “full” stay as written.</p></figure></div>
+        <p>Which word in your verse is the speaker’s worry? Where could its sound go?</p>
+        <p><a href="/muse-atlas/line-returns/">Put a sound inside the line</a></p>
+    </details></li><li><details id="w2-ex5" name="almanac-line-returns">
+        <summary>Can a call lean toward home?</summary>
+        <p>A sister at the bus stop calls her brother. She wants him back on the block before dark. Thread a sound through the line puts the vowel of “home” into other words. Words in square brackets are sounds, not spellings.</p>
+        <p><strong>Before the Street Lamps Quit</strong></p>
+        <p>Set how much of the line</p>
+        <div class="almanac-readings"><figure><figcaption>How much of the line 40</figcaption><blockquote class="almanac-reading">come <code>[B OW1 K]</code> to the <code>[B L OW1 K]</code> before <code>[DH OW1]</code> street lamps <code>[K W OW1 T]</code></blockquote><p>4 of 10 words take the vowel core of “home”.</p></figure><figure><figcaption>How much of the line 100</figcaption><blockquote class="almanac-reading"><code>[K OW1 M]</code> <code>[B OW1 K]</code> <code>[T OW1]</code> <code>[DH OW1]</code> <code>[B L OW1 K]</code> <code>[B OW1 F OW1 R]</code> <code>[DH OW1]</code> <code>[S T R OW1 T]</code> <code>[L OW1 M P S]</code> <code>[K W OW1 T]</code></blockquote><p>10 of 10 words take the vowel core of “home”, both vowels of “before” too.</p></figure></div>
+        <p>Which vowel in your song carries the speaker’s wish?</p>
+        <p><a href="/muse-atlas/line-returns/">Put a sound inside the line</a></p>
+    </details></li><li><details id="w2-ex6" name="almanac-line-returns">
+        <summary>How hard does she hold the floor?</summary>
+        <p>A young rapper in a circle wants the others to let her finish. Catch on a sound · Stutter treats every “let” in the line.</p>
+        <p><strong>Let Me Finish</strong></p>
+        <p>Set the attack repeats</p>
+        <div class="almanac-readings"><figure><figcaption>Attack repeats 1</figcaption><blockquote class="almanac-reading">l-let me finish, l-let me flip it, I been missing every minute
+you can clap when I am through with it, the circle gotta sit</blockquote><p>Both copies catch once: “l-let”.</p></figure><figure><figcaption>Attack repeats 2</figcaption><blockquote class="almanac-reading">l-l-let me finish, l-l-let me flip it, I been missing every minute
+you can clap when I am through with it, the circle gotta sit</blockquote><p>Both copies catch twice: “l-l-let”.</p></figure></div>
+        <p>Is there a word that comes twice in your line? What happens if both copies catch?</p>
+        <p><a href="/muse-atlas/line-returns/">Write a held or worn word</a></p>
+    </details></li><li><details id="w2-ex7" name="almanac-line-returns">
+        <summary>Can the last word arrive early?</summary>
+        <p>The same rapper ends her verse on “sit”. Thread a sound through the line puts the opening S of “sit” into the line before it. Words in square brackets are sounds, not spellings.</p>
+        <p><strong>The Circle Gotta Sit</strong></p>
+        <p>Set how much of the line</p>
+        <div class="almanac-readings"><figure><figcaption>How much of the line 50</figcaption><blockquote class="almanac-reading">let <code>[S IY1]</code> finish <code>[S EH1 T]</code> me <code>[S IH1 P]</code> it <code>[S AY1]</code> been <code>[S IH1 S IH0 NG]</code> every <code>[S IH1 N AH0 T]</code></blockquote><p>6 of 12 words take the opening sound of “sit”.</p></figure><figure><figcaption>How much of the line 100</figcaption><blockquote class="almanac-reading"><code>[S EH1 T]</code> <code>[S IY1]</code> <code>[S IH1 N IH0 SH]</code> <code>[S EH1 T]</code> <code>[S IY1]</code> <code>[S IH1 P]</code> sit <code>[S AY1]</code> <code>[S IH1 N]</code> <code>[S IH1 S IH0 NG]</code> <code>[S EH1 V ER0 IY0]</code> <code>[S IH1 N AH0 T]</code></blockquote><p>12 of 12 words take it, and “it” becomes the word “sit”.</p></figure></div>
+        <p>Which last word of yours could be heard before it is said?</p>
+        <p><a href="/muse-atlas/line-returns/">Put a sound inside the line</a></p>
+    </details></li><li><details id="w2-ex8" name="almanac-line-returns">
+        <summary>Where should the rhyme word land?</summary>
+        <p>A cook at closing time wants the owner to keep her on. She lists her work. Move rhymes through repeats puts her rhyme words “late” and “weight” inside the lines.</p>
+        <p><strong>Closing Shift</strong></p>
+        <p>Choose where the rhymes land</p>
+        <div class="almanac-readings"><figure><figcaption>Positions 2 and 4</figcaption><blockquote class="almanac-reading">I lock late the kitchen every night I scrub the grill weight until it shines</blockquote><p>The grammar breaks: “I lock late the kitchen”.</p></figure><figure><figcaption>Positions 5 and 1</figcaption><blockquote class="almanac-reading">I lock the kitchen every late night I weight scrub the grill until it shines</blockquote><p>“late” lands in “every late night”, and “weight” lands right after “I”.</p></figure></div>
+        <p>Take two rhyme words of yours. What happens if they land inside the line, not at the end?</p>
+        <p><a href="/muse-atlas/line-returns/">Set a rhyme pattern</a></p>
+    </details></li><li><details id="w3-ex4" name="almanac-line-returns">
+        <summary>Which lines answer each other?</summary>
+        <p>Ines has eight lines of a letter on the page. She wants to see which lines answer each other before she picks an order. Sort by rhyme sound puts lines with the same end sound near each other.</p>
+        <p><strong>Harbor Wall</strong></p>
+        <p>Group same rhymes</p>
+        <div class="almanac-readings"><figure><figcaption>Groups off</figcaption><blockquote class="almanac-reading">I know the debt was heavy but you still could call
+I saw our boat today below the harbor wall
+Our father kept her blue for thirty years of light
+So call him now before the paint is dry tonight
+The man who bought her says that he will paint her white
+He thinks a coat of paint will make her his again
+And tell him there are names that water cannot take
+They scraped her name half off and left the letters thin</blockquote><p>The letter starts with “I know the debt was heavy but you still could call”.</p></figure><figure><figcaption>Groups on</figcaption><blockquote class="almanac-reading">I saw our boat today below the harbor wall
+I know the debt was heavy but you still could call
+They scraped her name half off and left the letters thin
+The man who bought her says that he will paint her white
+Our father kept her blue for thirty years of light
+So call him now before the paint is dry tonight
+He thinks a coat of paint will make her his again
+And tell him there are names that water cannot take</blockquote><p>The first line stays first and its rhyme follows it; “white”, “light” and “tonight” come together.</p></figure></div>
+        <p>Sort the lines of your draft by their last sound. Which lines turn out to belong together?</p>
+        <p><a href="/muse-atlas/line-returns/">Try another order of the lines</a></p>
+    </details></li><li><details id="w3-ex5" name="almanac-line-returns">
+        <summary>Does the letter start or end with “Call him”?</summary>
+        <p>Ines breaks her paragraph where she takes a breath, so the lines are uneven. Sort by syllables puts the lines in order of length.</p>
+        <p><strong>Paint Her White</strong></p>
+        <p>Choose the direction</p>
+        <div class="almanac-readings"><figure><figcaption>Short to long</figcaption><blockquote class="almanac-reading">Call him.
+The man who bought her says
+I know you needed money.
+I saw our boat today.
+he will paint her white by Sunday.
+Call him tonight, before the paint is dry,
+Below the harbor wall they scraped her name half off.
+and tell him that our father kept her blue for thirty years.</blockquote><p>“Call him.” comes first.</p></figure><figure><figcaption>Long to short</figcaption><blockquote class="almanac-reading">and tell him that our father kept her blue for thirty years.
+Below the harbor wall they scraped her name half off.
+Call him tonight, before the paint is dry,
+he will paint her white by Sunday.
+I saw our boat today.
+I know you needed money.
+The man who bought her says
+Call him.</blockquote><p>“Call him.” comes last.</p></figure></div>
+        <p>Sort your uneven lines short to long and long to short. Which order ends where the poem should end?</p>
+        <p><a href="/muse-atlas/line-returns/">Try another order of the lines</a></p>
+    </details></li><li><details id="w3-ex6" name="almanac-line-returns">
+        <summary>Where does the plea stop?</summary>
+        <p>Ines repeats her plea, and each time she stops sooner. Shorten ending · Fall brings the line back shorter.</p>
+        <p><strong>Before the Paint Is Dry</strong></p>
+        <p>Choose how far the line falls</p>
+        <div class="almanac-readings"><figure><figcaption>Level 1</figcaption><blockquote class="almanac-reading">I know you needed money.
+Call him.
+Call him tonight, before the paint is dry,
+Call him tonight, before the paint is
+and tell him that our father kept her blue for thirty years.</blockquote><p>One copy comes back without “dry”.</p></figure><figure><figcaption>Level 4</figcaption><blockquote class="almanac-reading">I know you needed money.
+Call him.
+Call him tonight, before the paint is dry,
+Call him tonight, before the paint is
+Call him tonight, before the paint
+Call him tonight, before the
+Call him tonight, before
+and tell him that our father kept her blue for thirty years.</blockquote><p>Four copies come back; the last one ends on “before”.</p></figure></div>
+        <p>Which line of yours would say more if it stopped before its last word?</p>
+        <p><a href="/muse-atlas/line-returns/">Bring a line back with a new meaning</a></p>
+    </details></li><li><details id="w3-ex7" name="almanac-line-returns">
+        <summary>What is left of the order?</summary>
+        <p>The same letter. This time Thin out words · Decay takes words away from the front and the middle of the plea.</p>
+        <p><strong>Tonight</strong></p>
+        <p>Choose how far the line wears</p>
+        <div class="almanac-readings"><figure><figcaption>Level 1</figcaption><blockquote class="almanac-reading">I know you needed money.
+Call him.
+Call him tonight, before the paint is dry,
+him tonight, before the paint is dry,
+and tell him that our father kept her blue for thirty years.</blockquote><p>“Call” goes: “him tonight, before the paint is dry,” comes back.</p></figure><figure><figcaption>Level 4</figcaption><blockquote class="almanac-reading">I know you needed money.
+Call him.
+Call him tonight, before the paint is dry,
+him tonight, before the paint is dry,
+tonight, before the paint is dry,
+tonight, the paint is dry,
+tonight, paint is dry,
+and tell him that our father kept her blue for thirty years.</blockquote><p>The last copy reads “tonight, paint is dry,”.</p></figure></div>
+        <p>Which words of your line would stay if the speaker lost the rest?</p>
+        <p><a href="/muse-atlas/line-returns/">Bring a line back with a new meaning</a></p>
+    </details></li><li><details id="w4-ex1" name="almanac-line-returns">
+        <summary>How long can she hold “stay”?</summary>
+        <p>Two in the morning, at the door. She wants him to stay the night, because the last train has gone. Hold the note · Sustain writes the vowel of “stay” longer. These are written spellings; Muse Atlas does not sing.</p>
+        <p><strong>Last Train at Two</strong></p>
+        <p>Set the vowel hold depth</p>
+        <div class="almanac-readings"><figure><figcaption>Vowel hold depth 1</figcaption><blockquote class="almanac-reading">Staay, the last train left at two
+Staay, the hall light waits for you</blockquote><p>“Staay” on both lines.</p></figure><figure><figcaption>Vowel hold depth 4</figcaption><blockquote class="almanac-reading">StaaaAAy, the last train left at two
+StaaaAAy, the hall light waits for you</blockquote><p>“StaaaAAy” on both lines. The capitals mark the end of the hold.</p></figure></div>
+        <p>Which word in your hook carries the wish? Write it held.</p>
+        <p><a href="/muse-atlas/line-returns/">Write a held or worn word</a></p>
+    </details></li><li><details id="w4-ex2" name="almanac-line-returns">
+        <summary>What is left of “please”?</summary>
+        <p>A man calls his sister after a fight. She lets the phone ring. Fade out · Fade drops the opening letter of “please” at each step.</p>
+        <p><strong>Pick Up</strong></p>
+        <p>Set the fade amount</p>
+        <div class="almanac-readings"><figure><figcaption>Fade amount 1</figcaption><blockquote class="almanac-reading">Pick up, please-lease
+I can hear the TV through the line</blockquote><p>“please-lease”.</p></figure><figure><figcaption>Fade amount 2</figcaption><blockquote class="almanac-reading">Pick up, please-lease-ease
+I can hear the TV through the line</blockquote><p>“please-lease-ease”. The new words come from the spelling of “please”.</p></figure></div>
+        <p>Say a word of yours with one letter less each time. Does a new word appear?</p>
+        <p><a href="/muse-atlas/line-returns/">Write a held or worn word</a></p>
+    </details></li><li><details id="w4-ex3" name="almanac-line-returns">
+        <summary>How far does “slow” fall?</summary>
+        <p>Late at a wedding, the bride wants the DJ to slow the floor down so she can dance with her father. Fade out · Fade wears down “slow”.</p>
+        <p><strong>Last Dance</strong></p>
+        <p>Set the fade amount</p>
+        <div class="almanac-readings"><figure><figcaption>Fade amount 1</figcaption><blockquote class="almanac-reading">Turn the song down, take it slow-low
+We have the whole floor, nowhere to go</blockquote><p>“slow-low”. The rhyme with “go” on the next line holds.</p></figure><figure><figcaption>Fade amount 3</figcaption><blockquote class="almanac-reading">Turn the song down, take it slow-low-ow-w
+We have the whole floor, nowhere to go</blockquote><p>“slow-low-ow-w”. The word runs out to one letter.</p></figure></div>
+        <p>Which end word of yours could fall into a smaller word?</p>
+        <p><a href="/muse-atlas/line-returns/">Write a held or worn word</a></p>
+    </details></li><li><details id="w4-ex4" name="almanac-line-returns">
+        <summary>How out of breath is he?</summary>
+        <p>A man runs along a train platform with the ring in his hand. He wants the doors to stay open. Take a breath · Breath adds h letters after “wait”.</p>
+        <p><strong>Hold the Doors</strong></p>
+        <p>Set the breath length</p>
+        <div class="almanac-readings"><figure><figcaption>Breath length 1</figcaption><blockquote class="almanac-reading">Wait-h, hold the doors, I am running
+Wait-h, I have the ring in my hand</blockquote><p>“Wait-h” on both lines.</p></figure><figure><figcaption>Breath length 3</figcaption><blockquote class="almanac-reading">Wait-hhh, hold the doors, I am running
+Wait-hhh, I have the ring in my hand</blockquote><p>“Wait-hhh” on both lines.</p></figure></div>
+        <p>Where in your line does the speaker run out of air?</p>
+        <p><a href="/muse-atlas/line-returns/">Write a held or worn word</a></p>
+    </details></li><li><details id="w4-ex5" name="almanac-line-returns">
+        <summary>Reminder or worry?</summary>
+        <p>At the airport curb she wants him to call her after the flight, even if it is late. Repeat · Vamp copies the hook line.</p>
+        <p><strong>Call Me When You Land</strong></p>
+        <p>Choose how many extra copies</p>
+        <div class="almanac-readings"><figure><figcaption>One extra copy</figcaption><blockquote class="almanac-reading">Call me when you land
+Call me when you land
+Even if it is late, even if it is nothing
+Call me when you land
+Call me when you land</blockquote><p>Each hook line comes back once; the middle line stays between them.</p></figure><figure><figcaption>Three extra copies</figcaption><blockquote class="almanac-reading">Call me when you land
+Call me when you land
+Call me when you land
+Call me when you land
+Even if it is late, even if it is nothing
+Call me when you land
+Call me when you land
+Call me when you land
+Call me when you land</blockquote><p>Each hook line comes back three times; the middle line sits between eight hook lines.</p></figure></div>
+        <p>How many times can your hook come back before the middle line is lost?</p>
+        <p><a href="/muse-atlas/line-returns/">Bring a line back with a new meaning</a></p>
+    </details></li><li><details id="w4-ex6" name="almanac-line-returns">
+        <summary>Can he get to “you”?</summary>
+        <p>At the same curb, before the cab comes, he wants to tell her he loves her and cannot get to the last word. Arrive late · Delay holds back the end of the line.</p>
+        <p><strong>Before the Cab Comes</strong></p>
+        <p>Set the held head repeats</p>
+        <div class="almanac-readings"><figure><figcaption>Held head repeats 1</figcaption><blockquote class="almanac-reading">Before the cab comes I should tell you
+I think I am falling for...
+you</blockquote><p>“I think I am falling for...” once, then “you” alone.</p></figure><figure><figcaption>Held head repeats 3</figcaption><blockquote class="almanac-reading">Before the cab comes I should tell you
+I think I am falling for...
+I think I am falling for...
+I think I am falling for...
+you</blockquote><p>“I think I am falling for...” three times, then “you” alone.</p></figure></div>
+        <p>Which last word of yours would land harder if it came late?</p>
+        <p><a href="/muse-atlas/line-returns/">Bring a line back with a new meaning</a></p>
+    </details></li><li><details id="w5-ex1" name="almanac-line-returns">
+        <summary>How much breath is left?</summary>
+        <p>A woman leaves a voicemail for her brother. She wants him to call before the ferry goes. Thin out words · Decay brings the line back with fewer words each time.</p>
+        <p><strong>Before the Ferry</strong></p>
+        <p>Set the thinning returns</p>
+        <div class="almanac-readings"><figure><figcaption>Thinning returns 1</figcaption><blockquote class="almanac-reading">call me back before the ferry leaves the harbor
+call me back before the ferry leaves the
+I kept the ticket and the coat you left behind
+the gulls are loud and the light is going green
+call me back, the tide does not wait for anyone</blockquote><p>One copy comes back without “harbor”.</p></figure><figure><figcaption>Thinning returns 3</figcaption><blockquote class="almanac-reading">call me back before the ferry leaves the harbor
+call me back before the ferry leaves the
+call me back before ferry leaves the
+call me back before ferry the
+I kept the ticket and the coat you left behind
+the gulls are loud and the light is going green
+call me back, the tide does not wait for anyone</blockquote><p>Three copies come back, each with fewer words.</p></figure></div>
+        <p>Which line of yours would the speaker say again with less breath?</p>
+        <p><a href="/muse-atlas/line-returns/">Bring a line back with a new meaning</a></p>
+    </details></li><li><details id="w5-ex2" name="almanac-line-returns">
+        <summary>Same amount, another chance cut</summary>
+        <p>The same voicemail. The amount stays at 3; only the variation number changes. The same number gives the same cut each time.</p>
+        <p><strong>Back Before</strong></p>
+        <p>Choose the variation</p>
+        <div class="almanac-readings"><figure><figcaption>Variation 7</figcaption><blockquote class="almanac-reading">call me back before the ferry leaves the harbor
+call me back before the ferry leaves the
+call me back before ferry leaves the
+call me back before ferry the
+I kept the ticket and the coat you left behind
+the gulls are loud and the light is going green
+call me back, the tide does not wait for anyone</blockquote><p>Words go from the end and the middle of the line.</p></figure><figure><figcaption>Variation 8</figcaption><blockquote class="almanac-reading">call me back before the ferry leaves the harbor
+call back before the ferry leaves the harbor
+back before the ferry leaves the harbor
+back before the ferry leaves the
+I kept the ticket and the coat you left behind
+the gulls are loud and the light is going green
+call me back, the tide does not wait for anyone</blockquote><p>“me” goes, then “call”: the cut comes from the front.</p></figure></div>
+        <p>Try two chance cuts of one line. Which one reads like a memory?</p>
+        <p><a href="/muse-atlas/line-returns/">Bring a line back with a new meaning</a></p>
+    </details></li><li><details id="w5-ex3" name="almanac-line-returns">
+        <summary>What does the ad want to say?</summary>
+        <p>A man writes an ad to sell his boat. He does not want to sell it. Swap a word · Mutate brings the first line back with words taken from the lines around it.</p>
+        <p><strong>One Blue Boat</strong></p>
+        <p>Choose the variation</p>
+        <div class="almanac-readings"><figure><figcaption>Variation 4</figcaption><blockquote class="almanac-reading">for sale: one blue boat, sound hull, no name
+for sale: in blue boat, sound hull, no name
+for sale: in blue boat, sound hull, no I
+for sale: in blue boat, sound low, no I
+the engine coughs in winter, sings by June
+my wife says sell it, so the price is low
+bring cash and a trailer, I will not haggle</blockquote><p>The last copy ends on “no I”.</p></figure><figure><figcaption>Variation 5</figcaption><blockquote class="almanac-reading">for sale: one blue boat, sound hull, no name
+for sale: one blue boat, sound hull, haggle name
+for sale: one blue cash, sound hull, haggle name
+for sale: it blue cash, sound hull, haggle name
+the engine coughs in winter, sings by June
+my wife says sell it, so the price is low
+bring cash and a trailer, I will not haggle</blockquote><p>The boat becomes “cash” and the name becomes “haggle”.</p></figure></div>
+        <p>Let one of your lines borrow words from its neighbours. What does it say now?</p>
+        <p><a href="/muse-atlas/line-returns/">Bring a line back with a new meaning</a></p>
+    </details></li><li><details id="w5-ex4" name="almanac-line-returns">
+        <summary>Who gets a word in?</summary>
+        <p>A radio reads the coast forecast. A child at the table wants to stay up until the boat comes in. Weave two lines takes chunks of words from each line in turn.</p>
+        <p><strong>Coast Forecast</strong></p>
+        <p>Set the chunk sizes</p>
+        <div class="almanac-readings"><figure><figcaption>A chunk 2, B chunk 2</figcaption><blockquote class="almanac-reading">tonight the please can coast will I stay see light up and rain and wait for a falling the boat wind from to come the north in</blockquote><p>Two words from the radio, then two from the child, in turn.</p></figure><figure><figcaption>A chunk 5, B chunk 1</figcaption><blockquote class="almanac-reading">tonight the coast will see please light rain and a falling can wind from the north I stay up and wait for the boat to come in</blockquote><p>Five words from the radio, then one from the child: “please”, “can”, “I”.</p></figure></div>
+        <p>Weave two voices of yours. Who gets to finish a thought?</p>
+        <p><a href="/muse-atlas/line-returns/">Cut and join lines</a></p>
+    </details></li><li><details id="w5-ex5" name="almanac-line-returns">
+        <summary>Where do the two notes meet?</summary>
+        <p>A woman leaves a note for an old partner who comes for his things. She wants to tell him where the key is, and nothing more. Join at a shared word joins her note to a line she does not write.</p>
+        <p><strong>Key Under the Stone</strong></p>
+        <p>Choose the join mode</p>
+        <div class="almanac-readings"><figure><figcaption>Shared whole word</figcaption><blockquote class="almanac-reading">I left the key under the stone by the door green the summer we were kind</blockquote><p>The note joins at “door” and runs on into “green the summer we were kind”.</p></figure><figure><figcaption>Fragment slices</figcaption><blockquote class="almanac-reading">I left the key under the stommer we were kind</blockquote><p>“sto” from “stone” and “mmer” from “summer” make “stommer”.</p></figure></div>
+        <p>Find a word that two of your lines share. What happens if they join there?</p>
+        <p><a href="/muse-atlas/line-returns/">Cut and join lines</a></p>
+    </details></li><li><details id="w5-ex6" name="almanac-line-returns">
+        <summary>Can “stay” turn into “go”?</summary>
+        <p>At the end of a night a man wants her to stay, and he also wants to be the one who leaves. Melt sounds moves the first line toward the second, one sound at a time. Words in square brackets are sounds, not spellings.</p>
+        <p><strong>Stay With Me</strong></p>
+        <p>Set the melt amount</p>
+        <div class="almanac-readings"><figure><figcaption>Melt amount 50</figcaption><blockquote class="almanac-reading">go <code>[AH0]</code> with me</blockquote><p>Sound edit 3 of 7: the line opens on “go” and still ends “with me”.</p></figure><figure><figcaption>Melt amount 75</figcaption><blockquote class="almanac-reading">go <code>[AH0]</code> [W] <code>[EY1]</code> [N] me</blockquote><p>Sound edit 5 of 7: of the last words, only “me” is left.</p></figure></div>
+        <p>Take two lines of yours that want opposite things. Where is the halfway point?</p>
+        <p><a href="/muse-atlas/line-returns/">Cut and join lines</a></p>
+    </details></li><li><details id="w5-ex7" name="almanac-line-returns">
+        <summary>How big can a want grow?</summary>
+        <p>A grown son talks to his mother about the house the family sold. Grow by rules applies three rules he wrote: house becomes “house with a garden”, garden becomes “garden and a gate”, gate becomes “gate that sticks”.</p>
+        <p><strong>The Small House</strong></p>
+        <p>Set the passes</p>
+        <div class="almanac-readings"><figure><figcaption>Passes 1</figcaption><blockquote class="almanac-reading">I want the small house with a garden back</blockquote><p>“I want the small house with a garden back”.</p></figure><figure><figcaption>Passes 3</figcaption><blockquote class="almanac-reading">I want the small house with a garden with a garden and a gate with a garden and a gate and a gate that sticks back</blockquote><p>The garden and the gate come back again and again, and “a gate that sticks” comes last.</p></figure></div>
+        <p>Write one rule for a word of yours. What does the line want after three passes?</p>
+        <p><a href="/muse-atlas/line-returns/">Cut and join lines</a></p>
+    </details></li><li><details id="w5-ex8" name="almanac-line-returns">
+        <summary>What gets into the middle?</summary>
+        <p>A man writes to his old boss. He wants his job back and does not say why he left. Route through another line sends the middle of his line through a second line about a flood.</p>
+        <p><strong>Dear Sir</strong></p>
+        <p>Set the route width</p>
+        <div class="almanac-readings"><figure><figcaption>Route width 2</figcaption><blockquote class="almanac-reading">dear sir I river took my old job back</blockquote><p>“dear sir I river took my old job back”.</p></figure><figure><figcaption>Route width 5</figcaption><blockquote class="almanac-reading">dear sir I river took the bridge and my old job back</blockquote><p>“dear sir I river took the bridge and my old job back”.</p></figure></div>
+        <p>Which reason does your speaker not say? Route the line through it.</p>
+        <p><a href="/muse-atlas/line-returns/">Cut and join lines</a></p>
+    </details></li><li><details id="w6-ex1" name="almanac-line-returns">
+        <summary>Who lets the other finish?</summary>
+        <p>A woman on the dock wants the man to ask her to stay. He only waves. Carry last word · Overlap starts a line with the last word of the line before.</p>
+        <p><strong>The Ferry Leaves at Nine</strong></p>
+        <p>Set the lines to link</p>
+        <div class="almanac-readings"><figure><figcaption>Lines to link 1</figcaption><blockquote class="almanac-reading">ask me to stay and I will stay
+stay, the ferry leaves at nine
+you never ask, you only wave
+so wave, then, one more time</blockquote><p>Only “stay” crosses to the next line.</p></figure><figure><figcaption>Lines to link 3</figcaption><blockquote class="almanac-reading">ask me to stay and I will stay
+stay, the ferry leaves at nine
+nine, you never ask, you only wave
+wave, so wave, then, one more time</blockquote><p>“stay”, “nine” and “wave” each start the next line.</p></figure></div>
+        <p>In your duet, which voice picks up the other’s last word?</p>
+        <p><a href="/muse-atlas/line-returns/">Write two voices that answer</a></p>
+    </details></li><li><details id="w6-ex2" name="almanac-line-returns">
+        <summary>How long can he wait?</summary>
+        <p>Two brothers in a car at night. The older one wants the younger one to say sorry first. Bring it back later · Return places his request again.</p>
+        <p><strong>Say It First</strong></p>
+        <p>Set the lines until return</p>
+        <div class="almanac-readings"><figure><figcaption>Lines until return 1</figcaption><blockquote class="almanac-reading">say it first and I will say it too
+the road is black, the radio low
+say it first and I will say it too
+you count the mile signs out the window
+I count the times you almost do</blockquote><p>The request comes back after one line.</p></figure><figure><figcaption>Lines until return 3</figcaption><blockquote class="almanac-reading">say it first and I will say it too
+the road is black, the radio low
+you count the mile signs out the window
+I count the times you almost do
+say it first and I will say it too</blockquote><p>The request comes back after three lines.</p></figure></div>
+        <p>How many lines of silence can your speaker stand before asking again?</p>
+        <p><a href="/muse-atlas/line-returns/">Write two voices that answer</a></p>
+    </details></li><li><details id="w6-ex3" name="almanac-line-returns">
+        <summary>How much of the answer gets in?</summary>
+        <p>A fisherman calls the lighthouse on the radio. He wants the keeper to keep the lamp lit. The keeper’s answer is bad news. Keep a phrase across repeats keeps “keep the lamp lit” and lets the keeper’s words into the rest.</p>
+        <p><strong>Keep the Lamp Lit</strong></p>
+        <p>Set the surrounding change</p>
+        <div class="almanac-readings"><figure><figcaption>Surrounding change 50</figcaption><blockquote class="almanac-reading">keep the lamp lit the harbour sleeps in through the fog</blockquote><p>3 words change: “the harbour sleeps” takes the place of “I am coming”.</p></figure><figure><figcaption>Surrounding change 100</figcaption><blockquote class="almanac-reading">keep the lamp lit the harbour sleeps and the bell is</blockquote><p>7 words change, and the line stops on “is”.</p></figure></div>
+        <p>Which phrase must your speaker never lose, while the other voice cuts in?</p>
+        <p><a href="/muse-atlas/line-returns/">Write two voices that answer</a></p>
+    </details></li><li><details id="w6-ex4" name="almanac-line-returns">
+        <summary>Where do the sister’s words start?</summary>
+        <p>A woman asks her sister to forgive her for a family dinner she left. Keep a phrase across repeats keeps “forgive me sister” and fills the rest from the sister’s memory of that night.</p>
+        <p><strong>Forgive Me, Sister</strong></p>
+        <p>Set the donor start word</p>
+        <div class="almanac-readings"><figure><figcaption>Donor start word 0</figcaption><blockquote class="almanac-reading">forgive me sister you left the table and the candles</blockquote><p>“forgive me sister you left the table and the candles”.</p></figure><figure><figcaption>Donor start word 4</figcaption><blockquote class="almanac-reading">forgive me sister and the candles burned all night without</blockquote><p>“forgive me sister and the candles burned all night without”.</p></figure></div>
+        <p>Where in the other voice’s sentence should the answer start?</p>
+        <p><a href="/muse-atlas/line-returns/">Write two voices that answer</a></p>
+    </details></li><li><details id="w6-ex5" name="almanac-line-returns">
+        <summary>When can she answer?</summary>
+        <p>A night nurse calls a patient by name. The patient answers “still here”, but only in the gaps of the nurse’s line. Reply in the gaps places the answer in the open gaps of a written timing plan.</p>
+        <p><strong>Still Here</strong></p>
+        <p>Set the minimum open gap</p>
+        <div class="almanac-readings"><figure><figcaption>Minimum open gap 24</figcaption><blockquote class="almanac-reading">Missus Gray are you sleeping still here still here</blockquote><p>2 gaps used: “still here” comes twice.</p></figure><figure><figcaption>Minimum open gap 72</figcaption><blockquote class="almanac-reading">Missus Gray are you sleeping still here</blockquote><p>1 gap used: “still here” comes once.</p></figure></div>
+        <p>Where are the gaps in your lead line? Which answer fits there?</p>
+        <p><a href="/muse-atlas/line-returns/">Write two voices that answer</a></p>
+    </details></li><li><details id="w6-ex6" name="almanac-line-returns">
+        <summary>How often does he answer?</summary>
+        <p>A woman on the shore calls her husband home before the winter. He answers from the sea: “I am rowing”. Reply in the gaps sets how many times the answer comes.</p>
+        <p><strong>I Am Rowing</strong></p>
+        <p>Set the maximum replies</p>
+        <div class="almanac-readings"><figure><figcaption>Maximum replies 1</figcaption><blockquote class="almanac-reading">come back come back to me before the winter I am rowing</blockquote><p>“I am rowing” comes once.</p></figure><figure><figcaption>Maximum replies 3</figcaption><blockquote class="almanac-reading">come back come back to me before the winter I am rowing I am rowing I am rowing</blockquote><p>“I am rowing” comes three times; the last comes after “winter”.</p></figure></div>
+        <p>Does your second voice answer once, or in every gap?</p>
+        <p><a href="/muse-atlas/line-returns/">Write two voices that answer</a></p>
+    </details></li><li><details id="w7-ex1" name="almanac-line-returns">
+        <summary>Which word changes the request?</summary>
+        <p>A tenant leaves a note on the landlord’s door. She wants one thing fixed before her daughter comes home from school. Swap in another word puts one of her own candidate words in place of “heat”.</p>
+        <p><strong>Fix the Heat</strong></p>
+        <p>Choose the word to put in</p>
+        <div class="almanac-readings"><figure><figcaption>window</figcaption><blockquote class="almanac-reading">Please fix the window before my daughter gets home</blockquote><p>“Please fix the window before my daughter gets home”.</p></figure><figure><figcaption>light</figcaption><blockquote class="almanac-reading">Please fix the light before my daughter gets home</blockquote><p>“Please fix the light before my daughter gets home”.</p></figure></div>
+        <p>Write three candidates for the key word of your line. Which one changes the reason?</p>
+        <p><a href="/muse-atlas/line-returns/">Cut and join lines</a></p>
+    </details></li><li><details id="w7-ex3" name="almanac-line-returns">
+        <summary>How loud is the coach?</summary>
+        <p>A coach at half time. Her team is down and tired. She wants them up off the bench. Trade sounds gives words the opening sound of “fight”. Words in square brackets are sounds, not spellings.</p>
+        <p><strong>Half Time</strong></p>
+        <p>Set the trade amount</p>
+        <div class="almanac-readings"><figure><figcaption>Trade amount 40</figcaption><blockquote class="almanac-reading">Pick <code>[F AH1 P]</code> <code>[F AO1 R]</code> feet <code>[F AH0 N D]</code> keep your head up high</blockquote><p>The first half of the line takes the F sound; “keep your head up high” stays as written.</p></figure><figure><figcaption>Trade amount 100</figcaption><blockquote class="almanac-reading"><code>[F IH1 K]</code> <code>[F AH1 P]</code> <code>[F AO1 R]</code> feet <code>[F AH0 N D]</code> <code>[F IY1 P]</code> <code>[F AO1 R]</code> <code>[F EH1 D]</code> <code>[F AH1 P]</code> <code>[F AY1]</code></blockquote><p>Every word starts on the F sound; “feet” already did.</p></figure></div>
+        <p>Which sound would your speaker hit again and again?</p>
+        <p><a href="/muse-atlas/line-returns/">Put a sound inside the line</a></p>
+    </details></li><li><details id="w7-ex5" name="almanac-line-returns">
+        <summary>What does the father ask for?</summary>
+        <p>A father at dawn sends his son down to the dock. He wants the lantern there before the boat comes in. Swap a word · Mutate brings the line back with words from the verse.</p>
+        <p><strong>Down to the Dock</strong></p>
+        <p>Choose the level</p>
+        <div class="almanac-readings"><figure><figcaption>Level 1</figcaption><blockquote class="almanac-reading">Bring the blue cup, the bread, the lantern
+Bring the lantern down to the dock
+Bring the cup down to the dock
+The boat is late and the wind is cold</blockquote><p>“Bring the cup down to the dock”: the cup, not the lantern.</p></figure><figure><figcaption>Level 3</figcaption><blockquote class="almanac-reading">Bring the blue cup, the bread, the lantern
+Bring the lantern down to the dock
+Bring the cup down to the dock
+Bring the cup down is the dock
+Bring the cup down is the and
+The boat is late and the wind is cold</blockquote><p>The line breaks down: “Bring the cup down is the dock”.</p></figure></div>
+        <p>Which item in your list could the speaker mix up?</p>
+        <p><a href="/muse-atlas/line-returns/">Bring a line back with a new meaning</a></p>
+    </details></li><li><details id="w7-ex6" name="almanac-line-returns">
+        <summary>How far did he run?</summary>
+        <p>A boy arrives late to his grandmother’s dinner. He wants her to know that he tried. Hold the note · Sustain writes the vowel of “whole” longer. These are written spellings; Muse Atlas does not sing.</p>
+        <p><strong>The Whole Way</strong></p>
+        <p>Set the vowel hold depth</p>
+        <div class="almanac-readings"><figure><figcaption>Vowel hold depth 2</figcaption><blockquote class="almanac-reading">I am sorry I was late again
+I ran the whooOle way from the bus</blockquote><p>“whooOle”.</p></figure><figure><figcaption>Vowel hold depth 6</figcaption><blockquote class="almanac-reading">I am sorry I was late again
+I ran the whooooOOOle way from the bus</blockquote><p>“whooooOOOle”. The apology line does not change.</p></figure></div>
+        <p>Which word of yours shows the effort? Hold it.</p>
+        <p><a href="/muse-atlas/line-returns/">Write a held or worn word</a></p>
+    </details></li><li><details id="w7-ex7" name="almanac-line-returns">
+        <summary>Whose words come first?</summary>
+        <p>Two cousins at a funeral. Each wants to tell the other a thing the family never said aloud. Weave two lines mixes their two lines.</p>
+        <p><strong>The Radio and the Letters</strong></p>
+        <p>Choose which line starts</p>
+        <div class="almanac-readings"><figure><figcaption>Start with A</figcaption><blockquote class="almanac-reading">Grandpa fixed My sister the radio hid the with a letters in butter knife a cereal box</blockquote><p>“the radio hid the” appears inside the mix.</p></figure><figure><figcaption>Start with B</figcaption><blockquote class="almanac-reading">My sister Grandpa fixed hid the the radio letters in with a a cereal butter knife box</blockquote><p>“hid the the radio” and “with a a cereal” appear.</p></figure></div>
+        <p>Weave two lines from two people. Which fragment would you keep?</p>
+        <p><a href="/muse-atlas/line-returns/">Cut and join lines</a></p>
+    </details></li></ul></section><section id="writer-rhyme"><h3>Rhyme</h3><ul class="almanac-exercises"><li><details id="w8-ex5" name="almanac-rhyme">
+        <summary>Where does the line that does not rhyme go?</summary>
+        <p>A daughter winds the clock her father left. She wants to hear him once more. Three of her four lines end on the same sound. Set a rhyme pattern puts whole lines in an order, or says why it cannot.</p>
+        <p><strong>Wind the Clock</strong></p>
+        <p>Choose the rhyme pattern</p>
+        <div class="almanac-readings"><figure><figcaption>AABA</figcaption><blockquote class="almanac-reading">she winds the clock her father left beside the door the key still warm from hands that held it years before and listens for the voice the tick will never know she sets the hour he died and lets the pendulum swing once more</blockquote><p>2 lines move; the odd line, “never know”, goes third.</p></figure><figure><figcaption>AAAA</figcaption><blockquote class="almanac-reading">muse-creative: Step 1 (Rhyme Scheme): No order of these lines gives AAAA. It needs 4 lines for A, where every line under one letter rhymes with the others and no two letters land on the same rhyme. These 4 lines make 2 rhyme groups: 3 lines and 1 line. Nothing here can fill A. As they are, these lines would fit AABA.
+{&quot;raw&quot;:&quot;&quot;}</blockquote><p>Refused: the lines make 2 rhyme groups, and the tool names AABA as the shape that fits.</p></figure></div>
+        <p>Ask your verse for a shape it cannot make. What does the refusal tell you?</p>
+        <p><a href="/muse-atlas/rhyme/">Set a rhyme pattern</a></p>
+    </details></li><li><details id="w8-ex10" name="almanac-rhyme">
+        <summary>Where should “light” land?</summary>
+        <p>A night driver on the last route of the shift wants a sign that someone is still awake. Move rhymes through repeats inserts “light” and “bright” inside his line.</p>
+        <p><strong>Night Route</strong></p>
+        <p>Choose where the rhymes land</p>
+        <div class="almanac-readings"><figure><figcaption>Positions 3 and 5</figcaption><blockquote class="almanac-reading">I drive the light night route past the shuttered mall and count the porches where bright somebody left a lamp on</blockquote><p>“light” lands next to “night”: “the light night route”.</p></figure><figure><figcaption>Positions 6 and 2</figcaption><blockquote class="almanac-reading">I drive the night route past light the shuttered mall and count bright the porches where somebody left a lamp on</blockquote><p>Both inserted words break the grammar: “past light the”.</p></figure></div>
+        <p>Put a rhyme word inside your line. Where does it rhyme, and where does it break the sense?</p>
+        <p><a href="/muse-atlas/rhyme/">Set a rhyme pattern</a></p>
+    </details></li><li><details id="w8-ex11" name="almanac-rhyme">
+        <summary>Opening sound or vowel?</summary>
+        <p>The same driver. Thread a sound through the line takes a sound from “light” and puts it on other words, at 20. Words in square brackets are sounds, not spellings.</p>
+        <p><strong>Porch Lamps</strong></p>
+        <p>Choose the part of the word</p>
+        <div class="almanac-readings"><figure><figcaption>Opening sound</figcaption><blockquote class="almanac-reading">I drive the night <code>[L UW1 T]</code> past the shuttered mall and count <code>[L AH0]</code> porches where somebody left a lamp on</blockquote><p>2 of 19 words take the opening sound of “light”.</p></figure><figure><figcaption>Vowel core</figcaption><blockquote class="almanac-reading">I drive the night <code>[R AY1 T]</code> past the shuttered mall and count <code>[DH AY1]</code> porches where somebody left a <code>[L AY1 M P]</code> on</blockquote><p>3 of 19 words take the vowel core of “light”; “route” becomes [R AY1 T], which the writer spells “right”.</p></figure></div>
+        <p>Which part of a word gives you a rhyme inside the line: its opening or its vowel?</p>
+        <p><a href="/muse-atlas/rhyme/">Put a sound inside the line</a></p>
+    </details></li><li><details id="w8-ex12" name="almanac-rhyme">
+        <summary>When does the line turn into a tongue-twister?</summary>
+        <p>The same line. Thread a sound through the line puts the opening sound of “light” on more or fewer words. Words in square brackets are sounds, not spellings.</p>
+        <p><strong>Somebody Left a Lamp On</strong></p>
+        <p>Set how much of the line</p>
+        <div class="almanac-readings"><figure><figcaption>How much of the line 20</figcaption><blockquote class="almanac-reading">I drive the night <code>[L UW1 T]</code> past the shuttered mall and count <code>[L AH0]</code> porches where somebody left a lamp on</blockquote><p>2 of 19 words take the sound; the line keeps its meaning.</p></figure><figure><figcaption>How much of the line 60</figcaption><blockquote class="almanac-reading"><code>[L AY1]</code> <code>[L AY1 V]</code> the light route <code>[L AE1 S T]</code> the <code>[L AH1 T ER0 D]</code> <code>[L AO1 L]</code> and <code>[L AW1 N T]</code> the <code>[L AO1 R CH AH0 Z]</code> where <code>[L AH1 M B AA2 D IY0]</code> left a lamp on</blockquote><p>9 of 19 words take the sound, and “night” becomes “light”.</p></figure></div>
+        <p>How many words of your line can carry one sound before the meaning goes?</p>
+        <p><a href="/muse-atlas/rhyme/">Put a sound inside the line</a></p>
+    </details></li></ul></section><section id="writer-templates"><h3>Song shapes</h3><ul class="almanac-exercises"><li><details id="w9-ex3" name="almanac-song-shapes">
+        <summary>Can he say “you” twice?</summary>
+        <p>The song template “Letter never sent” gives five parts and no words. Its chorus has one job: “The line you would not send”. A man writes to his wife, who left after a long fight; he wrote every line by hand. Shorten ending · Fall then shortens his chorus line.</p>
+        <p><strong>Letter Never Sent</strong></p>
+        <p>Set the shortening returns</p>
+        <div class="almanac-readings"><figure><figcaption>Shortening returns 1</figcaption><blockquote class="almanac-reading">I would rather lose the argument than you
+I would rather lose the argument than
+Come back and tell me I was wrong</blockquote><p>One copy comes back without “you”.</p></figure><figure><figcaption>Shortening returns 3</figcaption><blockquote class="almanac-reading">I would rather lose the argument than you
+I would rather lose the argument than
+I would rather lose the argument
+I would rather lose the
+Come back and tell me I was wrong</blockquote><p>Three copies come back; the last ends on “lose the”.</p></figure></div>
+        <p>Pick a song shape and write its chorus yourself. What happens if the chorus cannot finish?</p>
+        <p><a href="/muse-atlas/song-shapes/">Start from a song shape</a></p>
+    </details></li><li><details id="w9-ex4" name="almanac-song-shapes">
+        <summary>What did he fix?</summary>
+        <p>The same letter. He opens by naming something he fixed for her. Swap in another word tries two of his own candidates in place of “gate”.</p>
+        <p><strong>Dear Ruth</strong></p>
+        <p>Choose the word to put in</p>
+        <div class="almanac-readings"><figure><figcaption>porch</figcaption><blockquote class="almanac-reading">Dear Ruth I fixed the porch you always kicked</blockquote><p>“Dear Ruth I fixed the porch you always kicked”.</p></figure><figure><figcaption>door</figcaption><blockquote class="almanac-reading">Dear Ruth I fixed the door you always kicked</blockquote><p>“Dear Ruth I fixed the door you always kicked”. The output drops the comma after “Ruth”; the writer puts it back by hand.</p></figure></div>
+        <p>Which object in your opening line says the most about the two people?</p>
+        <p><a href="/muse-atlas/song-shapes/">Start from a song shape</a></p>
+    </details></li><li><details id="w9-ex5" name="almanac-song-shapes">
+        <summary>Which item does not belong?</summary>
+        <p>The template “Cumulative song” asks for one item that is wrong for the list. A grown son clears his mother’s kitchen and lists objects so that he does not have to list her. Catch on a sound · Stutter marks the wrong item, “voice”.</p>
+        <p><strong>Cup on the Sill</strong></p>
+        <p>Set the attack repeats</p>
+        <div class="almanac-readings"><figure><figcaption>Attack repeats 1</figcaption><blockquote class="almanac-reading">My mother&#x27;s v-voice in the rain,
+the rain through the crack,
+the crack in the cup,
+and the cup on the sill.</blockquote><p>“v-voice”. The other three lines do not change.</p></figure><figure><figcaption>Attack repeats 3</figcaption><blockquote class="almanac-reading">My mother&#x27;s v-v-v-voice in the rain,
+the rain through the crack,
+the crack in the cup,
+and the cup on the sill.</blockquote><p>“v-v-v-voice”.</p></figure></div>
+        <p>Write a list song. Which item is wrong for the list, and how does the speaker say it?</p>
+        <p><a href="/muse-atlas/song-shapes/">Start from a song shape</a></p>
+    </details></li><li><details id="w9-ex6" name="almanac-song-shapes">
+        <summary>How long does he stop on “rain”?</summary>
+        <p>The same son stops on “rain”, the item between his mother and the house. Hold the note · Sustain writes the vowel longer. These are written spellings; Muse Atlas does not sing.</p>
+        <p><strong>Rain Through the Crack</strong></p>
+        <p>Set the vowel hold depth</p>
+        <div class="almanac-readings"><figure><figcaption>Vowel hold depth 2</figcaption><blockquote class="almanac-reading">raaAin</blockquote><p>“raaAin”.</p></figure><figure><figcaption>Vowel hold depth 6</figcaption><blockquote class="almanac-reading">raaaaAAAin</blockquote><p>“raaaaAAAin”.</p></figure></div>
+        <p>Which item in your list does the speaker stop on?</p>
+        <p><a href="/muse-atlas/song-shapes/">Start from a song shape</a></p>
+    </details></li><li><details id="w9-ex7" name="almanac-song-shapes">
+        <summary>What is left at two o’clock?</summary>
+        <p>The template “Insomnia” asks for a chorus of few words that says the same thing every time. A woman must call her brother in the morning. Thin out words · Decay adds thinner copies under the chorus.</p>
+        <p><strong>Still Awake</strong></p>
+        <p>Set the thinning returns</p>
+        <div class="almanac-readings"><figure><figcaption>Thinning returns 1</figcaption><blockquote class="almanac-reading">Still awake and the clock won&#x27;t move
+Still awake and the clock won&#x27;t</blockquote><p>One copy comes back without “move”.</p></figure><figure><figcaption>Thinning returns 3</figcaption><blockquote class="almanac-reading">Still awake and the clock won&#x27;t move
+Still awake and the clock won&#x27;t
+Still awake and the won&#x27;t
+Still awake and won&#x27;t</blockquote><p>The last copy reads “Still awake and won&#x27;t”. The clock is gone.</p></figure></div>
+        <p>Your chorus says the same thing every time. What is left of it at the end of the night?</p>
+        <p><a href="/muse-atlas/song-shapes/">Start from a song shape</a></p>
+    </details></li><li><details id="w9-ex8" name="almanac-song-shapes">
+        <summary>How far does the clock get in?</summary>
+        <p>The same woman at two o’clock. Thread a sound through the line puts the opening sound of “clock” into her kitchen line. Words in square brackets are sounds, not spellings.</p>
+        <p><strong>The Fridge Clicks On</strong></p>
+        <p>Set how much of the line</p>
+        <div class="almanac-readings"><figure><figcaption>How much of the line 20</figcaption><blockquote class="almanac-reading">The <code>[K L IH1 JH]</code> clicks on and talks <code>[K L UW1]</code> itself all night</blockquote><p>2 of 10 words take the opening sound of “clock”.</p></figure><figure><figcaption>How much of the line 60</figcaption><blockquote class="almanac-reading">The <code>[K L IH1 JH]</code> clicks <code>[K L AA1 N]</code> <code>[K L AH0 N D]</code> talks <code>[K L UW1]</code> itself <code>[K L AO1 L]</code> <code>[K L AY1 T]</code></blockquote><p>6 of 10 words take it.</p></figure></div>
+        <p>Which sound of the night gets into your verse?</p>
+        <p><a href="/muse-atlas/song-shapes/">Start from a song shape</a></p>
+    </details></li></ul></section><section id="writer-charts"><h3>Structures and charts</h3><ul class="almanac-exercises"><li><details id="w10-ex5" name="almanac-structures">
+        <summary>Rent first or key first?</summary>
+        <p>A man leaves a verse at the door. It goes through a Word changes chart: Source, then Lines (Repeat · Vamp), then Sounds (Sustain on “nail”), then Sort, then Output. Only the Sort box changes between the two readings.</p>
+        <p><strong>Key on the Nail</strong></p>
+        <p>Choose the sort mode</p>
+        <div class="almanac-readings"><figure><figcaption>Sort mode Last word</figcaption><blockquote class="almanac-reading">The rent is folded underneath the bowl
+I fixed the step that always caught your heel
+Hang my key back on the naaAil
+Hang my key back on the naaAil
+I swept the floor and left the window open</blockquote><p>The verse opens on “The rent is folded underneath the bowl”.</p></figure><figure><figcaption>Sort mode Shift</figcaption><blockquote class="almanac-reading">Hang my key back on the naaAil
+I swept the floor and left the window open
+The rent is folded underneath the bowl
+I fixed the step that always caught your heel
+Hang my key back on the naaAil</blockquote><p>One key line moves to the top, so the request is at both ends of the verse.</p></figure></div>
+        <p>Change one box of your chart. What changes in the story?</p>
+        <p><a href="/muse-atlas/structures/">Follow the words through a chart</a></p>
+    </details></li><li><details id="w10-ex7" name="almanac-structures">
+        <summary>Who speaks first in the bridge?</summary>
+        <p>The bridge has two lines: his side and her side of one silence. Writing steps, step 1, weaves them together.</p>
+        <p><strong>Why I Came</strong></p>
+        <p>Choose which line starts</p>
+        <div class="almanac-readings"><figure><figcaption>Default start</figcaption><blockquote class="almanac-reading">I never You never told you asked me why I why I came stayed</blockquote><p>His words come first; the line ends “came stayed”.</p></figure><figure><figcaption>Start with B</figcaption><blockquote class="almanac-reading">You never I never asked me told you why I why I stayed came</blockquote><p>Her words come first; the line ends “stayed came”.</p></figure></div>
+        <p>Weave the two lines of your bridge. Whose word comes first?</p>
+        <p><a href="/muse-atlas/structures/">Follow the words through a chart</a></p>
+    </details></li><li><details id="w10-ex9" name="almanac-structures">
+        <summary>Can the bridge sound like the chorus?</summary>
+        <p>Writing steps, step 3. The fitted bridge line takes the opening sound of “Hang”, from the title line. Words in square brackets are sounds, not spellings.</p>
+        <p><strong>Hang My Key</strong></p>
+        <p>Set the density</p>
+        <div class="almanac-readings"><figure><figcaption>Default density (50)</figcaption><blockquote class="almanac-reading">I <code>[HH EH1 V ER0]</code> You <code>[HH EH1 V ER0]</code> told <code>[HH UW1]</code></blockquote><p>3 of 6 words take the opening sound of “Hang”.</p></figure><figure><figcaption>Density 100</figcaption><blockquote class="almanac-reading"><code>[HH AY1]</code> <code>[HH EH1 V ER0]</code> <code>[HH UW1]</code> <code>[HH EH1 V ER0]</code> <code>[HH OW1 L D]</code> <code>[HH UW1]</code></blockquote><p>6 of 6 words take it.</p></figure></div>
+        <p>Which sound from your chorus could get into your bridge?</p>
+        <p><a href="/muse-atlas/structures/">Follow the words through a chart</a></p>
+    </details></li></ul></section>
+    </section><p class="shell feature"><a href="#w1-ex1">Start with a word treatment</a></p>
     </main>
     <footer class="site-footer">
         <div class="shell footer-inner">
             <a class="brand" href="/muse-atlas/"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>Muse Atlas</span></a>
             <nav aria-label="Footer navigation">
                 <a href="/">Signalspan</a>
+                <a href="/muse-atlas/">Overview</a>
+                <a href="/muse-atlas/exercises/">Exercises</a>
                 <a href="/manual/">Manual</a>
                 <a href="/blog/">Blog</a>
             </nav>

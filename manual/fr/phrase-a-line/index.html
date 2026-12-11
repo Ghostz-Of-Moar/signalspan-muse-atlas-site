@@ -2,10 +2,12 @@
 <html lang="fr">
 <head>
     <meta charset="utf-8">
-    <meta name="color-scheme" content="dark">
+    <meta name="color-scheme" content="dark light">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="text-scale" content="scale">
-    <meta name="theme-color" content="#14120f">
+    <meta name="theme-color" content="#1a1524" media="(prefers-color-scheme: dark)">
+    <meta name="theme-color" content="#f4f2f7" media="(prefers-color-scheme: light)">
+    <link rel="expect" href="#page-title" blocking="render" media="(prefers-reduced-motion: no-preference)">
     <title>Place les mots sur le rythme · Muse Atlas</title>
     <meta name="description" content="Note où commence la ligne, où elle marque une pause et quels mots se prolongent.">
     <link rel="canonical" href="https://signalspan.app/manual/fr/phrase-a-line/">
@@ -22,7 +24,7 @@
     <link rel="alternate" hreflang="x-default" href="https://signalspan.app/manual/phrase-a-line/">
     <link rel="icon" type="image/png" href="/assets/favicon.png">
     <link rel="stylesheet" href="/styles.css">
-
+    <link rel="stylesheet" href="/identity.css">
     <link rel="stylesheet" href="/handbook.css">
 </head>
 <body>
@@ -30,11 +32,12 @@
     <header class="site-header">
         <div class="shell header-inner">
             <a class="brand" href="/muse-atlas/fr/"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>Muse Atlas</span></a>
-            <nav class="product-navigation" aria-label="Navigation principale"><a class="nav-link" href="/muse-atlas/fr/">Présentation</a><a class="nav-link" href="/muse-atlas/fr/exercises/">Exercices</a><a class="nav-link is-active" href="/manual/fr/" aria-current="location">Manuel</a><a class="nav-link" href="/blog/" hreflang="en">Blog (en anglais)</a></nav>
+            <nav aria-label="Navigation principale"><a class="nav-link" href="/muse-atlas/fr/">Présentation</a><a class="nav-link" href="/muse-atlas/fr/exercises/">Exercices</a><a class="nav-link is-active" href="/manual/fr/">Mode d’emploi</a><a class="nav-link" href="/blog/" hreflang="en">Blog (en anglais)</a></nav>
         </div>
+
     </header>
-    <div class="product-context"><div class="shell"><strong>Manuel</strong><span>Lis ce chapitre avec Muse Atlas ouvert sur ton Mac pour découvrir les commandes et suivre les étapes sur un brouillon.</span></div></div>
-    <main>
+    <main class="site-folio">
+
 
         <div class="shell article-shell manual-article">
             <div class="manual-toolbar">
@@ -47,7 +50,7 @@
                     <p class="deck">Prépare le phrasé d’une ligne dans Phrasing. Lis ou chante l’exemple pour entendre l’effet de la pause avant le dernier mot.</p>
 
                     <p class="manual-scope">Les captures montrent l’interface en anglais de la version de prévisualisation du 3 décembre 2026.</p>
-                    <p class="translation-note">Traduction provisoire, en attente d’une relecture humaine.</p>
+                    <p class="translation-note">Traduction provisoire, en attente d’une relecture humaine. (version préliminaire)</p>
                 </header>
                 <div class="article-layout">
                     <nav class="toc" aria-label="Sur cette page">
@@ -60,7 +63,7 @@
             <ol><li>Dans <strong lang="en">Write</strong>, saisis « I left the heater on. » sur une ligne à part.</li><li>Ouvre <strong lang="en">Search everything</strong>, cherche « Phrasing » et choisis <strong lang="en">Go to Phrasing</strong>.</li><li>Dans <strong lang="en">Line</strong>, choisis « I left the heater on. ».</li><li>Dans <strong lang="en">Meter and tempo</strong>, choisis 4/4 et saisis 1 dans <strong lang="en">Bars</strong>.</li><li>Dans <strong lang="en">Pieces of the line</strong>, saisis chaque groupe sur une ligne séparée : “I left ”, “the heater ” et “on.”. Garde l’espace à la fin des deux premiers groupes.</li></ol>
             <figure class="manual-shot" style="--shot-width: 2116px">
         <img src="/assets/manual-chapters/starting-phrasing-setup.png" width="2116" height="764" alt="Pieces of the line affiche trois rangées. Meter and tempo indique quatre noires par mesure et une seule mesure." loading="lazy" decoding="async">
-        <figcaption>« I left », « the heater » et « on. » occupent chacun une ligne. Laisse une espace à la fin des deux premiers groupes. <a href="/assets/manual-chapters/starting-phrasing-setup.png">Ouvrir la capture en taille réelle <span aria-hidden="true">↗</span></a></figcaption></figure>
+        <figcaption>« I left », « the heater » et « on. » occupent chacun une ligne. Laisse une espace à la fin des deux premiers groupes. <a href="/assets/manual-chapters/starting-phrasing-setup.png">Ouvrir la capture en taille réelle<span class="sr-only"> · Pieces of the line affiche trois rangées. Meter and tempo indique quatre noires par mesure et une seule mesure.</span></a></figcaption></figure>
             <p class="step-result">Une fois réunis, les trois groupes doivent former la ligne d’origine avec ses espaces et son point final.</p><p class="step-purpose"><strong>Pourquoi c’est utile.</strong> Groupe les mots comme tu les dirais pour trouver la place de chaque pause.</p>
         </section><section aria-labelledby="place">
 
@@ -71,7 +74,7 @@
              alt="La vue de phrasé montre la ligne d’exemple, ses trois groupes de mots et la grille d’une mesure." loading="lazy" decoding="async">
         <figcaption>
             Utilise la grille pour voir où tu peux placer chaque groupe.
-            <a href="/assets/manual/phrase-a-line.png">Ouvrir la capture en taille réelle <span aria-hidden="true">↗</span></a>
+            <a href="/assets/manual/phrase-a-line.png">Ouvrir la capture en taille réelle<span class="sr-only"> · La vue de phrasé montre la ligne d’exemple, ses trois groupes de mots et la grille d’une mesure.</span></a>
         </figcaption>
     </figure>
             <p class="step-purpose"><strong>Pourquoi c’est utile.</strong> Lis le vers d’un trait, puis avec la pause, pour entendre si le dernier mot commence à sonner comme un aveu.</p>
@@ -84,12 +87,13 @@
              alt="Les trois groupes commencent aux repères 1, 3 et 6. Le bouton Keep in Verse est en bas." loading="lazy" decoding="async">
         <figcaption>
             Vérifie le départ et la durée de chaque groupe avant de garder le plan dans le couplet.
-            <a href="/assets/manual/phrase-a-line-plan.png">Ouvrir la capture en taille réelle <span aria-hidden="true">↗</span></a>
+            <a href="/assets/manual/phrase-a-line-plan.png">Ouvrir la capture en taille réelle<span class="sr-only"> · Les trois groupes commencent aux repères 1, 3 et 6. Le bouton Keep in Verse est en bas.</span></a>
         </figcaption>
     </figure>
             <p class="step-purpose"><strong>Pourquoi c’est utile.</strong> Suis le plan à la prochaine lecture pour entendre si tu veux encore tenir le dernier mot.</p>
         </section>
-                        <ul class="guide-adjacent"><li><a href="/manual/fr/rework-a-line/"><span>Guide précédent</span>Retravaille une ligne <span aria-hidden="true">↗</span></a></li><li><a href="/manual/fr/arrange-a-song/"><span>Guide suivant</span>Mets les sections de ta chanson dans l’ordre <span aria-hidden="true">↗</span></a></li></ul>
+
+                        <ul class="guide-adjacent"><li><a href="/manual/fr/rework-a-line/"><span>Guide précédent:</span>Retravaille une ligne</a></li><li><a href="/manual/fr/arrange-a-song/"><span>Guide suivant:</span>Mets les sections de ta chanson dans l’ordre</a></li></ul>
                     </div>
                 </div>
             </article>
@@ -100,6 +104,8 @@
             <a class="brand" href="/muse-atlas/fr/"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>Muse Atlas</span></a>
             <nav aria-label="Navigation de pied de page">
                 <a href="/fr/">Signalspan</a>
+                <a href="/muse-atlas/fr/">Présentation</a>
+                <a href="/muse-atlas/fr/exercises/">Exercices</a>
                 <a href="/manual/fr/">Mode d’emploi</a>
                 <a href="/blog/" hreflang="en">Blog (en anglais)</a>
             </nav>

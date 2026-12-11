@@ -2,10 +2,12 @@
 <html lang="en">
 <head>
     <meta charset="utf-8">
-    <meta name="color-scheme" content="dark">
+    <meta name="color-scheme" content="dark light">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="text-scale" content="scale">
-    <meta name="theme-color" content="#14120f">
+    <meta name="theme-color" content="#1a1524" media="(prefers-color-scheme: dark)">
+    <meta name="theme-color" content="#f4f2f7" media="(prefers-color-scheme: light)">
+    <link rel="expect" href="#page-title" blocking="render" media="(prefers-reduced-motion: no-preference)">
     <title>The Revision Desk · Muse Atlas</title>
     <meta name="description" content="Try three Muse Atlas writing decisions. Rewrite a linked chorus, change the image before a refrain, and revisit a singer’s note.">
     <link rel="canonical" href="https://signalspan.app/muse-atlas/revision-desk/">
@@ -32,14 +34,15 @@
     <header class="site-header">
         <div class="shell header-inner">
             <a class="brand" href="/muse-atlas/"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>Muse Atlas</span></a>
-            <nav class="product-navigation" aria-label="Main navigation"><a class="nav-link" href="/muse-atlas/">Overview</a><a class="nav-link is-active" href="/muse-atlas/exercises/" aria-current="location">Exercises</a><a class="nav-link" href="/manual/">Manual</a><a class="nav-link" href="/blog/">Blog</a></nav>
+            <nav aria-label="Main navigation"><a class="nav-link is-active" href="/muse-atlas/">Overview</a><a class="nav-link" href="/muse-atlas/exercises/">Exercises</a><a class="nav-link" href="/manual/">Manual</a><a class="nav-link" href="/blog/">Blog</a></nav>
         </div>
+
     </header>
-    <div class="product-context"><div class="shell"><strong>Exercises</strong><span>Revise a chorus, change an image before a refrain or revisit a rehearsal note in your browser.</span></div></div>
-    <main>
+    <main class="site-folio">
+
 <section class="shell index-head identity-head desk-head" aria-labelledby="page-title">
         <nav class="language-nav" aria-label="Page language"><ul><li><a href="/muse-atlas/revision-desk/" lang="en" hreflang="en" aria-current="page">English</a></li><li><a href="/muse-atlas/es/revision-desk/" lang="es" hreflang="es">Español</a></li><li><a href="/muse-atlas/fr/revision-desk/" lang="fr" hreflang="fr">Français</a></li></ul></nav><h1 id="page-title" tabindex="-1">The Revision Desk</h1>
-        <p class="deck">You have a line you want to keep. What happens when it comes back? Try it after a different verse, after the last bus passes, or after a singer asks for a breath.</p>
+        <p class="deck">You have a line you want to keep. What happens when it comes back? Try it after a different verse, after the clerk puts a number back, or after a singer asks for a breath.</p>
         <nav class="room-jumps" aria-label="Choose a writing exercise"><a href="#chorus-editor">A linked chorus</a><a href="#refrain">A poem that circles back</a><a href="#rehearsal">A note from rehearsal</a><a href="/muse-atlas/creative-tools/#try-flowchart">Try the flowchart</a><a href="/muse-atlas/creative-tools/#try-chant">Make a chant</a></nav>
         </section><section class="shell desk-study" id="chorus" aria-labelledby="chorus-title">
             <div class="desk-copy"><p class="eyebrow">Songwriting</p>
@@ -62,48 +65,49 @@
         <p data-reading-note>“Bring you home” can sound like a promise to carry someone there.</p></div><div data-sheet><h3 data-static-label>Guide you home</h3>
         <dl class="desk-song"><div><dt>Verse</dt><dd>The test bell rings at dawn</dd></div><div><dt>Chorus</dt><dd data-linked-line>We ring the bell to guide you home</dd></div><div><dt>Second verse</dt><dd>A slow train clears the yard</dd></div><div><dt>Linked chorus</dt><dd data-linked-line>We ring the bell to guide you home</dd></div></dl>
         <p data-reading-note>After the slow train, “guide you home” can feel like a signal across distance.</p></div>
+        <p class="sr-only" role="status" data-chorus-status></p>
         </div><div class="app-walk" data-walk="desk-chorus">
         <strong class="app-walk-title">In Muse Atlas</strong>
         <p class="craft-purpose">Try “guide” in the first chorus, then see if you believe the singer when that verb comes back.</p><ol><li>Start with two verses and one chorus. In <span lang="en">Arrange</span>, open <span lang="en">Song order</span>, choose <span lang="en">Preview another order</span>, then select <span lang="en">Verse–chorus</span>.</li><li>Open <span lang="en">Linked chorus or refrain repeats</span>. Choose <span lang="en">Add linked repeat</span>. Set <span lang="en">Repeat source</span> to your chorus and <span lang="en">After each</span> to Verse. Set <span lang="en">Every</span> and <span lang="en">Maximum repeats</span> to 1.</li><li>Choose <span lang="en">Preview order</span>. Check that the linked chorus follows the second verse. Choose <span lang="en">Keep order</span>, then save.</li><li>Edit one word in the original chorus. Open <span lang="en">Export</span>, choose <span lang="en">Lyrics</span>, then <span lang="en">Plain lyrics</span> and <span lang="en">All sections</span>. Check that the change appears in both choruses.</li></ol><div class="app-walk-figures"><figure class="manual-shot" style="--shot-width:880px">
         <img src="/assets/identity/bell-linked-order.png" width="880" height="436" alt="Suggested order marks the fourth section as a linked repeat of the first chorus." loading="lazy" decoding="async">
         <figcaption>Mac preview · Suggested order marks the fourth section as a linked repeat of the first chorus.
-        <a href="/assets/identity/bell-linked-order.png">Open full-size screenshot</a></figcaption></figure><figure class="manual-shot" style="--shot-width:910px">
+        <a href="/assets/identity/bell-linked-order.png">Open full-size screenshot<span class="sr-only"> · Suggested order marks the fourth section as a linked repeat of the first chorus.</span></a></figcaption></figure><figure class="manual-shot" style="--shot-width:910px">
         <img src="/assets/identity/bell-bring-twice.png" width="910" height="646" alt="The lyric preview shows “bring you home” before the train and again after it." loading="lazy" decoding="async">
         <figcaption>Mac preview · The lyric preview shows “bring you home” before the train and again after it.
-        <a href="/assets/identity/bell-bring-twice.png">Open full-size screenshot</a></figcaption></figure><figure class="manual-shot" style="--shot-width:910px">
+        <a href="/assets/identity/bell-bring-twice.png">Open full-size screenshot<span class="sr-only"> · The lyric preview shows “bring you home” before the train and again after it.</span></a></figcaption></figure><figure class="manual-shot" style="--shot-width:910px">
         <img src="/assets/identity/bell-guide-twice.png" width="910" height="646" alt="Changing the source chorus to “guide you home” changes its linked return after the train." loading="lazy" decoding="async">
         <figcaption>Mac preview · Changing the source chorus to “guide you home” changes its linked return after the train.
-        <a href="/assets/identity/bell-guide-twice.png">Open full-size screenshot</a></figcaption></figure></div></div></div>
+        <a href="/assets/identity/bell-guide-twice.png">Open full-size screenshot<span class="sr-only"> · Changing the source chorus to “guide you home” changes its linked return after the train.</span></a></figcaption></figure></div></div></div>
         </section><section class="shell desk-study" id="refrain" aria-labelledby="refrain-title">
             <div class="desk-copy"><p class="eyebrow">Poetry</p>
-                <h2 id="refrain-title">Who are you leaving the light on for?</h2>
-                <p>Keep the boots by the door. Keep the hall light on. Change just the line about the last bus and read the poem from the top again.</p><p class="desk-prompt">Which one line could you change so your own refrain returns with a different weight?</p>
+                <h2 id="refrain-title">Give a returning line a new job</h2>
+                <p>The speaker asks a friend to keep a place in line. Change what the clerk does and read the poem again.</p><p class="desk-prompt">Which one line could you change so your own refrain returns with a different weight?</p>
                 <a class="section-link" href="/manual/poem-refrain/#read-refrain">Read the manual’s lesson on refrains</a>
             </div>
             <div><section class="writing-demo" data-demo="desk-refrain" aria-labelledby="desk-refrain-title">
         <h3 id="desk-refrain-title">Read the stanza</h3>
         <fieldset hidden>
             <legend>Change the third line</legend>
-            <div class="demo-choices"><label><input type="radio" name="desk-refrain" value="0" checked><span>The window shakes</span></label><label><input type="radio" name="desk-refrain" value="1"><span>The bus passes</span></label></div>
+            <div class="demo-choices"><label><input type="radio" name="desk-refrain" value="0" checked><span>The clerk calls</span></label><label><input type="radio" name="desk-refrain" value="1"><span>The clerk puts the number back</span></label></div>
         </fieldset>
         <div class="demo-readings"><div data-result>
-            <p class="demo-variant">The window shakes</p>
-            <blockquote><p>Leave the hall light on.</p><p>Her boots are drying by the door.</p><p><em>The last bus shakes the window.</em></p><p>Leave the hall light on.</p></blockquote>
-            <p class="demo-note">You can feel the bus from inside the house. The last line might still be a welcome.</p>
+            <p class="demo-variant">The clerk calls</p>
+            <blockquote><p>Keep my place in line.</p><p>The clerk counts out the waiting slips.</p><p><em>She calls my number, then looks up.</em></p><p>Keep my place in line.</p></blockquote>
+            <p class="demo-note">The clerk is ready. Now the request sounds like “I’m coming back.”</p>
         </div><div data-result>
-            <p class="demo-variant">The bus passes</p>
-            <blockquote><p>Leave the hall light on.</p><p>Her boots are drying by the door.</p><p><em>The last bus passes without stopping.</em></p><p>Leave the hall light on.</p></blockquote>
-            <p class="demo-note">The bus carries on. Is the last line still meant for someone coming home, or for the person who stays awake?</p>
+            <p class="demo-variant">The clerk puts the number back</p>
+            <blockquote><p>Keep my place in line.</p><p>The clerk counts out the waiting slips.</p><p><em>She puts my number back in the drawer.</em></p><p>Keep my place in line.</p></blockquote>
+            <p class="demo-note">The number is back in the drawer. Now the friend has to decide whether to go on waiting.</p>
         </div></div>
     </section><div class="app-walk" data-walk="desk-refrain">
         <strong class="app-walk-title">In Muse Atlas</strong>
         <p class="craft-purpose">Read “Leave the hall light on” again after the third line and decide who needs that light now.</p><ol><li>Open <span lang="en">Write</span> in a practice song. In the <span lang="en">Sheet</span>, use a blank section. Add one line at a time in <span lang="en">New lyric line</span>. Press Enter after each line.</li><li>Write four lines. Put exactly the same line at the start and the end. The screenshot shows the hall-light stanza from the manual.</li><li>Read the stanza aloud. Change only the third line, then read again from the top. Save the version you want to keep.</li></ol><div class="app-walk-figures"><figure class="manual-shot" style="--shot-width:1032px">
         <img src="/assets/identity/refrain-window.png" width="1032" height="390" alt="In the Sheet, the refrain surrounds the boots and the bus that shakes the window." loading="lazy" decoding="async">
         <figcaption>Mac preview · In the Sheet, the refrain surrounds the boots and the bus that shakes the window.
-        <a href="/assets/identity/refrain-window.png">Open full-size screenshot</a></figcaption></figure><figure class="manual-shot" style="--shot-width:1032px">
+        <a href="/assets/identity/refrain-window.png">Open full-size screenshot<span class="sr-only"> · In the Sheet, the refrain surrounds the boots and the bus that shakes the window.</span></a></figcaption></figure><figure class="manual-shot" style="--shot-width:1032px">
         <img src="/assets/identity/refrain-last-bus.png" width="1032" height="414" alt="The bus now passes without stopping. The same hall-light refrain still closes the poem." loading="lazy" decoding="async">
         <figcaption>Mac preview · The bus now passes without stopping. The same hall-light refrain still closes the poem.
-        <a href="/assets/identity/refrain-last-bus.png">Open full-size screenshot</a></figcaption></figure></div></div></div>
+        <a href="/assets/identity/refrain-last-bus.png">Open full-size screenshot<span class="sr-only"> · The bus now passes without stopping. The same hall-light refrain still closes the poem.</span></a></figcaption></figure></div></div></div>
         </section><section class="shell desk-study" id="rehearsal" aria-labelledby="rehearsal-title">
             <div class="desk-copy"><p class="eyebrow">Rehearsal</p>
                 <h2 id="rehearsal-title">Which line did the singer rehearse?</h2>
@@ -130,14 +134,16 @@
         <p class="craft-purpose">Read each letter line with its own breath cue to hear what changes when waiting gives way to burning.</p><ol><li>Write the earlier lyric in <span lang="en">Write</span>. Add its direction under <span lang="en">Style</span> in <span lang="en">Export</span> and apply it.</li><li>In <span lang="en">Export</span>, open <span lang="en">Muse project</span>, then <span lang="en">Result references and listening notes</span>. Choose <span lang="en">Keep listening note with this revision</span>, then save.</li><li>Edit the lyric and its direction. Keep a second note with the new revision.</li><li>Open <span lang="en">Compare two listening experiments</span>. Select the first and second notes and choose <span lang="en">Keep comparison</span>. Read <span lang="en">Captured source notes and words</span> to compare the two recorded pairs.</li></ol><div class="app-walk-figures"><figure class="manual-shot" style="--shot-width:840px">
         <img src="/assets/identity/rehearsal-note-comparison.png" width="840" height="472" alt="The two saved listening notes keep their own lyric and the singer’s direction." loading="lazy" decoding="async">
         <figcaption>Mac preview · The two saved listening notes keep their own lyric and the singer’s direction.
-        <a href="/assets/identity/rehearsal-note-comparison.png">Open full-size screenshot</a></figcaption></figure></div></div></div>
-        </section>
+        <a href="/assets/identity/rehearsal-note-comparison.png">Open full-size screenshot<span class="sr-only"> · The two saved listening notes keep their own lyric and the singer’s direction.</span></a></figcaption></figure></div></div></div>
+        </section><p class="shell feature"><a href="/manual/export-a-song/#handoff">Prepare the reading for a singer</a></p>
     </main>
     <footer class="site-footer">
         <div class="shell footer-inner">
             <a class="brand" href="/muse-atlas/"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>Muse Atlas</span></a>
             <nav aria-label="Footer navigation">
                 <a href="/">Signalspan</a>
+                <a href="/muse-atlas/">Overview</a>
+                <a href="/muse-atlas/exercises/">Exercises</a>
                 <a href="/manual/">Manual</a>
                 <a href="/blog/">Blog</a>
             </nav>

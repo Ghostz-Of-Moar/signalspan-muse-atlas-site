@@ -13,9 +13,10 @@ if (desk) {
     }));
 
     const ownButton = editor.querySelector("[data-own-chorus]");
+    const status = desk.querySelector("[data-chorus-status]");
     let ownChorus = null;
 
-    function render() {
+    function render(announce = false) {
         const line = input.value;
         for (const target of lines) target.textContent = line;
         const match = examples.findIndex(example => example.line === line);
@@ -24,19 +25,24 @@ if (desk) {
         }
         ownButton.hidden = ownChorus === null;
         ownButton.setAttribute("aria-pressed", String(ownChorus !== null && line === ownChorus));
-        note.textContent = match >= 0 ? examples[match].note :
+        const readingNote = match >= 0 ? examples[match].note :
             (line.trim() ? desk.dataset.custom : desk.dataset.empty);
+        note.textContent = readingNote;
+        if (announce) {
+            const message = line.trim() ? line + " — " + readingNote : readingNote;
+            if (status.textContent !== message) status.textContent = message;
+        }
     }
 
     for (const [index, button] of buttons.entries()) {
         button.addEventListener("click", () => {
             input.value = examples[index].line;
-            render();
+            render(true);
         });
     }
     ownButton.addEventListener("click", () => {
         input.value = ownChorus;
-        render();
+        render(true);
     });
     input.addEventListener("input", () => {
         if (input.value.trim() && !examples.some(example => example.line === input.value)) {
@@ -44,9 +50,10 @@ if (desk) {
         }
         render();
     });
+    input.addEventListener("change", () => render(true));
     sheets[1].hidden = true;
     sheets[0].querySelector("[data-static-label]").hidden = true;
     editor.hidden = false;
     render();
-    window.addEventListener("pageshow", render);
+    window.addEventListener("pageshow", () => render());
 }

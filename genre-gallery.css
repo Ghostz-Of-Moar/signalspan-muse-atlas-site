@@ -25,7 +25,7 @@
 .genre-filter small { display: block; margin-block: .4rem; }
 .genre-gallery summary { cursor: pointer; min-height: 2.75rem; padding-block: .6rem; color: var(--accent); }
 .genre-gallery summary::marker { font-size: .78em; }
-.genre-jump nav ul { padding-inline-start: 1.1rem; columns: 2 11rem; }
+.genre-jump ul { padding-inline-start: 1.1rem; columns: 2 11rem; }
 .genre-jump li { break-inside: avoid; margin-block: .3rem; }
 .genre-gallery :is(summary, a, button, input):focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
 #genre-status { margin: 0 0 1rem; }
@@ -56,18 +56,13 @@
 @media (min-width: 70em) {
     #genre-cards { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2.75rem 1.65rem; }
 }
-@media (hover: hover) and (prefers-reduced-motion: no-preference) {
-    .genre-input button, .genre-gallery summary { transition: color .15s, border-color .15s; }
-    .genre-input button:hover { border-color: var(--accent); }
-    .genre-gallery summary:hover { color: var(--accent-hover); }
-}
+
 @media (max-width: 40em) {
     .site-header { position: static; }
     html { scroll-padding-block-start: .5rem; }
 }
 
 /* Keep family headings visible as cards reflow during a search. */
-.genre-gallery .genre-copy h2 { animation: none; }
 .genre-options ul { list-style: none; padding: 0; }
 .genre-copy .genre-hint { border: 0; }
 .genre-hint summary { color: var(--text); }
@@ -90,7 +85,6 @@
 .genre-exact h2 {
     margin: 0;
     font-size: clamp(1.6rem, 4.5vw, 3rem);
-    animation: none;
 }
 .genre-exact-hint { margin: .65rem 0 0; max-inline-size: 48ch; color: var(--text); }
 .genre-exact figure { margin: 0; }
@@ -154,3 +148,6 @@
 .workshop-links ul { display: flex; flex-wrap: wrap; gap: .5rem 2rem; padding: 0; list-style: none; }
 .workshop-links li { max-inline-size: 36ch; }
 .genre-essay .workshop-links li { margin: 0; }
+
+.genre-gallery #genre-cards[hidden] { display: none; }
+.genre-gallery .genre-family-cards#genre-cards { grid-template-columns: minmax(0, 1fr); }

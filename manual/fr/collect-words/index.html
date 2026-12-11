@@ -2,10 +2,12 @@
 <html lang="fr">
 <head>
     <meta charset="utf-8">
-    <meta name="color-scheme" content="dark">
+    <meta name="color-scheme" content="dark light">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="text-scale" content="scale">
-    <meta name="theme-color" content="#14120f">
+    <meta name="theme-color" content="#1a1524" media="(prefers-color-scheme: dark)">
+    <meta name="theme-color" content="#f4f2f7" media="(prefers-color-scheme: light)">
+    <link rel="expect" href="#page-title" blocking="render" media="(prefers-reduced-motion: no-preference)">
     <title>Essaie trois verbes et garde un vers · Muse Atlas</title>
     <meta name="description" content="Écris trois versions d’une image. Garde le vers qui t’intéresse avec une note sur ton choix.">
     <link rel="canonical" href="https://signalspan.app/manual/fr/collect-words/">
@@ -22,7 +24,7 @@
     <link rel="alternate" hreflang="x-default" href="https://signalspan.app/manual/collect-words/">
     <link rel="icon" type="image/png" href="/assets/favicon.png">
     <link rel="stylesheet" href="/styles.css">
-
+    <link rel="stylesheet" href="/identity.css">
     <link rel="stylesheet" href="/handbook.css">
 </head>
 <body>
@@ -30,11 +32,12 @@
     <header class="site-header">
         <div class="shell header-inner">
             <a class="brand" href="/muse-atlas/fr/"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>Muse Atlas</span></a>
-            <nav class="product-navigation" aria-label="Navigation principale"><a class="nav-link" href="/muse-atlas/fr/">Présentation</a><a class="nav-link" href="/muse-atlas/fr/exercises/">Exercices</a><a class="nav-link is-active" href="/manual/fr/" aria-current="location">Manuel</a><a class="nav-link" href="/blog/" hreflang="en">Blog (en anglais)</a></nav>
+            <nav aria-label="Navigation principale"><a class="nav-link" href="/muse-atlas/fr/">Présentation</a><a class="nav-link" href="/muse-atlas/fr/exercises/">Exercices</a><a class="nav-link is-active" href="/manual/fr/">Mode d’emploi</a><a class="nav-link" href="/blog/" hreflang="en">Blog (en anglais)</a></nav>
         </div>
+
     </header>
-    <div class="product-context"><div class="shell"><strong>Manuel</strong><span>Lis ce chapitre avec Muse Atlas ouvert sur ton Mac pour découvrir les commandes et suivre les étapes sur un brouillon.</span></div></div>
-    <main>
+    <main class="site-folio">
+
 
         <div class="shell article-shell manual-article">
             <div class="manual-toolbar">
@@ -45,9 +48,9 @@
                 <header class="article-head">
                     <h1 id="page-title" tabindex="-1">Essaie trois verbes et garde un vers</h1>
                     <p class="deck">Un verbe peut figer une image ou la mettre en mouvement. Compare trois versions de la même scène, puis conserve celle que tu veux retrouver.</p>
-                    <p class="manual-scope"><a href="/manual/fr/first-draft/">Écris et enregistre ton premier brouillon <span aria-hidden="true">↗</span></a></p>
+                    <p class="manual-scope"><a href="/manual/fr/first-draft/">Écris et enregistre ton premier brouillon</a></p>
                     <p class="manual-scope">Les captures montrent l’interface en anglais de la version de prévisualisation du 3 décembre 2026.</p>
-                    <p class="translation-note">Traduction provisoire, en attente d’une relecture humaine.</p>
+                    <p class="translation-note">Traduction provisoire, en attente d’une relecture humaine. (version préliminaire)</p>
                 </header>
                 <div class="article-layout">
                     <nav class="toc" aria-label="Sur cette page">
@@ -63,7 +66,7 @@
              alt="Trois vers en anglais décrivent la pluie sur la même rampe. L’eau s’accumule, perle ou ruisselle." loading="lazy" decoding="async">
         <figcaption>
             Trois verbes donnent trois mouvements différents à l’eau. Aperçu de l’application en anglais du 3 décembre 2026.
-            <a href="/assets/manual/almanac-verb-study.png">Ouvrir la capture en taille réelle <span aria-hidden="true">↗</span></a>
+            <a href="/assets/manual/almanac-verb-study.png">Ouvrir la capture en taille réelle<span class="sr-only"> · Trois vers en anglais décrivent la pluie sur la même rampe. L’eau s’accumule, perle ou ruisselle.</span></a>
         </figcaption>
     </figure>
             <p class="step-purpose"><strong>Pourquoi c’est utile.</strong> Pour le vers suivant, choisis un verbe selon que tu veux t’arrêter sur une goutte ou suivre le mouvement de l’eau.</p>
@@ -76,12 +79,13 @@
              alt="Le formulaire montre le deuxième vers sélectionné, une note en anglais sur les gouttes et le bouton Pin chosen line." loading="lazy" decoding="async">
         <figcaption>
             Garde le vers complet avec une note sur le verbe choisi. Aperçu de l’application en anglais du 3 décembre 2026.
-            <a href="/assets/manual/almanac-pin-line.png">Ouvrir la capture en taille réelle <span aria-hidden="true">↗</span></a>
+            <a href="/assets/manual/almanac-pin-line.png">Ouvrir la capture en taille réelle<span class="sr-only"> · Le formulaire montre le deuxième vers sélectionné, une note en anglais sur les gouttes et le bouton Pin chosen line.</span></a>
         </figcaption>
     </figure>
             <p class="step-result">Le vers et la note sont dans la collection de vers enregistrés. Les trois vers d’origine restent dans la feuille d’écriture.</p><p class="step-purpose"><strong>Pourquoi c’est utile.</strong> Note pourquoi tu as choisi de petites gouttes pour savoir quand ce détail pourra servir dans une autre scène.</p>
         </section>
-                        <ul class="guide-adjacent"><li><a href="/manual/fr/poem-refrain/"><span>Guide précédent</span>Écris un refrain qui change de sens <span aria-hidden="true">↗</span></a></li><li><a href="/manual/fr/interface/"><span>Guide suivant</span>Prends tes repères dans la fenêtre de la chanson <span aria-hidden="true">↗</span></a></li></ul>
+
+                        <ul class="guide-adjacent"><li><a href="/manual/fr/poem-refrain/"><span>Guide précédent:</span>Écris un refrain qui change de sens</a></li><li><a href="/manual/fr/interface/"><span>Guide suivant:</span>Prends tes repères dans la fenêtre de la chanson</a></li></ul>
                     </div>
                 </div>
             </article>
@@ -92,6 +96,8 @@
             <a class="brand" href="/muse-atlas/fr/"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>Muse Atlas</span></a>
             <nav aria-label="Navigation de pied de page">
                 <a href="/fr/">Signalspan</a>
+                <a href="/muse-atlas/fr/">Présentation</a>
+                <a href="/muse-atlas/fr/exercises/">Exercices</a>
                 <a href="/manual/fr/">Mode d’emploi</a>
                 <a href="/blog/" hreflang="en">Blog (en anglais)</a>
             </nav>

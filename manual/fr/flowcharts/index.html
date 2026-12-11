@@ -2,10 +2,12 @@
 <html lang="fr">
 <head>
     <meta charset="utf-8">
-    <meta name="color-scheme" content="dark">
+    <meta name="color-scheme" content="dark light">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="text-scale" content="scale">
-    <meta name="theme-color" content="#14120f">
+    <meta name="theme-color" content="#1a1524" media="(prefers-color-scheme: dark)">
+    <meta name="theme-color" content="#f4f2f7" media="(prefers-color-scheme: light)">
+    <link rel="expect" href="#page-title" blocking="render" media="(prefers-reduced-motion: no-preference)">
     <title>Ordonne les sections et répartis les voix · Muse Atlas</title>
     <meta name="description" content="Repère l’ordre des sections sur le plan de la chanson. Dans le schéma du duo, change l’ordre des répliques pour entendre ce que l’attente change à la scène avec les mêmes mots.">
     <link rel="canonical" href="https://signalspan.app/manual/fr/flowcharts/">
@@ -22,7 +24,7 @@
     <link rel="alternate" hreflang="x-default" href="https://signalspan.app/manual/flowcharts/">
     <link rel="icon" type="image/png" href="/assets/favicon.png">
     <link rel="stylesheet" href="/styles.css">
-
+    <link rel="stylesheet" href="/identity.css">
     <link rel="stylesheet" href="/handbook.css">
 </head>
 <body>
@@ -30,11 +32,12 @@
     <header class="site-header">
         <div class="shell header-inner">
             <a class="brand" href="/muse-atlas/fr/"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>Muse Atlas</span></a>
-            <nav class="product-navigation" aria-label="Navigation principale"><a class="nav-link" href="/muse-atlas/fr/">Présentation</a><a class="nav-link" href="/muse-atlas/fr/exercises/">Exercices</a><a class="nav-link is-active" href="/manual/fr/" aria-current="location">Manuel</a><a class="nav-link" href="/blog/" hreflang="en">Blog (en anglais)</a></nav>
+            <nav aria-label="Navigation principale"><a class="nav-link" href="/muse-atlas/fr/">Présentation</a><a class="nav-link" href="/muse-atlas/fr/exercises/">Exercices</a><a class="nav-link is-active" href="/manual/fr/">Mode d’emploi</a><a class="nav-link" href="/blog/" hreflang="en">Blog (en anglais)</a></nav>
         </div>
+
     </header>
-    <div class="product-context"><div class="shell"><strong>Manuel</strong><span>Lis ce chapitre avec Muse Atlas ouvert sur ton Mac pour découvrir les commandes et suivre les étapes sur un brouillon.</span></div></div>
-    <main>
+    <main class="site-folio">
+
 
         <div class="shell article-shell manual-article">
             <div class="manual-toolbar">
@@ -45,7 +48,8 @@
                     <h1 id="page-title" tabindex="-1">Ordonne les sections et répartis les voix</h1>
                     <p class="deck">Repère l’ordre des sections sur le plan de la chanson. Dans le schéma du duo, change l’ordre des répliques pour entendre ce que l’attente change à la scène avec les mêmes mots.</p>
                     <p class="manual-scope">Les captures montrent l’application Mac en anglais. Les noms des commandes correspondent à ceux que tu verras à l’écran.</p>
-                    <p class="translation-note">Traduction provisoire, en attente d’une relecture humaine.</p></header>
+                    <p class="translation-note">Traduction provisoire, en attente d’une relecture humaine. (version préliminaire)</p></header>
+
                 <div class="article-layout"><nav class="toc" aria-label="Sur cette page">
         <p class="eyebrow">Sur cette page</p><ul><li><a href="#find-the-chorus">Repère le refrain sur le plan</a></li><li><a href="#assign-two-voices">Attribue ses vers à chaque voix</a></li><li><a href="#alternate-the-replies">Fais suivre chaque question de sa réponse</a></li><li><a href="#delay-the-first-answer">Retarde l’entrée de la deuxième voix</a></li><li><a href="#compare-an-ending">Compare un vers à celui d’un autre couplet</a></li><li><a href="#exercise">Essaie avec tes propres mots</a></li></ul>
     </nav>
@@ -55,38 +59,38 @@
             <p class="step-purpose"><strong>Pourquoi c’est utile.</strong> Lis le refrain après le premier couplet. Que sait déjà la personne qui écoute à ce moment-là ? Garde pour le deuxième couplet les détails qui peuvent attendre.</p>
             <figure class="manual-shot" style="--shot-width: 700px">
         <img src="/assets/identity/entry-song-map.png" width="700" height="1125" alt="Le plan relie Verse 1, Chorus et Verse 2. La section Verse 2 est sélectionnée." loading="lazy" decoding="async">
-        <figcaption><span aria-hidden="true">Le plan relie Verse 1, Chorus et Verse 2. La section Verse 2 est sélectionnée.</span> <a href="/assets/identity/entry-song-map.png">Ouvrir la capture en taille réelle <span aria-hidden="true">↗</span></a></figcaption></figure>
+        <figcaption><span aria-hidden="true">Le plan relie Verse 1, Chorus et Verse 2. La section Verse 2 est sélectionnée.</span> <a href="/assets/identity/entry-song-map.png">Ouvrir la capture en taille réelle<span class="sr-only"> · Le plan relie Verse 1, Chorus et Verse 2. La section Verse 2 est sélectionnée.</span></a></figcaption></figure>
             </section><section data-manual-step="assign-two-voices" aria-labelledby="assign-two-voices">
             <h2 id="assign-two-voices" tabindex="-1">Attribue ses vers à chaque voix</h2>
             <p class="chapter-action">Dans <strong lang="en">Write</strong>, mets deux questions et deux réponses dans la même section. Dans <strong lang="en">Arrange</strong>, ouvre <strong lang="en">Writing steps</strong> et choisis <strong lang="en">Call and answer</strong>. Sélectionne cette section. Attribue les questions à <strong lang="en">Call</strong> et les réponses à <strong lang="en">Answer</strong>. Choisis <strong lang="en">Start flow</strong>, puis <strong lang="en">Save</strong>.</p>
             <p class="step-purpose"><strong>Pourquoi c’est utile.</strong> Dans le duo de la cuisine, une voix demande si quelqu’un a laissé la lumière allumée. L’autre se souvient du moment où l’ampoule s’est éteinte. Lis chaque partie séparément pour voir ce que chacun sait.</p>
             <figure class="manual-shot" style="--shot-width: 1220px">
         <img src="/assets/identity/entry-pick-voices.png" width="1220" height="1148" alt="Le formulaire Call and answer attribue les deux premiers vers du duo à Call et les deux derniers à Answer." loading="lazy" decoding="async">
-        <figcaption><span aria-hidden="true">Le formulaire Call and answer attribue les deux premiers vers du duo à Call et les deux derniers à Answer.</span> <a href="/assets/identity/entry-pick-voices.png">Ouvrir la capture en taille réelle <span aria-hidden="true">↗</span></a></figcaption></figure>
+        <figcaption><span aria-hidden="true">Le formulaire Call and answer attribue les deux premiers vers du duo à Call et les deux derniers à Answer.</span> <a href="/assets/identity/entry-pick-voices.png">Ouvrir la capture en taille réelle<span class="sr-only"> · Le formulaire Call and answer attribue les deux premiers vers du duo à Call et les deux derniers à Answer.</span></a></figcaption></figure>
             </section><section data-manual-step="alternate-the-replies" aria-labelledby="alternate-the-replies">
             <h2 id="alternate-the-replies" tabindex="-1">Fais suivre chaque question de sa réponse</h2>
             <p class="chapter-action">Choisis <strong lang="en">Join</strong> et ouvre <strong lang="en">Settings</strong>. Sous <strong lang="en">Join order</strong>, sélectionne <strong lang="en">Alternate</strong>. Choisis <strong lang="en">Update settings</strong>, puis <strong lang="en">Save</strong> et <strong lang="en">Cook output</strong>. Lis <strong lang="en">After</strong>. La réponse « Until the bulb went dark » suit immédiatement la question sur la lumière du couloir.</p>
             <p class="step-purpose"><strong>Pourquoi c’est utile.</strong> Lis les quatre vers avec quelqu’un. Quand la première réponse vient tout de suite, entends-tu un échange ordinaire en cuisine ou le début d’une dispute ?</p>
             <figure class="manual-shot" style="--shot-width: 780px">
         <img src="/assets/identity/flow-alternating-detail.png" width="780" height="548" alt="Before regroupe les deux questions. Dans After, la réponse sur l’ampoule suit la question sur la lumière et celle sur la soupe suit la deuxième question." loading="lazy" decoding="async">
-        <figcaption><span aria-hidden="true">Before regroupe les deux questions. Dans After, la réponse sur l’ampoule suit la question sur la lumière et celle sur la soupe suit la deuxième question.</span> <a href="/assets/identity/flow-alternating-detail.png">Ouvrir la capture en taille réelle <span aria-hidden="true">↗</span></a></figcaption></figure>
+        <figcaption><span aria-hidden="true">Before regroupe les deux questions. Dans After, la réponse sur l’ampoule suit la question sur la lumière et celle sur la soupe suit la deuxième question.</span> <a href="/assets/identity/flow-alternating-detail.png">Ouvrir la capture en taille réelle<span class="sr-only"> · Before regroupe les deux questions. Dans After, la réponse sur l’ampoule suit la question sur la lumière et celle sur la soupe suit la deuxième question.</span></a></figcaption></figure>
             </section><section data-manual-step="delay-the-first-answer" aria-labelledby="delay-the-first-answer">
             <h2 id="delay-the-first-answer" tabindex="-1">Retarde l’entrée de la deuxième voix</h2>
             <p class="chapter-action">Reviens à <strong lang="en">Join</strong> et ouvre <strong lang="en">Settings</strong>. Sous <strong lang="en">Join order</strong>, choisis <strong lang="en">First one, then the other</strong>. Choisis <strong lang="en">Update settings</strong>, puis <strong lang="en">Save</strong> et <strong lang="en">Cook output</strong>. Dans <strong lang="en">After</strong>, les deux questions précèdent maintenant la première réponse.</p>
             <p class="step-purpose"><strong>Pourquoi c’est utile.</strong> Lis les deux questions d’un seul souffle. Ce délai donne-t-il l’impression que la deuxième voix hésite à répondre ? Garde l’ordre qui donne au silence le poids que tu cherches.</p>
             <figure class="manual-shot" style="--shot-width: 780px">
         <img src="/assets/identity/flow-grouped-detail.png" width="780" height="548" alt="After présente les deux questions du duo, puis les réponses sur l’ampoule et sur la soupe." loading="lazy" decoding="async">
-        <figcaption><span aria-hidden="true">After présente les deux questions du duo, puis les réponses sur l’ampoule et sur la soupe.</span> <a href="/assets/identity/flow-grouped-detail.png">Ouvrir la capture en taille réelle <span aria-hidden="true">↗</span></a></figcaption></figure>
+        <figcaption><span aria-hidden="true">After présente les deux questions du duo, puis les réponses sur l’ampoule et sur la soupe.</span> <a href="/assets/identity/flow-grouped-detail.png">Ouvrir la capture en taille réelle<span class="sr-only"> · After présente les deux questions du duo, puis les réponses sur l’ampoule et sur la soupe.</span></a></figcaption></figure>
             </section><section data-manual-step="compare-an-ending" aria-labelledby="compare-an-ending">
             <h2 id="compare-an-ending" tabindex="-1">Compare un vers à celui d’un autre couplet</h2>
             <p class="chapter-action">Pour comparer les vers un par un, ouvre <strong lang="en">Writing steps</strong> dans <strong lang="en">Arrange</strong> et choisis <strong lang="en">Compare verses</strong>. Choisis <strong lang="en">Save</strong>, puis <strong lang="en">Cook output</strong>. Sélectionne la section de référence. Dans l’exemple, choisis <strong lang="en">Closing</strong> et consulte le deuxième vers sous <strong lang="en">Line ending</strong>.</p>
             <p class="step-purpose"><strong>Pourquoi c’est utile.</strong> Un vers finit sur « ash », l’autre sur « red ». Prononce chaque mot comme si c’était le dernier. Veux-tu finir sur une couleur ou sur ce que le feu a laissé ?</p>
             <figure class="manual-shot" style="--shot-width: 1944px">
         <img src="/assets/identity/verse-comparison.png" width="1944" height="149" alt="Pour le deuxième vers, la comparaison indique deux mots contre un et les mots de fin « ash » et « red ». Les deux lignes portent la mention Different." loading="lazy" decoding="async">
-        <figcaption><span aria-hidden="true">Pour le deuxième vers, la comparaison indique deux mots contre un et les mots de fin « ash » et « red ». Les deux lignes portent la mention Different.</span> <a href="/assets/identity/verse-comparison.png">Ouvrir la capture en taille réelle <span aria-hidden="true">↗</span></a></figcaption></figure>
+        <figcaption><span aria-hidden="true">Pour le deuxième vers, la comparaison indique deux mots contre un et les mots de fin « ash » et « red ». Les deux lignes portent la mention Different.</span> <a href="/assets/identity/verse-comparison.png">Ouvrir la capture en taille réelle<span class="sr-only"> · Pour le deuxième vers, la comparaison indique deux mots contre un et les mots de fin « ash » et « red ». Les deux lignes portent la mention Different.</span></a></figcaption></figure>
             </section><section class="chapter-practice" aria-labelledby="exercise">
         <h2 id="exercise">Essaie avec tes propres mots</h2>
-        <p>Confie la question à une voix et la réponse à l’autre. Lis le dialogue avec une réponse immédiate. Reprends-le avec deux questions avant la réponse. À quel moment le silence pèse-t-il le plus ?</p><a class="section-link" href="/muse-atlas/fr/creative-tools/#try-flowchart">Essaie l’exercice sur le site <span aria-hidden="true">↗</span></a></section><ul class="guide-adjacent"><li><a href="/manual/fr/rhyme/"><span>Guide précédent</span>Travailler la rime dans une strophe <span aria-hidden="true">↗</span></a></li><li><a href="/manual/fr/chants/"><span>Guide suivant</span>Crée un motif à chanter à partir d’un vers du refrain <span aria-hidden="true">↗</span></a></li></ul></div>
+        <p>Confie la question à une voix et la réponse à l’autre. Lis le dialogue avec une réponse immédiate. Reprends-le avec deux questions avant la réponse. À quel moment le silence pèse-t-il le plus ?</p><a class="section-link" href="/muse-atlas/fr/creative-tools/#try-flowchart">Essaie l’exercice sur le site</a></section><ul class="guide-adjacent"><li><a href="/manual/fr/rhyme/"><span>Guide précédent:</span>Travailler la rime dans une strophe</a></li><li><a href="/manual/fr/chants/"><span>Guide suivant:</span>Crée un motif à chanter à partir d’un vers du refrain</a></li></ul></div>
                 </div></article></div>
     </main>
     <footer class="site-footer">
@@ -94,6 +98,8 @@
             <a class="brand" href="/muse-atlas/fr/"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>Muse Atlas</span></a>
             <nav aria-label="Navigation de pied de page">
                 <a href="/fr/">Signalspan</a>
+                <a href="/muse-atlas/fr/">Présentation</a>
+                <a href="/muse-atlas/fr/exercises/">Exercices</a>
                 <a href="/manual/fr/">Mode d’emploi</a>
                 <a href="/blog/" hreflang="en">Blog (en anglais)</a>
             </nav>

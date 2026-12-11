@@ -2,10 +2,12 @@
 <html lang="fr">
 <head>
     <meta charset="utf-8">
-    <meta name="color-scheme" content="dark">
+    <meta name="color-scheme" content="dark light">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="text-scale" content="scale">
-    <meta name="theme-color" content="#14120f">
+    <meta name="theme-color" content="#1a1524" media="(prefers-color-scheme: dark)">
+    <meta name="theme-color" content="#f4f2f7" media="(prefers-color-scheme: light)">
+    <link rel="expect" href="#page-title" blocking="render" media="(prefers-reduced-motion: no-preference)">
     <title>Écris et enregistre ton premier brouillon · Muse Atlas</title>
     <meta name="description" content="Écris deux lignes. Donne un titre au brouillon et enregistre-le.">
     <link rel="canonical" href="https://signalspan.app/manual/fr/first-draft/">
@@ -22,7 +24,7 @@
     <link rel="alternate" hreflang="x-default" href="https://signalspan.app/manual/first-draft/">
     <link rel="icon" type="image/png" href="/assets/favicon.png">
     <link rel="stylesheet" href="/styles.css">
-
+    <link rel="stylesheet" href="/identity.css">
     <link rel="stylesheet" href="/handbook.css">
 </head>
 <body>
@@ -30,11 +32,12 @@
     <header class="site-header">
         <div class="shell header-inner">
             <a class="brand" href="/muse-atlas/fr/"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>Muse Atlas</span></a>
-            <nav class="product-navigation" aria-label="Navigation principale"><a class="nav-link" href="/muse-atlas/fr/">Présentation</a><a class="nav-link" href="/muse-atlas/fr/exercises/">Exercices</a><a class="nav-link is-active" href="/manual/fr/" aria-current="location">Manuel</a><a class="nav-link" href="/blog/" hreflang="en">Blog (en anglais)</a></nav>
+            <nav aria-label="Navigation principale"><a class="nav-link" href="/muse-atlas/fr/">Présentation</a><a class="nav-link" href="/muse-atlas/fr/exercises/">Exercices</a><a class="nav-link is-active" href="/manual/fr/">Mode d’emploi</a><a class="nav-link" href="/blog/" hreflang="en">Blog (en anglais)</a></nav>
         </div>
+
     </header>
-    <div class="product-context"><div class="shell"><strong>Manuel</strong><span>Lis ce chapitre avec Muse Atlas ouvert sur ton Mac pour découvrir les commandes et suivre les étapes sur un brouillon.</span></div></div>
-    <main>
+    <main class="site-folio">
+
 
         <div class="shell article-shell manual-article">
             <div class="manual-toolbar">
@@ -47,7 +50,7 @@
                     <p class="deck">Pars d’une image concrète. Suis les mêmes étapes pour un couplet, un poème court ou deux lignes que tu veux garder.</p>
 
                     <p class="manual-scope">Les captures montrent l’interface en anglais de la version de prévisualisation du 3 décembre 2026.</p>
-                    <p class="translation-note">Traduction provisoire, en attente d’une relecture humaine.</p>
+                    <p class="translation-note">Traduction provisoire, en attente d’une relecture humaine. (version préliminaire)</p>
                 </header>
                 <div class="article-layout">
                     <nav class="toc" aria-label="Sur cette page">
@@ -63,7 +66,7 @@
              alt="La vue Write montre deux lignes d’exemple dans le couplet sélectionné." loading="lazy" decoding="async">
         <figcaption>
             La feuille d’écriture de Write contient le texte du couplet sélectionné.
-            <a href="/assets/manual/first-draft.png">Ouvrir la capture en taille réelle <span aria-hidden="true">↗</span></a>
+            <a href="/assets/manual/first-draft.png">Ouvrir la capture en taille réelle<span class="sr-only"> · La vue Write montre deux lignes d’exemple dans le couplet sélectionné.</span></a>
         </figcaption>
     </figure>
             <p class="step-result">Vérifie que le texte apparaît sur deux lignes. Pour créer ta propre image, nomme un objet que tu peux voir et donne-lui une action.</p><p class="step-purpose"><strong>Pourquoi c’est utile.</strong> À l’aube, quelle ambiance cette chaussette qui tourne donne-t-elle à la laverie ?</p>
@@ -73,7 +76,7 @@
             <ol><li>Fais une pause et appuie sur <strong lang="en">Tab</strong> (Tabulation) pour quitter le champ de saisie.</li><li>Relis les deux lignes dans le couplet.</li></ol>
             <figure class="manual-shot" style="--shot-width: 1032px">
         <img src="/assets/manual-chapters/starting-draft-checked.png" width="1032" height="210" alt="Deux lignes de paroles affichent « The laundromat is blue at dawn » et « One wet sock spins with the light on »." loading="lazy" decoding="async">
-        <figcaption>Après avoir appuyé sur Tab, relis les deux lignes du couplet. La seconde commence par « One wet sock ». <a href="/assets/manual-chapters/starting-draft-checked.png">Ouvrir la capture en taille réelle <span aria-hidden="true">↗</span></a></figcaption></figure>
+        <figcaption>Après avoir appuyé sur Tab, relis les deux lignes du couplet. La seconde commence par « One wet sock ». <a href="/assets/manual-chapters/starting-draft-checked.png">Ouvrir la capture en taille réelle<span class="sr-only"> · Deux lignes de paroles affichent « The laundromat is blue at dawn » et « One wet sock spins with the light on ».</span></a></figcaption></figure>
             <p class="step-result">Une fois les deux lignes affichées, passe à l’enregistrement.</p><p class="step-purpose"><strong>Pourquoi c’est utile.</strong> À la coupure entre les deux vers, remarque quand ton attention passe de la pièce à la chaussette.</p>
         </section><section aria-labelledby="save">
 
@@ -84,12 +87,13 @@
              alt="La vue Write affiche le titre Laundromat at Dawn et la confirmation Saved dans la barre du haut." loading="lazy" decoding="async">
         <figcaption>
             Après l’enregistrement, vérifie le titre et les deux lignes quand tu rouvres le brouillon.
-            <a href="/assets/manual/first-draft-saved.png">Ouvrir la capture en taille réelle <span aria-hidden="true">↗</span></a>
+            <a href="/assets/manual/first-draft-saved.png">Ouvrir la capture en taille réelle<span class="sr-only"> · La vue Write affiche le titre Laundromat at Dawn et la confirmation Saved dans la barre du haut.</span></a>
         </figcaption>
     </figure>
             <p class="step-purpose"><strong>Pourquoi c’est utile.</strong> Quand tu reprends le brouillon, sers-toi du titre pour choisir le détail à suivre dans le prochain vers.</p>
         </section>
-                        <ul class="guide-adjacent"><li><a href="/manual/fr/rework-a-line/"><span>Guide suivant</span>Retravaille une ligne <span aria-hidden="true">↗</span></a></li></ul>
+
+                        <ul class="guide-adjacent"><li><a href="/manual/fr/rework-a-line/"><span>Guide suivant:</span>Retravaille une ligne</a></li></ul>
                     </div>
                 </div>
             </article>
@@ -100,6 +104,8 @@
             <a class="brand" href="/muse-atlas/fr/"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>Muse Atlas</span></a>
             <nav aria-label="Navigation de pied de page">
                 <a href="/fr/">Signalspan</a>
+                <a href="/muse-atlas/fr/">Présentation</a>
+                <a href="/muse-atlas/fr/exercises/">Exercices</a>
                 <a href="/manual/fr/">Mode d’emploi</a>
                 <a href="/blog/" hreflang="en">Blog (en anglais)</a>
             </nav>

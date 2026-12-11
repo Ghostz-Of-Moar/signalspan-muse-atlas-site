@@ -2,10 +2,12 @@
 <html lang="es">
 <head>
     <meta charset="utf-8">
-    <meta name="color-scheme" content="dark">
+    <meta name="color-scheme" content="dark light">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="text-scale" content="scale">
-    <meta name="theme-color" content="#14120f">
+    <meta name="theme-color" content="#1a1524" media="(prefers-color-scheme: dark)">
+    <meta name="theme-color" content="#f4f2f7" media="(prefers-color-scheme: light)">
+    <link rel="expect" href="#page-title" blocking="render" media="(prefers-reduced-motion: no-preference)">
     <title>Escribe un estribillo que cambie de sentido · Muse Atlas</title>
     <meta name="description" content="Repite un verso al principio y al final de un poema breve. Cambia una imagen entre las dos apariciones y observa cómo cambia el sentido.">
     <link rel="canonical" href="https://signalspan.app/manual/es/poem-refrain/">
@@ -22,7 +24,7 @@
     <link rel="alternate" hreflang="x-default" href="https://signalspan.app/manual/poem-refrain/">
     <link rel="icon" type="image/png" href="/assets/favicon.png">
     <link rel="stylesheet" href="/styles.css">
-
+    <link rel="stylesheet" href="/identity.css">
     <link rel="stylesheet" href="/handbook.css">
 </head>
 <body>
@@ -30,11 +32,12 @@
     <header class="site-header">
         <div class="shell header-inner">
             <a class="brand" href="/muse-atlas/es/"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>Muse Atlas</span></a>
-            <nav class="product-navigation" aria-label="Navegación principal"><a class="nav-link" href="/muse-atlas/es/">Presentación</a><a class="nav-link" href="/muse-atlas/es/exercises/">Ejercicios</a><a class="nav-link is-active" href="/manual/es/" aria-current="location">Manual</a><a class="nav-link" href="/blog/" hreflang="en">Blog (en inglés)</a></nav>
+            <nav aria-label="Navegación principal"><a class="nav-link" href="/muse-atlas/es/">Inicio</a><a class="nav-link" href="/muse-atlas/es/exercises/">Ejercicios</a><a class="nav-link is-active" href="/manual/es/">Manual de uso</a><a class="nav-link" href="/blog/" hreflang="en">Blog (en inglés)</a></nav>
         </div>
+
     </header>
-    <div class="product-context"><div class="shell"><strong>Manual</strong><span>Lee este capítulo con Muse Atlas abierto en tu Mac para conocer los controles y seguir los pasos con un borrador.</span></div></div>
-    <main>
+    <main class="site-folio">
+
 
         <div class="shell article-shell manual-article">
             <div class="manual-toolbar">
@@ -45,9 +48,9 @@
                 <header class="article-head">
                     <h1 id="page-title" tabindex="-1">Escribe un estribillo que cambie de sentido</h1>
                     <p class="deck">Un estribillo es un verso que vuelve. En este ejercicio, las palabras se mantienen y la escena que las rodea cambia.</p>
-                    <p class="manual-scope"><a href="/manual/es/first-draft/">Escribe y guarda tu primer borrador <span aria-hidden="true">↗</span></a></p>
+                    <p class="manual-scope"><a href="/manual/es/first-draft/">Escribe y guarda tu primer borrador</a></p>
                     <p class="manual-scope">Las capturas muestran la interfaz en inglés de la versión preliminar del 3 de diciembre de 2026.</p>
-                    <p class="translation-note">Traducción preliminar, pendiente de revisión humana.</p>
+                    <p class="translation-note">Traducción preliminar, pendiente de revisión humana. (vista previa)</p>
                 </header>
                 <div class="article-layout">
                     <nav class="toc" aria-label="En esta página">
@@ -63,7 +66,7 @@
              alt="Cuatro versos en la hoja de texto. El primero y el cuarto repiten en inglés «Deja encendida la luz del pasillo»." loading="lazy" decoding="async">
         <figcaption>
             El estribillo abre y cierra la estrofa. Vista previa de la aplicación en inglés del 3 de diciembre de 2026.
-            <a href="/assets/manual/almanac-poem-refrain.png">Abrir la captura a tamaño completo <span aria-hidden="true">↗</span></a>
+            <a href="/assets/manual/almanac-poem-refrain.png">Abrir la captura a tamaño completo<span class="sr-only"> · Cuatro versos en la hoja de texto. El primero y el cuarto repiten en inglés «Deja encendida la luz del pasillo».</span></a>
         </figcaption>
     </figure>
             <p class="step-purpose"><strong>Por qué te ayuda.</strong> Lee el primer verso como una indicación cotidiana y fíjate en lo que las botas y el autobús sugieren sobre quien lo dice.</p>
@@ -73,10 +76,11 @@
             <ol><li>Lee los cuatro versos en voz alta. En el primero, la luz puede dar la bienvenida a quien llega. En el último, puede dar una idea del tiempo que alguien lleva esperando.</li><li>Cambia solo el tercer verso por «El último autobús pasa sin detenerse». Vuelve a leer la estrofa. ¿Qué pide ahora el último verso?</li><li>Pulsa <strong lang="en">Save</strong> y espera la confirmación de guardado.</li></ol>
             <figure class="manual-shot" style="--shot-width: 1032px">
         <img src="/assets/identity/refrain-last-bus.png" width="1032" height="414" alt="La tercera línea dice «The last bus passes without stopping.». La primera y la última repiten «Leave the hall light on.»." loading="lazy" decoding="async">
-        <figcaption>Lee otra vez la última línea después de que pase el autobús. ¿Qué palabra acentuarías esta vez? <a href="/assets/identity/refrain-last-bus.png">Abrir la captura a tamaño completo <span aria-hidden="true">↗</span></a></figcaption></figure>
+        <figcaption>Lee otra vez la última línea después de que pase el autobús. ¿Qué palabra acentuarías esta vez? <a href="/assets/identity/refrain-last-bus.png">Abrir la captura a tamaño completo<span class="sr-only"> · La tercera línea dice «The last bus passes without stopping.». La primera y la última repiten «Leave the hall light on.».</span></a></figcaption></figure>
             <p class="step-result">Has guardado un poema de cuatro versos. El verso que se repite cobra un nuevo sentido gracias a los dos versos intermedios.</p><p class="step-purpose"><strong>Por qué te ayuda.</strong> En el último verso, decide quién sigue despierto y para quién queda encendida la luz.</p>
         </section>
-                        <ul class="guide-adjacent"><li><a href="/manual/es/export-a-song/"><span>Guía anterior</span>Exporta una canción <span aria-hidden="true">↗</span></a></li><li><a href="/manual/es/collect-words/"><span>Guía siguiente</span>Prueba tres verbos y guarda un verso <span aria-hidden="true">↗</span></a></li></ul>
+
+                        <ul class="guide-adjacent"><li><a href="/manual/es/export-a-song/"><span>Guía anterior:</span>Exporta una canción</a></li><li><a href="/manual/es/collect-words/"><span>Guía siguiente:</span>Prueba tres verbos y guarda un verso</a></li></ul>
                     </div>
                 </div>
             </article>
@@ -87,6 +91,8 @@
             <a class="brand" href="/muse-atlas/es/"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>Muse Atlas</span></a>
             <nav aria-label="Navegación del pie de página">
                 <a href="/es/">Signalspan</a>
+                <a href="/muse-atlas/es/">Inicio</a>
+                <a href="/muse-atlas/es/exercises/">Ejercicios</a>
                 <a href="/manual/es/">Manual de uso</a>
                 <a href="/blog/" hreflang="en">Blog (en inglés)</a>
             </nav>
