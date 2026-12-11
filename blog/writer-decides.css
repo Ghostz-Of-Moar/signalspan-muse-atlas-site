@@ -1,0 +1,17 @@
+.writer-collection { margin-block-end: clamp(3rem, 8vw, 6rem); }
+.writer-collection > p { color: var(--muted); max-inline-size: 64ch; margin-block: .5rem 1.35rem; }
+.writer-collection ol, .writer-series ol { padding-inline-start: 1.65rem; }
+.writer-collection li { border-block-start: 1px solid var(--line); padding-block: .8rem; }
+.writer-collection li::marker, .writer-series li::marker { color: var(--muted); }
+.writer-collection li p { color: var(--muted); max-inline-size: 64ch; }
+.writer-collection h3 { font-size: clamp(1.25rem, 1.05rem + .8vw, 1.7rem); }
+.writer-collection a, .writer-series a, .writer-references a { text-underline-offset: .17em; }
+.writer-body, .writer-references, .writer-series { max-inline-size: 65ch; }
+.writer-references { padding-inline-start: 1.4rem; margin-block: 1.75rem; }
+.writer-series { border-block-start: 1px solid var(--line); padding-block-start: 1.3rem; margin-block-start: 2rem; }
+.writer-series h2 { font-size: 1.45rem; }
+.writer-series li, .writer-references li { margin-block: .5rem; }
+.writer-series [aria-current] { font-weight: 650; }
+@container blog-essay (min-width: 64em) {
+    .article-shell .writer-essay > .article-head { padding-inline-end: 0; }
+}
