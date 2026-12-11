@@ -1,0 +1,22 @@
+Number on the Gate — Blue Hold Session
+Transfer sheet • Blue hold
+Working method: keep the last single’s breakdown and the new song’s verse as separate parts in one Muse Atlas project. Select the receiving part in Reuse sound.
+Source: Last single — breakdown
+New part: New single — gate
+Recipe file: blue-hold-recipe.json
+Word match: use capital B in “Blue” in both parts.
+
+Original
+Blue was the number painted on the gate.
+
+Muse Atlas written treatment
+~BluuuUUe was the number painted on the gate.
+
+Decision in this worked rehearsal: NO to the long hold. Sing “Blue” in one beat and stress “gate.” Keep the recipe for the breakdown. The line tells the listener where to go.
+Artist confirmation before tracking: __________________
+
+Separate-song transfer also verified: in Move recipe, download Blue hold. Open the new vocal song. Paste the file contents in Move recipe, choose Preview recipe, then Add recipe to my shelf. Use the recipe on the selected gate verse.
+
+[28] Listening reference: Daft Punk — “One More Time”.
+Listen to the stretched, treated vowels when the drums drop away. Give your second singer the same amount of space and ask whether the word earns it.
+https://www.youtube.com/watch?v=FGBhQbmPwH8

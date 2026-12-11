@@ -1,0 +1,65 @@
+{
+  "format": "muse-atlas-operator-recipe",
+  "version": 1,
+  "attribution": "SignalSpan rehearsal lab",
+  "origin": "Number on the Gate breakdown",
+  "recipe": {
+    "name": "Blue hold",
+    "drifts": [],
+    "vocals": [],
+    "stages": [
+      {
+        "kind": "lines",
+        "enabled": true,
+        "targetGroup": null,
+        "settings": {
+          "type": "none"
+        }
+      },
+      {
+        "kind": "sounds",
+        "enabled": true,
+        "targetGroup": null,
+        "settings": {
+          "type": "none"
+        }
+      },
+      {
+        "kind": "sound-treatment",
+        "enabled": true,
+        "targetGroup": "Blue vowel",
+        "settings": {
+          "type": "sound-treatment",
+          "treatment": {
+            "kind": "sustain",
+            "target": "Blue",
+            "level": 4,
+            "mode": "all",
+            "amount": 100,
+            "bias": 0,
+            "joiner": "-",
+            "joinerAmount": 100,
+            "joinerBias": 0
+          }
+        }
+      }
+    ],
+    "groups": {
+      "Blue vowel": {
+        "name": "Blue vowel",
+        "class": "word",
+        "clauses": [
+          [
+            "union",
+            {
+              "kind": "pattern",
+              "text": "Blue"
+            }
+          ]
+        ]
+      }
+    },
+    "bindings": [],
+    "source": null
+  }
+}
