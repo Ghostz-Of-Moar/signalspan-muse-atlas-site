@@ -719,3 +719,79 @@ These rules sit near the top of the file. Later page rules stay as they were.
 @media (min-width: 58em) {
     .product-introduction, .product-value { grid-template-columns: minmax(0,1fr) minmax(0,1fr); }
 }
+
+/* Song parts in the product overview and Verse Workshop. */
+.song-parts-directory,
+.song-parts-guide,
+.workshop-rehearsal {
+    padding-block: clamp(2rem, 5vw, 4.5rem);
+    border-block-start: 1px solid var(--line);
+    overflow-wrap: anywhere;
+}
+.song-parts-directory,
+.song-parts-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 27rem), 1fr));
+    gap: clamp(1.25rem, 3vw, 2.75rem);
+    align-items: start;
+}
+.song-parts-directory h2,
+.song-parts-guide h2,
+.workshop-rehearsal h2 {
+    margin: 0;
+    font-size: clamp(1.8rem, 4vw, 3.25rem);
+    line-height: 1.12;
+}
+.song-parts-directory p,
+.song-parts-guide p,
+.workshop-rehearsal p {
+    max-inline-size: 66ch;
+    line-height: 1.55;
+}
+.song-parts-directory h2 + p,
+.song-parts-guide h2 + p,
+.workshop-rehearsal h2 + p,
+.song-part h3 + p { margin-block-start: .75rem; }
+.song-part p + p { margin-block-start: .8rem; }
+.song-part details { margin-block-start: .65rem; }
+.song-part .section-link,
+.workshop-rehearsal .section-link { display: inline-block; margin-block-start: .65rem; }
+.song-parts-directory ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+.song-parts-directory li { border-block-end: 1px solid var(--line); }
+.song-parts-directory li a {
+    display: grid;
+    gap: .15rem;
+    padding: .7rem .25rem;
+    color: var(--text);
+    text-decoration: none;
+}
+.song-parts-directory li a strong,
+.song-part h3 span {
+    color: var(--accent);
+    font: 650 .92rem/1.4 system-ui, sans-serif;
+}
+.song-parts-directory li a:hover span,
+.song-parts-directory li a:focus-visible span { text-decoration: underline; }
+.song-parts-grid { margin-block-start: 1.8rem; }
+.song-part {
+    min-width: 0;
+    padding-block: 1.15rem .4rem;
+    border-block-start: 2px solid var(--line-strong);
+    scroll-margin-block-start: 5.5rem;
+}
+.song-part:target { border-color: var(--accent); }
+.song-part h3 { margin: 0; font: 600 clamp(1.3rem, 2.3vw, 1.8rem)/1.22 Georgia, serif; }
+.song-part h3 span { display: block; margin-block-end: .35rem; }
+.song-part details > summary { cursor: pointer; padding-block: .45rem; color: var(--accent); }
+.song-part-shot { margin: 1rem 0; }
+.song-part-shot a { display: block; width: fit-content; max-width: 100%; }
+.song-part-shot img { display: block; max-width: 100%; height: auto; border: 1px solid var(--line); }
+.song-part-shot figcaption { margin-block-start: .45rem; color: var(--muted); font-size: .95rem; }
+.part-decision,
+.song-parts-ending { border-inline-start: 2px solid var(--accent); padding-inline-start: .9rem; }
+.song-parts-ending { margin-block: 2rem 0; }
+.workshop-rehearsal { padding-block-end: 1.75rem; }
