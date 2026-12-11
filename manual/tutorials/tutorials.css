@@ -1,0 +1,22 @@
+.walkthrough{padding-top:2.5rem;padding-bottom:4rem;color:var(--text, #f3eee5)}
+.walkthrough .crumbs,.walkthrough .topics{display:flex;flex-wrap:wrap;align-items:baseline;gap:.6rem 1rem}
+.walkthrough a{color:inherit;text-decoration:underline;text-underline-offset:.19em}
+.walkthrough a:focus-visible{outline:3px solid #ffc978;outline-offset:4px}
+.walkthrough h1{font-family:var(--serif,Georgia),serif;font-weight:500;font-size:clamp(2.2rem,5vw,4.4rem);line-height:1.07;max-width:23ch;margin:1.3rem 0 1rem}
+.walkthrough .lead{max-width:65ch;line-height:1.55;font-size:1.2rem}
+.walkthrough .setup,.walkthrough .image-help,.walkthrough .crumbs,.walkthrough figcaption,.walkthrough small{color:#d2c8b9}
+.walkthrough .setup{line-height:1.5;margin-block:1rem}.walkthrough .setup strong{margin-right:.35em}
+.walkthrough .topics,.walkthrough .steps,.walkthrough .topic{margin-top:2rem}
+.walkthrough .topic h2,.walkthrough .steps h2{font-family:var(--serif,Georgia),serif;font-weight:500;font-size:1.65rem;line-height:1.2}
+.walkthrough .lesson-list,.walkthrough .steps{list-style:none;margin-left:0;padding:0}
+.walkthrough .lesson-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,22rem),1fr));gap:0 2rem}
+.walkthrough .lesson-list li{border-top:1px solid #665c50;line-height:1.4;padding:.8rem 0;display:flex;align-items:baseline;gap:.5rem;justify-content:space-between}
+.walkthrough small{white-space:nowrap}
+.walkthrough .steps li{display:grid;grid-template-columns:minmax(0, .8fr) minmax(0, 1.35fr);align-items:start;gap:2rem;border-top:1px solid #665c50;padding:1.5rem 0 2rem}
+.walkthrough .steps h2{margin:0 0 .7rem}
+.walkthrough .step-action,.walkthrough .expected{white-space:pre-line;overflow-wrap:anywhere;line-height:1.6;max-width:65ch}
+.walkthrough figure{margin:0;min-width:0}.walkthrough figure a{display:block;cursor:zoom-in}
+.walkthrough img{display:block;width:100%;height:auto}
+.walkthrough figcaption{margin-top:.5rem;font-size:.96rem;line-height:1.4}
+.walkthrough .back{margin-top:2rem}
+@media(max-width:52em){.walkthrough .steps li{grid-template-columns:minmax(0,1fr);gap:1rem}}
