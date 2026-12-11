@@ -1082,7 +1082,9 @@ main .chapter-cards li:first-child { grid-column: 1 / -1; container: first-chapt
     main .identity-examples .story-manual-head figure { justify-self: end; }
 }
 
-/* ---------- Genre gallery: a tuning dial above the search (page by Codex, body class identity-genres) ---------- */
+/* ---------- Genre gallery (page by Codex, body class identity-genres): sixth pass ---------- */
+/* A tuning dial above the search. Its needle is a second layer that moves from station to station. */
+.identity-genres .genre-tools { position: relative; --station: 0; }
 .identity-genres .genre-tools::before {
     content: "";
     display: block;
@@ -1091,11 +1093,113 @@ main .chapter-cards li:first-child { grid-column: 1 / -1; container: first-chapt
     margin-block-end: 0.9rem;
     background: url("/assets/plates/head-genres.svg") left center / contain no-repeat;
 }
+.identity-genres .genre-tools::after {
+    content: "";
+    position: absolute;
+    inset-block-start: 0;
+    inset-inline-start: calc(min(100%, 26rem) * 20 / 560);
+    inline-size: calc(min(100%, 26rem) * 40 / 560);
+    aspect-ratio: 1 / 3;
+    background: url("/assets/plates/dial-needle.svg") center / contain no-repeat;
+    translate: calc(var(--station) * 100%) 0;
+    pointer-events: none;
+}
+/*
+The needle rests on the first family that the page shows: Pop at the start, the first match during
+a search. A family reached through its link (:target) comes next. A family under the pointer or the
+keyboard focus in the jump list comes first. Stations and families have the same order.
+*/
+.identity-genres .genre-gallery:has(article:nth-child(13):not([hidden])) .genre-tools { --station: 12; }
+.identity-genres .genre-gallery:has(article:nth-child(12):not([hidden])) .genre-tools { --station: 11; }
+.identity-genres .genre-gallery:has(article:nth-child(11):not([hidden])) .genre-tools { --station: 10; }
+.identity-genres .genre-gallery:has(article:nth-child(10):not([hidden])) .genre-tools { --station: 9; }
+.identity-genres .genre-gallery:has(article:nth-child(9):not([hidden])) .genre-tools { --station: 8; }
+.identity-genres .genre-gallery:has(article:nth-child(8):not([hidden])) .genre-tools { --station: 7; }
+.identity-genres .genre-gallery:has(article:nth-child(7):not([hidden])) .genre-tools { --station: 6; }
+.identity-genres .genre-gallery:has(article:nth-child(6):not([hidden])) .genre-tools { --station: 5; }
+.identity-genres .genre-gallery:has(article:nth-child(5):not([hidden])) .genre-tools { --station: 4; }
+.identity-genres .genre-gallery:has(article:nth-child(4):not([hidden])) .genre-tools { --station: 3; }
+.identity-genres .genre-gallery:has(article:nth-child(3):not([hidden])) .genre-tools { --station: 2; }
+.identity-genres .genre-gallery:has(article:nth-child(2):not([hidden])) .genre-tools { --station: 1; }
+.identity-genres .genre-gallery:has(article:nth-child(1):not([hidden])) .genre-tools { --station: 0; }
+.identity-genres .genre-gallery:not(:has(article[hidden])):has(article:nth-child(1):target) .genre-tools { --station: 0; }
+.identity-genres .genre-gallery:not(:has(article[hidden])):has(article:nth-child(2):target) .genre-tools { --station: 1; }
+.identity-genres .genre-gallery:not(:has(article[hidden])):has(article:nth-child(3):target) .genre-tools { --station: 2; }
+.identity-genres .genre-gallery:not(:has(article[hidden])):has(article:nth-child(4):target) .genre-tools { --station: 3; }
+.identity-genres .genre-gallery:not(:has(article[hidden])):has(article:nth-child(5):target) .genre-tools { --station: 4; }
+.identity-genres .genre-gallery:not(:has(article[hidden])):has(article:nth-child(6):target) .genre-tools { --station: 5; }
+.identity-genres .genre-gallery:not(:has(article[hidden])):has(article:nth-child(7):target) .genre-tools { --station: 6; }
+.identity-genres .genre-gallery:not(:has(article[hidden])):has(article:nth-child(8):target) .genre-tools { --station: 7; }
+.identity-genres .genre-gallery:not(:has(article[hidden])):has(article:nth-child(9):target) .genre-tools { --station: 8; }
+.identity-genres .genre-gallery:not(:has(article[hidden])):has(article:nth-child(10):target) .genre-tools { --station: 9; }
+.identity-genres .genre-gallery:not(:has(article[hidden])):has(article:nth-child(11):target) .genre-tools { --station: 10; }
+.identity-genres .genre-gallery:not(:has(article[hidden])):has(article:nth-child(12):target) .genre-tools { --station: 11; }
+.identity-genres .genre-gallery:not(:has(article[hidden])):has(article:nth-child(13):target) .genre-tools { --station: 12; }
+.identity-genres .genre-gallery .genre-tools:has(.genre-jump li:nth-child(1) a:is(:hover, :focus-visible)) { --station: 0; }
+.identity-genres .genre-gallery .genre-tools:has(.genre-jump li:nth-child(2) a:is(:hover, :focus-visible)) { --station: 1; }
+.identity-genres .genre-gallery .genre-tools:has(.genre-jump li:nth-child(3) a:is(:hover, :focus-visible)) { --station: 2; }
+.identity-genres .genre-gallery .genre-tools:has(.genre-jump li:nth-child(4) a:is(:hover, :focus-visible)) { --station: 3; }
+.identity-genres .genre-gallery .genre-tools:has(.genre-jump li:nth-child(5) a:is(:hover, :focus-visible)) { --station: 4; }
+.identity-genres .genre-gallery .genre-tools:has(.genre-jump li:nth-child(6) a:is(:hover, :focus-visible)) { --station: 5; }
+.identity-genres .genre-gallery .genre-tools:has(.genre-jump li:nth-child(7) a:is(:hover, :focus-visible)) { --station: 6; }
+.identity-genres .genre-gallery .genre-tools:has(.genre-jump li:nth-child(8) a:is(:hover, :focus-visible)) { --station: 7; }
+.identity-genres .genre-gallery .genre-tools:has(.genre-jump li:nth-child(9) a:is(:hover, :focus-visible)) { --station: 8; }
+.identity-genres .genre-gallery .genre-tools:has(.genre-jump li:nth-child(10) a:is(:hover, :focus-visible)) { --station: 9; }
+.identity-genres .genre-gallery .genre-tools:has(.genre-jump li:nth-child(11) a:is(:hover, :focus-visible)) { --station: 10; }
+.identity-genres .genre-gallery .genre-tools:has(.genre-jump li:nth-child(12) a:is(:hover, :focus-visible)) { --station: 11; }
+.identity-genres .genre-gallery .genre-tools:has(.genre-jump li:nth-child(13) a:is(:hover, :focus-visible)) { --station: 12; }
+/* No match: the needle dims. */
+.identity-genres .genre-gallery:not(:has(article:not([hidden]))) .genre-tools::after { opacity: 0.25; }
+
+/* The head: the title stays in its place when the jump list opens beside it. */
+.identity-genres .genre-head { align-items: start; }
+
+/*
+A card that is alone in its row becomes a spread: the photograph keeps its column, the text takes
+the other columns. Two cases: the last card of the full list, and the only match of a search.
+*/
+@supports (grid-template-columns: subgrid) {
+    @media (min-width: 47em) and (max-width: 69.99em) {
+        .identity-genres #genre-cards:not(:has(> article[hidden])) > article:last-child:nth-child(odd) { grid-column: 1 / -1; display: grid; grid-template-columns: subgrid; align-items: start; }
+        .identity-genres #genre-cards:not(:has(> article[hidden])) > article:last-child:nth-child(odd) > .genre-copy { grid-column: 2 / -1; min-inline-size: 0; padding-block-start: 0; }
+        .identity-genres #genre-cards:not(:has(> article[hidden])) > article:last-child:nth-child(odd) > .genre-copy figure { max-inline-size: 34rem; }
+    }
+    @media (min-width: 70em) {
+        .identity-genres #genre-cards:not(:has(> article[hidden])) > article:last-child:nth-child(3n + 1) { grid-column: 1 / -1; display: grid; grid-template-columns: subgrid; align-items: start; }
+        .identity-genres #genre-cards:not(:has(> article[hidden])) > article:last-child:nth-child(3n + 1) > .genre-copy { grid-column: 2 / -1; min-inline-size: 0; padding-block-start: 0; }
+        .identity-genres #genre-cards:not(:has(> article[hidden])) > article:last-child:nth-child(3n + 1) > .genre-copy figure { max-inline-size: 34rem; }
+    }
+    @media (min-width: 47em) {
+        .identity-genres #genre-cards:not(.genre-cards-exact):not(:has(> article:not([hidden]) ~ article:not([hidden]))) > article { grid-column: 1 / -1; display: grid; grid-template-columns: subgrid; align-items: start; }
+        .identity-genres #genre-cards:not(.genre-cards-exact):not(:has(> article:not([hidden]) ~ article:not([hidden]))) > article > .genre-copy { grid-column: 2 / -1; min-inline-size: 0; padding-block-start: 0; }
+        .identity-genres #genre-cards:not(.genre-cards-exact):not(:has(> article:not([hidden]) ~ article:not([hidden]))) > article > .genre-copy figure { max-inline-size: 34rem; }
+    }
+}
+
+/* An open choice: a rule on its start edge shows where it begins and ends. */
+.identity-genres .genre-copy .genre-hint[open] {
+    margin-block: 0.3rem 0.9rem;
+    padding-inline-start: 0.85rem;
+    border-inline-start: 2px solid var(--accent);
+}
+.identity-genres .genre-copy .genre-hint[open] > summary { color: var(--accent); font-weight: 650; }
+.identity-genres .genre-copy .genre-hint[open] figure { margin-block-end: 0; }
+
+/* The tour: the two links below the idea text stand as one group. */
+.tour-text > .section-link + p:has(> .section-link:only-child) { margin-block: 0; }
+
 @media (prefers-reduced-motion: no-preference) {
     .identity-genres .genre-tools::before { animation: rise-in var(--dur-entrance) var(--ease-enter) 320ms backwards; }
+    .identity-genres .genre-tools::after {
+        animation: rise-in var(--dur-entrance) var(--ease-enter) 320ms backwards;
+        transition: translate var(--dur-slow) var(--ease-enter), opacity var(--dur-base) linear;
+    }
+    /* The content of a list that opens arrives from its summary. */
+    .identity-genres .genre-gallery details[open] > :not(summary) { animation: reveal-in var(--dur-base) var(--ease-enter) backwards; }
 }
+@keyframes reveal-in { from { opacity: 0; transform: translateY(-0.4rem); } }
 @media (forced-colors: active), print {
-    .identity-genres .genre-tools::before { display: none; }
+    .identity-genres .genre-tools::before, .identity-genres .genre-tools::after { display: none; }
 }
 
 /* ---------- Blog pass (10 December 2026): essays under /blog/ only ----------
