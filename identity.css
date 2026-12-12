@@ -1124,6 +1124,9 @@ a:hover { text-decoration-thickness: 0.12em; }
 .directive-fork {
     max-inline-size: 67ch;
 }
+html[lang="en"] .directive-home > p + p {
+    margin-block-start: 1.15rem;
+}
 .directive-offer,
 .directive-fork {
     border-inline-start: 2px solid var(--accent);
