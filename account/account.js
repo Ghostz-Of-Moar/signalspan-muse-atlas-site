@@ -39,7 +39,7 @@ async function beginSignIn(provider) {
         if (error || !isProviderRedirect(data.url)) throw new Error('Unexpected sign-in destination');
         location.assign(data.url);
     } catch {
-        status.textContent = 'Could not start sign-in. Try again.';
+        status.textContent = "I couldn't start sign-in. Choose your sign-in provider again.";
         setBusy(false);
     }
 }
@@ -54,7 +54,7 @@ async function endSession() {
         status.textContent = 'You signed out.';
         title.focus();
     } catch {
-        status.textContent = 'Could not sign out. Try again.';
+        status.textContent = "I couldn't sign you out. Choose Sign out to try again.";
     } finally {
         setBusy(false);
     }
@@ -83,7 +83,7 @@ async function loadAccount() {
             }
         });
     } catch {
-        status.textContent = 'Could not check account access. Reload the page to try again.';
+        status.textContent = "I couldn't check whether you're signed in. Reload this page and I'll try again.";
     }
 }
 

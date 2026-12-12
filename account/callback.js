@@ -8,7 +8,7 @@ history.replaceState(null, '', '/account/callback/');
 
 async function completeSignIn() {
     if (callbackFailed || codes.length !== 1 || !codes[0]) {
-        status.textContent = 'Sign-in did not finish. Return to your account to try again.';
+        status.textContent = "I couldn’t finish signing you in. Go back to your account to try again.";
         return;
     }
     status.textContent = 'Completing sign-in.';
@@ -19,7 +19,7 @@ async function completeSignIn() {
         if (error || !data.session) throw new Error('Sign-in failed');
         location.replace('/account/');
     } catch {
-        status.textContent = 'Sign-in did not finish. Return to your account to try again in the same tab.';
+        status.textContent = "I couldn’t finish signing you in. Go back to your account in this tab to try again.";
     }
 }
 

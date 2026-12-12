@@ -26,7 +26,7 @@
   const voiceError = words("This treatment needs one timed voice. Start with one line or a single-voice step.","Este tratamiento necesita una sola voz con tiempos. Empieza con un verso o con un paso de una sola voz.","Ce traitement demande une seule voix minutée. Pars d’un vers ou d’une étape à une voix.");
   const limit = words("Shorten the phrase or use fewer repeats to fit the written score.","Acorta la frase o reduce las repeticiones para que quepa en la partitura escrita.","Raccourcis la phrase ou réduis les répétitions pour qu’elle tienne dans la partition écrite.");
   const fail = error => ({error});
-  const lockedError=words("This step would move a protected word or its timing.","Este paso movería una palabra protegida o cambiaría sus tiempos.","Cette étape déplacerait un mot protégé ou modifierait son minutage.");
+  const lockedError=words("That would move a word you protected or change its timing. Try another word or change the timing around it.","Este paso movería una palabra protegida o cambiaría sus tiempos.","Cette étape déplacerait un mot protégé ou modifierait son minutage.");
   function refs(ctx,side){
     const list=ctx[side],given=ctx[side+'Witnesses'];
     if(Array.isArray(given)&&given.length===list.length)return given;

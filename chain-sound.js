@@ -357,7 +357,7 @@
       count-=counts[o.drop==="fromStart"?first:end-1];
     }
     const possibilities=[...reachable].sort((a,b)=>Math.abs(a-o.target)-Math.abs(b-o.target)||a-b).slice(0,4).join(", ");
-    fail("This line cannot reach "+o.target+". Available counts include "+possibilities+".","Este verso no puede llegar a "+o.target+". Totales posibles: "+possibilities+".","Ce vers ne peut pas atteindre "+o.target+". Nombres possibles : "+possibilities+".");
+    fail("I can’t get this line to "+o.target+" syllables with the words you gave me. Try one of these counts: "+possibilities+".","Este verso no puede llegar a "+o.target+". Totales posibles: "+possibilities+".","Ce vers ne peut pas atteindre "+o.target+". Nombres possibles : "+possibilities+".");
   });
   function groups(keys) {
     const found=new Map();
@@ -416,7 +416,7 @@
       return {words:lines.flat(),witnesses:orderedPaths,lines:lines.map(line=>line.join(" ")),detail:rhymeType.map(s=>o.scheme+" · "+s+" · "+order.map(i=>ends[i]).join(" / "))};
     }
     const endList=ends.join(" / ");
-    fail("These endings cannot form "+o.scheme+" · "+endList,"Estas terminaciones no forman "+o.scheme+" · "+endList,"Ces fins de vers ne forment pas "+o.scheme+" · "+endList);
+    fail("I can’t make these endings fit "+o.scheme+" without changing the words. Try another pattern or change one ending: "+endList,"Estas terminaciones no forman "+o.scheme+" · "+endList,"Ces fins de vers ne forment pas "+o.scheme+" · "+endList);
   });
   register(30,tri("Carry one sound from a chosen word in B to words in A. Choose the part, the percentage and where to start.",
     "Lleva un sonido de una palabra de B a varias palabras de A. Elige la parte, el porcentaje y dónde empezar.",

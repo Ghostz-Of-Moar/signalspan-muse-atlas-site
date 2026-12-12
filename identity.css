@@ -1116,3 +1116,22 @@ a:hover { text-decoration-thickness: 0.12em; }
     grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
     gap: .75rem 1.5rem;
 }
+
+.directive-home > p,
+.almanac-opening > p,
+.directive-offer,
+.directive-person p,
+.directive-fork {
+    max-inline-size: 67ch;
+}
+.directive-offer,
+.directive-fork {
+    border-inline-start: 2px solid var(--accent);
+    padding-inline-start: clamp(.75rem, 2vw, 1.25rem);
+    margin-block: 1rem 1.5rem;
+}
+.directive-offer p,
+.directive-fork p {
+    margin-block: .4rem;
+}
+.directive-glossary { scroll-margin-block-start: 3rem; }

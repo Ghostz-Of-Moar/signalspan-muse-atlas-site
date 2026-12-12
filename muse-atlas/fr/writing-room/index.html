@@ -27,6 +27,8 @@
     <link rel="stylesheet" href="/identity.css">
     <link rel="stylesheet" href="/photography.css">
     <script src="/writing-examples.js" defer></script>
+    <link rel="stylesheet" href="/revision-desk.css">
+    <script src="/revision-desk.js" defer></script>
 </head>
 <body class="identity-writing-room">
     <a class="skip-link" href="#page-title">Aller au contenu</a>
@@ -46,6 +48,26 @@
             <p class="deck">Quelqu’un plie une lettre et garde le pouce sur l’adresse. Il reste un mot à chanter. Sur le quai, quelqu’un attend une réponse. Essaie deux lectures de chaque scène, tirées de la version préliminaire de Muse Atlas pour Mac. Laquelle garderais-tu ?</p>
             <nav class="room-jumps" aria-label="Exercices d’écriture"><a href="#echo">L’écho</a><a href="#breath">Le silence</a><a href="#relay">La réponse</a></nav>
             <a class="section-link session-shortcut" href="#writer-sessions">Ateliers d’écriture</a>
+        </section>
+        <section class="shell feature" id="one-stuck-line" aria-labelledby="one-stuck-line-title">
+            <div class="room-prompt"><h2 id="one-stuck-line-title">Apporte un vers qui te résiste</h2><p>Essaie ici avec ton propre vers. Place-le dans le refrain et lis ce qui se passe quand il revient. (preview)</p></div>
+            <div class="desk-paper desk-chorus" id="chorus-editor" tabindex="-1" data-chorus-desk
+            data-custom="Lis ton vers après la cloche, puis après le train. À quel endroit te touche-t-il le plus ?" data-empty="Essaie un vers à toi ou choisis l’un des deux exemples.">
+        <fieldset hidden><legend>Changer le refrain</legend>
+            <label for="chorus-line">Écris ton refrain une seule fois</label>
+            <input type="text" id="chorus-line" value="On sonne la cloche pour te ramener chez toi"
+                   autocomplete="off" aria-describedby="chorus-hint">
+            <div class="desk-presets"><button type="button" data-example>Te ramener</button><button type="button" data-example>Te guider</button>
+                <button type="button" data-own-chorus hidden>Mon refrain</button></div>
+            <p id="chorus-hint">Le refrain change aux deux endroits pendant que tu écris. Essaie un exemple, puis retrouve ton vers avec « Mon refrain ». Copie-le avant de quitter la page.</p>
+        </fieldset>
+        <div data-sheet><h3 data-static-label>Te ramener</h3>
+        <dl class="desk-song"><div><dt>Couplet</dt><dd>À l’aube, on essaie la cloche</dd></div><div><dt>Refrain</dt><dd data-linked-line>On sonne la cloche pour te ramener chez toi</dd></div><div><dt>Deuxième couplet</dt><dd>Un train quitte lentement la gare</dd></div><div><dt>Reprise liée</dt><dd data-linked-line>On sonne la cloche pour te ramener chez toi</dd></div></dl>
+        <p data-reading-note>« Te ramener chez toi » peut s’entendre comme la promesse d’aller chercher quelqu’un.</p></div><div data-sheet><h3 data-static-label>Te guider</h3>
+        <dl class="desk-song"><div><dt>Couplet</dt><dd>À l’aube, on essaie la cloche</dd></div><div><dt>Refrain</dt><dd data-linked-line>On sonne la cloche pour te guider sur le chemin du retour</dd></div><div><dt>Deuxième couplet</dt><dd>Un train quitte lentement la gare</dd></div><div><dt>Reprise liée</dt><dd data-linked-line>On sonne la cloche pour te guider sur le chemin du retour</dd></div></dl>
+        <p data-reading-note>Une fois le train passé, la cloche du refrain peut servir de repère à quelqu’un qui est encore loin.</p></div>
+        <p class="sr-only" role="status" data-chorus-status></p>
+        </div>
         </section>
 
         <section class="shell room-exercise" id="echo" aria-labelledby="echo-heading">
@@ -157,7 +179,7 @@
                 <a class="section-link" href="/muse-atlas/fr/creative-tools/#flowchart">Essayer les deux ordres dans le schéma</a>
                 <div class="app-walk" data-walk="session-duet">
         <strong class="app-walk-title">Dans Muse Atlas</strong>
-        <p class="craft-purpose">Compare les deux ordres pour entendre si les voix se parlent ou se défient.</p><ol><li>Place les deux questions et les deux réponses dans une section de <span lang="en">Write</span>. Dans <span lang="en">Arrange</span>, ouvre <span lang="en">Writing steps</span> et choisis <span lang="en">Call and answer</span>.</li><li>Choisis cette section. Attribue les questions à <span lang="en">Call</span> et les réponses à <span lang="en">Answer</span>. Lance le schéma.</li><li>Ouvre les réglages de <span lang="en">Join</span>. Dans <span lang="en">Join order</span>, choisis <span lang="en">Alternate</span>, puis <span lang="en">Update settings</span>. Lance <span lang="en">Cook output</span> pour lire le résultat.</li><li>Recommence avec <span lang="en">First one, then the other</span>. Lis les deux versions comme un dialogue avant d’en garder une.</li></ol><div class="app-walk-figures"><figure class="manual-shot" style="--shot-width:780px">
+        <p class="craft-purpose">Compare les deux ordres pour entendre si les voix se parlent ou se défient.</p><ol><li>Place les deux questions et les deux réponses dans une section de <span lang="en">Write</span>. Dans <span lang="en">Arrange</span>, ouvre <span lang="en">Writing steps</span> et choisis <span lang="en">Call and answer</span>.</li><li>Choisis cette section. Attribue les questions à <span lang="en">Call</span> et les réponses à <span lang="en">Answer</span>. Lance le schéma.</li><li>Ouvre les réglages de <span lang="en">Join</span>. Dans <span lang="en">Join order</span>, choisis <span lang="en">Alternate</span>, puis <span lang="en">Update settings</span>. Lance <span lang="en">Preview</span> pour lire le résultat.</li><li>Recommence avec <span lang="en">First one, then the other</span>. Lis les deux versions comme un dialogue avant d’en garder une.</li></ol><div class="app-walk-figures"><figure class="manual-shot" style="--shot-width:780px">
         <img src="/assets/identity/flow-alternating-detail.png" width="780" height="548" alt="Dans la scène de cuisine, les voix alternent. Lis les quatre vers de haut en bas." loading="lazy" decoding="async">
         <figcaption>Aperçu de la version Mac en anglais · Dans la scène de cuisine, les voix alternent. Lis les quatre vers de haut en bas.
         <a href="/assets/identity/flow-alternating-detail.png">Ouvrir la capture en taille réelle<span class="sr-only"> · Dans la scène de cuisine, les voix alternent. Lis les quatre vers de haut en bas.</span></a></figcaption></figure><figure class="manual-shot" style="--shot-width:780px">
@@ -168,11 +190,11 @@
             <div class="session-scene"><h3 id="crowd-session-title">Plus de bus pour l’équipe de nuit</h3>
                 <p>Sous l’abribus devant l’hôpital Sainte-Anne, une photo montre la maire, ciseaux à la main. Ce soir, elle fait face à une rangée d’infirmières en tenue.</p><blockquote><p>La maire — Qui a coupé le ruban pour inaugurer le service de bus de minuit ?</p><p>Les infirmières — C’est vous, June.</p><p>La maire, après la coupe — Qui a coupé le service de bus de minuit ?</p><p>Les infirmières — C’est vous, June.</p></blockquote></div>
             <div class="session-move"><p>Écris les deux répliques dans l’atelier <span lang="en">Call and response (chant)</span>. Raye « le ruban pour inaugurer ». Demande à quelqu’un en face de toi de lire la réponse des infirmières dans les deux versions. La première fois, appuie sur « vous » comme pour porter un toast. La seconde fois, laisse passer un temps entier avant de dire « June ». Laisse son prénom résonner seul.</p>
-                <details><summary>À essayer dans ton brouillon</summary><p>Pour travailler les sons dans Muse Atlas, pars de la réponse anglaise « <span lang="en">You did, June.</span> ». Sélectionne-la dans <span lang="en">Sheet</span> et choisis <span lang="en">Make a chant from this</span>. Garde deux mots entiers avec <span lang="en">Words kept whole</span> et lis <span lang="en">Sung spelling</span> à voix haute. Essaie <span lang="en">Echo</span>. <span lang="en">Keep</span> enregistre une indication écrite. Quel mot veux-tu que June entende deux fois ?</p></details>
+                <details><summary>À essayer dans ton brouillon</summary><p>Pour travailler les sons dans Muse Atlas, pars de la réponse anglaise « <span lang="en">You did, June.</span> ». Sélectionne-la dans <span lang="en">Sheet</span> et choisis <span lang="en">Make a chant from this</span>. Garde deux mots entiers avec <span lang="en">Whole words</span> et lis <span lang="en">Singable spelling for Reviewed Lyrics</span> à voix haute. Essaie <span lang="en">Echo</span>. <span lang="en">Keep direction</span> enregistre une indication écrite. Quel mot veux-tu que June entende deux fois ?</p></details>
                 <a class="section-link" href="/muse-atlas/fr/creative-tools/#chant">Essayer les réglages du chant</a>
                 <div class="app-walk" data-walk="session-crowd">
         <strong class="app-walk-title">Dans Muse Atlas</strong>
-        <p class="craft-purpose">Essaie les mots entiers et leurs échos pour entendre si la réponse du groupe accueille, insiste ou joue avec l’appel.</p><ol><li>Dans l’atelier <span lang="en">Call and response (chant)</span>, pars du modèle <span lang="en">Work song</span>. Écris l’appel dans sa section et la réponse fixe dans la section de réponse.</li><li>Dans <span lang="en">Sheet</span>, sélectionne la réponse en anglais. Ouvre <span lang="en">More line actions</span> et choisis <span lang="en">Make a chant from this</span>.</li><li>Règle <span lang="en">Words kept whole</span> sur 2. Lis <span lang="en">Sung spelling</span> à voix haute. Ajoute <span lang="en">Echo</span> et relis.</li><li>Utilise le bouton de ta section pour garder la consigne écrite. La capture montre <span lang="en">Keep in Chorus</span>, deux mots entiers et l’écho de « June ».</li></ol><div class="app-walk-figures"><figure class="manual-shot" style="--shot-width:1152px">
+        <p class="craft-purpose">Essaie les mots entiers et leurs échos pour entendre si la réponse du groupe accueille, insiste ou joue avec l’appel.</p><ol><li>Dans l’atelier <span lang="en">Call and response (chant)</span>, pars du modèle <span lang="en">Work song</span>. Écris l’appel dans sa section et la réponse fixe dans la section de réponse.</li><li>Dans <span lang="en">Sheet</span>, sélectionne la réponse en anglais. Ouvre <span lang="en">More line actions</span> et choisis <span lang="en">Make a chant from this</span>.</li><li>Règle <span lang="en">Whole words</span> sur 2. Lis <span lang="en">Singable spelling for Reviewed Lyrics</span> à voix haute. Ajoute <span lang="en">Echo</span> et relis.</li><li>Utilise le bouton <span lang="en">Keep direction</span> de ta section pour garder la consigne écrite. La capture montre <span lang="en">Keep in Chorus</span>, deux mots entiers et l’écho de « June ».</li></ol><div class="app-walk-figures"><figure class="manual-shot" style="--shot-width:1152px">
         <img src="/assets/identity/june-chant.png" width="1152" height="1592" alt="Avec deux mots entiers et Echo, « June » revient sur une ligne à part. Keep in Chorus conserve la consigne." loading="lazy" decoding="async">
         <figcaption>Aperçu de la version Mac en anglais · Avec deux mots entiers et Echo, « June » revient sur une ligne à part. Keep in Chorus conserve la consigne.
         <a href="/assets/identity/june-chant.png">Ouvrir la capture en taille réelle<span class="sr-only"> · Avec deux mots entiers et Echo, « June » revient sur une ligne à part. Keep in Chorus conserve la consigne.</span></a></figcaption></figure></div></div>

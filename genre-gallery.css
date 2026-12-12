@@ -150,4 +150,5 @@
 .genre-essay .workshop-links li { margin: 0; }
 
 .genre-gallery #genre-cards[hidden] { display: none; }
+body[class^="identity-genres/families/"] .genre-gallery > h1 { min-width: 0; overflow-wrap: break-word; hyphens: auto; }
 .genre-gallery .genre-family-cards#genre-cards { grid-template-columns: minmax(0, 1fr); }

@@ -28,6 +28,8 @@
     <script src="/site.js" defer></script>
     <link rel="stylesheet" href="/photography.css">
     <script src="/writing-examples.js" defer></script>
+    <link rel="stylesheet" href="/revision-desk.css">
+    <script src="/revision-desk.js" defer></script>
 </head>
 <body class="identity-writing-room">
     <a class="skip-link" href="#page-title">Skip to content</a>
@@ -47,6 +49,26 @@
             <p class="deck">A speaker folds a letter. A singer has one word left to land. Someone at the pier is waiting for an answer. Try two readings of each scene, taken from the Muse Atlas Mac preview. Which one would you keep?</p>
             <nav class="room-jumps" aria-label="Writing exercises"><a href="#echo">The echo</a><a href="#breath">The pause</a><a href="#relay">The reply</a><a href="#writer-exercises">At the writers’ desks</a></nav>
             <a class="section-link session-shortcut" href="#writer-sessions">Writing sessions</a>
+        </section>
+        <section class="shell feature" id="one-stuck-line" aria-labelledby="one-stuck-line-title">
+            <div class="room-prompt"><h2 id="one-stuck-line-title">Bring one stuck line</h2><p>Try it here, in your browser, with your own line. Put it in the chorus, then read what happens when it comes back.</p></div>
+            <div class="desk-paper desk-chorus" id="chorus-editor" tabindex="-1" data-chorus-desk
+            data-custom="Read your line after the bell, then after the train. Which return hits harder?" data-empty="Try a line of your own, or choose one of the two examples.">
+        <fieldset hidden><legend>Change the chorus</legend>
+            <label for="chorus-line">Write your chorus once</label>
+            <input type="text" id="chorus-line" value="We ring the bell to bring you home"
+                   autocomplete="off" aria-describedby="chorus-hint">
+            <div class="desk-presets"><button type="button" data-example>Bring you home</button><button type="button" data-example>Guide you home</button>
+                <button type="button" data-own-chorus hidden>My chorus</button></div>
+            <p id="chorus-hint">Both choruses update as you type. Choose an example, then use “My chorus” to return to your line. Copy it before you leave this page.</p>
+        </fieldset>
+        <div data-sheet><h3 data-static-label>Bring you home</h3>
+        <dl class="desk-song"><div><dt>Verse</dt><dd>The test bell rings at dawn</dd></div><div><dt>Chorus</dt><dd data-linked-line>We ring the bell to bring you home</dd></div><div><dt>Second verse</dt><dd>A slow train clears the yard</dd></div><div><dt>Linked chorus</dt><dd data-linked-line>We ring the bell to bring you home</dd></div></dl>
+        <p data-reading-note>“Bring you home” can sound like a promise to carry someone there.</p></div><div data-sheet><h3 data-static-label>Guide you home</h3>
+        <dl class="desk-song"><div><dt>Verse</dt><dd>The test bell rings at dawn</dd></div><div><dt>Chorus</dt><dd data-linked-line>We ring the bell to guide you home</dd></div><div><dt>Second verse</dt><dd>A slow train clears the yard</dd></div><div><dt>Linked chorus</dt><dd data-linked-line>We ring the bell to guide you home</dd></div></dl>
+        <p data-reading-note>After the slow train, “guide you home” can feel like a signal across distance.</p></div>
+        <p class="sr-only" role="status" data-chorus-status></p>
+        </div>
         </section>
 
         <section class="shell room-exercise" id="echo" aria-labelledby="echo-heading">
@@ -72,9 +94,14 @@
             <blockquote lang="en"><p>I fold the final letter</p><p><em>(final letter)</em></p><p><em>(letter)</em></p><p>The tide leaves silver on the steps</p><p>Your address waits beneath my thumb</p></blockquote>
             <p class="demo-note">“Final letter” returns before “letter” stands alone. Read the last line again. Is the thumb holding on?</p>
         </div></div>
-    </section><div class="app-walk" data-walk="room-echo">
+    </section><div class="directive-fork">
+        <p>Have the preview? Follow these steps.</p>
+        <p>Don't have it yet? <a href="#worked-example">Read the worked example</a>.
+        <a href="/account/">Join the email list</a> for one email when the preview is ready.</p>
+        <p><a href="/muse-atlas/#words-we-use">Words we use</a></p>
+    </div><div class="app-walk" data-walk="room-echo">
         <strong class="app-walk-title">In Muse Atlas</strong>
-        <p class="craft-purpose">Say the tail twice and decide whether the speaker has more to say or just can’t let go.</p><ol><li>Open your draft in <span lang="en">Write</span>. Choose <span lang="en">Word treatments</span>, then <span lang="en">More treatment tools</span>. Open <span lang="en">Repeat the tail · Echo</span>.</li><li>Select the line you want to echo. Start with <span lang="en">Tail returns</span> at 1, as in the screenshot. Read the original words and the result side by side.</li><li>Set <span lang="en">Tail returns</span> to 2 and read the result aloud. Decide how much of the line you want to hear again.</li></ol><div class="app-walk-figures"><figure class="manual-shot" style="--shot-width:968px">
+        <p class="craft-purpose">Say the tail twice and decide whether the speaker has more to say or just can’t let go.</p><ol><li>Open your draft in <span lang="en">Write</span>. Choose <span lang="en">Word treatments <span class="term-gloss">(small rules for reshaping your words)</span></span>, then <span lang="en">More treatment tools</span>. Open <span lang="en">Repeat the tail · Echo</span>.</li><li>Select the line you want to echo. Start with <span lang="en">Tail returns <span class="term-gloss">(repeat the end of the line)</span></span> at 1, as in the screenshot. Read the original words and the result side by side.</li><li>Set <span lang="en">Tail returns</span> to 2 and read the result aloud. Decide how much of the line you want to hear again.</li></ol><div class="app-walk-figures" id="worked-example"><figure class="manual-shot" style="--shot-width:968px">
         <img src="/assets/identity/echo-workbench.png" width="968" height="519" alt="The Echo inspector targets “I fold the final letter” with one tail return. The three original lines and four-line result appear side by side." loading="lazy" decoding="async">
         <figcaption>Mac preview · In the Low Tide Letter exercise, Echo brings back “letter.” The plus sign shows where it entered the draft.
         <a href="/assets/identity/echo-workbench.png">Open full-size screenshot<span class="sr-only"> · The Echo inspector targets “I fold the final letter” with one tail return. The three original lines and four-line result appear side by side.</span></a></figcaption></figure></div></div></div>
@@ -104,7 +131,7 @@
         </div></div>
     </section><div class="app-walk" data-walk="room-breath">
         <strong class="app-walk-title">In Muse Atlas</strong>
-        <p class="craft-purpose">Leave a little space before “key” and see if the speaker sounds reluctant to hand it over.</p><ol><li>In the Spare Key exercise, open the verse in Write. In Word treatments, open Fit revised words to timing.</li><li>Use “leave brass key” as the revised line and “leave key” as the timed source. Set Fill available interval to 100%, then try 50%. Read the passage with a pause before “key.”</li><li>The first capture shows the interval setting. To place each piece by hand, use the Piece timing and delivery controls pictured with the heater line from the manual.</li></ol><div class="app-walk-figures"><figure class="manual-shot" style="--shot-width:405px">
+        <p class="craft-purpose">Leave a little space before “key” and see if the speaker sounds reluctant to hand it over.</p><ol><li>In the Spare Key exercise, open the verse in Write. In Word treatments, open Fit revised words to timing.</li><li>Use “leave brass key” as the revised line and “leave key” as the timed source. Set Fill available interval <span class="term-gloss">(how much of the space before the next word to fill)</span> to 100%, then try 50%. Read the passage with a pause before “key.”</li><li>The first capture shows the interval setting. To place each piece by hand, use the Piece timing and delivery controls pictured with the heater line from the manual.</li></ol><div class="app-walk-figures"><figure class="manual-shot" style="--shot-width:405px">
         <img src="/assets/identity/timing-refit-controls.png" width="405" height="709" alt="The controls set the written timing in the Timing refit exercise." loading="lazy" decoding="async">
         <figcaption>Mac preview · The controls set the written timing in the Timing refit exercise.
         <a href="/assets/identity/timing-refit-controls.png">Open full-size screenshot<span class="sr-only"> · The controls set the written timing in the Timing refit exercise.</span></a></figcaption></figure><figure class="manual-shot" style="--shot-width: 1440px">
@@ -141,7 +168,7 @@
         </div></div>
     </section><div class="app-walk" data-walk="room-relay">
         <strong class="app-walk-title">In Muse Atlas</strong>
-        <p class="craft-purpose">Let each language have the last word once and decide which reply you want to leave hanging.</p><ol><li>Write an arrival and a reply in each language. In <span lang="en">Write</span>, open the section’s <span lang="en">Word treatments</span>, then <span lang="en">More treatment tools</span>. Open <span lang="en">Alternate aligned languages</span>.</li><li>Choose both source lines. Under <span lang="en">Matching phrases in two languages</span>, give both arrivals the same slot. Give the replies a slot of their own.</li><li>Check which languages supply the first and last phrases. Compare the order that starts with Source A with the order that starts with Source B. Read both aloud.</li></ol><div class="app-walk-figures"><figure class="manual-shot" style="--shot-width:408px">
+        <p class="craft-purpose">Let each language have the last word once and decide which reply you want to leave hanging.</p><ol><li>Write an arrival and a reply in each language. In <span lang="en">Write</span>, open the section’s <span lang="en">Word treatments</span>, then <span lang="en">More treatment tools</span>. Open <span lang="en">Alternate aligned languages <span class="term-gloss">(take turns between phrases that mean the same thing)</span></span>.</li><li>Tell the app which phrases mean the same thing: this arrival matches that arrival, this reply matches that reply. Then try it both ways. Spanish gets the last word. Then English does. Same scene, different person left waiting. Read both aloud and keep the ending that hangs in the air.</li></ol><div class="app-walk-figures"><figure class="manual-shot" style="--shot-width:408px">
         <img src="/assets/identity/relay-controls.png" width="408" height="348" alt="The route assigns the arrival to Source B in the Lantern Language exercise." loading="lazy" decoding="async">
         <figcaption>Mac preview · The route assigns the arrival to Source B in the Lantern Language exercise.
         <a href="/assets/identity/relay-controls.png">Open full-size screenshot<span class="sr-only"> · The route assigns the arrival to Source B in the Lantern Language exercise.</span></a></figcaption></figure><figure class="manual-shot" style="--shot-width:1137px">
@@ -153,12 +180,12 @@
         <h2 id="writer-sessions-title">Writing sessions</h2><article class="writer-session" id="duet-session" data-session="duet" aria-labelledby="duet-session-title">
             <div class="session-scene"><h3 id="duet-session-title">Picking up the last box marked KITCHEN</h3>
                 <p>Give the questions to the one who rang the bell. Give the answers to the one who wrapped the plates.</p><blockquote><p>Did you keep the hall light on?</p><p>Until the bulb went dark.</p><p>Did you leave a place for me?</p><p>Until the soup went cold.</p></blockquote></div>
-            <div class="session-move"><p>In Writing steps, set Join to Alternate. That first answer gives the visitor the nerve to ask again. Choose First one, then the other. Now the visitor risks both questions before either reply comes. Those two answers land like items on a bill.</p>
+            <div class="session-move"><p>In Writing steps <span class="term-gloss">(where you set how lines pass from one step to the next)</span>, set Join to Alternate. That first answer gives the visitor the nerve to ask again. Choose First one, then the other. Now the visitor risks both questions before either reply comes. Those two answers land like items on a bill.</p>
                 <details><summary>Try this in your draft</summary><p>Give them a chorus they could sing in separate kitchens. I’d start with “I still reach for two bowls.” What habit would give your pair away?</p></details>
                 <a class="section-link" href="/muse-atlas/creative-tools/#flowchart">Try both orders on the flowchart</a>
                 <div class="app-walk" data-walk="session-duet">
         <strong class="app-walk-title">In Muse Atlas</strong>
-        <p class="craft-purpose">Let the second singer answer right away once, then hear what changes when you make them wait.</p><ol><li>Put the two questions and the two answers in one section of <span lang="en">Write</span>. In <span lang="en">Arrange</span>, open <span lang="en">Writing steps</span> and choose <span lang="en">Call and answer</span>.</li><li>Choose that section. Assign the questions to <span lang="en">Call</span> and the replies to <span lang="en">Answer</span>. Start the flow.</li><li>Open the settings for <span lang="en">Join</span>. Set <span lang="en">Join order</span> to <span lang="en">Alternate</span> and choose <span lang="en">Update settings</span>. Choose <span lang="en">Cook output</span> to read the result.</li><li>Repeat with <span lang="en">First one, then the other</span>. Read both orders as a dialogue before you keep one.</li></ol><div class="app-walk-figures"><figure class="manual-shot" style="--shot-width:780px">
+        <p class="craft-purpose">Let the second singer answer right away once, then hear what changes when you make them wait.</p><ol><li>Put the two questions and the two answers in one section of <span lang="en">Write</span>. In <span lang="en">Arrange <span class="term-gloss">(where you set the order of parts)</span></span>, open <span lang="en">Writing steps</span> and choose <span lang="en">Call and answer</span>.</li><li>Choose that section. Assign the questions to <span lang="en">Call</span> and the replies to <span lang="en">Answer</span>. Start the flow.</li><li>Open the settings for <span lang="en">Join</span>. Set <span lang="en">Join order <span class="term-gloss">(which voice or line comes next)</span></span> to <span lang="en">Alternate</span> and choose <span lang="en">Update settings</span>. Choose <span lang="en">Preview <span class="term-gloss">(see the proposed result beside your draft)</span></span> to read the result.</li><li>Repeat with <span lang="en">First one, then the other</span>. Read both orders as a dialogue before you keep one.</li></ol><div class="app-walk-figures"><figure class="manual-shot" style="--shot-width:780px">
         <img src="/assets/identity/flow-alternating-detail.png" width="780" height="548" alt="The kitchen dialogue alternates the two voices. Read the four lines from top to bottom." loading="lazy" decoding="async">
         <figcaption>Mac preview · The kitchen dialogue alternates the two voices. Read the four lines from top to bottom.
         <a href="/assets/identity/flow-alternating-detail.png">Open full-size screenshot<span class="sr-only"> · The kitchen dialogue alternates the two voices. Read the four lines from top to bottom.</span></a></figcaption></figure><figure class="manual-shot" style="--shot-width:780px">
@@ -169,11 +196,11 @@
             <div class="session-scene"><h3 id="crowd-session-title">The night shift loses its bus</h3>
                 <p>At the bus shelter outside St. Anne’s, a photo shows the mayor with a pair of scissors. Tonight she faces a row of nurses in scrubs.</p><blockquote><p>Mayor — Who cut the ribbon on the midnight run?</p><p>Nurses — You did, June.</p><p>Mayor, revised — Who cut the midnight run?</p><p>Nurses — You did, June.</p></blockquote></div>
             <div class="session-move"><p>Write both parts in the Call and response (chant) workshop. Cross out “the ribbon on.” Ask someone across the table to read the nurses’ answer both times. On the first answer, lean on “you” as if you were raising a glass. On the second, leave a full beat before “June.” Let her name land on its own.</p>
-                <details><summary>Try this in your draft</summary><p>In the Sheet, select their reply and choose Make a chant from this. Read the Sung spelling aloud with two words kept whole. Try Echo. Keep saves a written cue. Which word do you want June to hear twice?</p></details>
+                <details><summary>Try this in your draft</summary><p>In the Sheet <span class="term-gloss">(the page your section sits on)</span>, select their reply and choose Make a chant from this. Read the Singable spelling for Reviewed Lyrics aloud with two words kept whole. Try Echo. Keep direction saves a written cue. Which word do you want June to hear twice?</p></details>
                 <a class="section-link" href="/muse-atlas/creative-tools/#chant">Try the chant settings</a>
                 <div class="app-walk" data-walk="session-crowd">
         <strong class="app-walk-title">In Muse Atlas</strong>
-        <p class="craft-purpose">Keep “June” clear enough that someone joining the nurses for the first time knows who they mean.</p><ol><li>In the <span lang="en">Call and response (chant)</span> workshop, start with the <span lang="en">Work song</span> template. Put the call in the call section and the fixed answer in the response section.</li><li>In the <span lang="en">Sheet</span>, select the English answer line. Open <span lang="en">More line actions</span> and choose <span lang="en">Make a chant from this</span>.</li><li>Set <span lang="en">Words kept whole</span> to 2. Read <span lang="en">Sung spelling</span> aloud, then add <span lang="en">Echo</span> and read again.</li><li>Use the Keep button for your section to add the written cue. The screenshot shows <span lang="en">Keep in Chorus</span>, two whole words and the echo of “June.”</li></ol><div class="app-walk-figures"><figure class="manual-shot" style="--shot-width:1152px">
+        <p class="craft-purpose">Keep “June” clear enough that someone joining the nurses for the first time knows who they mean.</p><ol><li>In the <span lang="en">Call and response (chant)</span> workshop, start with the <span lang="en">Work song</span> template. Put the call in the call section and the fixed answer in the response section.</li><li>In the <span lang="en">Sheet</span>, select the English answer line. Open <span lang="en">More line actions</span> and choose <span lang="en">Make a chant from this</span>.</li><li>Set <span lang="en">Whole words</span> to 2. Read <span lang="en">Singable spelling for Reviewed Lyrics</span> aloud, then add <span lang="en">Echo</span> and read again.</li><li>Use the <span lang="en">Keep direction <span class="term-gloss">(accept the change in the draft)</span></span> button for your section to add the written cue. The screenshot shows <span lang="en">Keep in Chorus</span>, two whole words and the echo of “June.”</li></ol><div class="app-walk-figures"><figure class="manual-shot" style="--shot-width:1152px">
         <img src="/assets/identity/june-chant.png" width="1152" height="1592" alt="With two whole words and Echo, “June” comes back on a line of its own. Keep in Chorus saves the cue." loading="lazy" decoding="async">
         <figcaption>Mac preview · With two whole words and Echo, “June” comes back on a line of its own. Keep in Chorus saves the cue.
         <a href="/assets/identity/june-chant.png">Open full-size screenshot<span class="sr-only"> · With two whole words and Echo, “June” comes back on a line of its own. Keep in Chorus saves the cue.</span></a></figcaption></figure></div></div>
@@ -195,7 +222,7 @@
             </div></article></section><section class="almanac-block" id="writer-exercises" aria-labelledby="writer-exercises-title">
         <h2 id="writer-exercises-title">At the writers’ desks</h2>
         <p>Open a question to read two results the tool gives. Writers ran these exercises through the engine. This is writing, not audio.</p>
-        <p>Sounds in square brackets are sound notation. The written spellings show where a voice might stretch or catch.</p>
+        <p>Sometimes the app hears a sound it can&#x27;t spell as a normal word yet, so it writes it in capital-letter code, like `[HH EH1 V ER0]`. Don&#x27;t panic and don&#x27;t memorize it. That&#x27;s just the app saying, &quot;Here&#x27;s the sound — you choose the spelling a singer should see.&quot;</p>
         <ul><li><a href="#writer-treatments">Word treatments</a></li><li><a href="#writer-rhyme">Rhyme</a></li><li><a href="#writer-templates">Song shapes</a></li><li><a href="#writer-charts">Structures and charts</a></li></ul><section id="writer-treatments"><h3>Word treatments</h3><ul class="almanac-exercises"><li><details id="w1-ex1" name="almanac-line-returns">
         <summary>How many times can she ask?</summary>
         <p>At 2 a.m. a bartender wants the last customer to go home. She says “put your coat on” once, then again. Repeat · Vamp copies her line and changes no word. Only the count changes.</p>
@@ -269,7 +296,7 @@ boots, Come up the lane, the lamp is lit</blockquote><p>“know” and “boots�
         <p><a href="/muse-atlas/line-returns/">Bring a line back with a new meaning</a></p>
     </details></li><li><details id="w1-ex8" name="almanac-line-returns">
         <summary>Which order tells the story?</summary>
-        <p>A woman writes on a frosted window to someone who never wrote back. She wants him home before winter. The Sort stage of a Word changes chain puts the same four lines in a new order.</p>
+        <p>A woman writes on a frosted window to someone who never wrote back. She wants him home before winter. The Sort stage of a Word changes <span class="term-gloss">(a list of the changes you can make to the words)</span> chain puts the same four lines in a new order.</p>
         <p><strong>Frost on the Window</strong></p>
         <p>Choose a sort mode</p>
         <div class="almanac-readings"><figure><figcaption>Reverse</figcaption><blockquote class="almanac-reading">Come back before the snow
@@ -280,7 +307,7 @@ The porch still leans the way you left it
 Come back before the snow
 I wrote your name on the frost of the window</blockquote><p>The verse opens on “You never answered the letter in May” and ends on the window.</p></figure></div>
         <p>Put the lines of one of your verses in reverse order. Does it now read as a memory?</p>
-        <p><a href="/muse-atlas/line-returns/">Try another order of the lines</a></p>
+        <p><a href="/muse-atlas/line-returns/">Read how another order changes the lines</a></p>
     </details></li><li><details id="w2-ex2" name="almanac-line-returns">
         <summary>Which word is hard to say?</summary>
         <p>A tenant writes to her landlord. When she gets to the word that scares her, her voice catches. Catch on a sound · Stutter repeats the first letter of one word.</p>
@@ -364,7 +391,7 @@ So call him now before the paint is dry tonight
 He thinks a coat of paint will make her his again
 And tell him there are names that water cannot take</blockquote><p>The first line stays first and its rhyme follows it; “white”, “light” and “tonight” come together.</p></figure></div>
         <p>Sort the lines of your draft by their last sound. Which lines turn out to belong together?</p>
-        <p><a href="/muse-atlas/line-returns/">Try another order of the lines</a></p>
+        <p><a href="/muse-atlas/line-returns/">Read how another order changes the lines</a></p>
     </details></li><li><details id="w3-ex5" name="almanac-line-returns">
         <summary>Does the letter start or end with “Call him”?</summary>
         <p>Ines breaks her paragraph where she takes a breath, so the lines are uneven. Sort by syllables puts the lines in order of length.</p>
@@ -386,7 +413,7 @@ I know you needed money.
 The man who bought her says
 Call him.</blockquote><p>“Call him.” comes last.</p></figure></div>
         <p>Sort your uneven lines short to long and long to short. Which order ends where the poem should end?</p>
-        <p><a href="/muse-atlas/line-returns/">Try another order of the lines</a></p>
+        <p><a href="/muse-atlas/line-returns/">Read how another order changes the lines</a></p>
     </details></li><li><details id="w3-ex6" name="almanac-line-returns">
         <summary>Where does the plea stop?</summary>
         <p>Ines repeats her plea, and each time she stops sooner. Shorten ending · Fall brings the line back shorter.</p>
@@ -715,7 +742,7 @@ I ran the whooooOOOle way from the bus</blockquote><p>“whooooOOOle”. The apo
         <p><strong>Wind the Clock</strong></p>
         <p>Choose the rhyme pattern</p>
         <div class="almanac-readings"><figure><figcaption>AABA</figcaption><blockquote class="almanac-reading">she winds the clock her father left beside the door the key still warm from hands that held it years before and listens for the voice the tick will never know she sets the hour he died and lets the pendulum swing once more</blockquote><p>2 lines move; the odd line, “never know”, goes third.</p></figure><figure><figcaption>AAAA</figcaption><blockquote class="almanac-reading">muse-creative: Step 1 (Rhyme Scheme): No order of these lines gives AAAA. It needs 4 lines for A, where every line under one letter rhymes with the others and no two letters land on the same rhyme. These 4 lines make 2 rhyme groups: 3 lines and 1 line. Nothing here can fill A. As they are, these lines would fit AABA.
-{&quot;raw&quot;:&quot;&quot;}</blockquote><p>Refused: the lines make 2 rhyme groups, and the tool names AABA as the shape that fits.</p></figure></div>
+{&quot;raw&quot;:&quot;&quot;}</blockquote><p>I can&#x27;t make these four lines into AAAA — all four endings rhyming — without changing your words. Right now you have three lines in one rhyme family and one loner. They already fit AABA. Want AAAA? Change the loner&#x27;s last word, or let me help you find one that rhymes.</p><p>Refused: the lines make 2 rhyme groups, and the tool names AABA as the shape that fits.</p></figure></div>
         <p>Ask your verse for a shape it cannot make. What does the refusal tell you?</p>
         <p><a href="/muse-atlas/rhyme/">Set a rhyme pattern</a></p>
     </details></li><li><details id="w8-ex10" name="almanac-rhyme">

@@ -9,7 +9,7 @@
     const orders = { AABB: [0, 1, 2, 3], ABAB: [0, 2, 1, 3], ABBA: [0, 2, 3, 1] };
     const signature = "Whole lines moved only — no word was changed, added or dropped.";
     // W8's first draft, run through writers-room-harness with line lengths 10,11,11,10.
-    const refusal = "No order of these lines gives AAAA. It needs 4 lines for A, where every line under one letter rhymes with the others and no two letters land on the same rhyme. These 4 lines make 2 rhyme groups: 2 lines and 2 lines. Nothing here can fill A. As they are, these lines would fit AABB, ABAB and ABBA.";
+    const refusal = "I can't make these four lines into AAAA — all four endings rhyming — without changing your words. There are two pairs here: door with before, and go with know. Try AABB, ABAB or ABBA to hear what those endings can do.";
 
     function shapeDemo(sheet) {
         const list = sheet.querySelector(".almanac-verse");
@@ -113,7 +113,7 @@
         render();
         more.addEventListener("click", () => {
             if (count === returns.length) {
-                status.textContent = `${count} of ${returns.length} returns. No more can be added.`;
+                status.textContent = "All three returns are on the page. Read them back, or take one away.";
                 return;
             }
             const line = document.createElement("li");
@@ -129,7 +129,7 @@
         });
         less.addEventListener("click", () => {
             if (!count) {
-                status.textContent = "No returns yet. None to take away.";
+                status.textContent = "There is no return to take away yet. Add one to hear what comes back.";
                 return;
             }
             last.previousElementSibling.remove();
