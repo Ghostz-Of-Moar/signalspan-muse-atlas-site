@@ -19,6 +19,7 @@
         const buttons = [...controls.querySelectorAll("button")];
         const marks = lines.map((line) => line.querySelector(".mark"));
         const groupLabels = lines.map((line) => line.querySelector(".sr-only"));
+        const still = sheet.hasAttribute("data-still");
         let playing = [];
         let selected = "AABB";
 
@@ -27,7 +28,7 @@
             if (!button) return;
             const shape = button.dataset.shape;
             const moving = shape in orders && shape !== selected;
-            const slide = moving && prefersMotion.matches && typeof list.animate === "function";
+            const slide = moving && !still && prefersMotion.matches && typeof list.animate === "function";
             const first = slide ? lines.map((line) => line.getBoundingClientRect().top) : [];
             playing.forEach((animation) => animation.cancel());
             playing = [];
@@ -62,6 +63,7 @@
                 list.append(line);
             });
 
+            if (still) return;
             if (slide) {
                 const distances = lines.map((line, index) => first[index] - line.getBoundingClientRect().top);
                 playing = lines.flatMap((line, index) => {
