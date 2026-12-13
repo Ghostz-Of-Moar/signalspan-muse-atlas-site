@@ -29,7 +29,7 @@ if (desk) {
             (line.trim() ? desk.dataset.custom : desk.dataset.empty);
         note.textContent = readingNote;
         if (announce) {
-            const message = line.trim() ? line + " — " + readingNote : readingNote;
+            const message = line.trim() ? line + ": " + readingNote : readingNote;
             if (status.textContent !== message) status.textContent = message;
         }
     }

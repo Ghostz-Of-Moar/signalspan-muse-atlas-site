@@ -7,6 +7,7 @@
   const locale = document.documentElement.lang;
   const language = ["en", "es", "fr"].indexOf(locale);
   const local = labels => labels[language] ?? labels[0];
+  const noResult = local(["(no result)", "(sin resultado)", "(aucun résultat)"]);
   const ticksPerBeat = 24;
   const beatFields = new Set(["landingTick", "meetingTick", "offbeat", "replyDurationTicks"]);
   const fieldScale = field => locale === "en" && beatFields.has(field.key) ? ticksPerBeat : 1;
@@ -238,7 +239,7 @@
     view.lastBefore=before;view.lastAfter=after;
     const left=tokens(before),right=tokens(after);
     // The editor bounds an original line to 128 words and a treatment output to 512 words.
-    if(left.length>128 || right.length>512 || after==="—"){
+    if(left.length>128 || right.length>512 || after===noResult){
       view.orig.text.textContent=before;view.output.text.textContent=after;
       return;
     }
@@ -259,7 +260,7 @@
     view.result=result;
     view.err.hidden=!error;
     view.err.textContent=error || "";
-    const after = result ? (result.lines?.length ? result.lines.join("\n") : result.words.join(" ")) : "—";
+    const after = result ? (result.lines?.length ? result.lines.join("\n") : result.words.join(" ")) : noResult;
     markChanges(view,source.lineA,after);
     view.output.text.toggleAttribute("data-vc-result",!!result);
     view.fact.textContent = result?.detail ? local(result.detail) : "";

@@ -7,9 +7,9 @@
     const quickFade = () => ({ duration: duration("--dur-fast"), easing: "linear" });
     const fade = [{ opacity: 0 }, { opacity: 1 }];
     const orders = { AABB: [0, 1, 2, 3], ABAB: [0, 2, 1, 3], ABBA: [0, 2, 3, 1] };
-    const signature = "Whole lines moved only — no word was changed, added or dropped.";
+    const signature = "Whole lines moved only. No word was changed, added or dropped.";
     // W8's first draft, run through writers-room-harness with line lengths 10,11,11,10.
-    const refusal = "I can't make these four lines into AAAA — all four endings rhyming — without changing your words. There are two pairs here: door with before, and go with know. Try AABB, ABAB or ABBA to hear what those endings can do.";
+    const refusal = "I can't make these four lines into AAAA (all four endings rhyming) without changing your words. There are two pairs here: door with before, and go with know. Try AABB, ABAB or ABBA to hear what those endings can do.";
 
     function shapeDemo(sheet) {
         const list = sheet.querySelector(".almanac-verse");

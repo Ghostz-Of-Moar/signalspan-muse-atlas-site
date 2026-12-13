@@ -293,8 +293,8 @@
       const edits=group.steps.map(([p,q])=>(p?.p||"∅")+" → "+(q?.p||"∅")).join(", ");
       return tri(...[0,1,2].map(()=>where+" ["+edits+"]"));
     });
-    const ending=ps=>rhymeKey(ps.at(-1)||[]).join(" ")||"—";
-    const comparison=o.report==="count"?left.flat().filter(vowel).length+" → "+right.flat().filter(vowel).length:ending(left)+" → "+ending(right);
+    const none=tri("none","ninguno","aucun");
+    const ending=(ps,i)=>rhymeKey(ps.at(-1)||[]).join(" ")||"("+none[i]+")";
     const titles=o.report==="count"?tri("Syllables","Sílabas","Syllabes"):tri("Rhyme endings","Terminaciones de rima","Fins de rime");
     const stress=tri("Stress position","Posición del acento","Position de l’accent");
     const details=tri("Sound edits","Cambios de sonido","Modifications de sons").map((label,i)=>{
@@ -302,8 +302,11 @@
       if(groups.length>shown.length)notes.push("…");
       for(const g of shifted.slice(0,2)){
         const old=stressIndex(left[g.firstA])+1,newStress=stressIndex(right[g.firstB])+1;
-        notes.push(stress[i]+" · "+ctx.a[g.firstA]+" ("+(old||"—")+") → "+ctx.b[g.firstB]+" ("+(newStress||"—")+")");
+        notes.push(stress[i]+" · "+ctx.a[g.firstA]+" ("+(old||none[i])+") → "+ctx.b[g.firstB]+" ("+(newStress||none[i])+")");
       }
+      const comparison=o.report==="count"
+        ? left.flat().filter(vowel).length+" → "+right.flat().filter(vowel).length
+        : ending(left,i)+" → "+ending(right,i);
       notes.push(titles[i]+" · "+comparison);
       return notes.join(". ")+".";
     });

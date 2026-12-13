@@ -254,9 +254,10 @@
         rows.get(tick)[event.voice==="A:written"?0:1]=event.word;
       }
       const body=table.createTBody();
+      const noWord={en:"(no word)",es:"(sin palabra)",fr:"(aucun mot)"}[locale];
       for(const [tick,words] of rows) {
         const row=body.insertRow();
-        for(const cell of [num(1+tick/24),...words]) row.insertCell().textContent=cell || "—";
+        for(const cell of [num(1+tick/24),...words]) row.insertCell().textContent=cell || noWord;
       }
       scroll.append(table); score.append(scroll);
     }
