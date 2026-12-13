@@ -1,0 +1,101 @@
+.world-folio {
+    display: grid;
+    gap: var(--folio-gap);
+    align-items: start;
+}
+.world-text, .world-aside {
+    min-inline-size: 0;
+    max-inline-size: var(--measure);
+    overflow-wrap: anywhere;
+}
+.world-folio h1 { max-inline-size: 14ch; }
+.world-folio .language-nav { margin-block: 0 1rem; }
+.world-text > h3 {
+    font: 400 clamp(1.6rem, 1.2rem + 1.5vw, 2.6rem)/1.16 var(--serif);
+    text-wrap: balance;
+}
+.world-text > * + *, .world-margin-row > * + *, .world-aside > * + * {
+    margin-block-start: 0.9rem;
+}
+.world-margin-row { position: relative; }
+.world-endings-quote {
+    font: 1.1875rem/1.55 var(--serif);
+    margin-block-end: 0;
+}
+.world-aside > .almanac-sheet { margin-block: 0; }
+.world-aside .writing-demo h4, .world-folio .rhyme-proof h4 {
+    font: 400 clamp(1.35rem, 1.15rem + 1vw, 1.85rem)/1.2 var(--serif);
+}
+.world-folio .rhyme-proof {
+    --proof-padding: clamp(1rem, 2.6vw, 2rem);
+    padding: var(--proof-padding);
+}
+.world-folio .rhyme-reading { grid-template-columns: minmax(0, 1fr); }
+.world-folio .rhyme-verse { padding: 0; border: 0; }
+.world-folio .rhyme-verse p {
+    position: relative;
+    display: grid;
+    grid-template-columns: 1.65rem minmax(0, 1fr);
+    gap: 0.65rem;
+}
+.world-rhyme-letter { font-style: italic; }
+.world-rhyme-letter[data-r="A"] { color: var(--rhyme-a); }
+.world-rhyme-letter[data-r="B"] { color: var(--rhyme-b); }
+.world-rhyme-letter[data-r="C"] { color: var(--rhyme-c); }
+.world-folio [data-demo="dialogue-order"] blockquote p {
+    display: grid;
+    gap: 0.4rem;
+    grid-template-columns: minmax(4.5rem, auto) minmax(0, 1fr);
+    align-items: baseline;
+}
+.world-folio [data-demo="dialogue-order"] blockquote small {
+    font: 0.875rem/1.4 var(--sans);
+    color: var(--muted);
+}
+.world-pairs { padding: 0; list-style: none; }
+.world-pairs > li, .world-pair-head {
+    display: grid;
+    gap: 0.75rem var(--folio-gap);
+}
+.world-pairs > li {
+    margin: 0;
+    padding-block: 0.85rem;
+    border-block-start: 1px solid var(--rule);
+}
+.world-pair-head { display: none; }
+.world-pair-label, .world-pair-head {
+    color: var(--muted);
+    font-size: 0.875rem;
+    font-weight: 650;
+}
+.world-pairs p { margin: 0; }
+
+@media (min-width: 64em) {
+    .world-folio:has(.world-aside) {
+        grid-template-columns: minmax(0, min(56%, var(--measure))) minmax(0, 1fr);
+    }
+    .world-folio .almanac-margin-note {
+        position: absolute;
+        inset-inline-end: calc(100% + var(--folio-gap));
+        inline-size: var(--folio-margin);
+        padding-inline-end: 0.6rem;
+    }
+    .world-margin-row > :nth-child(2) { margin-block-start: 0; }
+    .world-folio .rhyme-verse p { display: block; }
+    .world-rhyme-letter {
+        position: absolute;
+        inset-inline-end: calc(100% + var(--proof-padding) + var(--folio-gap) + 1rem);
+    }
+    .world-pairs > li, .world-pair-head { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .world-pair-head { display: grid; }
+    .world-pair-label {
+        position: absolute;
+        inline-size: 1px;
+        block-size: 1px;
+        overflow: hidden;
+        clip-path: inset(50%);
+    }
+}
+@media (min-width: 75em) {
+    .world-endings-quote { display: none; }
+}
