@@ -2,7 +2,7 @@
 const desk = document.querySelector("[data-chorus-desk]");
 if (desk) {
     const editor = desk.querySelector("fieldset");
-    const input = editor.querySelector("input");
+    const input = editor.querySelector("#chorus-line");
     const buttons = [...editor.querySelectorAll("button[data-example]")];
     const sheets = desk.querySelectorAll("[data-sheet]");
     const lines = sheets[0].querySelectorAll("[data-linked-line]");
@@ -45,12 +45,23 @@ if (desk) {
         render(true);
     });
     input.addEventListener("input", () => {
+        if (input.value.includes("\n")) {
+            const { selectionStart, selectionEnd } = input;
+            input.value = input.value.replace(/\n/g, " ");
+            input.setSelectionRange(selectionStart, selectionEnd);
+        }
         if (input.value.trim() && !examples.some(example => example.line === input.value)) {
             ownChorus = input.value;
         }
         render();
     });
     input.addEventListener("change", () => render(true));
+    input.addEventListener("keydown", event => {
+        if (event.key !== "Enter") return;
+        event.preventDefault();
+        if (event.isComposing || event.keyCode === 229) return;
+        render(true);
+    });
     sheets[1].hidden = true;
     sheets[0].querySelector("[data-static-label]").hidden = true;
     editor.hidden = false;

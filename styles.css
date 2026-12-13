@@ -29,7 +29,7 @@
     --mono: ui-monospace, SFMono-Regular, Consolas, monospace;
     --radius: 0.4rem;
     --radius-small: 0.28rem;
-    --header-height: 4.1rem;
+    --header-height: 0rem;
     --shadow-plate: 0 1.4rem 2.6rem -1.6rem rgb(0 0 0 / 0.75);
     /* Motion: three durations and two curves. Press feedback uses the fast step. */
     --dur-fast: 100ms;
@@ -112,11 +112,18 @@ h3 { font-size: 1.16rem; line-height: 1.25; }
 .skip-link:focus { transform: none; color: var(--page); }
 
 .site-header, .site-footer { border-color: var(--line); border-style: solid; border-width: 0; }
-.site-header { position: relative; border-bottom-width: 1px; }
+.site-header { position: static; border-bottom-width: 1px; }
 .site-footer { border-top-width: 1px; }
 
-/* The header stays in reach on screens tall enough to spare the room. */
-@media (min-height: 30rem) {
+/* Keep the existing in-flow headers on Exercises and the narrow Verse Workshop. */
+body.identity-exercises .site-header { position: static; }
+@media (max-width: 49.9em) {
+    body.identity-verse-workshop .site-header { position: static; }
+}
+
+/* Keep the header sticky only where the navigation fits on one row and leaves reading room. */
+@media screen and (min-width: 72em) and (min-height: 38em) {
+    :root { --header-height: 4.1rem; }
     html { scroll-padding-block-start: calc(var(--header-height) + 0.5rem); }
     .site-header {
         position: sticky;
@@ -126,10 +133,6 @@ h3 { font-size: 1.16rem; line-height: 1.25; }
         -webkit-backdrop-filter: blur(14px) saturate(1.25);
         backdrop-filter: blur(14px) saturate(1.25);
     }
-}
-/* On a narrow screen the header can wrap to two rows. Leave room for both. */
-@media (min-height: 30rem) and (max-width: 40rem) {
-    html { scroll-padding-block-start: 7.5rem; }
 }
 @media (forced-colors: active) {
     .site-header { background: Canvas; }
