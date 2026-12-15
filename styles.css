@@ -729,14 +729,23 @@ nothing for a screen reader to read, and no page markup to keep in step.
 .identity-revision-desk { --head-plate: url("/assets/plates/head-revision.svg"); }
 .manual-index { --head-plate: url("/assets/plates/head-manual.svg"); }
 @media (min-width: 64em) {
+    :is(.identity-tour, .identity-compare, .identity-labels) > .site-folio {
+        container: identity-plate / inline-size;
+    }
     :is(.identity-tour, .identity-compare, .identity-labels, .identity-writing-room, .identity-rhyme-library,
         .identity-creative-tools, .identity-revision-desk) .identity-head,
     .manual-index {
         display: grid;
-        grid-template-columns: minmax(0, 1fr) minmax(0, 27rem);
         column-gap: clamp(2rem, 5vw, 4.5rem);
         align-content: start;
         justify-items: start;
+    }
+    :is(.identity-writing-room, .identity-rhyme-library, .identity-creative-tools, .identity-revision-desk) .identity-head,
+    .manual-index {
+        grid-template-columns: minmax(0, 1fr) minmax(0, 27rem);
+    }
+    :is(.identity-tour, .identity-compare, .identity-labels) .identity-head {
+        grid-template-columns: minmax(0, 1fr) minmax(0, min(100%, 27rem));
     }
     :is(.identity-tour, .identity-compare, .identity-labels, .identity-writing-room, .identity-rhyme-library,
         .identity-creative-tools, .identity-revision-desk) .identity-head > *,
@@ -752,6 +761,25 @@ nothing for a screen reader to read, and no page markup to keep in step.
         inline-size: 100%;
         aspect-ratio: 7 / 3;
         background: var(--head-plate) center / contain no-repeat;
+    }
+
+    /* The 64em desktop minimum leaves 60rem after the folio's two 2rem insets. */
+    @container identity-plate (width < 60rem) {
+        :is(.identity-tour, .identity-compare, .identity-labels) .identity-head {
+            grid-template-columns: minmax(0, 1fr);
+        }
+        :is(.identity-tour, .identity-compare, .identity-labels) .identity-head::after {
+            grid-column: 1;
+            grid-row: auto;
+            order: 1;
+            justify-self: start;
+            inline-size: min(100%, 21rem);
+            margin-block: 0.35rem 0.6rem;
+            background-position: left center;
+        }
+        :is(.identity-tour, .identity-compare, .identity-labels) .identity-head > :is(.room-jumps, .actions, .rhyme-page-nav) {
+            order: 2;
+        }
     }
 }
 
