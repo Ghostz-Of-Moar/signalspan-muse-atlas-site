@@ -2,11 +2,10 @@
 <html lang="en">
 <head>
     <meta charset="utf-8">
-    <meta name="color-scheme" content="dark light">
+    <meta name="color-scheme" content="dark">
+    <meta name="theme-color" content="#101719">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="text-scale" content="scale">
-    <meta name="theme-color" content="#1a1524" media="(prefers-color-scheme: dark)">
-    <meta name="theme-color" content="#f4f2f7" media="(prefers-color-scheme: light)">
     <link rel="expect" href="#page-title" blocking="render" media="(prefers-reduced-motion: no-preference)">
     <title>Rooms, not furniture · Muse Atlas</title>
     <meta name="description" content="Every writer has met the template that fits any song and so fits none. Three real searches show shapes that describe a room and leave the furniture to you.">
@@ -23,8 +22,12 @@
     <link rel="stylesheet" href="/styles.css">
     <link rel="stylesheet" href="/identity.css">
     <link rel="stylesheet" href="/blog/writer-decides.css">
+    <link rel="stylesheet" href="/folio.css">
+    <link rel="stylesheet" href="/journal.css">
+    <script defer src="/print-motion.js"></script>
+    <script defer src="/journal.js"></script>
 </head>
-<body>
+<body class="journal">
     <a class="skip-link" href="#page-title">Skip to content</a>
     <header class="site-header">
         <div class="shell header-inner">
@@ -36,25 +39,60 @@
     <main class="site-folio">
 
 
-        <div class="shell article-shell">
-            <a class="back-link" href="/blog/"><span aria-hidden="true">←</span> Blog</a>
+        <div class="shell article-shell"><div class="reading-bar">
+            <a class="back-link" href="/blog/"><span aria-hidden="true">←</span> Blog</a><button class="type-size" aria-pressed="false" hidden><span aria-hidden="true">A+</span> Larger text</button></div>
             <article class="writer-essay connector-article" aria-labelledby="page-title">
-                <header class="article-head">
+                <header class="article-head"><div class="print-scene" data-scene="room">
+        <div class="print-art"><svg class="woodcut" width="600" height="330" viewBox="0 0 600 330" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#25545b"/><stop offset=".56" stop-color="#6eaf9e"/><stop offset="1" stop-color="#f9c284"/></linearGradient>
+      <linearGradient id="beam" x2=".24" y2="1"><stop stop-color="#ffd28a"/><stop offset="1" stop-color="#cf6945" stop-opacity=".13"/></linearGradient>
+      <linearGradient id="wall"><stop stop-color="#183033" stop-opacity="0"/><stop offset=".7" stop-color="#356664"/><stop offset="1" stop-color="#61948a"/></linearGradient>
+      <pattern id="print" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(27)"><circle cx="1" cy="1" r="1" fill="#051b21" opacity=".28"/></pattern>
+      <g id="sunset">
+        <path fill="url(#sky)" d="M0 0H600V221H0Z"/>
+        <circle cx="329" data-part="sun" cy="131" r="51" fill="#ffe3a0"/>
+        <path fill="#d97c52" d="M0 170L90 136 200 170 286 149 350 172 420 134 530 152 600 134V218H0Z"/>
+        <path fill="#214346" d="M0 181L170 132 235 147 297 171 356 165 436 142 600 174V218H0Z"/>
+        <path fill="#ffb16a" d="M0 179H600V221H0Z"/>
+        <path stroke="#714335" stroke-width="1.6" d="M200 184h95m82 0h91m-226 6h115m-42 6h98m-183 5h70m32 5h102m-166 4h76"/>
+      </g>
+    </defs><g>
+        <clipPath id="view"><path d="M252 44H400V218H252Z"/></clipPath>
+        <path fill="url(#wall)" d="M0 0H247V219L0 306Z"/>
+        <path fill="#214345" d="M404 44L527 0V280L404 219Z"/>
+        <path fill="#162b2f" d="M527 0H600V310L527 280Z"/>
+        <path fill="#153235" d="M98 0H526L404 44H249Z"/>
+        <path fill="none" stroke="#77a79b" opacity=".45" d="M105 0L247 44V219L0 306M525 0L405 44V219L600 316M526 0V279M249 39H404"/>
+        <use href="#sunset" clip-path="url(#view)"/>
+        <path fill="#10272c" data-part="door" d="M252 44L300 64V208L252 218Z"/>
+        <path fill="#ffa360" data-part="edge" d="M299 64H301V208H299Z"/>
+        <circle fill="#ffda8e" data-part="knob" cx="289" cy="142" r="3"/>
+        <path fill="url(#beam)" d="M252 218H400L506 330H50Z"/>
+        <path fill="#161f21" data-part="shadow" d="M252 218L300 208 259 240 152 274Z"/>
+        <path fill="none" stroke="#ffcc8c" stroke-width="1.5" d="M252 218H400L478 300M401 218V43"/>
+        <path stroke="#8f5439" opacity=".63" d="M219 239H420M174 262H440M98 302H477M332 219L306 330M375 220L436 330"/><path fill="url(#print)" d="M0 0H600V330H0Z"/></g></svg><canvas aria-hidden="true" hidden></canvas></div>
+        <span class="sr-only" id="print-description">The doorway opens and the shadow withdraws.</span>
+        <div class="print-tools" hidden>
+            <button type="button" class="print-act" aria-describedby="print-description" data-first="Open the door" data-second="Reset the door">Open the door</button>
+            <button type="button" class="print-mode" aria-pressed="true" aria-label="Illustration motion">Motion on</button>
+        </div>
+    </div><div class="print-title">
 
-                    <h1 id="page-title" tabindex="-1">Rooms, not furniture</h1>
-                </header>
-                <div class="prose writer-body"><p>Every writer has met the template that fits any song and therefore fits none. You open a tool, it asks for a verse, a chorus, a verse, and by the second page your song looks like everyone&#x27;s.</p>
+                    <p class="eyebrow">Notes from the table</p><h1 id="page-title" tabindex="-1">Rooms, not furniture</h1>
+                </div></header>
+                <div class="article-layout"><nav class="toc" aria-label="In this essay"><p class="eyebrow">In this essay</p><ul><li><a href="#shapes">Song shapes</a></li><li><a href="#chords">Chords</a></li><li><a href="#feelings">Feelings</a></li><li><a href="#exercise">Tonight’s exercise</a></li></ul></nav><div class="prose writer-body"><p>Every writer has met the template that fits any song and therefore fits none. You open a tool, it asks for a verse, a chorus, a verse, and by the second page your song looks like everyone&#x27;s.</p>
 <p>Muse Atlas takes the opposite line. A shape gives you a room, not the furniture. It tells you where a thing could go and leaves the thing to you. That is easy to say, so here are three real answers from the connector.</p>
-<p>First, shapes for the song itself. We searched the craft catalogue for &quot;verse&quot;. It returned 29 entries, and we asked for five. They included &quot;narrow verse melody + widened chorus bloom&quot;, &quot;Refrain-based strophic form&quot;, &quot;Floating refrain structure&quot; and &quot;Improvised rhyme around a refrain&quot;. Each entry has a name, an id and a note that a draft is available. There is no lyric in any of them. They are descriptions of rooms.</p>
-<p>Second, chords. We searched progressions for &quot;slow&quot;. It returned one: &quot;Major-seventh drift&quot;, Imaj7-IVmaj7-ii7-IVmaj7, from the family &quot;Ambient spaces&quot;. Its reason reads, &quot;Major sevenths create color, while the return to IV avoids a hard cadence.&quot; Its suggestion reads, &quot;Try a slow melodic contour without assigning chord durations here.&quot; It tells you what the shape does and leaves the timing to you. The tool lists ten families, and its description says they are browsing aids, not claims about genre or mood.</p>
-<p>Third, feelings. We searched for &quot;quiet&quot;. It returned &quot;Quiet tenderness&quot;, I-vi-ii-V in C major, with the line &quot;Play softly, then compare a wider vocal interval over vi.&quot; The tool&#x27;s description calls these editorial starting points, never emotion classifications. When we searched for &quot;waiting&quot; it returned nothing. It did not invent a feeling to fill the gap.</p>
+<p id="shapes" tabindex="-1"><strong>First, shapes for the song itself.</strong> We searched the craft catalogue for &quot;verse&quot;. It returned 29 entries, and we asked for five. They included &quot;narrow verse melody + widened chorus bloom&quot;, &quot;Refrain-based strophic form&quot;, &quot;Floating refrain structure&quot; and &quot;Improvised rhyme around a refrain&quot;. Each entry has a name, an id and a note that a draft is available. There is no lyric in any of them. They are descriptions of rooms.</p>
+<p id="chords" tabindex="-1"><strong>Second, chords.</strong> We searched progressions for &quot;slow&quot;. It returned one: &quot;Major-seventh drift&quot;, Imaj7-IVmaj7-ii7-IVmaj7, from the family &quot;Ambient spaces&quot;. Its reason reads, &quot;Major sevenths create color, while the return to IV avoids a hard cadence.&quot; Its suggestion reads, &quot;Try a slow melodic contour without assigning chord durations here.&quot; It tells you what the shape does and leaves the timing to you. The tool lists ten families, and its description says they are browsing aids, not claims about genre or mood.</p>
+<p id="feelings" tabindex="-1"><strong>Third, feelings.</strong> We searched for &quot;quiet&quot;. It returned &quot;Quiet tenderness&quot;, I-vi-ii-V in C major, with the line &quot;Play softly, then compare a wider vocal interval over vi.&quot; The tool&#x27;s description calls these editorial starting points, never emotion classifications. When we searched for &quot;waiting&quot; it returned nothing. It did not invent a feeling to fill the gap.</p>
 <p>Notice what these three have in common. The chord and feeling entries each come with a reason, the catalogue entries come with a name, and none of them gives you a word. Two writers can open the same entry and write nothing alike, because the entry has no opinion about your kitchen.</p>
 <p>Why does this matter for sameness? Songs sound alike when the writer takes the first shape that shows up. The answer to a template is not to refuse all shape. It is to see many, so that the one you pick is a choice. One word, &quot;verse&quot;, returned 29 entries. A writer who has looked at three refrains can say why the song has the one it has.</p>
 <p>If a shape does not suit your song, you can leave it. The catalogue is a shelf in a library. You walk past most of it.</p>
-<p>An exercise for tonight. Search the catalogue for the part of the song that is giving you trouble. Read three entries. Choose the one that sounds least like what you would do, and write four lines inside it. If the song gets stranger and better, keep it. If it does not, you lost ten minutes and you learned what your song is not.</p>
+<p id="exercise" tabindex="-1"><strong>An exercise for tonight.</strong> Search the catalogue for the part of the song that is giving you trouble. Read three entries. Choose the one that sounds least like what you would do, and write four lines inside it. If the song gets stranger and better, keep it. If it does not, you lost ten minutes and you learned what your song is not.</p>
 <p><strong>With the connector, and without it.</strong></p>
 <p><em>With the connector:</em> you describe the trouble in plain words and your assistant searches all three shelves, then reads you the reasons where there are any. The cost is that the description passes through your assistant. <em>Without it:</em> the Mac app (coming soon, sign-in needed) and the website have their own ways to browse, and their shelves may differ from the connector&#x27;s. You pick the words to search with, and you may find more by wandering. <em>Without Muse Atlas at all:</em> a songbook, a friend&#x27;s record collection, or the habit of every song you have already written.</p></div>
-            </article>
+            </div></article>
         </div>
     </main>
     <footer class="site-footer">

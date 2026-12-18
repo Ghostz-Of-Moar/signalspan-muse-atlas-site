@@ -2,11 +2,10 @@
 <html lang="en">
 <head>
     <meta charset="utf-8">
-    <meta name="color-scheme" content="dark light">
+    <meta name="color-scheme" content="dark">
+    <meta name="theme-color" content="#101719">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="text-scale" content="scale">
-    <meta name="theme-color" content="#1a1524" media="(prefers-color-scheme: dark)">
-    <meta name="theme-color" content="#f4f2f7" media="(prefers-color-scheme: light)">
     <link rel="expect" href="#page-title" blocking="render" media="(prefers-reduced-motion: no-preference)">
     <title>Your co-writer across the table · Muse Atlas</title>
     <meta name="description" content="A good co-writer slides a note across the table and never writes on your page. How the Muse Atlas connector keeps that gap, and where it stops.">
@@ -23,8 +22,12 @@
     <link rel="stylesheet" href="/styles.css">
     <link rel="stylesheet" href="/identity.css">
     <link rel="stylesheet" href="/blog/writer-decides.css">
+    <link rel="stylesheet" href="/folio.css">
+    <link rel="stylesheet" href="/journal.css">
+    <script defer src="/print-motion.js"></script>
+    <script defer src="/journal.js"></script>
 </head>
-<body>
+<body class="journal">
     <a class="skip-link" href="#page-title">Skip to content</a>
     <header class="site-header">
         <div class="shell header-inner">
@@ -36,13 +39,31 @@
     <main class="site-folio">
 
 
-        <div class="shell article-shell">
-            <a class="back-link" href="/blog/"><span aria-hidden="true">←</span> Blog</a>
+        <div class="shell article-shell"><div class="reading-bar">
+            <a class="back-link" href="/blog/"><span aria-hidden="true">←</span> Blog</a><button class="type-size" aria-pressed="false" hidden><span aria-hidden="true">A+</span> Larger text</button></div>
             <article class="writer-essay connector-article" aria-labelledby="page-title">
-                <header class="article-head">
+                <header class="article-head"><div class="print-scene" data-scene="table">
+        <div class="print-art"><svg class="woodcut" width="600" height="330" viewBox="0 0 600 330" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#25545b"/><stop offset=".56" stop-color="#6eaf9e"/><stop offset="1" stop-color="#f9c284"/></linearGradient>
+      <linearGradient id="beam" x2=".24" y2="1"><stop stop-color="#ffd28a"/><stop offset="1" stop-color="#cf6945" stop-opacity=".13"/></linearGradient>
+      <linearGradient id="wall"><stop stop-color="#183033" stop-opacity="0"/><stop offset=".7" stop-color="#356664"/><stop offset="1" stop-color="#61948a"/></linearGradient>
+      <pattern id="print" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(27)"><circle cx="1" cy="1" r="1" fill="#051b21" opacity=".28"/></pattern>
 
-                    <h1 id="page-title" tabindex="-1">Your co-writer across the table</h1>
-                </header>
+<linearGradient id="paper" x2=".35" y2="1"><stop stop-color="#ffedbb"/><stop offset="1" stop-color="#eaaa62"/></linearGradient>
+<linearGradient id="copper" x2=".88" y2=".4"><stop stop-color="#ffb355"/><stop offset=".52" stop-color="#ec6943"/><stop offset="1" stop-color="#ac4240"/></linearGradient>
+<linearGradient id="blue" x2=".23" y2="1"><stop stop-color="#7bc0ac"/><stop offset=".66" stop-color="#367e7b"/><stop offset="1" stop-color="#173f49"/></linearGradient>
+<radialGradient id="ground"><stop stop-color="#08151b"/><stop offset="1" stop-color="#08151b" stop-opacity="0"/></radialGradient>
+</defs><g><ellipse cx="300" cy="173" rx="242" ry="143" fill="#863933" stroke="none" stroke-width="1" /><ellipse cx="300" cy="159" rx="242" ry="142" fill="url(#blue)" stroke="#61aaa1" stroke-width="4" /><path d="M128 64H472M74 112H526M61 160H539M76 210H524M130 256H470" fill="none" stroke="#286065" stroke-width="2" /><g  transform="rotate(167 387 99)" opacity="1"><rect x="331" y="41" width="113" height="117" rx="0" fill="url(#paper)" stroke="none" stroke-width="1" /><path d="M345 67h86M345 82h56M345 97h67M345 112h76M345 127h43" fill="none" stroke="#286065" stroke-width="4" /></g><g  transform="rotate(-9 199 217)" opacity="1"><rect x="143" y="159" width="113" height="117" rx="0" fill="url(#paper)" stroke="none" stroke-width="1" /><path d="M157 185h86M157 200h56M157 215h67M157 230h76M157 245h43" fill="none" stroke="#286065" stroke-width="4" /></g><path d="M155 65q-36 12 0 24" fill="none" stroke="#ffe4a8" stroke-width="8" /><ellipse cx="189" cy="84" rx="34" ry="34" fill="#152e35" stroke="none" stroke-width="1" /><ellipse cx="183" cy="77" rx="32" ry="32" fill="#ffe4a8" stroke="none" stroke-width="1" /><ellipse cx="183" cy="77" rx="24" ry="24" fill="#863933" stroke="none" stroke-width="1" /><ellipse cx="183" cy="77" rx="20" ry="20" fill="#101e24" stroke="none" stroke-width="1" /><path d="M435 218q36 12 0 24" fill="none" stroke="#ffe4a8" stroke-width="8" /><ellipse cx="413" cy="237" rx="34" ry="34" fill="#152e35" stroke="none" stroke-width="1" /><ellipse cx="407" cy="230" rx="32" ry="32" fill="#ffe4a8" stroke="none" stroke-width="1" /><ellipse cx="407" cy="230" rx="24" ry="24" fill="#863933" stroke="none" stroke-width="1" /><ellipse cx="407" cy="230" rx="20" ry="20" fill="#101e24" stroke="none" stroke-width="1" /><path d="M108 162L155 110 162 116 114 169 98 176Z" fill="#f4b55d" stroke="none" stroke-width="1" /><path d="M98 176L105 161 112 170Z" fill="#101e24" stroke="none" stroke-width="1" /><g data-part="suggestion" transform="rotate(-12 268 87)" opacity="1"><rect x="228" y="56" width="80" height="62" rx="3" fill="#f4b55d" stroke="#863933" stroke-width="2" /><path d="M288 118L308 101V118Z" fill="#863933" stroke="none" stroke-width="1" /><path d="M244 78q9-12 19 0t21 0m-40 14q9-12 19 0t24 0" fill="none" stroke="#101e24" stroke-width="3" /></g><path fill="url(#print)" d="M0 0H600V330H0Z"/></g></svg><canvas aria-hidden="true" hidden></canvas></div>
+        <span class="sr-only" id="print-description">The suggestion crosses the table and stops short of the other page.</span>
+        <div class="print-tools" hidden>
+            <button type="button" class="print-act" aria-describedby="print-description" data-first="Pass the note" data-second="Slide it back">Pass the note</button>
+            <button type="button" class="print-mode" aria-pressed="true" aria-label="Illustration motion">Motion on</button>
+        </div>
+    </div><div class="print-title">
+
+                    <p class="eyebrow">Notes from the table</p><h1 id="page-title" tabindex="-1">Your co-writer across the table</h1>
+                </div></header>
                 <div class="prose writer-body"><p>Picture a co-writer sitting across the table with a pencil. They can slide a note over to you: &quot;What if line three said this?&quot; They cannot write on your page. You read the note, and you take it or leave it.</p>
 <p>The Muse Atlas connector is built to leave that gap where it is. The connector you add from your assistant, the hosted one, only reads. It cannot open a saved song and it cannot change one. It answers questions about words you send it, and it can preview what a set of writing steps would do to them. The guide says of its preview tool, &quot;It applies nothing and saves nothing.&quot;</p>
 <p>Here is a real example. We asked the connector to hand a step result to the app, the way a co-writer might say &quot;I&#x27;ll put this on your desk&quot;. It answered with one word: <code>needsDesktop</code>. That is the hosted connector telling you where the line is. Handing a result to the app is a job for the app on your computer, and the hosted connector cannot do it. Nothing was saved and nothing changed.</p>

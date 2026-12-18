@@ -2,11 +2,10 @@
 <html lang="en">
 <head>
     <meta charset="utf-8">
-    <meta name="color-scheme" content="dark light">
+    <meta name="color-scheme" content="dark">
+    <meta name="theme-color" content="#101719">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="text-scale" content="scale">
-    <meta name="theme-color" content="#1a1524" media="(prefers-color-scheme: dark)">
-    <meta name="theme-color" content="#f4f2f7" media="(prefers-color-scheme: light)">
     <link rel="expect" href="#page-title" blocking="render" media="(prefers-reduced-motion: no-preference)">
     <title>Show your work · Muse Atlas</title>
     <meta name="description" content="The worst feeling in a new tool is the silent change. Muse Atlas answers say what they did, to which words, and how sure they are. See a real run.">
@@ -23,8 +22,12 @@
     <link rel="stylesheet" href="/styles.css">
     <link rel="stylesheet" href="/identity.css">
     <link rel="stylesheet" href="/blog/writer-decides.css">
+    <link rel="stylesheet" href="/folio.css">
+    <link rel="stylesheet" href="/journal.css">
+    <script defer src="/print-motion.js"></script>
+    <script defer src="/journal.js"></script>
 </head>
-<body>
+<body class="journal">
     <a class="skip-link" href="#page-title">Skip to content</a>
     <header class="site-header">
         <div class="shell header-inner">
@@ -36,13 +39,31 @@
     <main class="site-folio">
 
 
-        <div class="shell article-shell">
-            <a class="back-link" href="/blog/"><span aria-hidden="true">←</span> Blog</a>
+        <div class="shell article-shell"><div class="reading-bar">
+            <a class="back-link" href="/blog/"><span aria-hidden="true">←</span> Blog</a><button class="type-size" aria-pressed="false" hidden><span aria-hidden="true">A+</span> Larger text</button></div>
             <article class="writer-essay connector-article" aria-labelledby="page-title">
-                <header class="article-head">
+                <header class="article-head"><div class="print-scene" data-scene="lens">
+        <div class="print-art"><svg class="woodcut" width="600" height="330" viewBox="0 0 600 330" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#25545b"/><stop offset=".56" stop-color="#6eaf9e"/><stop offset="1" stop-color="#f9c284"/></linearGradient>
+      <linearGradient id="beam" x2=".24" y2="1"><stop stop-color="#ffd28a"/><stop offset="1" stop-color="#cf6945" stop-opacity=".13"/></linearGradient>
+      <linearGradient id="wall"><stop stop-color="#183033" stop-opacity="0"/><stop offset=".7" stop-color="#356664"/><stop offset="1" stop-color="#61948a"/></linearGradient>
+      <pattern id="print" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(27)"><circle cx="1" cy="1" r="1" fill="#051b21" opacity=".28"/></pattern>
 
-                    <h1 id="page-title" tabindex="-1">Show your work</h1>
-                </header>
+<linearGradient id="paper" x2=".35" y2="1"><stop stop-color="#ffedbb"/><stop offset="1" stop-color="#eaaa62"/></linearGradient>
+<linearGradient id="copper" x2=".88" y2=".4"><stop stop-color="#ffb355"/><stop offset=".52" stop-color="#ec6943"/><stop offset="1" stop-color="#ac4240"/></linearGradient>
+<linearGradient id="blue" x2=".23" y2="1"><stop stop-color="#7bc0ac"/><stop offset=".66" stop-color="#367e7b"/><stop offset="1" stop-color="#173f49"/></linearGradient>
+<radialGradient id="ground"><stop stop-color="#08151b"/><stop offset="1" stop-color="#08151b" stop-opacity="0"/></radialGradient>
+</defs><g><g  transform="rotate(-3 300 160)" opacity="1"><rect x="61" y="40" width="464" height="246" rx="4" fill="url(#paper)" stroke="none" stroke-width="1" /><rect x="59" y="40" width="17" height="246" rx="0" fill="#d55f42" stroke="none" stroke-width="1" /><text x="130" y="123" fill="#101e24" text-anchor="middle" font-family="Georgia,serif" font-size="32" font-weight="bold" >I</text><text x="130" y="190" fill="#101e24" text-anchor="middle" font-family="Georgia,serif" font-size="30" font-weight="bold" >You</text><text x="282" y="123" fill="#101e24" text-anchor="middle" font-family="Georgia,serif" font-size="37" font-weight="bold" >kept</text><path d="M368 108h117M368 120h71" fill="none" stroke="#286065" stroke-width="5" /><text x="282" y="190" fill="#101e24" text-anchor="middle" font-family="Georgia,serif" font-size="37" font-weight="bold" >kept</text><path d="M368 175h117M368 187h71" fill="none" stroke="#286065" stroke-width="5" /></g><g data-part="repeats" transform="" opacity="0"><path d="M240 133H324M243 200H327" fill="none" stroke="#d55f42" stroke-width="5" /></g><g data-part="glass" transform="translate(77 0)" opacity="1"><path d="M414 209L494 293" fill="none" stroke="#101e24" stroke-width="35" /><path d="M414 209L494 293" fill="none" stroke="#d55f42" stroke-width="21" /><path d="M449 234l-14 14" fill="none" stroke="#ffe4a8" stroke-width="7" /><ellipse cx="348" cy="148" rx="95" ry="95" fill="none" stroke="#101e24" stroke-width="21" /><ellipse cx="348" cy="148" rx="95" ry="95" fill="none" stroke="#61aaa1" stroke-width="11" /><ellipse cx="348" cy="148" rx="84" ry="84" fill="#a5d9be" stroke="none" stroke-width="1" opacity=".19"/><path d="M276 120Q289 79 342 69" fill="none" stroke="#ffe4a8" stroke-width="6" /></g><path fill="url(#print)" d="M0 0H600V330H0Z"/></g></svg><canvas aria-hidden="true" hidden></canvas></div>
+        <span class="sr-only" id="print-description">The lens finds the word “kept” in both lines.</span>
+        <div class="print-tools" hidden>
+            <button type="button" class="print-act" aria-describedby="print-description" data-first="Find the repeat" data-second="Move the lens back">Find the repeat</button>
+            <button type="button" class="print-mode" aria-pressed="true" aria-label="Illustration motion">Motion on</button>
+        </div>
+    </div><div class="print-title">
+
+                    <p class="eyebrow">Notes from the table</p><h1 id="page-title" tabindex="-1">Show your work</h1>
+                </div></header>
                 <div class="prose writer-body"><p>The worst feeling in a new tool is the silent change. You press a button, the page looks different, and you can&#x27;t find the difference. You wonder what else it touched.</p>
 <p>Muse Atlas takes the opposite position, and the connector shows it in the format of its answers. Every result says what it did, to which words, and how sure it is.</p>
 <p>Take four lines from the porch, sent to the line analyzer:</p>

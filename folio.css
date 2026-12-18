@@ -1,0 +1,136 @@
+/* The writing desk uses the book's own faces and a single dark paper. */
+/* These pages switch motion preferences without a document transition. */
+@view-transition { navigation: none; }
+:root {
+  color-scheme:dark;
+  --page:#101719; --panel:#192326; --ink:#faf3e5; --muted:#c1c9c6; --rule:#405052;
+  --edge:#879592; --held:#2a393b; --accent:#f5c280; --accent-hover:#ffe0ac; --focus:#a4f5e2;
+  --rhyme-a:#f5c280; --rhyme-b:#8ee1d6; --rhyme-c:#ffabb0; --matte:#0c1012;
+  --desk-width:min(100% - clamp(2.25rem,7.7vw,7rem),77rem);
+}
+:where(a,button,input,textarea,summary):focus-visible {outline:3px solid var(--focus);outline-offset:4px}
+.site-header {background:var(--page);position:static}
+html {scroll-padding-block-start:0}
+.score.almanac-sheet.is-refused .almanac-verse {border-inline-start:0}
+.score .almanac-verdict[data-refused] {animation:none}
+.site-header .brand-mark {color:var(--accent)}
+.site-header .header-inner {padding-block:.95rem}
+.site-header nav {gap:0 clamp(.8rem,2.7vw,2.4rem)}
+.site-header .nav-link {color:var(--ink);font-weight:520}
+.site-header .nav-link:is(:hover,[aria-current]) {color:var(--accent)}
+:is(.identity-home,.identity-muse,.identity-writing-room,.identity-exercises,.identity-verse-workshop,.identity-rhyme-library) > .site-folio {
+  --folio-columns:[margin text] minmax(0,1fr) [aside end];
+  inline-size:var(--desk-width);padding:0;
+}
+.pair {display:grid;align-items:start;gap:1.5rem;padding-block:clamp(2rem,4.2vw,4.25rem);border-bottom:1px solid var(--rule)}
+.pair * {min-inline-size:0;overflow-wrap:anywhere}
+.pair :is(h1,h2,p,figure){margin:0}
+.pair h2 {font:440 clamp(2rem,3.4vw,3.15rem)/1.13 var(--serif);letter-spacing:-.04em;max-inline-size:16ch;text-wrap:balance}
+.pair > div > p:not(.byline) {font-size:clamp(1.04rem,1.36vw,1.21rem);line-height:1.55;max-width:43ch;color:var(--muted);margin-top:1.3rem;text-wrap:pretty}
+.arrival {align-items:center}
+.arrival img {width:100%;height:auto;aspect-ratio:1.32;object-fit:cover;display:block}
+main .arrival h1 {font:460 clamp(2.55rem,5.05vw,4.75rem)/1.09 var(--serif);letter-spacing:-.055em;max-width:none;text-wrap:balance}
+.arrival h1 em {display:block;color:var(--accent);font-weight:380}
+.arrival .byline {display:flex;align-items:center;flex-wrap:wrap;gap:.15rem .8rem;margin-bottom:1.5rem;font-size:1rem}
+.byline a {font-weight:710;color:var(--ink);text-decoration:none}
+.byline a:hover {text-decoration:underline}
+.byline span {border-left:1px solid var(--edge);padding-left:.8rem;color:var(--muted)}
+.door {display:flex;align-items:center;gap:.75rem 1.6rem;flex-wrap:wrap;margin-top:2rem}
+.door a,.start {display:inline-flex;align-items:center;min-height:3rem;font-weight:660;text-underline-offset:.32em}
+.site-folio a.start {background:var(--accent);color:var(--page);padding:.75rem 1.35rem;text-decoration:none;border-radius:.22rem;line-height:1.4}
+.site-folio a.start:hover {background:var(--accent-hover)}
+.contents a,.routes>div>a {display:flex;align-items:center;min-height:3.3rem;border-bottom:1px solid var(--rule);font-family:var(--serif);font-size:1.18rem;text-decoration:none;line-height:1.4;padding-block:.65rem}
+.contents a:hover,.routes>div>a:hover {text-decoration:underline}
+.contents a:last-child,.routes>div>a:last-child {border:0}
+.pair .contents p {margin:0 0 .5rem;color:var(--ink);font-weight:650}
+.routes details {margin-block:1.5rem}
+.routes summary {color:var(--accent);cursor:pointer;min-height:2.75rem}
+.site-folio>.language-nav {margin-block:1.5rem}
+.pair .score {max-inline-size:none;padding:0;border:0;background:none;display:grid;gap:1rem;scroll-margin-top:1.5rem}
+.score .almanac-controls {margin:0;grid-row:2}
+.score .almanac-controls legend {position:absolute;clip-path:inset(50%);height:1px;width:1px;overflow:hidden}
+.score figcaption {font-size:1rem;color:var(--muted)}
+.score strong {color:var(--ink);font-weight:630}
+.score .almanac-control-row {gap:.625rem}
+.score .almanac-controls button {padding:.48rem 1rem;min-inline-size:0;min-height:2.8rem;font-weight:610;background:transparent}
+.score button[aria-pressed=true] {box-shadow:none;background:var(--ink);border-color:var(--ink);color:var(--page)}
+.score .notation {position:relative}
+.score canvas {position:absolute;inset:0 auto 0 0;width:3.8rem;height:100%;pointer-events:none}
+.score ol {list-style:none;padding:0;margin:0 0 0 3.8rem;font:400 clamp(1.1rem,1.5vw,1.37rem)/1.52 var(--serif)}
+.score li {padding:.43rem 0;grid-template-columns:1rem minmax(0,1fr);gap:1rem}
+.score .mark {font:600 .9rem var(--sans)}
+.score [data-r=A]+span .end {color:var(--rhyme-a)}
+.score [data-r=B]+span .end {color:var(--rhyme-b)}
+.score .end {text-decoration-thickness:1px}
+.score .almanac-provenance {font:500 1rem/1.5 var(--sans)}
+.score .almanac-verdict {color:var(--ink);border-top:1px solid var(--rule);padding-top:1rem;animation:none}
+:is(.identity-muse,.identity-home) .directive-person {padding-block:3rem;display:grid;gap:1.5rem;border-top:none;border-bottom:1px solid var(--rule)}
+.directive-person p {font:400 1.25rem/1.65 var(--serif);max-width:53ch;margin:0}
+.identity-muse .almanac-block {max-width:54rem;justify-self:center;width:100%;line-height:1.7}
+.identity-muse .almanac-block>p {max-width:64ch}
+.identity-muse .almanac-days li {padding-block:.65rem}
+.identity-exercises .exercise-intro .start {margin-top:1rem}
+#one-stuck-line {display:grid;align-items:start;gap:1.5rem;padding-block:clamp(1.5rem,4vw,4rem);scroll-margin-top:.1rem}
+#one-stuck-line .room-prompt {position:static}
+#one-stuck-line .desk-chorus {min-width:0;padding:0;background:none;border:none}
+#one-stuck-line legend {margin-bottom:1rem}
+#one-stuck-line textarea {font:1.18rem/1.5 var(--serif);padding:.75rem;border-color:var(--edge);background:var(--panel);resize:vertical}
+#one-stuck-line .desk-presets {gap:.6rem}
+#one-stuck-line .desk-presets button {border-color:var(--edge)}
+#one-stuck-line .desk-presets button[aria-pressed=true] {border-color:currentColor}
+#one-stuck-line .desk-song dd {overflow-wrap:anywhere;white-space:pre-wrap}
+#one-stuck-line [data-reading-note] {margin-top:1rem}
+@media(min-width:58em) {
+  .pair,.identity-home .directive-person,.identity-muse .directive-person,#one-stuck-line {grid-template-columns:minmax(0,4fr) minmax(0,6fr);column-gap:6%}
+  .arrival {grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:5%}
+  .overview {grid-template-columns:minmax(0,6fr) minmax(0,4fr)}
+}
+@media(max-width:57.99em) {
+  .arrival img {aspect-ratio:2.2;object-position:50% 42%}
+  .arrival .byline {margin-bottom:1rem}
+  .door {margin-top:1.25rem}
+  .pair>div>p:not(.byline){margin-top:1rem}
+}
+@media(max-width:38em) {
+  .site-header .header-inner {padding-block:.4rem;gap:0 .8rem}
+  .site-header nav {gap:0 .95rem}
+  .site-header .nav-link {font-size:.92rem}
+  .arrival .byline {font-size:.92rem;gap:.25rem .65rem}
+  .arrival {padding-top:1.5rem}
+  .score .almanac-controls button {padding-inline:.62rem}
+  .score .almanac-control-row {gap:.45rem}
+  .score canvas {width:2rem}
+  .score ol {margin-left:2rem;font-size:1.06rem}
+  .score li {gap:.6rem}
+  .door {column-gap:1.2rem}
+  .pair h2 {max-inline-size:100%}
+  #one-stuck-line legend {font-size:1.25rem}
+}
+@media(forced-colors:active) {
+  .score canvas {display:none}
+  .score button[aria-pressed=true],.desk-presets button[aria-pressed=true] {outline:2px solid Highlight;outline-offset:-5px;text-decoration:underline}
+  .site-folio a.start {border:2px solid LinkText}
+}
+@media print {
+  .score canvas,.door,.score .almanac-controls {display:none}
+  .score ol {margin-left:0}
+}
+#one-stuck-line .desk-presets button:disabled {color:var(--muted);border-style:dashed;cursor:not-allowed}
+.score .almanac-controls[hidden],.score canvas[hidden] {display:none}
+@media (forced-colors:active) {.score ol {margin-left:0}}
+/* Fit the long title to the available column, including text-only zoom. */
+.arrival>div:first-child {container-type:inline-size}
+@container (max-width:16rem) {
+  main .overview h1 {font-size:clamp(1.25rem,17cqi,2.4rem)}
+  .arrival .byline span {border:none;padding:0}
+}
+.score .almanac-control-row button {white-space:nowrap}
+.score .notation {min-width:0}
+.score .almanac-verse .mark {align-self:baseline}
+.score .almanac-verse {hyphens:none}
+@media (max-width:38em) {
+  .score .almanac-verdict,.score figcaption {line-height:1.5}
+}
+@media (prefers-reduced-motion:reduce) {
+  .score * {animation:none!important;transition:none!important}
+}

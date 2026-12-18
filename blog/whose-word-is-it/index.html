@@ -2,11 +2,10 @@
 <html lang="en">
 <head>
     <meta charset="utf-8">
-    <meta name="color-scheme" content="dark light">
+    <meta name="color-scheme" content="dark">
+    <meta name="theme-color" content="#101719">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="text-scale" content="scale">
-    <meta name="theme-color" content="#1a1524" media="(prefers-color-scheme: dark)">
-    <meta name="theme-color" content="#f4f2f7" media="(prefers-color-scheme: light)">
     <link rel="expect" href="#page-title" blocking="render" media="(prefers-reduced-motion: no-preference)">
     <title>Whose word is it? · Muse Atlas</title>
     <meta name="description" content="Is this cheating? A check that does not depend on anyone&#x27;s opinion: for every word in the song, can you say where it came from? Real receipts from the tools.">
@@ -23,8 +22,12 @@
     <link rel="stylesheet" href="/styles.css">
     <link rel="stylesheet" href="/identity.css">
     <link rel="stylesheet" href="/blog/writer-decides.css">
+    <link rel="stylesheet" href="/folio.css">
+    <link rel="stylesheet" href="/journal.css">
+    <script defer src="/print-motion.js"></script>
+    <script defer src="/journal.js"></script>
 </head>
-<body>
+<body class="journal">
     <a class="skip-link" href="#page-title">Skip to content</a>
     <header class="site-header">
         <div class="shell header-inner">
@@ -36,13 +39,31 @@
     <main class="site-folio">
 
 
-        <div class="shell article-shell">
-            <a class="back-link" href="/blog/"><span aria-hidden="true">←</span> Blog</a>
+        <div class="shell article-shell"><div class="reading-bar">
+            <a class="back-link" href="/blog/"><span aria-hidden="true">←</span> Blog</a><button class="type-size" aria-pressed="false" hidden><span aria-hidden="true">A+</span> Larger text</button></div>
             <article class="writer-essay connector-article" aria-labelledby="page-title">
-                <header class="article-head">
+                <header class="article-head"><div class="print-scene" data-scene="stamp">
+        <div class="print-art"><svg class="woodcut" width="600" height="330" viewBox="0 0 600 330" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#25545b"/><stop offset=".56" stop-color="#6eaf9e"/><stop offset="1" stop-color="#f9c284"/></linearGradient>
+      <linearGradient id="beam" x2=".24" y2="1"><stop stop-color="#ffd28a"/><stop offset="1" stop-color="#cf6945" stop-opacity=".13"/></linearGradient>
+      <linearGradient id="wall"><stop stop-color="#183033" stop-opacity="0"/><stop offset=".7" stop-color="#356664"/><stop offset="1" stop-color="#61948a"/></linearGradient>
+      <pattern id="print" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(27)"><circle cx="1" cy="1" r="1" fill="#051b21" opacity=".28"/></pattern>
 
-                    <h1 id="page-title" tabindex="-1">Whose word is it?</h1>
-                </header>
+<linearGradient id="paper" x2=".35" y2="1"><stop stop-color="#ffedbb"/><stop offset="1" stop-color="#eaaa62"/></linearGradient>
+<linearGradient id="copper" x2=".88" y2=".4"><stop stop-color="#ffb355"/><stop offset=".52" stop-color="#ec6943"/><stop offset="1" stop-color="#ac4240"/></linearGradient>
+<linearGradient id="blue" x2=".23" y2="1"><stop stop-color="#7bc0ac"/><stop offset=".66" stop-color="#367e7b"/><stop offset="1" stop-color="#173f49"/></linearGradient>
+<radialGradient id="ground"><stop stop-color="#08151b"/><stop offset="1" stop-color="#08151b" stop-opacity="0"/></radialGradient>
+</defs><g><ellipse cx="300" cy="293" rx="237" ry="26" fill="url(#ground)" stroke="none" stroke-width="1" /><g  transform="rotate(-4 292 187)" opacity="1"><rect x="111" y="105" width="360" height="191" rx="4" fill="url(#paper)" stroke="none" stroke-width="1" /><rect x="111" y="105" width="15" height="191" rx="0" fill="#d55f42" stroke="none" stroke-width="1" /><path d="M150 163h119M150 191h88M150 219h105M150 247h75" fill="none" stroke="#101e24" stroke-width="6" /><g data-part="seal" transform="rotate(-8 366 211)" opacity="0"><rect x="276" y="185" width="181" height="57" rx="3" fill="none" stroke="#863933" stroke-width="5" /><text x="366" y="224" fill="#863933" text-anchor="middle" font-family="Georgia,serif" font-size="35" font-weight="bold" >authored</text></g></g><g data-part="stamp" transform="" opacity="1"><rect x="272" y="152" width="190" height="25" rx="4" fill="#152e35" stroke="none" stroke-width="1" /><rect x="262" y="122" width="210" height="40" rx="6" fill="url(#copper)" stroke="none" stroke-width="1" /><path d="M319 122Q357 99 340 76C302 12 431 12 393 76Q376 99 414 122Z" fill="url(#blue)" stroke="#101e24" stroke-width="4" /><path d="M276 130H456M351 44Q360 37 374 39" fill="none" stroke="#ffe4a8" stroke-width="4" /></g><path fill="url(#print)" d="M0 0H600V330H0Z"/></g></svg><canvas aria-hidden="true" hidden></canvas></div>
+        <span class="sr-only" id="print-description">An ink stamp marks the four supplied lines as authored.</span>
+        <div class="print-tools" hidden>
+            <button type="button" class="print-act" aria-describedby="print-description" data-first="Mark the source" data-second="Clear the mark">Mark the source</button>
+            <button type="button" class="print-mode" aria-pressed="true" aria-label="Illustration motion">Motion on</button>
+        </div>
+    </div><div class="print-title">
+
+                    <p class="eyebrow">Notes from the table</p><h1 id="page-title" tabindex="-1">Whose word is it?</h1>
+                </div></header>
                 <div class="prose writer-body"><p>You wrote the verse at the kitchen table. Then you opened a tool, it showed you something, and now there is a small cold feeling. Is the song still yours?</p>
 <p>Take that feeling seriously. No rule put it there. It is your own sense of what you earned, and it is a good instinct for a writer to have. So here is a check that does not depend on anyone&#x27;s opinion, including ours. For every word in the song, can you say where it came from?</p>
 <p>With Muse Atlas the answer is meant to be easy. The tools read your words and report. They give you shelves of words to pick from, the way a rhyming dictionary does, and the picking is yours. They do not put a word into your line.</p>

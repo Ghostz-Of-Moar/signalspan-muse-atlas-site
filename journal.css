@@ -1,0 +1,118 @@
+/* The title and print share a spread. Keep all ink outside the text column. */
+.journal .site-folio {--folio-columns:[margin text] minmax(0,1fr) [aside end];inline-size:var(--desk-width);padding:0}
+.journal .article-shell {padding-block:1.15rem 5rem}
+.journal .reading-bar {display:flex;align-items:center;justify-content:space-between;gap:0 1rem;flex-wrap:wrap}
+.reading-bar :is(.back-link,button) {display:inline-flex;align-items:center;gap:.55rem;min-block-size:2.75rem;font:560 1rem/1.5 var(--sans);margin:0}
+.reading-bar button {border:0;background:none;color:var(--muted);cursor:pointer;padding:0 .2rem}
+.reading-bar button span {font:500 1.3em/1 var(--serif);color:var(--accent)}
+.reading-bar button:is(:hover,[aria-pressed=true]) {color:var(--accent);text-decoration:underline;text-underline-offset:.3em}
+.reading-bar [hidden] {display:none}
+.journal .site-folio .article-shell article .article-head,.journal .site-folio .index-head {
+  display:grid;position:relative;isolation:isolate;align-content:center;
+  grid-template-columns:minmax(0,55fr) minmax(0,45fr);column-gap:2.5%;
+  padding:1.4rem 0 2.15rem;background:none;border-bottom:1px solid var(--rule);margin:0;
+}
+.journal .site-folio .index-head {padding-block:2.5rem}
+.journal :is(.article-head,.index-head)::before {content:"";position:absolute;inset:0 0 1px;z-index:-1;
+ background:radial-gradient(ellipse 43% 72% at 76% 56%,#294643,transparent),repeating-linear-gradient(0deg,#87ae9c18 0 1px,transparent 1px 1.15rem);
+ -webkit-mask-image:linear-gradient(to right,transparent 44%,#000 75%,transparent);mask-image:linear-gradient(to right,transparent 44%,#000 75%,transparent)}
+.journal :is(.article-head,.index-head)>:not(.print-scene) {grid-column:1;align-self:center;min-inline-size:0}
+.journal .print-scene {container-type:inline-size;grid-column:2;grid-row:1;inline-size:100%;min-inline-size:0;align-self:center;position:relative}
+.journal .print-art {position:relative;inline-size:100%;aspect-ratio:600/330}
+.journal :is([data-scene=room],[data-scene=rain]) .woodcut {
+  -webkit-mask-image:linear-gradient(to right,transparent,#000 21% 84%,transparent);mask-image:linear-gradient(to right,transparent,#000 21% 84%,transparent)}
+.journal :is(.article-head,.index-head) h1 {font:425 clamp(2.45rem,5.3vw,5rem)/1.05 var(--serif);letter-spacing:-.045em;max-inline-size:20ch;text-wrap:balance;margin:.6rem 0 0;overflow-wrap:anywhere}
+.journal .site-folio .eyebrow {font:650 .85rem/1.55 var(--sans);letter-spacing:.12em;color:var(--accent)}
+.journal :is(.article-head,.index-head) .deck {font:400 clamp(1.085rem,1.44vw,1.35rem)/1.5 var(--sans);max-inline-size:51ch;text-wrap:pretty;margin-top:1.15rem}
+.journal .article-shell article .prose {font:385 clamp(1.125rem,1.4vw,1.3rem)/1.72 var(--serif);max-inline-size:59ch;overflow-wrap:anywhere;color:#e9e7df}
+.journal .article-shell article.large-type .prose {font-size:1.55rem}
+.journal .writer-essay>:is(.writer-body,.writer-references,.writer-series) {margin-inline:auto}
+.journal .writer-essay>.writer-body {padding-top:clamp(1.35rem,3vw,2.8rem)}
+.journal .article-shell .prose p {margin-block:0 1.32em;text-wrap:pretty}
+.journal .writer-body>p:first-child {color:var(--ink);font-size:1.14em;line-height:1.57}
+.journal .writer-body>p:first-child::first-letter {float:left;color:var(--accent);font-size:3.4em;line-height:1;margin:0 .12em 0 0}
+.journal .article-shell .writer-body p[id] {scroll-margin-top:1.75rem}
+.journal .article-shell .writer-body p[id] strong {color:var(--rhyme-b);font-weight:530}
+.journal .article-shell .writer-body #exercise {background:#182a2b;border-left:3px solid var(--rhyme-b);padding:1em 1.2em}
+.journal .article-shell .prose h2 {font-weight:440;line-height:1.2;letter-spacing:-.03em;margin-bottom:.55em}
+.journal .article-shell .article-layout {padding-block-start:clamp(1.35rem,3vw,2.8rem);grid-template-columns:minmax(0,21%) minmax(0,1fr);gap:5%}
+.journal .article-shell .toc {align-self:start;border:none;padding:0;display:block}
+.journal .toc ul {scroll-target-group:none}
+.journal .toc li {margin:0}
+.journal .toc a {display:flex;align-items:center;line-height:1.4;color:var(--muted);border-inline-start:2px solid var(--rule);padding:.68rem 1rem;min-block-size:2.8rem}
+.journal .toc a[aria-current],.journal .toc a:hover {color:var(--accent);border-color:currentColor;background:linear-gradient(90deg,#f5c28012,transparent)}
+.journal .writer-collection {padding:2.25rem 0 1rem;margin:0;max-inline-size:none}
+.journal .writer-collection ol {list-style:none;padding:0;counter-reset:essay}
+.journal .writer-collection li {counter-increment:essay;display:grid;grid-template-columns:3rem minmax(0,1fr) minmax(0,1fr);gap:1.5rem;padding-block:1.3rem;align-items:baseline}
+.journal .writer-collection li::before {content:counter(essay,decimal-leading-zero);font:450 1.2rem/1.5 var(--serif);color:var(--rhyme-b)}
+.journal .writer-collection li p {margin:0}
+.journal .writer-collection li:hover,.journal .post-list li:focus-within {background:linear-gradient(90deg,transparent,#1d2e2f,transparent)}
+.journal :is(button,a):focus-visible {outline:3px solid var(--focus);outline-offset:3px}
+@media(min-width:58em) and (min-height:36em) {
+  .journal .article-shell .toc {position:sticky;inset-block-start:2rem}
+}
+@supports ((animation-timeline:scroll()) and (animation-range:0% 100%)) {
+ @media(prefers-reduced-motion:no-preference) {
+   .journal .reading-bar::after {content:"";position:fixed;inset:0 0 auto;height:3px;background:linear-gradient(90deg,var(--accent),var(--rhyme-b));transform-origin:left;animation:read-essay linear both;animation-timeline:scroll(root);z-index:3;pointer-events:none}
+   @keyframes read-essay {from {transform:scaleX(0)}to {transform:scaleX(1)}}
+ }
+}
+@media(max-width:57.99em) {
+  .journal .site-folio .article-shell article .article-head,.journal .site-folio .index-head {display:flex;flex-direction:column;align-items:flex-start;padding:1.1rem 0 0}
+  .journal .site-folio :is(.article-head,.index-head)>:not(.print-scene) {align-self:stretch}
+  .journal .print-scene {order:1;inline-size:min(100%,21rem);margin-top:1rem}
+  .journal :is(.article-head,.index-head)::before {inset:auto 0 0;height:9rem;mask-image:linear-gradient(90deg,transparent,#000 50%,transparent)}
+  .journal .article-shell .article-layout {display:block}
+  .journal .article-shell .article-layout .toc {position:static;display:block;margin-bottom:1.3rem}
+  .journal .article-shell .toc .eyebrow {display:none}
+  .journal .toc ul {display:flex;flex-wrap:wrap;gap:0 1rem;margin:0}
+  .journal .toc a {border:none;padding:.45rem 0;text-decoration:underline;text-underline-offset:.24rem;background:none}
+  .journal .writer-collection li {grid-template-columns:2rem minmax(0,1fr);gap:.55rem}
+  .journal .writer-collection li p {grid-column:2}
+}
+@media(forced-colors:active),print {
+ .journal .print-scene,.journal .reading-bar::after,.journal :is(.article-head,.index-head)::before {display:none}
+}
+.journal .print-title {align-self:center;min-width:0;overflow-wrap:anywhere}
+.journal .print-title .eyebrow {margin:0}
+.journal .article-shell .writer-body p[id]:target {outline:none;box-shadow:-.85rem 0 var(--page),-1rem 0 var(--accent)}
+.journal .article-shell .writer-body p[id]:focus-visible {outline:2px solid var(--focus);outline-offset:4px}
+@media(max-width:57.99em) {
+ .journal .article-shell .toc a {padding:.52rem 0}
+ .journal .article-shell .reading-bar {margin-block-end:.3rem}
+}
+@media(forced-colors:active) {
+ .journal .article-shell .toc a[aria-current] {text-decoration:underline;border-inline-start:4px solid Highlight}
+}
+
+/* The transparent hit area belongs to the action. Swipes retain browser scrolling. */
+.journal .print-art :is(.woodcut,canvas) {position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.journal .print-scene [hidden] {display:none}
+.journal .print-tools {display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;justify-items:start;gap:0 .6rem;max-inline-size:25rem;margin:.3rem auto 0}
+.journal .print-tools button {display:flex;align-items:center;gap:.65rem;min-height:2.75rem;min-width:0;max-width:100%;overflow-wrap:anywhere;padding:.3rem .2rem;border:0;background:none;color:var(--muted);font:520 .93rem/1.35 var(--sans);cursor:pointer}
+.journal .print-tools .print-act {color:var(--accent)}
+.journal .print-act::before {content:"";border:solid transparent;border-width:.34em 0 .34em .55em;border-left-color:currentColor}
+.journal .print-act::after {content:"";position:absolute;inset:0 0 auto;aspect-ratio:600/330;width:100%}
+.journal .print-mode {position:relative}
+.journal .print-mode::before {content:"";width:.55em;height:.78em;border-inline:2px solid currentColor}
+.journal .print-mode[aria-pressed=false]::before {border:none;border-block:2px solid currentColor;height:.42em;width:.8em}
+.journal .print-tools button:hover {color:var(--ink);text-decoration:underline;text-underline-offset:.22em}
+.journal .print-tools button:active {color:var(--rhyme-b)}
+.journal .print-tools button:focus-visible {outline:2px solid var(--focus);outline-offset:1px}
+@media(max-width:57.99em) {
+  .journal .print-tools {margin:.2rem 0 .3rem}
+  .journal .print-tools button {font-size:.89rem}
+}
+
+/* Reserve the control row while the deferred script starts. */
+@media(scripting:enabled) {
+ .journal .print-tools[hidden] {display:grid;visibility:hidden}
+}
+@container (max-width:17rem) {
+ .journal .print-tools {grid-template-columns:1fr}
+}
+.journal .print-act.returning::before {transform:rotate(180deg)}
+@media(max-width:22em) {
+ .journal .print-tools {gap:0 .35rem}
+ .journal .print-tools button {gap:.4rem}
+}

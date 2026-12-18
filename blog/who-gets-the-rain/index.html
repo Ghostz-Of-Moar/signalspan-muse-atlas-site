@@ -2,11 +2,10 @@
 <html lang="en">
 <head>
     <meta charset="utf-8">
-    <meta name="color-scheme" content="dark light">
+    <meta name="color-scheme" content="dark">
+    <meta name="theme-color" content="#101719">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="text-scale" content="scale">
-    <meta name="theme-color" content="#1a1524" media="(prefers-color-scheme: dark)">
-    <meta name="theme-color" content="#f4f2f7" media="(prefers-color-scheme: light)">
     <link rel="expect" href="#page-title" blocking="render" media="(prefers-reduced-motion: no-preference)">
     <title>Who gets the rain? · Muse Atlas</title>
     <meta name="description" content="When I say a tool uses an algorithm, it matters whether it moves your words or offers new ones.">
@@ -23,8 +22,12 @@
     <link rel="stylesheet" href="/styles.css">
     <link rel="stylesheet" href="/identity.css">
     <link rel="stylesheet" href="/blog/writer-decides.css">
+    <link rel="stylesheet" href="/folio.css">
+    <link rel="stylesheet" href="/journal.css">
+    <script defer src="/print-motion.js"></script>
+    <script defer src="/journal.js"></script>
 </head>
-<body>
+<body class="journal">
     <a class="skip-link" href="#page-title">Skip to content</a>
     <header class="site-header">
         <div class="shell header-inner">
@@ -35,14 +38,47 @@
     </header>
     <main class="site-folio">
 
-<div class="shell article-shell">
-            <a class="back-link" href="/blog/"><span aria-hidden="true">←</span> Blog</a>
+<div class="shell article-shell"><div class="reading-bar">
+            <a class="back-link" href="/blog/"><span aria-hidden="true">←</span> Blog</a><button class="type-size" aria-pressed="false" hidden><span aria-hidden="true">A+</span> Larger text</button></div>
             <article class="writer-essay" aria-labelledby="page-title">
-                <header class="article-head">
+                <header class="article-head"><div class="print-scene" data-scene="rain">
+        <div class="print-art"><svg class="woodcut" width="600" height="330" viewBox="0 0 600 330" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#25545b"/><stop offset=".56" stop-color="#6eaf9e"/><stop offset="1" stop-color="#f9c284"/></linearGradient>
+      <linearGradient id="beam" x2=".24" y2="1"><stop stop-color="#ffd28a"/><stop offset="1" stop-color="#cf6945" stop-opacity=".13"/></linearGradient>
+      <linearGradient id="wall"><stop stop-color="#183033" stop-opacity="0"/><stop offset=".7" stop-color="#356664"/><stop offset="1" stop-color="#61948a"/></linearGradient>
+      <pattern id="print" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(27)"><circle cx="1" cy="1" r="1" fill="#051b21" opacity=".28"/></pattern>
+      <g id="sunset">
+        <path fill="url(#sky)" d="M0 0H600V221H0Z"/>
+        <circle cx="329" data-part="sun" cy="131" r="51" fill="#ffe3a0"/>
+        <path fill="#d97c52" d="M0 170L90 136 200 170 286 149 350 172 420 134 530 152 600 134V218H0Z"/>
+        <path fill="#214346" d="M0 181L170 132 235 147 297 171 356 165 436 142 600 174V218H0Z"/>
+        <path fill="#ffb16a" d="M0 179H600V221H0Z"/>
+        <path stroke="#714335" stroke-width="1.6" d="M200 184h95m82 0h91m-226 6h115m-42 6h98m-183 5h70m32 5h102m-166 4h76"/>
+      </g>
+    </defs><g>
+        <clipPath id="view"><path d="M137 23H509V260H137Z"/></clipPath>
+        <g clip-path="url(#view)">
+        <use href="#sunset" transform="translate(-48 -3) scale(1.14 1.22)"/>
+        <path data-part="dusk" fill="#242443" opacity="0" d="M137 23H509V260H137Z"/>
+        <g stroke="#fff1cc" data-part="rain" opacity=".7"><path d="M121 11l-6 16"/><path d="M230 84l-6 16"/><path d="M339 157l-6 16"/><path d="M448 230l-6 16"/><path d="M183 59l-6 16"/><path d="M292 132l-6 16"/><path d="M401 205l-6 16"/><path d="M136 34l-6 16"/><path d="M245 107l-6 16"/><path d="M354 180l-6 16"/><path d="M463 253l-6 16"/><path d="M198 82l-6 16"/><path d="M307 155l-6 16"/><path d="M416 228l-6 16"/><path d="M151 57l-6 16"/><path d="M260 130l-6 16"/><path d="M369 203l-6 16"/><path d="M478 32l-6 16"/><path d="M213 105l-6 16"/><path d="M322 178l-6 16"/><path d="M431 251l-6 16"/><path d="M166 80l-6 16"/><path d="M275 153l-6 16"/><path d="M384 226l-6 16"/><path d="M493 55l-6 16"/><path d="M228 128l-6 16"/><path d="M337 201l-6 16"/><path d="M446 30l-6 16"/><path d="M181 103l-6 16"/><path d="M290 176l-6 16"/><path d="M399 249l-6 16"/><path d="M134 78l-6 16"/><path d="M243 151l-6 16"/><path d="M352 224l-6 16"/><path d="M461 53l-6 16"/><path d="M196 126l-6 16"/><path d="M305 199l-6 16"/><path d="M414 28l-6 16"/><path d="M149 101l-6 16"/><path d="M258 174l-6 16"/><path d="M367 247l-6 16"/><path d="M476 76l-6 16"/><path d="M211 149l-6 16"/><path d="M320 222l-6 16"/><path d="M429 51l-6 16"/><path d="M164 124l-6 16"/><path d="M273 197l-6 16"/><path d="M382 26l-6 16"/><path d="M491 99l-6 16"/><path d="M226 172l-6 16"/><path d="M335 245l-6 16"/><path d="M444 74l-6 16"/><path d="M179 147l-6 16"/><path d="M288 220l-6 16"/><path d="M397 49l-6 16"/><path d="M132 122l-6 16"/><path d="M241 195l-6 16"/><path d="M350 24l-6 16"/><path d="M459 97l-6 16"/><path d="M194 170l-6 16"/><path d="M303 243l-6 16"/><path d="M412 72l-6 16"/><path d="M147 145l-6 16"/><path d="M256 218l-6 16"/><path d="M365 47l-6 16"/><path d="M474 120l-6 16"/><path d="M209 193l-6 16"/><path d="M318 22l-6 16"/><path d="M427 95l-6 16"/><path d="M162 168l-6 16"/><path d="M271 241l-6 16"/><path d="M380 70l-6 16"/><path d="M489 143l-6 16"/><path d="M224 216l-6 16"/><path d="M333 45l-6 16"/><path d="M442 118l-6 16"/><path d="M177 191l-6 16"/><path d="M286 20l-6 16"/><path d="M395 93l-6 16"/><path d="M130 166l-6 16"/><path d="M239 239l-6 16"/><path d="M348 68l-6 16"/><path d="M457 141l-6 16"/><path d="M192 214l-6 16"/><path d="M301 43l-6 16"/><path d="M410 116l-6 16"/><path d="M145 189l-6 16"/><path d="M254 18l-6 16"/><path d="M363 91l-6 16"/><path d="M472 164l-6 16"/><path d="M207 237l-6 16"/><path d="M316 66l-6 16"/><path d="M425 139l-6 16"/><path d="M160 212l-6 16"/><path d="M269 41l-6 16"/></g>
+        <path stroke="#122c31" stroke-width="10" d="M262 10V260M390 10V260M130 99H520"/></g>
+        <path fill="url(#wall)" d="M13 0H132V260L12 305Z"/>
+        <path fill="#ffc679" d="M106 260H538V265H106Z"/>
+        <path fill="url(#beam)" d="M136 265H507L544 330H14Z"/>
+        <path fill="#12262a" d="M354 218H410V252Q409 260 396 260H366Q354 260 354 250Z"/>
+        <path stroke="#12262a" fill="none" stroke-width="6" d="M408 224Q437 218 421 240L408 244"/>
+        <path stroke="#ffdeaa" stroke-width="2" d="M354 218H410"/><path fill="url(#print)" d="M0 0H600V330H0Z"/></g></svg><canvas aria-hidden="true" hidden></canvas></div>
+        <span class="sr-only" id="print-description">Rain runs down the glass while the cup stays still.</span>
+        <div class="print-tools" hidden>
+            <button type="button" class="print-act" aria-describedby="print-description" data-first="Let it rain" data-second="Ease the rain">Let it rain</button>
+            <button type="button" class="print-mode" aria-pressed="true" aria-label="Illustration motion">Motion on</button>
+        </div>
+    </div><div class="print-title">
                     <p class="eyebrow">The writer decides · 2 of 5</p>
                     <h1 id="page-title" tabindex="-1">Who gets the rain?</h1>
                     <p class="deck">When I say a tool uses an algorithm, it matters whether it moves your words or offers new ones.</p>
-                </header>
+                </div></header>
                 <div class="prose writer-body"><p>Here are two lines from the Muse Atlas browser exercise. “I came for the rain / You stayed for the light.” I hear two people who came to the same place for different reasons. Choose <strong>Swap endings</strong> and read it again. “I came for the light / You stayed for the rain.” Now I hear somebody trying to explain why they got to leave. The person who stayed might tell that story very differently.</p>
 <p>Look at what the tool actually did. It took the last word of each line and traded them. Every word was on the page before you touched the button. That’s one kind of algorithm, a rule you could carry out yourself with a pencil. What interests me is that such a small change can move all the sympathy in a song from one person to another.</p>
 <p>Generative AI uses algorithms too. A language model learns patterns from examples. Ask it for another ending and it can offer words and images you never put on the page. Sometimes that’s useful. If it gives the speaker a beautiful excuse, though, I’d ask whether this particular character has earned the right to sound that good. A polished line can let somebody off the hook.</p>

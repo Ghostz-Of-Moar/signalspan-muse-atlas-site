@@ -3,7 +3,7 @@
     const workshop = document.querySelector("[data-workshop]");
     if (!workshop || !globalThis.VerseEngine) return;
     const {labels, methods, chainSample, phraseSample, revisedPhraseSample} = JSON.parse(workshop.querySelector("[data-workshop-config]").textContent);
-    const {tokenize, parseDictionary, compare} = globalThis.VerseEngine;
+    const {tokenize, compare} = globalThis.VerseEngine;
     const input = workshop.querySelector("#verse-input");
     const sample = input.defaultValue;
     const restore = workshop.querySelector("[data-restore]");
@@ -38,7 +38,9 @@
             use.setAttribute("aria-label", labels.fromDirectory + " · " + name);
             use.addEventListener("click", () => {
                 const second = panes[1];
+                active = true;
                 second.select.value = id;
+                loadDictionary();
                 second.render();
                 second.select.focus();
             });
@@ -73,11 +75,7 @@
         if (!panes.some(p => methods[p.select.value] && p.select.value !== "opening")) return;
         dictionaryState = "loading";
         try {
-            const response = await fetch("/assets/identity/chant-pronunciations.txt", {credentials: "omit"});
-            if (!response.ok) throw new Error("Dictionary unavailable");
-            const loaded = parseDictionary(await response.text());
-            if (!loaded.has("brass") || !loaded.has("glass")) throw new Error("Incomplete dictionary");
-            dictionary = loaded;
+            dictionary = await globalThis.VerseEngine.dictionary();
             dictionaryState = "ready";
         } catch {
             dictionaryState = "failed";
@@ -240,8 +238,11 @@
                 const source = isGuided
                     ? document.getElementById("method-" + id.slice(6)).querySelector(".app-walk")
                     : workshop.querySelector('template[data-app-reading="' + id + '"]').content.firstElementChild;
-                const copy = source.cloneNode(true);
-                if (isGuided) {
+                const copy = source?.cloneNode(true);
+                steps.closest("details").hidden = !copy;
+                if (!copy) {
+                    steps.replaceChildren();
+                } else if (isGuided) {
                     const inner = element("div", undefined, "app-walk");
                     inner.dataset.walk = copy.dataset.walk;
                     inner.append(copy.querySelector(".craft-purpose"), copy.querySelector("ol"), copy.querySelector("figure"));

@@ -2,11 +2,10 @@
 <html lang="en">
 <head>
     <meta charset="utf-8">
-    <meta name="color-scheme" content="dark light">
+    <meta name="color-scheme" content="dark">
+    <meta name="theme-color" content="#101719">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="text-scale" content="scale">
-    <meta name="theme-color" content="#1a1524" media="(prefers-color-scheme: dark)">
-    <meta name="theme-color" content="#f4f2f7" media="(prefers-color-scheme: light)">
     <link rel="expect" href="#page-title" blocking="render" media="(prefers-reduced-motion: no-preference)">
     <title>Songwriting blog · Muse Atlas</title>
     <meta name="description" content="Short exercises for the page you are on today: find the image, test the hook, give a line room to land. Each one ends with the Muse Atlas step, if you want it.">
@@ -23,8 +22,12 @@
     <link rel="stylesheet" href="/styles.css">
     <link rel="stylesheet" href="/identity.css">
     <link rel="stylesheet" href="/blog/writer-decides.css">
+    <link rel="stylesheet" href="/folio.css">
+    <link rel="stylesheet" href="/journal.css">
+    <link rel="stylesheet" href="/covers.css">
+    <script defer src="/covers.js"></script>
 </head>
-<body>
+<body class="journal">
     <a class="skip-link" href="#page-title">Skip to content</a>
     <header class="site-header">
         <div class="shell header-inner">
@@ -36,119 +39,544 @@
     <main class="site-folio">
 
 
-        <section class="shell index-head" aria-labelledby="page-title">
-            <p class="eyebrow">Songwriting blog</p>
-            <h1 id="page-title" tabindex="-1">Notes from the table</h1>
-            <p class="deck">Short exercises for the page you are on today: find the image, test the hook, give a line room to land. Each one ends with the Muse Atlas step, if you want it.</p>
-        </section>
-        <section class="shell writer-collection" aria-labelledby="the-writer-decides">
-            <h2 id="the-writer-decides">The writer decides</h2>
-            <p>Five essays from the creator of Muse Atlas on who sees your lyrics and how much of the writing you want to do yourself.</p>
-            <ol><li><h3><a href="/blog/who-gets-to-see-your-lyrics/">Who gets to see your lyrics?</a></h3><p>I want you to know who gets your words every time you use a tool in Muse Atlas.</p></li><li><h3><a href="/blog/who-gets-the-rain/">Who gets the rain?</a></h3><p>When I say a tool uses an algorithm, it matters whether it moves your words or offers new ones.</p></li><li><h3><a href="/blog/who-gets-to-write-the-last-line/">Who gets to write the last line?</a></h3><p>I want the writer to decide how much of the work to invite somebody else into.</p></li><li><h3><a href="/blog/a-second-reading-on-your-own-mac/">A second reading on your own Mac</a></h3><p>Try an alternative wording, then sing it beside your original.</p></li><li><h3><a href="/blog/taking-a-chorus-to-suno/">Taking a chorus to Suno</a></h3><p>Muse Atlas prepares the words and directions. You decide whether to give them to Suno to hear a musical sketch.</p></li></ol>
-        </section>
-        <div class="shell index-list"><ul class="post-list"><li>
-    <article>
-        <p class="eyebrow">Revision</p>
-        <h2><a href="/blog/the-chorus-test/">The chorus test</a></h2>
-        <p>Keep the hook fixed. Change what the verses teach the listener to hear in it.</p>
-    </article>
-</li><li>
-    <article>
-        <p class="eyebrow">Phrasing</p>
-        <h2><a href="/blog/give-a-line-room/">Give a line room to land</a></h2>
-        <p>Two readings of the same line can tell two different stories.</p>
-    </article>
-</li><li>
-    <article>
-        <p class="eyebrow">Lyric craft</p>
-        <h2><a href="/blog/objects-before-feelings/">Put the object first</a></h2>
-        <p>Start a verse with something a listener can see, touch, or hear.</p>
-    </article>
-</li><li>
-    <article>
+        <div class="catalogue">
+            <div class="mast">
+                <div>
+                    <p class="eyebrow">Songwriting blog</p>
+                    <h1 id="page-title" tabindex="-1">Notes from the table</h1>
+                </div>
+                <div class="preview-guide" hidden>
+                    <p>Hover or tap an illustration to try it. <br>Choose a title to read.</p>
+                    <button class="motion-switch" type="button" aria-label="Preview motion" aria-pressed="true">Motion on</button>
+                </div>
+            </div>
+            <nav class="chapters" aria-label="Blog sections">
+                <a href="#exercises">Practice</a>
+                <a href="#the-writer-decides">The writer decides</a>
+                <a href="#craft">Craft &amp; tools</a>
+            </nav>
+            <section class="opening" id="exercises" tabindex="-1" aria-labelledby="practice-title">
+                <h2 class="sr-only" id="practice-title">Songwriting exercises</h2>
+                <ul class="covers"><li>
+                <div class="vignette" data-scene="chair">
+        <div class="cover-art"><svg class="woodcut" width="600" height="330" viewBox="0 0 600 330" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <linearGradient id="art-chair-sky" x2="0" y2="1"><stop stop-color="#25545b"/><stop offset=".56" stop-color="#6eaf9e"/><stop offset="1" stop-color="#f9c284"/></linearGradient>
+      <linearGradient id="art-chair-beam" x2=".24" y2="1"><stop stop-color="#ffd28a"/><stop offset="1" stop-color="#cf6945" stop-opacity=".13"/></linearGradient>
+      <linearGradient id="art-chair-wall"><stop stop-color="#183033" stop-opacity="0"/><stop offset=".7" stop-color="#356664"/><stop offset="1" stop-color="#61948a"/></linearGradient>
+      <pattern id="art-chair-print" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(27)"><circle cx="1" cy="1" r="1" fill="#051b21" opacity=".28"/></pattern>
 
-        <h2><a href="/blog/the-desk-that-wont-write-the-line/">The desk that won&#x27;t write the line</a></h2>
-        <p>Muse Atlas rules take the words you wrote and report on them. A real run on four lines shows what comes back, and why your verse stays yours.</p>
-    </article>
-</li><li>
-    <article>
+<linearGradient id="art-chair-paper" x2=".35" y2="1"><stop stop-color="#ffedbb"/><stop offset="1" stop-color="#eaaa62"/></linearGradient>
+<linearGradient id="art-chair-copper" x2=".88" y2=".4"><stop stop-color="#ffb355"/><stop offset=".52" stop-color="#ec6943"/><stop offset="1" stop-color="#ac4240"/></linearGradient>
+<linearGradient id="art-chair-blue" x2=".23" y2="1"><stop stop-color="#7bc0ac"/><stop offset=".66" stop-color="#367e7b"/><stop offset="1" stop-color="#173f49"/></linearGradient>
+<radialGradient id="art-chair-ground"><stop stop-color="#08151b"/><stop offset="1" stop-color="#08151b" stop-opacity="0"/></radialGradient>
+</defs><g><ellipse cx="300" cy="303" rx="237" ry="26" fill="url(#art-chair-ground)" stroke="none" stroke-width="1" /><rect x="90" y="62" width="137" height="177" rx="7" fill="url(#art-chair-blue)" stroke="#101e24" stroke-width="3" /><rect x="96" y="68" width="125" height="31" rx="4" fill="#152e35" stroke="none" stroke-width="1" /><ellipse cx="115" cy="84" rx="9" ry="9" fill="#ffe4a8" stroke="none" stroke-width="1" /><rect x="141" y="78" width="41" height="12" rx="0" fill="#61aaa1" stroke="none" stroke-width="1" /><ellipse cx="204" cy="84" rx="5" ry="5" fill="#f4b55d" stroke="none" stroke-width="1" /><ellipse cx="158" cy="165" rx="53" ry="53" fill="#152e35" stroke="#a5d9be" stroke-width="6" /><ellipse cx="158" cy="165" rx="42" ry="42" fill="#101e24" stroke="#61aaa1" stroke-width="2" /><path d="M125 151q10-24 37-22" fill="none" stroke="#61aaa1" stroke-width="4" /><rect x="234" y="62" width="137" height="177" rx="7" fill="url(#art-chair-blue)" stroke="#101e24" stroke-width="3" /><rect x="240" y="68" width="125" height="31" rx="4" fill="#152e35" stroke="none" stroke-width="1" /><ellipse cx="259" cy="84" rx="9" ry="9" fill="#ffe4a8" stroke="none" stroke-width="1" /><rect x="285" y="78" width="41" height="12" rx="0" fill="#61aaa1" stroke="none" stroke-width="1" /><ellipse cx="348" cy="84" rx="5" ry="5" fill="#f4b55d" stroke="none" stroke-width="1" /><ellipse cx="302" cy="165" rx="53" ry="53" fill="#152e35" stroke="#a5d9be" stroke-width="6" /><ellipse cx="302" cy="165" rx="42" ry="42" fill="#101e24" stroke="#61aaa1" stroke-width="2" /><path d="M269 151q10-24 37-22" fill="none" stroke="#61aaa1" stroke-width="4" /><rect x="378" y="62" width="137" height="177" rx="7" fill="#286065" stroke="#101e24" stroke-width="3" /><rect x="384" y="68" width="125" height="31" rx="4" fill="#152e35" stroke="none" stroke-width="1" /><ellipse cx="403" cy="84" rx="9" ry="9" fill="#ffe4a8" stroke="none" stroke-width="1" /><rect x="429" y="78" width="41" height="12" rx="0" fill="#61aaa1" stroke="none" stroke-width="1" /><ellipse cx="492" cy="84" rx="5" ry="5" fill="#f4b55d" stroke="none" stroke-width="1" /><ellipse cx="446" cy="165" rx="53" ry="53" fill="#152e35" stroke="#a5d9be" stroke-width="6" /><ellipse cx="446" cy="165" rx="42" ry="42" fill="#101e24" stroke="#61aaa1" stroke-width="2" /><path d="M413 151q10-24 37-22" fill="none" stroke="#61aaa1" stroke-width="4" /><g data-part="wash" transform="" opacity="1"><path d="M133 165Q143 147 170 170L194 153A39 39 0 0 1 122 181Z" fill="url(#art-chair-copper)" stroke="none" stroke-width="1" /></g><path d="M70 244H538" fill="none" stroke="#61aaa1" stroke-width="4" /><g data-part="seat" transform="" opacity="1"><path d="M350 294L359 213H445L460 294M357 212L346 115M442 211L453 115" fill="none" stroke="#101e24" stroke-width="16" /><path d="M350 294L359 213H445L460 294M357 212L346 115M442 211L453 115" fill="none" stroke="#f4b55d" stroke-width="8" /><rect x="341" y="115" width="119" height="42" rx="9" fill="url(#art-chair-copper)" stroke="#101e24" stroke-width="4" /><path d="M358 200H443L470 229H334Z" fill="#d55f42" stroke="#101e24" stroke-width="4" /><path d="M334 230H470" fill="none" stroke="#f4b55d" stroke-width="6" /><path d="M343 233L331 310M462 233L474 310" fill="none" stroke="#ffe4a8" stroke-width="7" /></g><path fill="url(#art-chair-print)" d="M0 0H600V330H0Z"/></g></svg></div>
+        <button type="button" hidden class="sample" aria-describedby="art-chair-hint" data-first="Pull out the chair" data-second="Push it back"><span>Pull out the chair</span><span aria-hidden="true">Push it back</span></button>
+        <span class="sr-only" hidden id="art-chair-hint">An empty chair slides away from the row of washing machines.</span>
+    </div>
+                <div class="synopsis">
+                    <h3><a href="/blog/the-chorus-test/">The chorus test</a></h3>
+                    <p>Keep the hook fixed. Change what the verses teach the listener to hear in it.</p>
+                </div>
+            </li><li>
+                <div class="vignette" data-scene="beat">
+        <div class="cover-art"><svg class="woodcut" width="600" height="330" viewBox="0 0 600 330" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <linearGradient id="art-beat-sky" x2="0" y2="1"><stop stop-color="#25545b"/><stop offset=".56" stop-color="#6eaf9e"/><stop offset="1" stop-color="#f9c284"/></linearGradient>
+      <linearGradient id="art-beat-beam" x2=".24" y2="1"><stop stop-color="#ffd28a"/><stop offset="1" stop-color="#cf6945" stop-opacity=".13"/></linearGradient>
+      <linearGradient id="art-beat-wall"><stop stop-color="#183033" stop-opacity="0"/><stop offset=".7" stop-color="#356664"/><stop offset="1" stop-color="#61948a"/></linearGradient>
+      <pattern id="art-beat-print" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(27)"><circle cx="1" cy="1" r="1" fill="#051b21" opacity=".28"/></pattern>
 
-        <h2><a href="/blog/what-your-assistant-sees/">What your assistant sees, and what Muse Atlas gets</a></h2>
-        <p>When you use Muse Atlas through an assistant, the assistant reads what you type. Here is the whole picture, in small pieces, with no promise we cannot keep.</p>
-    </article>
-</li><li>
-    <article>
+<linearGradient id="art-beat-paper" x2=".35" y2="1"><stop stop-color="#ffedbb"/><stop offset="1" stop-color="#eaaa62"/></linearGradient>
+<linearGradient id="art-beat-copper" x2=".88" y2=".4"><stop stop-color="#ffb355"/><stop offset=".52" stop-color="#ec6943"/><stop offset="1" stop-color="#ac4240"/></linearGradient>
+<linearGradient id="art-beat-blue" x2=".23" y2="1"><stop stop-color="#7bc0ac"/><stop offset=".66" stop-color="#367e7b"/><stop offset="1" stop-color="#173f49"/></linearGradient>
+<radialGradient id="art-beat-ground"><stop stop-color="#08151b"/><stop offset="1" stop-color="#08151b" stop-opacity="0"/></radialGradient>
+</defs><g><ellipse cx="300" cy="293" rx="237" ry="26" fill="url(#art-beat-ground)" stroke="none" stroke-width="1" /><path d="M63 269L128 36H189L227 269Z" fill="url(#art-beat-copper)" stroke="none" stroke-width="1" /><path d="M128 36H189L227 269H152Z" fill="#863933" stroke="none" stroke-width="1" /><path d="M87 245L136 55H158L177 245Z" fill="#152e35" stroke="none" stroke-width="1" /><path d="M126 92h27M126 111h22M126 130h28M126 149h22M126 168h32M126 187h26M126 206h36" fill="none" stroke="#f4b55d" stroke-width="3" /><g data-part="hand" transform="rotate(-26 145 243)" opacity="1"><path d="M145 243V41" fill="none" stroke="#ffe4a8" stroke-width="6" /><rect x="129" y="125" width="32" height="29" rx="3" fill="#f4b55d" stroke="#101e24" stroke-width="3" /></g><ellipse cx="145" cy="243" rx="11" ry="11" fill="#61aaa1" stroke="none" stroke-width="1" /><rect x="53" y="263" width="181" height="24" rx="4" fill="#286065" stroke="none" stroke-width="1" /><path d="M242 228H530" fill="none" stroke="#286065" stroke-width="3" /><ellipse cx="259" cy="228" rx="8" ry="8" fill="#61aaa1" stroke="none" stroke-width="1" /><text x="259" y="280" fill="#ffe4a8" text-anchor="middle" font-family="Georgia,serif" font-size="28" font-weight="bold" >1</text><ellipse cx="340" cy="228" rx="8" ry="8" fill="#61aaa1" stroke="none" stroke-width="1" /><text x="340" y="280" fill="#ffe4a8" text-anchor="middle" font-family="Georgia,serif" font-size="28" font-weight="bold" >2</text><ellipse cx="421" cy="228" rx="8" ry="8" fill="#61aaa1" stroke="none" stroke-width="1" /><text x="421" y="280" fill="#ffe4a8" text-anchor="middle" font-family="Georgia,serif" font-size="28" font-weight="bold" >3</text><ellipse cx="502" cy="228" rx="8" ry="8" fill="#61aaa1" stroke="none" stroke-width="1" /><text x="502" y="280" fill="#ffe4a8" text-anchor="middle" font-family="Georgia,serif" font-size="28" font-weight="bold" >4</text><g data-part="key" transform="" opacity="1"><ellipse cx="421" cy="141" rx="33" ry="33" fill="#f4b55d" stroke="#ffe4a8" stroke-width="3" /><ellipse cx="421" cy="135" rx="15" ry="15" fill="#152e35" stroke="none" stroke-width="1" /><rect x="414" y="165" width="14" height="52" rx="0" fill="#f4b55d" stroke="none" stroke-width="1" /><path d="M421 196h25v10h-10v8h-15Z" fill="#f4b55d" stroke="none" stroke-width="1" /></g><path fill="url(#art-beat-print)" d="M0 0H600V330H0Z"/></g></svg></div>
+        <button type="button" hidden class="sample" aria-describedby="art-beat-hint" data-first="Delay the key" data-second="Back to beat three"><span>Delay the key</span><span aria-hidden="true">Back to beat three</span></button>
+        <span class="sr-only" hidden id="art-beat-hint">The key moves from the third beat to the fourth.</span>
+    </div>
+                <div class="synopsis">
+                    <h3><a href="/blog/give-a-line-room/">Give a line room to land</a></h3>
+                    <p>Two readings of the same line can tell two different stories.</p>
+                </div>
+            </li><li>
+                <div class="vignette" data-scene="ticket">
+        <div class="cover-art"><svg class="woodcut" width="600" height="330" viewBox="0 0 600 330" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <linearGradient id="art-ticket-sky" x2="0" y2="1"><stop stop-color="#25545b"/><stop offset=".56" stop-color="#6eaf9e"/><stop offset="1" stop-color="#f9c284"/></linearGradient>
+      <linearGradient id="art-ticket-beam" x2=".24" y2="1"><stop stop-color="#ffd28a"/><stop offset="1" stop-color="#cf6945" stop-opacity=".13"/></linearGradient>
+      <linearGradient id="art-ticket-wall"><stop stop-color="#183033" stop-opacity="0"/><stop offset=".7" stop-color="#356664"/><stop offset="1" stop-color="#61948a"/></linearGradient>
+      <pattern id="art-ticket-print" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(27)"><circle cx="1" cy="1" r="1" fill="#051b21" opacity=".28"/></pattern>
 
-        <h2><a href="/blog/the-first-page-of-rhymes-is-the-obvious-page/">The first page of rhymes is the obvious page</a></h2>
-        <p>A rule has no taste of its own. A real list of 1,269 exact rhymes for &quot;low&quot; shows why the first page is only a first page, and how to walk past it.</p>
-    </article>
-</li><li>
-    <article>
+<linearGradient id="art-ticket-paper" x2=".35" y2="1"><stop stop-color="#ffedbb"/><stop offset="1" stop-color="#eaaa62"/></linearGradient>
+<linearGradient id="art-ticket-copper" x2=".88" y2=".4"><stop stop-color="#ffb355"/><stop offset=".52" stop-color="#ec6943"/><stop offset="1" stop-color="#ac4240"/></linearGradient>
+<linearGradient id="art-ticket-blue" x2=".23" y2="1"><stop stop-color="#7bc0ac"/><stop offset=".66" stop-color="#367e7b"/><stop offset="1" stop-color="#173f49"/></linearGradient>
+<radialGradient id="art-ticket-ground"><stop stop-color="#08151b"/><stop offset="1" stop-color="#08151b" stop-opacity="0"/></radialGradient>
+</defs><g><ellipse cx="300" cy="293" rx="237" ry="26" fill="url(#art-ticket-ground)" stroke="none" stroke-width="1" /><rect x="75" y="124" width="450" height="165" rx="60" fill="#61aaa1" stroke="none" stroke-width="1" /><rect x="85" y="128" width="430" height="145" rx="50" fill="#152e35" stroke="none" stroke-width="1" /><rect x="100" y="139" width="400" height="121" rx="45" fill="#286065" stroke="none" stroke-width="1" /><ellipse cx="153" cy="192" rx="34" ry="34" fill="#863933" stroke="none" stroke-width="1" /><ellipse cx="153" cy="185" rx="34" ry="34" fill="#f4b55d" stroke="#ffe4a8" stroke-width="3" /><ellipse cx="153" cy="185" rx="27" ry="27" fill="none" stroke="#863933" stroke-width="2" /><path d="M148 174v22m10-22v22" fill="none" stroke="#863933" stroke-width="3" /><ellipse cx="385" cy="225" rx="38" ry="38" fill="#863933" stroke="none" stroke-width="1" /><ellipse cx="385" cy="218" rx="38" ry="38" fill="#f4b55d" stroke="#ffe4a8" stroke-width="3" /><ellipse cx="385" cy="218" rx="31" ry="31" fill="none" stroke="#863933" stroke-width="2" /><path d="M380 207v22m10-22v22" fill="none" stroke="#863933" stroke-width="3" /><ellipse cx="434" cy="172" rx="30" ry="30" fill="#863933" stroke="none" stroke-width="1" /><ellipse cx="434" cy="165" rx="30" ry="30" fill="#f4b55d" stroke="#ffe4a8" stroke-width="3" /><ellipse cx="434" cy="165" rx="23" ry="23" fill="none" stroke="#863933" stroke-width="2" /><path d="M429 154v22m10-22v22" fill="none" stroke="#863933" stroke-width="3" /><ellipse cx="196" cy="236" rx="25" ry="25" fill="#863933" stroke="none" stroke-width="1" /><ellipse cx="196" cy="229" rx="25" ry="25" fill="#f4b55d" stroke="#ffe4a8" stroke-width="3" /><ellipse cx="196" cy="229" rx="18" ry="18" fill="none" stroke="#863933" stroke-width="2" /><path d="M191 218v22m10-22v22" fill="none" stroke="#863933" stroke-width="3" /><ellipse cx="307" cy="224" rx="29" ry="29" fill="#863933" stroke="none" stroke-width="1" /><ellipse cx="307" cy="217" rx="29" ry="29" fill="#f4b55d" stroke="#ffe4a8" stroke-width="3" /><ellipse cx="307" cy="217" rx="22" ry="22" fill="none" stroke="#863933" stroke-width="2" /><path d="M302 206v22m10-22v22" fill="none" stroke="#863933" stroke-width="3" /><g data-part="receipt" transform="translate(26 48) rotate(10 285 148)" opacity="1"><path d="M159 72H375Q410 72 410 102H381V202H179V99H159Z" fill="url(#art-ticket-paper)" stroke="none" stroke-width="1" /><path d="M159 72Q139 72 139 103H179Q179 72 159 72" fill="#863933" stroke="none" stroke-width="1" /><path d="M363 72Q382 72 382 103H410Q410 72 383 72Z" fill="#f4b55d" stroke="none" stroke-width="1" /><text x="256" y="118" fill="#101e24" text-anchor="middle" font-family="Georgia,serif" font-size="37" font-weight="bold" >BUS</text><path d="M199 138h119M199 152h68M199 166h89" fill="none" stroke="#d55f42" stroke-width="5" /><path d="M338 79V194" fill="none" stroke="#863933" stroke-width="2" stroke-dasharray="6 5"/><path d="M351 98h14M351 106h14M351 114h14M351 122h14M351 130h14M351 138h14M351 146h14M351 154h14M351 162h14M351 170h14M351 178h14" fill="none" stroke="#101e24" stroke-width="3" /></g><path fill="url(#art-ticket-print)" d="M0 0H600V330H0Z"/></g></svg></div>
+        <button type="button" hidden class="sample" aria-describedby="art-ticket-hint" data-first="Lift the receipt" data-second="Put it back"><span>Lift the receipt</span><span aria-hidden="true">Put it back</span></button>
+        <span class="sr-only" hidden id="art-ticket-hint">A curled bus receipt lifts out of the coin tray.</span>
+    </div>
+                <div class="synopsis">
+                    <h3><a href="/blog/objects-before-feelings/">Put the object first</a></h3>
+                    <p>Start a verse with something a listener can see, touch, or hear.</p>
+                </div>
+            </li></ul>
+            </section>
+            <section class="series" aria-labelledby="the-writer-decides">
+                <h2 id="the-writer-decides" tabindex="-1">The writer decides</h2>
+                <p>Five essays from the creator of Muse Atlas on who sees your lyrics and how much of the writing you want to do yourself.</p>
+                <ol class="covers"><li>
+                <div class="vignette" data-scene="drawer">
+        <div class="cover-art"><svg class="woodcut" width="600" height="330" viewBox="0 0 600 330" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <linearGradient id="art-drawer-sky" x2="0" y2="1"><stop stop-color="#25545b"/><stop offset=".56" stop-color="#6eaf9e"/><stop offset="1" stop-color="#f9c284"/></linearGradient>
+      <linearGradient id="art-drawer-beam" x2=".24" y2="1"><stop stop-color="#ffd28a"/><stop offset="1" stop-color="#cf6945" stop-opacity=".13"/></linearGradient>
+      <linearGradient id="art-drawer-wall"><stop stop-color="#183033" stop-opacity="0"/><stop offset=".7" stop-color="#356664"/><stop offset="1" stop-color="#61948a"/></linearGradient>
+      <pattern id="art-drawer-print" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(27)"><circle cx="1" cy="1" r="1" fill="#051b21" opacity=".28"/></pattern>
 
-        <h2><a href="/blog/same-ten-words-different-sympathy/">Same ten words, different sympathy</a></h2>
-        <p>Your voice is not your vocabulary. A two-line swap shows how sympathy moves when the same words change places, and where you keep the last say.</p>
-    </article>
-</li><li>
-    <article>
+<linearGradient id="art-drawer-paper" x2=".35" y2="1"><stop stop-color="#ffedbb"/><stop offset="1" stop-color="#eaaa62"/></linearGradient>
+<linearGradient id="art-drawer-copper" x2=".88" y2=".4"><stop stop-color="#ffb355"/><stop offset=".52" stop-color="#ec6943"/><stop offset="1" stop-color="#ac4240"/></linearGradient>
+<linearGradient id="art-drawer-blue" x2=".23" y2="1"><stop stop-color="#7bc0ac"/><stop offset=".66" stop-color="#367e7b"/><stop offset="1" stop-color="#173f49"/></linearGradient>
+<radialGradient id="art-drawer-ground"><stop stop-color="#08151b"/><stop offset="1" stop-color="#08151b" stop-opacity="0"/></radialGradient>
+</defs><g><ellipse cx="300" cy="302" rx="237" ry="26" fill="url(#art-drawer-ground)" stroke="none" stroke-width="1" /><path d="M77 141H514V285H476V175H113V285H77Z" fill="#286065" stroke="none" stroke-width="1" /><rect x="72" y="134" width="450" height="66" rx="0" fill="#152e35" stroke="none" stroke-width="1" /><g data-part="drawer" transform="" opacity="1"><path d="M140 170H459L504 254H103Z" fill="#863933" stroke="#101e24" stroke-width="3" /><path d="M171 170H425L456 246H140Z" fill="#101e24" stroke="none" stroke-width="1" /><g  transform="rotate(-4 302 210)" opacity="1"><rect x="227" y="177" width="151" height="62" rx="0" fill="#f4b55d" stroke="none" stroke-width="1" /><path d="M243 219q17-55 13-11t24-5q5-14 6 5t24-5q6 16 17 6l29-8" fill="none" stroke="#863933" stroke-width="4" /></g><rect x="104" y="251" width="398" height="50" rx="4" fill="url(#art-drawer-copper)" stroke="none" stroke-width="1" /><rect x="257" y="268" width="88" height="13" rx="6" fill="#101e24" stroke="none" stroke-width="1" /><rect x="258" y="265" width="86" height="9" rx="4" fill="#ffe4a8" stroke="none" stroke-width="1" /></g><path d="M142 42H462L539 143H58Z" fill="url(#art-drawer-blue)" stroke="none" stroke-width="1" /><rect x="58" y="142" width="481" height="20" rx="3" fill="#61aaa1" stroke="none" stroke-width="1" /><path d="M61 144H536" fill="none" stroke="#a5d9be" stroke-width="3" /><path d="M188 55H345L323 130H131Z" fill="url(#art-drawer-paper)" stroke="none" stroke-width="1" /><path d="M190 71h126M190 84h98M190 97h120M190 110h81" fill="none" stroke="#286065" stroke-width="4" /><rect x="378" y="58" width="62" height="54" rx="11" fill="#d55f42" stroke="none" stroke-width="1" /><ellipse cx="409" cy="58" rx="31" ry="10" fill="#ffe4a8" stroke="none" stroke-width="1" /><ellipse cx="409" cy="58" rx="26" ry="7" fill="#101e24" stroke="none" stroke-width="1" /><path d="M439 65Q476 65 439 99" fill="none" stroke="#f4b55d" stroke-width="7" /><path fill="url(#art-drawer-print)" d="M0 0H600V330H0Z"/></g></svg></div>
+        <button type="button" hidden class="sample" aria-describedby="art-drawer-hint" data-first="Hide the note" data-second="Open the drawer"><span>Hide the note</span><span aria-hidden="true">Open the drawer</span></button>
+        <span class="sr-only" hidden id="art-drawer-hint">The private note slips into the desk. The lyrics stay out.</span>
+    </div>
+                <div class="synopsis">
+                    <h3><a href="/blog/who-gets-to-see-your-lyrics/">Who gets to see your lyrics?</a></h3>
+                    <p>I want you to know who gets your words every time you use a tool in Muse Atlas.</p>
+                </div>
+            </li><li>
+                <div class="vignette" data-scene="rain">
+        <div class="cover-art"><svg class="woodcut" width="600" height="330" viewBox="0 0 600 330" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <linearGradient id="art-rain-sky" x2="0" y2="1"><stop stop-color="#25545b"/><stop offset=".56" stop-color="#6eaf9e"/><stop offset="1" stop-color="#f9c284"/></linearGradient>
+      <linearGradient id="art-rain-beam" x2=".24" y2="1"><stop stop-color="#ffd28a"/><stop offset="1" stop-color="#cf6945" stop-opacity=".13"/></linearGradient>
+      <linearGradient id="art-rain-wall"><stop stop-color="#183033" stop-opacity="0"/><stop offset=".7" stop-color="#356664"/><stop offset="1" stop-color="#61948a"/></linearGradient>
+      <pattern id="art-rain-print" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(27)"><circle cx="1" cy="1" r="1" fill="#051b21" opacity=".28"/></pattern>
+      <g id="art-rain-sunset">
+        <path fill="url(#art-rain-sky)" d="M0 0H600V221H0Z"/>
+        <circle cx="329" data-part="sun" cy="131" r="51" fill="#ffe3a0"/>
+        <path fill="#d97c52" d="M0 170L90 136 200 170 286 149 350 172 420 134 530 152 600 134V218H0Z"/>
+        <path fill="#214346" d="M0 181L170 132 235 147 297 171 356 165 436 142 600 174V218H0Z"/>
+        <path fill="#ffb16a" d="M0 179H600V221H0Z"/>
+        <path stroke="#714335" stroke-width="1.6" d="M200 184h95m82 0h91m-226 6h115m-42 6h98m-183 5h70m32 5h102m-166 4h76"/>
+      </g>
+    </defs><g>
+        <clipPath id="art-rain-view"><path d="M137 23H509V260H137Z"/></clipPath>
+        <g clip-path="url(#art-rain-view)">
+        <use href="#art-rain-sunset" transform="translate(-48 -3) scale(1.14 1.22)"/>
+        <path data-part="dusk" fill="#242443" opacity="0" d="M137 23H509V260H137Z"/>
+        <g stroke="#fff1cc" data-part="rain" opacity=".7"><path d="M121 11l-6 16"/><path d="M230 84l-6 16"/><path d="M339 157l-6 16"/><path d="M448 230l-6 16"/><path d="M183 59l-6 16"/><path d="M292 132l-6 16"/><path d="M401 205l-6 16"/><path d="M136 34l-6 16"/><path d="M245 107l-6 16"/><path d="M354 180l-6 16"/><path d="M463 253l-6 16"/><path d="M198 82l-6 16"/><path d="M307 155l-6 16"/><path d="M416 228l-6 16"/><path d="M151 57l-6 16"/><path d="M260 130l-6 16"/><path d="M369 203l-6 16"/><path d="M478 32l-6 16"/><path d="M213 105l-6 16"/><path d="M322 178l-6 16"/><path d="M431 251l-6 16"/><path d="M166 80l-6 16"/><path d="M275 153l-6 16"/><path d="M384 226l-6 16"/><path d="M493 55l-6 16"/><path d="M228 128l-6 16"/><path d="M337 201l-6 16"/><path d="M446 30l-6 16"/><path d="M181 103l-6 16"/><path d="M290 176l-6 16"/><path d="M399 249l-6 16"/><path d="M134 78l-6 16"/><path d="M243 151l-6 16"/><path d="M352 224l-6 16"/><path d="M461 53l-6 16"/><path d="M196 126l-6 16"/><path d="M305 199l-6 16"/><path d="M414 28l-6 16"/><path d="M149 101l-6 16"/><path d="M258 174l-6 16"/><path d="M367 247l-6 16"/><path d="M476 76l-6 16"/><path d="M211 149l-6 16"/><path d="M320 222l-6 16"/><path d="M429 51l-6 16"/><path d="M164 124l-6 16"/><path d="M273 197l-6 16"/><path d="M382 26l-6 16"/><path d="M491 99l-6 16"/><path d="M226 172l-6 16"/><path d="M335 245l-6 16"/><path d="M444 74l-6 16"/><path d="M179 147l-6 16"/><path d="M288 220l-6 16"/><path d="M397 49l-6 16"/><path d="M132 122l-6 16"/><path d="M241 195l-6 16"/><path d="M350 24l-6 16"/><path d="M459 97l-6 16"/><path d="M194 170l-6 16"/><path d="M303 243l-6 16"/><path d="M412 72l-6 16"/><path d="M147 145l-6 16"/><path d="M256 218l-6 16"/><path d="M365 47l-6 16"/><path d="M474 120l-6 16"/><path d="M209 193l-6 16"/><path d="M318 22l-6 16"/><path d="M427 95l-6 16"/><path d="M162 168l-6 16"/><path d="M271 241l-6 16"/><path d="M380 70l-6 16"/><path d="M489 143l-6 16"/><path d="M224 216l-6 16"/><path d="M333 45l-6 16"/><path d="M442 118l-6 16"/><path d="M177 191l-6 16"/><path d="M286 20l-6 16"/><path d="M395 93l-6 16"/><path d="M130 166l-6 16"/><path d="M239 239l-6 16"/><path d="M348 68l-6 16"/><path d="M457 141l-6 16"/><path d="M192 214l-6 16"/><path d="M301 43l-6 16"/><path d="M410 116l-6 16"/><path d="M145 189l-6 16"/><path d="M254 18l-6 16"/><path d="M363 91l-6 16"/><path d="M472 164l-6 16"/><path d="M207 237l-6 16"/><path d="M316 66l-6 16"/><path d="M425 139l-6 16"/><path d="M160 212l-6 16"/><path d="M269 41l-6 16"/></g>
+        <path stroke="#122c31" stroke-width="10" d="M262 10V260M390 10V260M130 99H520"/></g>
+        <path fill="url(#art-rain-wall)" d="M13 0H132V260L12 305Z"/>
+        <path fill="#ffc679" d="M106 260H538V265H106Z"/>
+        <path fill="url(#art-rain-beam)" d="M136 265H507L544 330H14Z"/>
+        <path fill="#12262a" d="M354 218H410V252Q409 260 396 260H366Q354 260 354 250Z"/>
+        <path stroke="#12262a" fill="none" stroke-width="6" d="M408 224Q437 218 421 240L408 244"/>
+        <path stroke="#ffdeaa" stroke-width="2" d="M354 218H410"/><path fill="url(#art-rain-print)" d="M0 0H600V330H0Z"/></g></svg></div>
+        <button type="button" hidden class="sample" aria-describedby="art-rain-hint" data-first="Let it rain" data-second="Ease the rain"><span>Let it rain</span><span aria-hidden="true">Ease the rain</span></button>
+        <span class="sr-only" hidden id="art-rain-hint">Rain runs down the glass while the cup stays still.</span>
+    </div>
+                <div class="synopsis">
+                    <h3><a href="/blog/who-gets-the-rain/">Who gets the rain?</a></h3>
+                    <p>When I say a tool uses an algorithm, it matters whether it moves your words or offers new ones.</p>
+                </div>
+            </li><li>
+                <div class="vignette" data-scene="phone">
+        <div class="cover-art"><svg class="woodcut" width="600" height="330" viewBox="0 0 600 330" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <linearGradient id="art-phone-sky" x2="0" y2="1"><stop stop-color="#25545b"/><stop offset=".56" stop-color="#6eaf9e"/><stop offset="1" stop-color="#f9c284"/></linearGradient>
+      <linearGradient id="art-phone-beam" x2=".24" y2="1"><stop stop-color="#ffd28a"/><stop offset="1" stop-color="#cf6945" stop-opacity=".13"/></linearGradient>
+      <linearGradient id="art-phone-wall"><stop stop-color="#183033" stop-opacity="0"/><stop offset=".7" stop-color="#356664"/><stop offset="1" stop-color="#61948a"/></linearGradient>
+      <pattern id="art-phone-print" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(27)"><circle cx="1" cy="1" r="1" fill="#051b21" opacity=".28"/></pattern>
 
-        <h2><a href="/blog/show-your-work/">Show your work</a></h2>
-        <p>The worst feeling in a new tool is the silent change. Muse Atlas answers say what they did, to which words, and how sure they are. See a real run.</p>
-    </article>
-</li><li>
-    <article>
+<linearGradient id="art-phone-paper" x2=".35" y2="1"><stop stop-color="#ffedbb"/><stop offset="1" stop-color="#eaaa62"/></linearGradient>
+<linearGradient id="art-phone-copper" x2=".88" y2=".4"><stop stop-color="#ffb355"/><stop offset=".52" stop-color="#ec6943"/><stop offset="1" stop-color="#ac4240"/></linearGradient>
+<linearGradient id="art-phone-blue" x2=".23" y2="1"><stop stop-color="#7bc0ac"/><stop offset=".66" stop-color="#367e7b"/><stop offset="1" stop-color="#173f49"/></linearGradient>
+<radialGradient id="art-phone-ground"><stop stop-color="#08151b"/><stop offset="1" stop-color="#08151b" stop-opacity="0"/></radialGradient>
+</defs><g><ellipse cx="300" cy="298" rx="237" ry="26" fill="url(#art-phone-ground)" stroke="none" stroke-width="1" /><path d="M148 132Q78 123 79 174q-26 26 0 24q26-2 0-8q-26 26 0 24q26-2 0-8q-26 26 0 24q26-2 0-8q-26 26 0 24q26-2 0-8q-26 26 0 24q26-2 0-8Q67 290 120 275" fill="none" stroke="#a5d9be" stroke-width="5" data-part="cord"/><path d="M122 281Q100 270 125 238L178 151H420L480 245Q486 280 468 281Z" fill="url(#art-phone-copper)" stroke="#101e24" stroke-width="4" /><rect x="112" y="270" width="369" height="24" rx="11" fill="#863933" stroke="none" stroke-width="1" /><rect x="159" y="132" width="279" height="43" rx="20" fill="#d55f42" stroke="none" stroke-width="1" /><rect x="175" y="104" width="23" height="50" rx="7" fill="#f4b55d" stroke="none" stroke-width="1" /><rect x="401" y="104" width="23" height="50" rx="7" fill="#f4b55d" stroke="none" stroke-width="1" /><ellipse cx="300" cy="222" rx="93" ry="59" fill="#152e35" stroke="#ffe4a8" stroke-width="6" /><ellipse cx="300" cy="222" rx="45" ry="29" fill="#f4b55d" stroke="#863933" stroke-width="4" /><ellipse cx="351" cy="251" rx="12" ry="8" fill="#a5d9be" stroke="none" stroke-width="1" /><ellipse cx="321" cy="263" rx="12" ry="8" fill="#a5d9be" stroke="none" stroke-width="1" /><ellipse cx="286" cy="264" rx="12" ry="8" fill="#a5d9be" stroke="none" stroke-width="1" /><ellipse cx="254" cy="254" rx="12" ry="8" fill="#a5d9be" stroke="none" stroke-width="1" /><ellipse cx="234" cy="235" rx="12" ry="8" fill="#a5d9be" stroke="none" stroke-width="1" /><ellipse cx="233" cy="213" rx="12" ry="8" fill="#a5d9be" stroke="none" stroke-width="1" /><ellipse cx="249" cy="193" rx="12" ry="8" fill="#a5d9be" stroke="none" stroke-width="1" /><ellipse cx="279" cy="181" rx="12" ry="8" fill="#a5d9be" stroke="none" stroke-width="1" /><ellipse cx="314" cy="180" rx="12" ry="8" fill="#a5d9be" stroke="none" stroke-width="1" /><ellipse cx="346" cy="190" rx="12" ry="8" fill="#a5d9be" stroke="none" stroke-width="1" /><g data-part="hold" transform="" opacity="1"><g  transform="translate(91 77) rotate(-24) scale(0.78)" opacity="1"><ellipse cx="0" cy="0" rx="12" ry="8" fill="#ffe4a8" stroke="none" stroke-width="1" /><path d="M10 0V-48l19 10" fill="none" stroke="#ffe4a8" stroke-width="5" /></g><g  transform="translate(512 77) rotate(19) scale(0.95)" opacity="1"><ellipse cx="0" cy="0" rx="12" ry="8" fill="#f4b55d" stroke="none" stroke-width="1" /><path d="M10 0V-48l19 10" fill="none" stroke="#f4b55d" stroke-width="5" /></g><g  transform="translate(214 40) rotate(3) scale(0.56)" opacity="1"><ellipse cx="0" cy="0" rx="12" ry="8" fill="#61aaa1" stroke="none" stroke-width="1" /><path d="M10 0V-48l19 10" fill="none" stroke="#61aaa1" stroke-width="5" /></g></g><g data-part="receiver" transform="" opacity="1"><path d="M113 138Q93 130 110 96Q134 51 300 59Q464 51 489 96Q506 130 485 138H409Q392 133 401 107Q300 88 199 107Q210 133 188 138Z" fill="url(#art-phone-blue)" stroke="#101e24" stroke-width="5" /><path d="M153 86Q296 48 447 86" fill="none" stroke="#a5d9be" stroke-width="4" /><path d="M112 136H190M408 136H486" fill="none" stroke="#ffe4a8" stroke-width="6" /></g><path fill="url(#art-phone-print)" d="M0 0H600V330H0Z"/></g></svg></div>
+        <button type="button" hidden class="sample" aria-describedby="art-phone-hint" data-first="Take the call" data-second="Hang up"><span>Take the call</span><span aria-hidden="true">Hang up</span></button>
+        <span class="sr-only" hidden id="art-phone-hint">The receiver lifts and the hold music stops.</span>
+    </div>
+                <div class="synopsis">
+                    <h3><a href="/blog/who-gets-to-write-the-last-line/">Who gets to write the last line?</a></h3>
+                    <p>I want the writer to decide how much of the work to invite somebody else into.</p>
+                </div>
+            </li><li>
+                <div class="vignette" data-scene="street">
+        <div class="cover-art"><svg class="woodcut" width="600" height="330" viewBox="0 0 600 330" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <linearGradient id="art-street-sky" x2="0" y2="1"><stop stop-color="#25545b"/><stop offset=".56" stop-color="#6eaf9e"/><stop offset="1" stop-color="#f9c284"/></linearGradient>
+      <linearGradient id="art-street-beam" x2=".24" y2="1"><stop stop-color="#ffd28a"/><stop offset="1" stop-color="#cf6945" stop-opacity=".13"/></linearGradient>
+      <linearGradient id="art-street-wall"><stop stop-color="#183033" stop-opacity="0"/><stop offset=".7" stop-color="#356664"/><stop offset="1" stop-color="#61948a"/></linearGradient>
+      <pattern id="art-street-print" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(27)"><circle cx="1" cy="1" r="1" fill="#051b21" opacity=".28"/></pattern>
 
-        <h2><a href="/blog/whose-word-is-it/">Whose word is it?</a></h2>
-        <p>Is this cheating? A check that does not depend on anyone&#x27;s opinion: for every word in the song, can you say where it came from? Real receipts from the tools.</p>
-    </article>
-</li><li>
-    <article>
+<linearGradient id="art-street-paper" x2=".35" y2="1"><stop stop-color="#ffedbb"/><stop offset="1" stop-color="#eaaa62"/></linearGradient>
+<linearGradient id="art-street-copper" x2=".88" y2=".4"><stop stop-color="#ffb355"/><stop offset=".52" stop-color="#ec6943"/><stop offset="1" stop-color="#ac4240"/></linearGradient>
+<linearGradient id="art-street-blue" x2=".23" y2="1"><stop stop-color="#7bc0ac"/><stop offset=".66" stop-color="#367e7b"/><stop offset="1" stop-color="#173f49"/></linearGradient>
+<radialGradient id="art-street-ground"><stop stop-color="#08151b"/><stop offset="1" stop-color="#08151b" stop-opacity="0"/></radialGradient>
+</defs><g><ellipse cx="305" cy="162" rx="148" ry="148" fill="url(#art-street-blue)" stroke="none" stroke-width="1" /><ellipse cx="397" cy="88" rx="40" ry="40" fill="#ffe4a8" stroke="none" stroke-width="1" /><path d="M0-9L2-2 7 0 2 2 0 9-2 2-7 0-2-2Z" fill="#ffe4a8" stroke="none" stroke-width="1" transform="translate(282 57) scale(0.8)"/><path d="M0-9L2-2 7 0 2 2 0 9-2 2-7 0-2-2Z" fill="#ffe4a8" stroke="none" stroke-width="1" transform="translate(323 94) scale(0.55)"/><path d="M0-9L2-2 7 0 2 2 0 9-2 2-7 0-2-2Z" fill="#ffe4a8" stroke="none" stroke-width="1" transform="translate(221 88) scale(0.48)"/><path d="M92 281V187L148 134 202 186V204L264 148 319 203V158L405 99 487 158V280Z" fill="#286065" stroke="none" stroke-width="1" /><path d="M95 186L148 137V281H95ZM202 203L264 151V281H202ZM321 157L405 100V281H321Z" fill="#152e35" stroke="none" stroke-width="1" /><path d="M82 191L148 131 209 188M193 211L264 145 318 198M308 161L405 94 502 161" fill="none" stroke="#101e24" stroke-width="9" /><rect x="110" y="201" width="23" height="31" rx="0" fill="#61aaa1" stroke="none" stroke-width="1" /><path d="M121 201v31M110 215h23" fill="none" stroke="#152e35" stroke-width="3" /><rect x="165" y="201" width="23" height="31" rx="0" fill="#61aaa1" stroke="none" stroke-width="1" /><path d="M176 201v31M165 215h23" fill="none" stroke="#152e35" stroke-width="3" /><rect x="223" y="221" width="23" height="31" rx="0" fill="#61aaa1" stroke="none" stroke-width="1" /><path d="M234 221v31M223 235h23" fill="none" stroke="#152e35" stroke-width="3" /><rect x="352" y="167" width="23" height="31" rx="0" fill="#61aaa1" stroke="none" stroke-width="1" /><path d="M363 167v31M352 181h23" fill="none" stroke="#152e35" stroke-width="3" /><rect x="429" y="167" width="23" height="31" rx="0" fill="#61aaa1" stroke="none" stroke-width="1" /><path d="M440 167v31M429 181h23" fill="none" stroke="#152e35" stroke-width="3" /><rect x="429" y="218" width="23" height="31" rx="0" fill="#61aaa1" stroke="none" stroke-width="1" /><path d="M440 218v31M429 232h23" fill="none" stroke="#152e35" stroke-width="3" /><rect x="350" y="217" width="31" height="64" rx="0" fill="#101e24" stroke="none" stroke-width="1" /><rect x="355" y="222" width="21" height="24" rx="0" fill="#f4b55d" stroke="none" stroke-width="1" /><ellipse cx="300" cy="293" rx="237" ry="26" fill="url(#art-street-ground)" stroke="none" stroke-width="1" /><path d="M279 297V62Q279 26 237 26H204Q176 26 176 57" fill="none" stroke="#101e24" stroke-width="16" /><path d="M275 297V62Q275 26 237 26H204Q176 26 176 57" fill="none" stroke="#61aaa1" stroke-width="4" /><g data-part="pool" transform="" opacity="0.08"><path d="M156 66H196L285 290H58Z" fill="url(#art-street-beam)" stroke="none" stroke-width="1" /><ellipse cx="176" cy="286" rx="115" ry="10" fill="#f4b55d" stroke="none" stroke-width="1" /><rect x="165" y="201" width="23" height="31" rx="0" fill="#ffe4a8" stroke="none" stroke-width="1" /><rect x="223" y="221" width="23" height="31" rx="0" fill="#f4b55d" stroke="none" stroke-width="1" /></g><ellipse cx="176" cy="63" rx="16" ry="16" fill="#ffe4a8" stroke="none" stroke-width="1" /><path d="M139 65Q176 16 213 65Z" fill="url(#art-street-copper)" stroke="none" stroke-width="1" /><path d="M138 66H214" fill="none" stroke="#f4b55d" stroke-width="4" /><g  transform="rotate(-6 277 111)" opacity="1"><rect x="255" y="85" width="192" height="51" rx="6" fill="#286065" stroke="#ffe4a8" stroke-width="3" /><text x="351" y="120" fill="#ffe4a8" text-anchor="middle" font-family="Georgia,serif" font-size="29" font-weight="bold" >Street name</text><ellipse cx="265" cy="109" rx="3" ry="3" fill="#ffe4a8" stroke="none" stroke-width="1" /><ellipse cx="436" cy="109" rx="3" ry="3" fill="#ffe4a8" stroke="none" stroke-width="1" /></g><path fill="url(#art-street-print)" d="M0 0H600V330H0Z"/></g></svg></div>
+        <button type="button" hidden class="sample" aria-describedby="art-street-hint" data-first="Light the street" data-second="Dim the lamp"><span>Light the street</span><span aria-hidden="true">Dim the lamp</span></button>
+        <span class="sr-only" hidden id="art-street-hint">The lamp lights the house beside the street name the singer wants to keep.</span>
+    </div>
+                <div class="synopsis">
+                    <h3><a href="/blog/a-second-reading-on-your-own-mac/">A second reading on your own Mac</a></h3>
+                    <p>Try an alternative wording, then sing it beside your original.</p>
+                </div>
+            </li><li>
+                <div class="vignette" data-scene="snare">
+        <div class="cover-art"><svg class="woodcut" width="600" height="330" viewBox="0 0 600 330" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <linearGradient id="art-snare-sky" x2="0" y2="1"><stop stop-color="#25545b"/><stop offset=".56" stop-color="#6eaf9e"/><stop offset="1" stop-color="#f9c284"/></linearGradient>
+      <linearGradient id="art-snare-beam" x2=".24" y2="1"><stop stop-color="#ffd28a"/><stop offset="1" stop-color="#cf6945" stop-opacity=".13"/></linearGradient>
+      <linearGradient id="art-snare-wall"><stop stop-color="#183033" stop-opacity="0"/><stop offset=".7" stop-color="#356664"/><stop offset="1" stop-color="#61948a"/></linearGradient>
+      <pattern id="art-snare-print" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(27)"><circle cx="1" cy="1" r="1" fill="#051b21" opacity=".28"/></pattern>
 
-        <h2><a href="/blog/ask-for-a-reading-not-an-ending/">Ask for a reading, not an ending</a></h2>
-        <p>An assistant has taste, and it can nudge your song. Two requests look alike and are not. Ask for a reading, keep the facts apart, and keep your own ending.</p>
-    </article>
-</li><li>
-    <article>
+<linearGradient id="art-snare-paper" x2=".35" y2="1"><stop stop-color="#ffedbb"/><stop offset="1" stop-color="#eaaa62"/></linearGradient>
+<linearGradient id="art-snare-copper" x2=".88" y2=".4"><stop stop-color="#ffb355"/><stop offset=".52" stop-color="#ec6943"/><stop offset="1" stop-color="#ac4240"/></linearGradient>
+<linearGradient id="art-snare-blue" x2=".23" y2="1"><stop stop-color="#7bc0ac"/><stop offset=".66" stop-color="#367e7b"/><stop offset="1" stop-color="#173f49"/></linearGradient>
+<radialGradient id="art-snare-ground"><stop stop-color="#08151b"/><stop offset="1" stop-color="#08151b" stop-opacity="0"/></radialGradient>
+</defs><g><ellipse cx="300" cy="307" rx="237" ry="26" fill="url(#art-snare-ground)" stroke="none" stroke-width="1" /><path d="M119 149V243A180 52 0 0 0 479 243V149Z" fill="url(#art-snare-copper)" stroke="none" stroke-width="1" /><rect x="145" y="178" width="12" height="82" rx="3" fill="#152e35" stroke="none" stroke-width="1" /><rect x="141" y="196" width="20" height="44" rx="3" fill="#a5d9be" stroke="none" stroke-width="1" /><path d="M150 202v33" fill="none" stroke="#286065" stroke-width="3" /><rect x="207" y="195" width="12" height="82" rx="3" fill="#152e35" stroke="none" stroke-width="1" /><rect x="203" y="213" width="20" height="44" rx="3" fill="#a5d9be" stroke="none" stroke-width="1" /><path d="M212 219v33" fill="none" stroke="#286065" stroke-width="3" /><rect x="269" y="201" width="12" height="82" rx="3" fill="#152e35" stroke="none" stroke-width="1" /><rect x="265" y="219" width="20" height="44" rx="3" fill="#a5d9be" stroke="none" stroke-width="1" /><path d="M274 225v33" fill="none" stroke="#286065" stroke-width="3" /><rect x="331" y="201" width="12" height="82" rx="3" fill="#152e35" stroke="none" stroke-width="1" /><rect x="327" y="219" width="20" height="44" rx="3" fill="#a5d9be" stroke="none" stroke-width="1" /><path d="M336 225v33" fill="none" stroke="#286065" stroke-width="3" /><rect x="393" y="195" width="12" height="82" rx="3" fill="#152e35" stroke="none" stroke-width="1" /><rect x="389" y="213" width="20" height="44" rx="3" fill="#a5d9be" stroke="none" stroke-width="1" /><path d="M398 219v33" fill="none" stroke="#286065" stroke-width="3" /><rect x="455" y="178" width="12" height="82" rx="3" fill="#152e35" stroke="none" stroke-width="1" /><rect x="451" y="196" width="20" height="44" rx="3" fill="#a5d9be" stroke="none" stroke-width="1" /><path d="M460 202v33" fill="none" stroke="#286065" stroke-width="3" /><path d="M119 234A180 52 0 0 0 479 234" fill="none" stroke="#a5d9be" stroke-width="9" /><ellipse cx="299" cy="147" rx="182" ry="58" fill="#61aaa1" stroke="#101e24" stroke-width="6" /><ellipse cx="299" cy="144" rx="172" ry="47" fill="url(#art-snare-paper)" stroke="#ffe4a8" stroke-width="5" /><g data-part="pulse" transform="" opacity="0"><ellipse cx="282" cy="143" rx="71" ry="21" fill="none" stroke="#863933" stroke-width="4" /><ellipse cx="282" cy="143" rx="100" ry="30" fill="none" stroke="#d55f42" stroke-width="2" /></g><g data-part="stick" transform="rotate(-14 72 70)" opacity="1"><path d="M72 62L293 136 287 146 66 78Z" fill="#f4b55d" stroke="#101e24" stroke-width="2" /><ellipse cx="291" cy="141" rx="11" ry="7" fill="#d55f42" stroke="none" stroke-width="1" /></g><g data-part="other" transform="rotate(21 531 51)" opacity="1"><path d="M530 44L339 154 345 164 539 58Z" fill="#ffe4a8" stroke="#101e24" stroke-width="2" /><ellipse cx="340" cy="159" rx="11" ry="7" fill="#d55f42" stroke="none" stroke-width="1" /></g><path fill="url(#art-snare-print)" d="M0 0H600V330H0Z"/></g></svg></div>
+        <button type="button" hidden class="sample" aria-describedby="art-snare-hint" data-first="Cue the drums" data-second="Lift the sticks"><span>Cue the drums</span><span aria-hidden="true">Lift the sticks</span></button>
+        <span class="sr-only" hidden id="art-snare-hint">The sticks come down on the snare after a pause.</span>
+    </div>
+                <div class="synopsis">
+                    <h3><a href="/blog/taking-a-chorus-to-suno/">Taking a chorus to Suno</a></h3>
+                    <p>Muse Atlas prepares the words and directions. You decide whether to give them to Suno to hear a musical sketch.</p>
+                </div>
+            </li></ol>
+            </section>
+            <section class="archive" aria-labelledby="craft">
+                <h2 id="craft" tabindex="-1">Craft and tools</h2>
+                <ul class="covers"><li>
+                <div class="vignette" data-scene="count">
+        <div class="cover-art"><svg class="woodcut" width="600" height="330" viewBox="0 0 600 330" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <linearGradient id="art-count-sky" x2="0" y2="1"><stop stop-color="#25545b"/><stop offset=".56" stop-color="#6eaf9e"/><stop offset="1" stop-color="#f9c284"/></linearGradient>
+      <linearGradient id="art-count-beam" x2=".24" y2="1"><stop stop-color="#ffd28a"/><stop offset="1" stop-color="#cf6945" stop-opacity=".13"/></linearGradient>
+      <linearGradient id="art-count-wall"><stop stop-color="#183033" stop-opacity="0"/><stop offset=".7" stop-color="#356664"/><stop offset="1" stop-color="#61948a"/></linearGradient>
+      <pattern id="art-count-print" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(27)"><circle cx="1" cy="1" r="1" fill="#051b21" opacity=".28"/></pattern>
 
-        <h2><a href="/blog/the-no-that-makes-the-yes-believable/">The no that makes the yes believable</a></h2>
-        <p>A tool that agrees with everything tells you nothing. Here is a demo that says no, a connector that admits what it did not do, and a way to test any tool.</p>
-    </article>
-</li><li>
-    <article>
+<linearGradient id="art-count-paper" x2=".35" y2="1"><stop stop-color="#ffedbb"/><stop offset="1" stop-color="#eaaa62"/></linearGradient>
+<linearGradient id="art-count-copper" x2=".88" y2=".4"><stop stop-color="#ffb355"/><stop offset=".52" stop-color="#ec6943"/><stop offset="1" stop-color="#ac4240"/></linearGradient>
+<linearGradient id="art-count-blue" x2=".23" y2="1"><stop stop-color="#7bc0ac"/><stop offset=".66" stop-color="#367e7b"/><stop offset="1" stop-color="#173f49"/></linearGradient>
+<radialGradient id="art-count-ground"><stop stop-color="#08151b"/><stop offset="1" stop-color="#08151b" stop-opacity="0"/></radialGradient>
+</defs><g><ellipse cx="300" cy="293" rx="237" ry="26" fill="url(#art-count-ground)" stroke="none" stroke-width="1" /><g  transform="rotate(-5 300 163)" opacity="1"><rect x="85" y="36" width="432" height="252" rx="12" fill="url(#art-count-copper)" stroke="none" stroke-width="1" /><rect x="105" y="54" width="390" height="216" rx="4" fill="#152e35" stroke="none" stroke-width="1" /><path d="M98 39H507" fill="none" stroke="#f4b55d" stroke-width="5" /><path d="M105 88H495" fill="none" stroke="#ffe4a8" stroke-width="3" /><path d="M105 137H495" fill="none" stroke="#ffe4a8" stroke-width="3" /><path d="M105 186H495" fill="none" stroke="#ffe4a8" stroke-width="3" /><path d="M105 235H495" fill="none" stroke="#ffe4a8" stroke-width="3" /><g data-part="b0_0" transform="" opacity="1"><ellipse cx="253" cy="88" rx="13" ry="20" fill="#f4b55d" stroke="#101e24" stroke-width="2" /><path d="M248 76q-6 10-1 21" fill="none" stroke="#ffe4a8" stroke-width="3" /></g><g data-part="b0_1" transform="" opacity="1"><ellipse cx="283" cy="88" rx="13" ry="20" fill="#f4b55d" stroke="#101e24" stroke-width="2" /><path d="M278 76q-6 10-1 21" fill="none" stroke="#ffe4a8" stroke-width="3" /></g><g data-part="b0_2" transform="" opacity="1"><ellipse cx="313" cy="88" rx="13" ry="20" fill="#f4b55d" stroke="#101e24" stroke-width="2" /><path d="M308 76q-6 10-1 21" fill="none" stroke="#ffe4a8" stroke-width="3" /></g><g data-part="b0_3" transform="" opacity="1"><ellipse cx="343" cy="88" rx="13" ry="20" fill="#f4b55d" stroke="#101e24" stroke-width="2" /><path d="M338 76q-6 10-1 21" fill="none" stroke="#ffe4a8" stroke-width="3" /></g><g data-part="b0_4" transform="" opacity="1"><ellipse cx="373" cy="88" rx="13" ry="20" fill="#f4b55d" stroke="#101e24" stroke-width="2" /><path d="M368 76q-6 10-1 21" fill="none" stroke="#ffe4a8" stroke-width="3" /></g><g data-part="b0_5" transform="" opacity="1"><ellipse cx="403" cy="88" rx="13" ry="20" fill="#f4b55d" stroke="#101e24" stroke-width="2" /><path d="M398 76q-6 10-1 21" fill="none" stroke="#ffe4a8" stroke-width="3" /></g><g data-part="b0_6" transform="" opacity="1"><ellipse cx="433" cy="88" rx="13" ry="20" fill="#f4b55d" stroke="#101e24" stroke-width="2" /><path d="M428 76q-6 10-1 21" fill="none" stroke="#ffe4a8" stroke-width="3" /></g><g data-part="b0_7" transform="" opacity="1"><ellipse cx="463" cy="88" rx="13" ry="20" fill="#f4b55d" stroke="#101e24" stroke-width="2" /><path d="M458 76q-6 10-1 21" fill="none" stroke="#ffe4a8" stroke-width="3" /></g><g data-part="b1_0" transform="" opacity="1"><ellipse cx="253" cy="137" rx="13" ry="20" fill="#f4b55d" stroke="#101e24" stroke-width="2" /><path d="M248 125q-6 10-1 21" fill="none" stroke="#ffe4a8" stroke-width="3" /></g><g data-part="b1_1" transform="" opacity="1"><ellipse cx="283" cy="137" rx="13" ry="20" fill="#f4b55d" stroke="#101e24" stroke-width="2" /><path d="M278 125q-6 10-1 21" fill="none" stroke="#ffe4a8" stroke-width="3" /></g><g data-part="b1_2" transform="" opacity="1"><ellipse cx="313" cy="137" rx="13" ry="20" fill="#f4b55d" stroke="#101e24" stroke-width="2" /><path d="M308 125q-6 10-1 21" fill="none" stroke="#ffe4a8" stroke-width="3" /></g><g data-part="b1_3" transform="" opacity="1"><ellipse cx="343" cy="137" rx="13" ry="20" fill="#f4b55d" stroke="#101e24" stroke-width="2" /><path d="M338 125q-6 10-1 21" fill="none" stroke="#ffe4a8" stroke-width="3" /></g><g data-part="b1_4" transform="" opacity="1"><ellipse cx="373" cy="137" rx="13" ry="20" fill="#f4b55d" stroke="#101e24" stroke-width="2" /><path d="M368 125q-6 10-1 21" fill="none" stroke="#ffe4a8" stroke-width="3" /></g><g data-part="b1_5" transform="" opacity="1"><ellipse cx="403" cy="137" rx="13" ry="20" fill="#f4b55d" stroke="#101e24" stroke-width="2" /><path d="M398 125q-6 10-1 21" fill="none" stroke="#ffe4a8" stroke-width="3" /></g><g data-part="b1_6" transform="" opacity="1"><ellipse cx="433" cy="137" rx="13" ry="20" fill="#f4b55d" stroke="#101e24" stroke-width="2" /><path d="M428 125q-6 10-1 21" fill="none" stroke="#ffe4a8" stroke-width="3" /></g><g data-part="b1_7" transform="" opacity="1"><ellipse cx="463" cy="137" rx="13" ry="20" fill="#f4b55d" stroke="#101e24" stroke-width="2" /><path d="M458 125q-6 10-1 21" fill="none" stroke="#ffe4a8" stroke-width="3" /></g><g data-part="b2_0" transform="" opacity="1"><ellipse cx="253" cy="186" rx="13" ry="20" fill="#61aaa1" stroke="#101e24" stroke-width="2" /><path d="M248 174q-6 10-1 21" fill="none" stroke="#ffe4a8" stroke-width="3" /></g><g data-part="b2_1" transform="" opacity="1"><ellipse cx="283" cy="186" rx="13" ry="20" fill="#61aaa1" stroke="#101e24" stroke-width="2" /><path d="M278 174q-6 10-1 21" fill="none" stroke="#ffe4a8" stroke-width="3" /></g><g data-part="b2_2" transform="" opacity="1"><ellipse cx="313" cy="186" rx="13" ry="20" fill="#61aaa1" stroke="#101e24" stroke-width="2" /><path d="M308 174q-6 10-1 21" fill="none" stroke="#ffe4a8" stroke-width="3" /></g><g data-part="b2_3" transform="" opacity="1"><ellipse cx="343" cy="186" rx="13" ry="20" fill="#61aaa1" stroke="#101e24" stroke-width="2" /><path d="M338 174q-6 10-1 21" fill="none" stroke="#ffe4a8" stroke-width="3" /></g><g data-part="b2_4" transform="" opacity="1"><ellipse cx="373" cy="186" rx="13" ry="20" fill="#61aaa1" stroke="#101e24" stroke-width="2" /><path d="M368 174q-6 10-1 21" fill="none" stroke="#ffe4a8" stroke-width="3" /></g><g data-part="b2_5" transform="" opacity="1"><ellipse cx="403" cy="186" rx="13" ry="20" fill="#61aaa1" stroke="#101e24" stroke-width="2" /><path d="M398 174q-6 10-1 21" fill="none" stroke="#ffe4a8" stroke-width="3" /></g><g data-part="b2_6" transform="" opacity="1"><ellipse cx="433" cy="186" rx="13" ry="20" fill="#61aaa1" stroke="#101e24" stroke-width="2" /><path d="M428 174q-6 10-1 21" fill="none" stroke="#ffe4a8" stroke-width="3" /></g><g data-part="b2_7" transform="" opacity="1"><ellipse cx="463" cy="186" rx="13" ry="20" fill="#61aaa1" stroke="#101e24" stroke-width="2" /><path d="M458 174q-6 10-1 21" fill="none" stroke="#ffe4a8" stroke-width="3" /></g><g data-part="b3_0" transform="" opacity="1"><ellipse cx="313" cy="235" rx="13" ry="20" fill="#61aaa1" stroke="#101e24" stroke-width="2" /><path d="M308 223q-6 10-1 21" fill="none" stroke="#ffe4a8" stroke-width="3" /></g><g data-part="b3_1" transform="" opacity="1"><ellipse cx="343" cy="235" rx="13" ry="20" fill="#61aaa1" stroke="#101e24" stroke-width="2" /><path d="M338 223q-6 10-1 21" fill="none" stroke="#ffe4a8" stroke-width="3" /></g><g data-part="b3_2" transform="" opacity="1"><ellipse cx="373" cy="235" rx="13" ry="20" fill="#61aaa1" stroke="#101e24" stroke-width="2" /><path d="M368 223q-6 10-1 21" fill="none" stroke="#ffe4a8" stroke-width="3" /></g><g data-part="b3_3" transform="" opacity="1"><ellipse cx="403" cy="235" rx="13" ry="20" fill="#61aaa1" stroke="#101e24" stroke-width="2" /><path d="M398 223q-6 10-1 21" fill="none" stroke="#ffe4a8" stroke-width="3" /></g><g data-part="b3_4" transform="" opacity="1"><ellipse cx="433" cy="235" rx="13" ry="20" fill="#61aaa1" stroke="#101e24" stroke-width="2" /><path d="M428 223q-6 10-1 21" fill="none" stroke="#ffe4a8" stroke-width="3" /></g><g data-part="b3_5" transform="" opacity="1"><ellipse cx="463" cy="235" rx="13" ry="20" fill="#61aaa1" stroke="#101e24" stroke-width="2" /><path d="M458 223q-6 10-1 21" fill="none" stroke="#ffe4a8" stroke-width="3" /></g></g><path fill="url(#art-count-print)" d="M0 0H600V330H0Z"/></g></svg></div>
+        <button type="button" hidden class="sample" aria-describedby="art-count-hint" data-first="Count the syllables" data-second="Clear the count"><span>Count the syllables</span><span aria-hidden="true">Clear the count</span></button>
+        <span class="sr-only" hidden id="art-count-hint">The four rows show eight, eight, eight and six syllables.</span>
+    </div>
+                <div class="synopsis">
+                    <h3><a href="/blog/the-desk-that-wont-write-the-line/">The desk that won&#x27;t write the line</a></h3>
+                    <p>Muse Atlas rules take the words you wrote and report on them. A real run on four lines shows what comes back, and why your verse stays yours.</p>
+                </div>
+            </li><li>
+                <div class="vignette" data-scene="slit">
+        <div class="cover-art"><svg class="woodcut" width="600" height="330" viewBox="0 0 600 330" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <linearGradient id="art-slit-sky" x2="0" y2="1"><stop stop-color="#25545b"/><stop offset=".56" stop-color="#6eaf9e"/><stop offset="1" stop-color="#f9c284"/></linearGradient>
+      <linearGradient id="art-slit-beam" x2=".24" y2="1"><stop stop-color="#ffd28a"/><stop offset="1" stop-color="#cf6945" stop-opacity=".13"/></linearGradient>
+      <linearGradient id="art-slit-wall"><stop stop-color="#183033" stop-opacity="0"/><stop offset=".7" stop-color="#356664"/><stop offset="1" stop-color="#61948a"/></linearGradient>
+      <pattern id="art-slit-print" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(27)"><circle cx="1" cy="1" r="1" fill="#051b21" opacity=".28"/></pattern>
 
-        <h2><a href="/blog/your-co-writer-across-the-table/">Your co-writer across the table</a></h2>
-        <p>A good co-writer slides a note across the table and never writes on your page. How the Muse Atlas connector keeps that gap, and where it stops.</p>
-    </article>
-</li><li>
-    <article>
+<linearGradient id="art-slit-paper" x2=".35" y2="1"><stop stop-color="#ffedbb"/><stop offset="1" stop-color="#eaaa62"/></linearGradient>
+<linearGradient id="art-slit-copper" x2=".88" y2=".4"><stop stop-color="#ffb355"/><stop offset=".52" stop-color="#ec6943"/><stop offset="1" stop-color="#ac4240"/></linearGradient>
+<linearGradient id="art-slit-blue" x2=".23" y2="1"><stop stop-color="#7bc0ac"/><stop offset=".66" stop-color="#367e7b"/><stop offset="1" stop-color="#173f49"/></linearGradient>
+<radialGradient id="art-slit-ground"><stop stop-color="#08151b"/><stop offset="1" stop-color="#08151b" stop-opacity="0"/></radialGradient>
+</defs><g><path d="M50 166Q304-93 550 166Q300 421 50 166Z" fill="#61aaa1" stroke="none" stroke-width="1" /><ellipse cx="300" cy="165" rx="133" ry="133" fill="#152e35" stroke="#ffe4a8" stroke-width="4" /><ellipse cx="300" cy="165" rx="115" ry="115" fill="url(#art-slit-blue)" stroke="#101e24" stroke-width="5" /><path d="M300 41V57" fill="none" stroke="#f4b55d" stroke-width="3" transform="rotate(0 300 165)"/><path d="M300 41V57" fill="none" stroke="#f4b55d" stroke-width="3" transform="rotate(10 300 165)"/><path d="M300 41V57" fill="none" stroke="#f4b55d" stroke-width="3" transform="rotate(20 300 165)"/><path d="M300 41V57" fill="none" stroke="#f4b55d" stroke-width="3" transform="rotate(30 300 165)"/><path d="M300 41V57" fill="none" stroke="#f4b55d" stroke-width="3" transform="rotate(40 300 165)"/><path d="M300 41V57" fill="none" stroke="#f4b55d" stroke-width="3" transform="rotate(50 300 165)"/><path d="M300 41V57" fill="none" stroke="#f4b55d" stroke-width="3" transform="rotate(60 300 165)"/><path d="M300 41V57" fill="none" stroke="#f4b55d" stroke-width="3" transform="rotate(70 300 165)"/><path d="M300 41V57" fill="none" stroke="#f4b55d" stroke-width="3" transform="rotate(80 300 165)"/><path d="M300 41V57" fill="none" stroke="#f4b55d" stroke-width="3" transform="rotate(90 300 165)"/><path d="M300 41V57" fill="none" stroke="#f4b55d" stroke-width="3" transform="rotate(100 300 165)"/><path d="M300 41V57" fill="none" stroke="#f4b55d" stroke-width="3" transform="rotate(110 300 165)"/><path d="M300 41V57" fill="none" stroke="#f4b55d" stroke-width="3" transform="rotate(120 300 165)"/><path d="M300 41V57" fill="none" stroke="#f4b55d" stroke-width="3" transform="rotate(130 300 165)"/><path d="M300 41V57" fill="none" stroke="#f4b55d" stroke-width="3" transform="rotate(140 300 165)"/><path d="M300 41V57" fill="none" stroke="#f4b55d" stroke-width="3" transform="rotate(150 300 165)"/><path d="M300 41V57" fill="none" stroke="#f4b55d" stroke-width="3" transform="rotate(160 300 165)"/><path d="M300 41V57" fill="none" stroke="#f4b55d" stroke-width="3" transform="rotate(170 300 165)"/><path d="M300 41V57" fill="none" stroke="#f4b55d" stroke-width="3" transform="rotate(180 300 165)"/><path d="M300 41V57" fill="none" stroke="#f4b55d" stroke-width="3" transform="rotate(190 300 165)"/><path d="M300 41V57" fill="none" stroke="#f4b55d" stroke-width="3" transform="rotate(200 300 165)"/><path d="M300 41V57" fill="none" stroke="#f4b55d" stroke-width="3" transform="rotate(210 300 165)"/><path d="M300 41V57" fill="none" stroke="#f4b55d" stroke-width="3" transform="rotate(220 300 165)"/><path d="M300 41V57" fill="none" stroke="#f4b55d" stroke-width="3" transform="rotate(230 300 165)"/><path d="M300 41V57" fill="none" stroke="#f4b55d" stroke-width="3" transform="rotate(240 300 165)"/><path d="M300 41V57" fill="none" stroke="#f4b55d" stroke-width="3" transform="rotate(250 300 165)"/><path d="M300 41V57" fill="none" stroke="#f4b55d" stroke-width="3" transform="rotate(260 300 165)"/><path d="M300 41V57" fill="none" stroke="#f4b55d" stroke-width="3" transform="rotate(270 300 165)"/><path d="M300 41V57" fill="none" stroke="#f4b55d" stroke-width="3" transform="rotate(280 300 165)"/><path d="M300 41V57" fill="none" stroke="#f4b55d" stroke-width="3" transform="rotate(290 300 165)"/><path d="M300 41V57" fill="none" stroke="#f4b55d" stroke-width="3" transform="rotate(300 300 165)"/><path d="M300 41V57" fill="none" stroke="#f4b55d" stroke-width="3" transform="rotate(310 300 165)"/><path d="M300 41V57" fill="none" stroke="#f4b55d" stroke-width="3" transform="rotate(320 300 165)"/><path d="M300 41V57" fill="none" stroke="#f4b55d" stroke-width="3" transform="rotate(330 300 165)"/><path d="M300 41V57" fill="none" stroke="#f4b55d" stroke-width="3" transform="rotate(340 300 165)"/><path d="M300 41V57" fill="none" stroke="#f4b55d" stroke-width="3" transform="rotate(350 300 165)"/><ellipse cx="300" cy="165" rx="92" ry="92" fill="#101e24" stroke="none" stroke-width="1" /><clipPath id="art-slit-slot"><circle cx="300" cy="165" r="91"/></clipPath><g clip-path="url(#art-slit-slot)"><rect x="221" y="101" width="158" height="128" rx="5" fill="url(#art-slit-paper)" stroke="none" stroke-width="1" /><path d="M236 149h111M236 180h126" fill="none" stroke="#286065" stroke-width="7" /><g data-part="top" transform="" opacity="1"><rect x="216" y="93" width="168" height="72" rx="0" fill="#152e35" stroke="none" stroke-width="1" /><path d="M221 164H379" fill="none" stroke="#f4b55d" stroke-width="3" /></g><g data-part="bottom" transform="" opacity="1"><rect x="216" y="165" width="168" height="71" rx="0" fill="#152e35" stroke="none" stroke-width="1" /><path d="M221 165H379" fill="none" stroke="#f4b55d" stroke-width="3" /></g></g><path d="M78 108L52 84M156 57L141 30M449 53L461 27M524 109L552 86" fill="none" stroke="#ffe4a8" stroke-width="5" /><path fill="url(#art-slit-print)" d="M0 0H600V330H0Z"/></g></svg></div>
+        <button type="button" hidden class="sample" aria-describedby="art-slit-hint" data-first="Reveal two lines" data-second="Cover the lines"><span>Reveal two lines</span><span aria-hidden="true">Cover the lines</span></button>
+        <span class="sr-only" hidden id="art-slit-hint">Only two lines are visible through the opening.</span>
+    </div>
+                <div class="synopsis">
+                    <h3><a href="/blog/what-your-assistant-sees/">What your assistant sees, and what Muse Atlas gets</a></h3>
+                    <p>When you use Muse Atlas through an assistant, the assistant reads what you type. Here is the whole picture, in small pieces, with no promise we cannot keep.</p>
+                </div>
+            </li><li>
+                <div class="vignette" data-scene="shelf">
+        <div class="cover-art"><svg class="woodcut" width="600" height="330" viewBox="0 0 600 330" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <linearGradient id="art-shelf-sky" x2="0" y2="1"><stop stop-color="#25545b"/><stop offset=".56" stop-color="#6eaf9e"/><stop offset="1" stop-color="#f9c284"/></linearGradient>
+      <linearGradient id="art-shelf-beam" x2=".24" y2="1"><stop stop-color="#ffd28a"/><stop offset="1" stop-color="#cf6945" stop-opacity=".13"/></linearGradient>
+      <linearGradient id="art-shelf-wall"><stop stop-color="#183033" stop-opacity="0"/><stop offset=".7" stop-color="#356664"/><stop offset="1" stop-color="#61948a"/></linearGradient>
+      <pattern id="art-shelf-print" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(27)"><circle cx="1" cy="1" r="1" fill="#051b21" opacity=".28"/></pattern>
 
-        <h2><a href="/blog/take-a-chorus-to-suno-without-the-story/">Take a chorus to Suno without the story behind it</a></h2>
-        <p>A singer needs to know where to breathe, not the name in your margin. A routine for handing over the chorus alone, and what a song file really holds.</p>
-    </article>
-</li><li>
-    <article>
+<linearGradient id="art-shelf-paper" x2=".35" y2="1"><stop stop-color="#ffedbb"/><stop offset="1" stop-color="#eaaa62"/></linearGradient>
+<linearGradient id="art-shelf-copper" x2=".88" y2=".4"><stop stop-color="#ffb355"/><stop offset=".52" stop-color="#ec6943"/><stop offset="1" stop-color="#ac4240"/></linearGradient>
+<linearGradient id="art-shelf-blue" x2=".23" y2="1"><stop stop-color="#7bc0ac"/><stop offset=".66" stop-color="#367e7b"/><stop offset="1" stop-color="#173f49"/></linearGradient>
+<radialGradient id="art-shelf-ground"><stop stop-color="#08151b"/><stop offset="1" stop-color="#08151b" stop-opacity="0"/></radialGradient>
+</defs><g><ellipse cx="300" cy="293" rx="237" ry="26" fill="url(#art-shelf-ground)" stroke="none" stroke-width="1" /><rect x="66" y="259" width="475" height="29" rx="2" fill="#286065" stroke="none" stroke-width="1" /><rect x="66" y="258" width="475" height="8" rx="0" fill="#f4b55d" stroke="none" stroke-width="1" /><rect x="96" y="86" width="54" height="180" rx="6" fill="#61aaa1" stroke="#101e24" stroke-width="2" /><rect x="102" y="92" width="6" height="164" rx="2" fill="#101e24" stroke="none" stroke-width="1" opacity=".23"/><path d="M101 106h44M101 238h44M101 248h44" fill="none" stroke="#ffe4a8" stroke-width="3" /><text x="123.0" y="161" fill="#101e24" text-anchor="middle" font-family="Georgia,serif" font-size="31" font-weight="bold" transform="rotate(-90 123.0 153)">low</text><rect x="152" y="57" width="68" height="209" rx="6" fill="#f4b55d" stroke="#101e24" stroke-width="2" /><rect x="158" y="63" width="6" height="193" rx="2" fill="#101e24" stroke="none" stroke-width="1" opacity=".23"/><path d="M157 77h58M157 238h58M157 248h58" fill="none" stroke="#ffe4a8" stroke-width="3" /><text x="186.0" y="161" fill="#101e24" text-anchor="middle" font-family="Georgia,serif" font-size="31" font-weight="bold" transform="rotate(-90 186.0 153)">know</text><rect x="222" y="75" width="54" height="191" rx="6" fill="#d55f42" stroke="#101e24" stroke-width="2" /><rect x="228" y="81" width="6" height="175" rx="2" fill="#101e24" stroke="none" stroke-width="1" opacity=".23"/><path d="M227 95h44M227 238h44M227 248h44" fill="none" stroke="#ffe4a8" stroke-width="3" /><text x="249.0" y="161" fill="#101e24" text-anchor="middle" font-family="Georgia,serif" font-size="31" font-weight="bold" transform="rotate(-90 249.0 153)">go</text><rect x="278" y="92" width="63" height="174" rx="6" fill="#a5d9be" stroke="#101e24" stroke-width="2" /><rect x="284" y="98" width="6" height="158" rx="2" fill="#101e24" stroke="none" stroke-width="1" opacity=".23"/><path d="M283 112h53M283 238h53M283 248h53" fill="none" stroke="#ffe4a8" stroke-width="3" /><text x="309.5" y="161" fill="#101e24" text-anchor="middle" font-family="Georgia,serif" font-size="31" font-weight="bold" transform="rotate(-90 309.5 153)">so</text><rect x="343" y="65" width="63" height="201" rx="6" fill="url(#art-shelf-blue)" stroke="#101e24" stroke-width="2" /><rect x="349" y="71" width="6" height="185" rx="2" fill="#101e24" stroke="none" stroke-width="1" opacity=".23"/><path d="M348 85h53M348 238h53M348 248h53" fill="none" stroke="#ffe4a8" stroke-width="3" /><text x="374.5" y="161" fill="#ffe4a8" text-anchor="middle" font-family="Georgia,serif" font-size="31" font-weight="bold" transform="rotate(-90 374.5 153)">slow</text><g data-part="spine" transform="" opacity="1"><rect x="408" y="76" width="76" height="190" rx="6" fill="url(#art-shelf-copper)" stroke="#101e24" stroke-width="2" /><rect x="414" y="82" width="6" height="174" rx="2" fill="#101e24" stroke="none" stroke-width="1" opacity=".23"/><path d="M413 96h66M413 238h66M413 248h66" fill="none" stroke="#ffe4a8" stroke-width="3" /><text x="446.0" y="161" fill="#101e24" text-anchor="middle" font-family="Georgia,serif" font-size="31" font-weight="bold" transform="rotate(-90 446.0 153)">ratio</text></g><path fill="url(#art-shelf-print)" d="M0 0H600V330H0Z"/></g></svg></div>
+        <button type="button" hidden class="sample" aria-describedby="art-shelf-hint" data-first="Pull out “ratio”" data-second="Return the book"><span>Pull out “ratio”</span><span aria-hidden="true">Return the book</span></button>
+        <span class="sr-only" hidden id="art-shelf-hint">A less obvious rhyme for “low” comes forward on the shelf.</span>
+    </div>
+                <div class="synopsis">
+                    <h3><a href="/blog/the-first-page-of-rhymes-is-the-obvious-page/">The first page of rhymes is the obvious page</a></h3>
+                    <p>A rule has no taste of its own. A real list of 1,269 exact rhymes for &quot;low&quot; shows why the first page is only a first page, and how to walk past it.</p>
+                </div>
+            </li><li>
+                <div class="vignette" data-scene="stage">
+        <div class="cover-art"><svg class="woodcut" width="600" height="330" viewBox="0 0 600 330" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <linearGradient id="art-stage-sky" x2="0" y2="1"><stop stop-color="#25545b"/><stop offset=".56" stop-color="#6eaf9e"/><stop offset="1" stop-color="#f9c284"/></linearGradient>
+      <linearGradient id="art-stage-beam" x2=".24" y2="1"><stop stop-color="#ffd28a"/><stop offset="1" stop-color="#cf6945" stop-opacity=".13"/></linearGradient>
+      <linearGradient id="art-stage-wall"><stop stop-color="#183033" stop-opacity="0"/><stop offset=".7" stop-color="#356664"/><stop offset="1" stop-color="#61948a"/></linearGradient>
+      <pattern id="art-stage-print" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(27)"><circle cx="1" cy="1" r="1" fill="#051b21" opacity=".28"/></pattern>
 
-        <h2><a href="/blog/rooms-not-furniture/">Rooms, not furniture</a></h2>
-        <p>Every writer has met the template that fits any song and so fits none. Three real searches show shapes that describe a room and leave the furniture to you.</p>
-    </article>
-</li><li>
-    <article>
+<linearGradient id="art-stage-paper" x2=".35" y2="1"><stop stop-color="#ffedbb"/><stop offset="1" stop-color="#eaaa62"/></linearGradient>
+<linearGradient id="art-stage-copper" x2=".88" y2=".4"><stop stop-color="#ffb355"/><stop offset=".52" stop-color="#ec6943"/><stop offset="1" stop-color="#ac4240"/></linearGradient>
+<linearGradient id="art-stage-blue" x2=".23" y2="1"><stop stop-color="#7bc0ac"/><stop offset=".66" stop-color="#367e7b"/><stop offset="1" stop-color="#173f49"/></linearGradient>
+<radialGradient id="art-stage-ground"><stop stop-color="#08151b"/><stop offset="1" stop-color="#08151b" stop-opacity="0"/></radialGradient>
+</defs><g><path d="M96 36H504V278H96Z" fill="#152e35" stroke="none" stroke-width="1" /><path d="M88 34H165L99 277H65ZM514 34H437L503 277H537Z" fill="#863933" stroke="none" stroke-width="1" /><path d="M81 32H520" fill="none" stroke="url(#art-stage-copper)" stroke-width="10" /><path d="M275 38H322L281 277H92Z" fill="url(#art-stage-beam)" stroke="none" stroke-width="1" data-part="beam"/><g data-part="footlight" transform="" opacity="1"><ellipse cx="187" cy="277" rx="96" ry="14" fill="#f4b55d" stroke="none" stroke-width="1" /></g><g data-part="lamp" transform="rotate(22 300 30)" opacity="1"><rect x="269" y="17" width="62" height="34" rx="4" fill="#61aaa1" stroke="none" stroke-width="1" /><rect x="266" y="47" width="68" height="9" rx="0" fill="#ffe4a8" stroke="none" stroke-width="1" /></g><g  transform="translate(197 0) scale(1 1)" opacity="1"><path d="M-44 254L-35 175Q-29 151-8 151H9Q33 152 35 179L45 254Z" fill="#61aaa1" stroke="none" stroke-width="1" /><path d="M-26 132Q-36 97-2 96Q24 97 24 119L32 130H23V141Q22 150 5 147V159H-16V141Z" fill="#101e24" stroke="none" stroke-width="1" /><path d="M-31 176L-13 215 51 188" fill="none" stroke="#61aaa1" stroke-width="15" /><ellipse cx="55" cy="187" rx="7" ry="7" fill="#f4b55d" stroke="none" stroke-width="1" /></g><g  transform="translate(405 0) scale(-1 1)" opacity="1"><path d="M-44 254L-35 175Q-29 151-8 151H9Q33 152 35 179L45 254Z" fill="#d55f42" stroke="none" stroke-width="1" /><path d="M-26 132Q-36 97-2 96Q24 97 24 119L32 130H23V141Q22 150 5 147V159H-16V141Z" fill="#101e24" stroke="none" stroke-width="1" /><path d="M-31 176L-13 215 51 188" fill="none" stroke="#d55f42" stroke-width="15" /><ellipse cx="55" cy="187" rx="7" ry="7" fill="#f4b55d" stroke="none" stroke-width="1" /></g><path d="M301 154V272M272 277H330" fill="none" stroke="#a5d9be" stroke-width="5" /><rect x="284" y="133" width="34" height="52" rx="17" fill="#f4b55d" stroke="#101e24" stroke-width="4" /><path d="M287 149h28M287 157h28M287 165h28" fill="none" stroke="#863933" stroke-width="3" /><path d="M65 287H537" fill="none" stroke="#61aaa1" stroke-width="3" /><path fill="url(#art-stage-print)" d="M0 0H600V330H0Z"/></g></svg></div>
+        <button type="button" hidden class="sample" aria-describedby="art-stage-hint" data-first="Shift the light" data-second="Light the first voice"><span>Shift the light</span><span aria-hidden="true">Light the first voice</span></button>
+        <span class="sr-only" hidden id="art-stage-hint">The spotlight shifts from one speaker to the other.</span>
+    </div>
+                <div class="synopsis">
+                    <h3><a href="/blog/same-ten-words-different-sympathy/">Same ten words, different sympathy</a></h3>
+                    <p>Your voice is not your vocabulary. A two-line swap shows how sympathy moves when the same words change places, and where you keep the last say.</p>
+                </div>
+            </li><li>
+                <div class="vignette" data-scene="lens">
+        <div class="cover-art"><svg class="woodcut" width="600" height="330" viewBox="0 0 600 330" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <linearGradient id="art-lens-sky" x2="0" y2="1"><stop stop-color="#25545b"/><stop offset=".56" stop-color="#6eaf9e"/><stop offset="1" stop-color="#f9c284"/></linearGradient>
+      <linearGradient id="art-lens-beam" x2=".24" y2="1"><stop stop-color="#ffd28a"/><stop offset="1" stop-color="#cf6945" stop-opacity=".13"/></linearGradient>
+      <linearGradient id="art-lens-wall"><stop stop-color="#183033" stop-opacity="0"/><stop offset=".7" stop-color="#356664"/><stop offset="1" stop-color="#61948a"/></linearGradient>
+      <pattern id="art-lens-print" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(27)"><circle cx="1" cy="1" r="1" fill="#051b21" opacity=".28"/></pattern>
 
-        <h2><a href="/blog/one-sentence-in-the-margin/">One sentence in the margin</a></h2>
-        <p>Hand over everything and you feel hollow. Hand over nothing and you miss real help. One sentence in the margin settles who does which job.</p>
-    </article>
-</li><li>
-    <article>
+<linearGradient id="art-lens-paper" x2=".35" y2="1"><stop stop-color="#ffedbb"/><stop offset="1" stop-color="#eaaa62"/></linearGradient>
+<linearGradient id="art-lens-copper" x2=".88" y2=".4"><stop stop-color="#ffb355"/><stop offset=".52" stop-color="#ec6943"/><stop offset="1" stop-color="#ac4240"/></linearGradient>
+<linearGradient id="art-lens-blue" x2=".23" y2="1"><stop stop-color="#7bc0ac"/><stop offset=".66" stop-color="#367e7b"/><stop offset="1" stop-color="#173f49"/></linearGradient>
+<radialGradient id="art-lens-ground"><stop stop-color="#08151b"/><stop offset="1" stop-color="#08151b" stop-opacity="0"/></radialGradient>
+</defs><g><g  transform="rotate(-3 300 160)" opacity="1"><rect x="61" y="40" width="464" height="246" rx="4" fill="url(#art-lens-paper)" stroke="none" stroke-width="1" /><rect x="59" y="40" width="17" height="246" rx="0" fill="#d55f42" stroke="none" stroke-width="1" /><text x="130" y="123" fill="#101e24" text-anchor="middle" font-family="Georgia,serif" font-size="32" font-weight="bold" >I</text><text x="130" y="190" fill="#101e24" text-anchor="middle" font-family="Georgia,serif" font-size="30" font-weight="bold" >You</text><text x="282" y="123" fill="#101e24" text-anchor="middle" font-family="Georgia,serif" font-size="37" font-weight="bold" >kept</text><path d="M368 108h117M368 120h71" fill="none" stroke="#286065" stroke-width="5" /><text x="282" y="190" fill="#101e24" text-anchor="middle" font-family="Georgia,serif" font-size="37" font-weight="bold" >kept</text><path d="M368 175h117M368 187h71" fill="none" stroke="#286065" stroke-width="5" /></g><g data-part="repeats" transform="" opacity="0"><path d="M240 133H324M243 200H327" fill="none" stroke="#d55f42" stroke-width="5" /></g><g data-part="glass" transform="translate(77 0)" opacity="1"><path d="M414 209L494 293" fill="none" stroke="#101e24" stroke-width="35" /><path d="M414 209L494 293" fill="none" stroke="#d55f42" stroke-width="21" /><path d="M449 234l-14 14" fill="none" stroke="#ffe4a8" stroke-width="7" /><ellipse cx="348" cy="148" rx="95" ry="95" fill="none" stroke="#101e24" stroke-width="21" /><ellipse cx="348" cy="148" rx="95" ry="95" fill="none" stroke="#61aaa1" stroke-width="11" /><ellipse cx="348" cy="148" rx="84" ry="84" fill="#a5d9be" stroke="none" stroke-width="1" opacity=".19"/><path d="M276 120Q289 79 342 69" fill="none" stroke="#ffe4a8" stroke-width="6" /></g><path fill="url(#art-lens-print)" d="M0 0H600V330H0Z"/></g></svg></div>
+        <button type="button" hidden class="sample" aria-describedby="art-lens-hint" data-first="Find the repeat" data-second="Move the lens back"><span>Find the repeat</span><span aria-hidden="true">Move the lens back</span></button>
+        <span class="sr-only" hidden id="art-lens-hint">The lens finds the word “kept” in both lines.</span>
+    </div>
+                <div class="synopsis">
+                    <h3><a href="/blog/show-your-work/">Show your work</a></h3>
+                    <p>The worst feeling in a new tool is the silent change. Muse Atlas answers say what they did, to which words, and how sure they are. See a real run.</p>
+                </div>
+            </li><li>
+                <div class="vignette" data-scene="stamp">
+        <div class="cover-art"><svg class="woodcut" width="600" height="330" viewBox="0 0 600 330" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <linearGradient id="art-stamp-sky" x2="0" y2="1"><stop stop-color="#25545b"/><stop offset=".56" stop-color="#6eaf9e"/><stop offset="1" stop-color="#f9c284"/></linearGradient>
+      <linearGradient id="art-stamp-beam" x2=".24" y2="1"><stop stop-color="#ffd28a"/><stop offset="1" stop-color="#cf6945" stop-opacity=".13"/></linearGradient>
+      <linearGradient id="art-stamp-wall"><stop stop-color="#183033" stop-opacity="0"/><stop offset=".7" stop-color="#356664"/><stop offset="1" stop-color="#61948a"/></linearGradient>
+      <pattern id="art-stamp-print" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(27)"><circle cx="1" cy="1" r="1" fill="#051b21" opacity=".28"/></pattern>
 
-        <h2><a href="/blog/draw-the-window-once/">Draw the window once.</a></h2>
-        <p>One chain of fixed rules, drawn once and sent to each part of your song, with every word staying put. A real run on two rhyme plans and a switch.</p>
-    </article>
-</li><li>
-    <article>
+<linearGradient id="art-stamp-paper" x2=".35" y2="1"><stop stop-color="#ffedbb"/><stop offset="1" stop-color="#eaaa62"/></linearGradient>
+<linearGradient id="art-stamp-copper" x2=".88" y2=".4"><stop stop-color="#ffb355"/><stop offset=".52" stop-color="#ec6943"/><stop offset="1" stop-color="#ac4240"/></linearGradient>
+<linearGradient id="art-stamp-blue" x2=".23" y2="1"><stop stop-color="#7bc0ac"/><stop offset=".66" stop-color="#367e7b"/><stop offset="1" stop-color="#173f49"/></linearGradient>
+<radialGradient id="art-stamp-ground"><stop stop-color="#08151b"/><stop offset="1" stop-color="#08151b" stop-opacity="0"/></radialGradient>
+</defs><g><ellipse cx="300" cy="293" rx="237" ry="26" fill="url(#art-stamp-ground)" stroke="none" stroke-width="1" /><g  transform="rotate(-4 292 187)" opacity="1"><rect x="111" y="105" width="360" height="191" rx="4" fill="url(#art-stamp-paper)" stroke="none" stroke-width="1" /><rect x="111" y="105" width="15" height="191" rx="0" fill="#d55f42" stroke="none" stroke-width="1" /><path d="M150 163h119M150 191h88M150 219h105M150 247h75" fill="none" stroke="#101e24" stroke-width="6" /><g data-part="seal" transform="rotate(-8 366 211)" opacity="0"><rect x="276" y="185" width="181" height="57" rx="3" fill="none" stroke="#863933" stroke-width="5" /><text x="366" y="224" fill="#863933" text-anchor="middle" font-family="Georgia,serif" font-size="35" font-weight="bold" >authored</text></g></g><g data-part="stamp" transform="" opacity="1"><rect x="272" y="152" width="190" height="25" rx="4" fill="#152e35" stroke="none" stroke-width="1" /><rect x="262" y="122" width="210" height="40" rx="6" fill="url(#art-stamp-copper)" stroke="none" stroke-width="1" /><path d="M319 122Q357 99 340 76C302 12 431 12 393 76Q376 99 414 122Z" fill="url(#art-stamp-blue)" stroke="#101e24" stroke-width="4" /><path d="M276 130H456M351 44Q360 37 374 39" fill="none" stroke="#ffe4a8" stroke-width="4" /></g><path fill="url(#art-stamp-print)" d="M0 0H600V330H0Z"/></g></svg></div>
+        <button type="button" hidden class="sample" aria-describedby="art-stamp-hint" data-first="Mark the source" data-second="Clear the mark"><span>Mark the source</span><span aria-hidden="true">Clear the mark</span></button>
+        <span class="sr-only" hidden id="art-stamp-hint">An ink stamp marks the four supplied lines as authored.</span>
+    </div>
+                <div class="synopsis">
+                    <h3><a href="/blog/whose-word-is-it/">Whose word is it?</a></h3>
+                    <p>Is this cheating? A check that does not depend on anyone&#x27;s opinion: for every word in the song, can you say where it came from? Real receipts from the tools.</p>
+                </div>
+            </li><li>
+                <div class="vignette" data-scene="listen">
+        <div class="cover-art"><svg class="woodcut" width="600" height="330" viewBox="0 0 600 330" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <linearGradient id="art-listen-sky" x2="0" y2="1"><stop stop-color="#25545b"/><stop offset=".56" stop-color="#6eaf9e"/><stop offset="1" stop-color="#f9c284"/></linearGradient>
+      <linearGradient id="art-listen-beam" x2=".24" y2="1"><stop stop-color="#ffd28a"/><stop offset="1" stop-color="#cf6945" stop-opacity=".13"/></linearGradient>
+      <linearGradient id="art-listen-wall"><stop stop-color="#183033" stop-opacity="0"/><stop offset=".7" stop-color="#356664"/><stop offset="1" stop-color="#61948a"/></linearGradient>
+      <pattern id="art-listen-print" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(27)"><circle cx="1" cy="1" r="1" fill="#051b21" opacity=".28"/></pattern>
 
-        <h2><a href="/blog/your-assistant-can-try-it-only-you-can-keep-it/">Your assistant can try it. Only you can keep it.</a></h2>
-        <p>One sentence to your assistant can try a whole chain of fixed rules on your verse. Three real tries show what a try is, and why only you keep a change.</p>
-    </article>
-</li></ul></div>
+<linearGradient id="art-listen-paper" x2=".35" y2="1"><stop stop-color="#ffedbb"/><stop offset="1" stop-color="#eaaa62"/></linearGradient>
+<linearGradient id="art-listen-copper" x2=".88" y2=".4"><stop stop-color="#ffb355"/><stop offset=".52" stop-color="#ec6943"/><stop offset="1" stop-color="#ac4240"/></linearGradient>
+<linearGradient id="art-listen-blue" x2=".23" y2="1"><stop stop-color="#7bc0ac"/><stop offset=".66" stop-color="#367e7b"/><stop offset="1" stop-color="#173f49"/></linearGradient>
+<radialGradient id="art-listen-ground"><stop stop-color="#08151b"/><stop offset="1" stop-color="#08151b" stop-opacity="0"/></radialGradient>
+</defs><g><ellipse cx="300" cy="186" rx="136" ry="136" fill="#152e35" stroke="none" stroke-width="1" /><path d="M133 198V159 A167 139 0 0 1 467 159V198" fill="none" stroke="#61aaa1" stroke-width="18" /><path d="M133 186V159 A167 139 0 0 1 467 159V186" fill="none" stroke="#101e24" stroke-width="8" /><path d="M197 55Q300-9 403 55" fill="none" stroke="#f4b55d" stroke-width="18" /><path d="M141 235Q144 325 278 289T479 305" fill="none" stroke="#f4b55d" stroke-width="4" /><rect x="190" y="166" width="4" height="52" rx="2" fill="#ffe4a8" stroke="none" stroke-width="1" /><rect x="198" y="141" width="4" height="102" rx="2" fill="#ffe4a8" stroke="none" stroke-width="1" /><rect x="206" y="161" width="4" height="62" rx="2" fill="#ffe4a8" stroke="none" stroke-width="1" /><rect x="214" y="168" width="4" height="48" rx="2" fill="#ffe4a8" stroke="none" stroke-width="1" /><rect x="222" y="153" width="4" height="78" rx="2" fill="#ffe4a8" stroke="none" stroke-width="1" /><rect x="230" y="180" width="4" height="24" rx="2" fill="#ffe4a8" stroke="none" stroke-width="1" /><rect x="238" y="148" width="4" height="88" rx="2" fill="#ffe4a8" stroke="none" stroke-width="1" /><rect x="246" y="144" width="4" height="96" rx="2" fill="#ffe4a8" stroke="none" stroke-width="1" /><rect x="254" y="155" width="4" height="74" rx="2" fill="#ffe4a8" stroke="none" stroke-width="1" /><rect x="262" y="145" width="4" height="94" rx="2" fill="#ffe4a8" stroke="none" stroke-width="1" /><rect x="270" y="176" width="4" height="32" rx="2" fill="#ffe4a8" stroke="none" stroke-width="1" /><rect x="278" y="158" width="4" height="68" rx="2" fill="#ffe4a8" stroke="none" stroke-width="1" /><rect x="286" y="159" width="4" height="66" rx="2" fill="#ffe4a8" stroke="none" stroke-width="1" /><rect x="294" y="172" width="4" height="40" rx="2" fill="#ffe4a8" stroke="none" stroke-width="1" /><rect x="302" y="139" width="4" height="106" rx="2" fill="#ffe4a8" stroke="none" stroke-width="1" /><rect x="310" y="154" width="4" height="76" rx="2" fill="#ffe4a8" stroke="none" stroke-width="1" /><rect x="318" y="148" width="4" height="88" rx="2" fill="#ffe4a8" stroke="none" stroke-width="1" /><rect x="326" y="153" width="4" height="78" rx="2" fill="#ffe4a8" stroke="none" stroke-width="1" /><rect x="334" y="180" width="4" height="24" rx="2" fill="#ffe4a8" stroke="none" stroke-width="1" /><rect x="342" y="153" width="4" height="78" rx="2" fill="#ffe4a8" stroke="none" stroke-width="1" /><rect x="350" y="168" width="4" height="48" rx="2" fill="#ffe4a8" stroke="none" stroke-width="1" /><rect x="358" y="155" width="4" height="74" rx="2" fill="#ffe4a8" stroke="none" stroke-width="1" /><rect x="366" y="137" width="4" height="110" rx="2" fill="#ffe4a8" stroke="none" stroke-width="1" /><rect x="374" y="167" width="4" height="50" rx="2" fill="#ffe4a8" stroke="none" stroke-width="1" /><rect x="382" y="146" width="4" height="92" rx="2" fill="#ffe4a8" stroke="none" stroke-width="1" /><rect x="390" y="165" width="4" height="54" rx="2" fill="#ffe4a8" stroke="none" stroke-width="1" /><rect x="398" y="167" width="4" height="50" rx="2" fill="#ffe4a8" stroke="none" stroke-width="1" /><rect x="406" y="153" width="4" height="78" rx="2" fill="#ffe4a8" stroke="none" stroke-width="1" /><g data-part="silence" transform="" opacity="0"><rect x="182" y="129" width="62" height="126" rx="0" fill="#152e35" stroke="none" stroke-width="1" /><rect x="359" y="129" width="62" height="126" rx="0" fill="#152e35" stroke="none" stroke-width="1" /></g><g data-part="left" transform="" opacity="1"><path d="M229 119h-21v146h21" fill="none" stroke="#d55f42" stroke-width="7" /></g><g data-part="right" transform="" opacity="1"><path d="M371 119h21v146h-21" fill="none" stroke="#d55f42" stroke-width="7" /></g><g  transform="rotate(-12 140 201)" opacity="1"><rect x="102" y="145" width="76" height="114" rx="30" fill="url(#art-listen-copper)" stroke="#101e24" stroke-width="6" /><rect x="122" y="136" width="36" height="130" rx="16" fill="#152e35" stroke="#61aaa1" stroke-width="5" /><path d="M135 157v90" fill="none" stroke="#a5d9be" stroke-width="4" /></g><g  transform="rotate(12 460 201)" opacity="1"><rect x="422" y="145" width="76" height="114" rx="30" fill="url(#art-listen-copper)" stroke="#101e24" stroke-width="6" /><rect x="442" y="136" width="36" height="130" rx="16" fill="#152e35" stroke="#61aaa1" stroke-width="5" /><path d="M455 157v90" fill="none" stroke="#a5d9be" stroke-width="4" /></g><path fill="url(#art-listen-print)" d="M0 0H600V330H0Z"/></g></svg></div>
+        <button type="button" hidden class="sample" aria-describedby="art-listen-hint" data-first="Isolate a phrase" data-second="Full waveform"><span>Isolate a phrase</span><span aria-hidden="true">Full waveform</span></button>
+        <span class="sr-only" hidden id="art-listen-hint">The headphones frame a short passage in the original waveform.</span>
+    </div>
+                <div class="synopsis">
+                    <h3><a href="/blog/ask-for-a-reading-not-an-ending/">Ask for a reading, not an ending</a></h3>
+                    <p>An assistant has taste, and it can nudge your song. Two requests look alike and are not. Ask for a reading, keep the facts apart, and keep your own ending.</p>
+                </div>
+            </li><li>
+                <div class="vignette" data-scene="pairs">
+        <div class="cover-art"><svg class="woodcut" width="600" height="330" viewBox="0 0 600 330" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <linearGradient id="art-pairs-sky" x2="0" y2="1"><stop stop-color="#25545b"/><stop offset=".56" stop-color="#6eaf9e"/><stop offset="1" stop-color="#f9c284"/></linearGradient>
+      <linearGradient id="art-pairs-beam" x2=".24" y2="1"><stop stop-color="#ffd28a"/><stop offset="1" stop-color="#cf6945" stop-opacity=".13"/></linearGradient>
+      <linearGradient id="art-pairs-wall"><stop stop-color="#183033" stop-opacity="0"/><stop offset=".7" stop-color="#356664"/><stop offset="1" stop-color="#61948a"/></linearGradient>
+      <pattern id="art-pairs-print" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(27)"><circle cx="1" cy="1" r="1" fill="#051b21" opacity=".28"/></pattern>
+
+<linearGradient id="art-pairs-paper" x2=".35" y2="1"><stop stop-color="#ffedbb"/><stop offset="1" stop-color="#eaaa62"/></linearGradient>
+<linearGradient id="art-pairs-copper" x2=".88" y2=".4"><stop stop-color="#ffb355"/><stop offset=".52" stop-color="#ec6943"/><stop offset="1" stop-color="#ac4240"/></linearGradient>
+<linearGradient id="art-pairs-blue" x2=".23" y2="1"><stop stop-color="#7bc0ac"/><stop offset=".66" stop-color="#367e7b"/><stop offset="1" stop-color="#173f49"/></linearGradient>
+<radialGradient id="art-pairs-ground"><stop stop-color="#08151b"/><stop offset="1" stop-color="#08151b" stop-opacity="0"/></radialGradient>
+</defs><g><ellipse cx="300" cy="293" rx="237" ry="26" fill="url(#art-pairs-ground)" stroke="none" stroke-width="1" /><g  transform="rotate(-4 300 166)" opacity="1"><g data-part="tile0" transform="" opacity="1"><rect x="112" y="66" width="175" height="99" rx="13" fill="#863933" stroke="none" stroke-width="1" /><rect x="112" y="57" width="175" height="99" rx="13" fill="#f4b55d" stroke="#101e24" stroke-width="3" /><text x="200" y="119" fill="#101e24" text-anchor="middle" font-family="Georgia,serif" font-size="43" font-weight="bold" >door</text><path d="M125 67h146" fill="none" stroke="#ffe4a8" stroke-width="2" /><ellipse cx="128" cy="138" rx="5" ry="5" fill="#101e24" stroke="none" stroke-width="1" /></g><g data-part="tile1" transform="" opacity="1"><rect x="311" y="66" width="175" height="99" rx="13" fill="#286065" stroke="none" stroke-width="1" /><rect x="311" y="57" width="175" height="99" rx="13" fill="#61aaa1" stroke="#101e24" stroke-width="3" /><text x="399" y="119" fill="#101e24" text-anchor="middle" font-family="Georgia,serif" font-size="43" font-weight="bold" >go</text><path d="M324 67h146" fill="none" stroke="#ffe4a8" stroke-width="2" /><ellipse cx="327" cy="138" rx="5" ry="5" fill="#101e24" stroke="none" stroke-width="1" /><ellipse cx="343" cy="138" rx="5" ry="5" fill="#101e24" stroke="none" stroke-width="1" /></g><g data-part="tile2" transform="translate(199 0)" opacity="1"><rect x="112" y="185" width="175" height="99" rx="13" fill="#863933" stroke="none" stroke-width="1" /><rect x="112" y="176" width="175" height="99" rx="13" fill="#f4b55d" stroke="#101e24" stroke-width="3" /><text x="200" y="238" fill="#101e24" text-anchor="middle" font-family="Georgia,serif" font-size="43" font-weight="bold" >before</text><path d="M125 186h146" fill="none" stroke="#ffe4a8" stroke-width="2" /><ellipse cx="128" cy="257" rx="5" ry="5" fill="#101e24" stroke="none" stroke-width="1" /></g><g data-part="tile3" transform="translate(-199 0)" opacity="1"><rect x="311" y="185" width="175" height="99" rx="13" fill="#286065" stroke="none" stroke-width="1" /><rect x="311" y="176" width="175" height="99" rx="13" fill="#61aaa1" stroke="#101e24" stroke-width="3" /><text x="399" y="238" fill="#101e24" text-anchor="middle" font-family="Georgia,serif" font-size="43" font-weight="bold" >know</text><path d="M324 186h146" fill="none" stroke="#ffe4a8" stroke-width="2" /><ellipse cx="327" cy="257" rx="5" ry="5" fill="#101e24" stroke="none" stroke-width="1" /><ellipse cx="343" cy="257" rx="5" ry="5" fill="#101e24" stroke="none" stroke-width="1" /></g></g><path fill="url(#art-pairs-print)" d="M0 0H600V330H0Z"/></g></svg></div>
+        <button type="button" hidden class="sample" aria-describedby="art-pairs-hint" data-first="Find the pairs" data-second="Mix the endings"><span>Find the pairs</span><span aria-hidden="true">Mix the endings</span></button>
+        <span class="sr-only" hidden id="art-pairs-hint">Door pairs with before. Go pairs with know. Two pairs remain.</span>
+    </div>
+                <div class="synopsis">
+                    <h3><a href="/blog/the-no-that-makes-the-yes-believable/">The no that makes the yes believable</a></h3>
+                    <p>A tool that agrees with everything tells you nothing. Here is a demo that says no, a connector that admits what it did not do, and a way to test any tool.</p>
+                </div>
+            </li><li>
+                <div class="vignette" data-scene="table">
+        <div class="cover-art"><svg class="woodcut" width="600" height="330" viewBox="0 0 600 330" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <linearGradient id="art-table-sky" x2="0" y2="1"><stop stop-color="#25545b"/><stop offset=".56" stop-color="#6eaf9e"/><stop offset="1" stop-color="#f9c284"/></linearGradient>
+      <linearGradient id="art-table-beam" x2=".24" y2="1"><stop stop-color="#ffd28a"/><stop offset="1" stop-color="#cf6945" stop-opacity=".13"/></linearGradient>
+      <linearGradient id="art-table-wall"><stop stop-color="#183033" stop-opacity="0"/><stop offset=".7" stop-color="#356664"/><stop offset="1" stop-color="#61948a"/></linearGradient>
+      <pattern id="art-table-print" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(27)"><circle cx="1" cy="1" r="1" fill="#051b21" opacity=".28"/></pattern>
+
+<linearGradient id="art-table-paper" x2=".35" y2="1"><stop stop-color="#ffedbb"/><stop offset="1" stop-color="#eaaa62"/></linearGradient>
+<linearGradient id="art-table-copper" x2=".88" y2=".4"><stop stop-color="#ffb355"/><stop offset=".52" stop-color="#ec6943"/><stop offset="1" stop-color="#ac4240"/></linearGradient>
+<linearGradient id="art-table-blue" x2=".23" y2="1"><stop stop-color="#7bc0ac"/><stop offset=".66" stop-color="#367e7b"/><stop offset="1" stop-color="#173f49"/></linearGradient>
+<radialGradient id="art-table-ground"><stop stop-color="#08151b"/><stop offset="1" stop-color="#08151b" stop-opacity="0"/></radialGradient>
+</defs><g><ellipse cx="300" cy="173" rx="242" ry="143" fill="#863933" stroke="none" stroke-width="1" /><ellipse cx="300" cy="159" rx="242" ry="142" fill="url(#art-table-blue)" stroke="#61aaa1" stroke-width="4" /><path d="M128 64H472M74 112H526M61 160H539M76 210H524M130 256H470" fill="none" stroke="#286065" stroke-width="2" /><g  transform="rotate(167 387 99)" opacity="1"><rect x="331" y="41" width="113" height="117" rx="0" fill="url(#art-table-paper)" stroke="none" stroke-width="1" /><path d="M345 67h86M345 82h56M345 97h67M345 112h76M345 127h43" fill="none" stroke="#286065" stroke-width="4" /></g><g  transform="rotate(-9 199 217)" opacity="1"><rect x="143" y="159" width="113" height="117" rx="0" fill="url(#art-table-paper)" stroke="none" stroke-width="1" /><path d="M157 185h86M157 200h56M157 215h67M157 230h76M157 245h43" fill="none" stroke="#286065" stroke-width="4" /></g><path d="M155 65q-36 12 0 24" fill="none" stroke="#ffe4a8" stroke-width="8" /><ellipse cx="189" cy="84" rx="34" ry="34" fill="#152e35" stroke="none" stroke-width="1" /><ellipse cx="183" cy="77" rx="32" ry="32" fill="#ffe4a8" stroke="none" stroke-width="1" /><ellipse cx="183" cy="77" rx="24" ry="24" fill="#863933" stroke="none" stroke-width="1" /><ellipse cx="183" cy="77" rx="20" ry="20" fill="#101e24" stroke="none" stroke-width="1" /><path d="M435 218q36 12 0 24" fill="none" stroke="#ffe4a8" stroke-width="8" /><ellipse cx="413" cy="237" rx="34" ry="34" fill="#152e35" stroke="none" stroke-width="1" /><ellipse cx="407" cy="230" rx="32" ry="32" fill="#ffe4a8" stroke="none" stroke-width="1" /><ellipse cx="407" cy="230" rx="24" ry="24" fill="#863933" stroke="none" stroke-width="1" /><ellipse cx="407" cy="230" rx="20" ry="20" fill="#101e24" stroke="none" stroke-width="1" /><path d="M108 162L155 110 162 116 114 169 98 176Z" fill="#f4b55d" stroke="none" stroke-width="1" /><path d="M98 176L105 161 112 170Z" fill="#101e24" stroke="none" stroke-width="1" /><g data-part="suggestion" transform="rotate(-12 268 87)" opacity="1"><rect x="228" y="56" width="80" height="62" rx="3" fill="#f4b55d" stroke="#863933" stroke-width="2" /><path d="M288 118L308 101V118Z" fill="#863933" stroke="none" stroke-width="1" /><path d="M244 78q9-12 19 0t21 0m-40 14q9-12 19 0t24 0" fill="none" stroke="#101e24" stroke-width="3" /></g><path fill="url(#art-table-print)" d="M0 0H600V330H0Z"/></g></svg></div>
+        <button type="button" hidden class="sample" aria-describedby="art-table-hint" data-first="Pass the note" data-second="Slide it back"><span>Pass the note</span><span aria-hidden="true">Slide it back</span></button>
+        <span class="sr-only" hidden id="art-table-hint">The suggestion crosses the table and stops short of the other page.</span>
+    </div>
+                <div class="synopsis">
+                    <h3><a href="/blog/your-co-writer-across-the-table/">Your co-writer across the table</a></h3>
+                    <p>A good co-writer slides a note across the table and never writes on your page. How the Muse Atlas connector keeps that gap, and where it stops.</p>
+                </div>
+            </li><li>
+                <div class="vignette" data-scene="stand">
+        <div class="cover-art"><svg class="woodcut" width="600" height="330" viewBox="0 0 600 330" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <linearGradient id="art-stand-sky" x2="0" y2="1"><stop stop-color="#25545b"/><stop offset=".56" stop-color="#6eaf9e"/><stop offset="1" stop-color="#f9c284"/></linearGradient>
+      <linearGradient id="art-stand-beam" x2=".24" y2="1"><stop stop-color="#ffd28a"/><stop offset="1" stop-color="#cf6945" stop-opacity=".13"/></linearGradient>
+      <linearGradient id="art-stand-wall"><stop stop-color="#183033" stop-opacity="0"/><stop offset=".7" stop-color="#356664"/><stop offset="1" stop-color="#61948a"/></linearGradient>
+      <pattern id="art-stand-print" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(27)"><circle cx="1" cy="1" r="1" fill="#051b21" opacity=".28"/></pattern>
+
+<linearGradient id="art-stand-paper" x2=".35" y2="1"><stop stop-color="#ffedbb"/><stop offset="1" stop-color="#eaaa62"/></linearGradient>
+<linearGradient id="art-stand-copper" x2=".88" y2=".4"><stop stop-color="#ffb355"/><stop offset=".52" stop-color="#ec6943"/><stop offset="1" stop-color="#ac4240"/></linearGradient>
+<linearGradient id="art-stand-blue" x2=".23" y2="1"><stop stop-color="#7bc0ac"/><stop offset=".66" stop-color="#367e7b"/><stop offset="1" stop-color="#173f49"/></linearGradient>
+<radialGradient id="art-stand-ground"><stop stop-color="#08151b"/><stop offset="1" stop-color="#08151b" stop-opacity="0"/></radialGradient>
+</defs><g><ellipse cx="300" cy="293" rx="237" ry="26" fill="url(#art-stand-ground)" stroke="none" stroke-width="1" /><path d="M389 110V258L303 305M389 258L477 305M389 258V313" fill="none" stroke="#61aaa1" stroke-width="9" /><path d="M282 54H489L521 193H251Z" fill="#286065" stroke="#ffe4a8" stroke-width="4" /><path d="M289 65H481L507 186H264Z" fill="#152e35" stroke="none" stroke-width="1" /><path d="M59 275V108H119L143 127H262V275Z" fill="#863933" stroke="none" stroke-width="1" /><g  transform="rotate(-16 149 161)" opacity="1"><rect x="92" y="93" width="134" height="156" rx="0" fill="#61aaa1" stroke="none" stroke-width="1" /><path d="M110 123h74M110 137h96M110 151h80M110 165h43" fill="none" stroke="#101e24" stroke-width="4" /></g><g data-part="chorus" transform="rotate(8 178 167)" opacity="1"><rect x="94" y="93" width="167" height="150" rx="3" fill="url(#art-stand-paper)" stroke="none" stroke-width="1" /><text x="177" y="136" fill="#101e24" text-anchor="middle" font-family="Georgia,serif" font-size="29" font-weight="bold" >Chorus</text><path d="M114 159h117M114 176h88M114 193h128M114 210h91" fill="none" stroke="#286065" stroke-width="5" /></g><path d="M60 278L76 178H278L258 278Z" fill="url(#art-stand-copper)" stroke="none" stroke-width="1" /><path d="M77 181H275" fill="none" stroke="#f4b55d" stroke-width="5" /><rect x="246" y="190" width="280" height="13" rx="3" fill="#61aaa1" stroke="none" stroke-width="1" /><path d="M250 191H523" fill="none" stroke="#ffe4a8" stroke-width="3" /><g  transform="translate(482 45) rotate(13) scale(0.71)" opacity="1"><ellipse cx="0" cy="0" rx="12" ry="8" fill="#f4b55d" stroke="none" stroke-width="1" /><path d="M10 0V-48l19 10" fill="none" stroke="#f4b55d" stroke-width="5" /></g><path fill="url(#art-stand-print)" d="M0 0H600V330H0Z"/></g></svg></div>
+        <button type="button" hidden class="sample" aria-describedby="art-stand-hint" data-first="Set out the chorus" data-second="Take it down"><span>Set out the chorus</span><span aria-hidden="true">Take it down</span></button>
+        <span class="sr-only" hidden id="art-stand-hint">Only the chorus goes onto the music stand. The notes stay in the folder.</span>
+    </div>
+                <div class="synopsis">
+                    <h3><a href="/blog/take-a-chorus-to-suno-without-the-story/">Take a chorus to Suno without the story behind it</a></h3>
+                    <p>A singer needs to know where to breathe, not the name in your margin. A routine for handing over the chorus alone, and what a song file really holds.</p>
+                </div>
+            </li><li>
+                <div class="vignette" data-scene="room">
+        <div class="cover-art"><svg class="woodcut" width="600" height="330" viewBox="0 0 600 330" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <linearGradient id="art-room-sky" x2="0" y2="1"><stop stop-color="#25545b"/><stop offset=".56" stop-color="#6eaf9e"/><stop offset="1" stop-color="#f9c284"/></linearGradient>
+      <linearGradient id="art-room-beam" x2=".24" y2="1"><stop stop-color="#ffd28a"/><stop offset="1" stop-color="#cf6945" stop-opacity=".13"/></linearGradient>
+      <linearGradient id="art-room-wall"><stop stop-color="#183033" stop-opacity="0"/><stop offset=".7" stop-color="#356664"/><stop offset="1" stop-color="#61948a"/></linearGradient>
+      <pattern id="art-room-print" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(27)"><circle cx="1" cy="1" r="1" fill="#051b21" opacity=".28"/></pattern>
+      <g id="art-room-sunset">
+        <path fill="url(#art-room-sky)" d="M0 0H600V221H0Z"/>
+        <circle cx="329" data-part="sun" cy="131" r="51" fill="#ffe3a0"/>
+        <path fill="#d97c52" d="M0 170L90 136 200 170 286 149 350 172 420 134 530 152 600 134V218H0Z"/>
+        <path fill="#214346" d="M0 181L170 132 235 147 297 171 356 165 436 142 600 174V218H0Z"/>
+        <path fill="#ffb16a" d="M0 179H600V221H0Z"/>
+        <path stroke="#714335" stroke-width="1.6" d="M200 184h95m82 0h91m-226 6h115m-42 6h98m-183 5h70m32 5h102m-166 4h76"/>
+      </g>
+    </defs><g>
+        <clipPath id="art-room-view"><path d="M252 44H400V218H252Z"/></clipPath>
+        <path fill="url(#art-room-wall)" d="M0 0H247V219L0 306Z"/>
+        <path fill="#214345" d="M404 44L527 0V280L404 219Z"/>
+        <path fill="#162b2f" d="M527 0H600V310L527 280Z"/>
+        <path fill="#153235" d="M98 0H526L404 44H249Z"/>
+        <path fill="none" stroke="#77a79b" opacity=".45" d="M105 0L247 44V219L0 306M525 0L405 44V219L600 316M526 0V279M249 39H404"/>
+        <use href="#art-room-sunset" clip-path="url(#art-room-view)"/>
+        <path fill="#10272c" data-part="door" d="M252 44L300 64V208L252 218Z"/>
+        <path fill="#ffa360" data-part="edge" d="M299 64H301V208H299Z"/>
+        <circle fill="#ffda8e" data-part="knob" cx="289" cy="142" r="3"/>
+        <path fill="url(#art-room-beam)" d="M252 218H400L506 330H50Z"/>
+        <path fill="#161f21" data-part="shadow" d="M252 218L300 208 259 240 152 274Z"/>
+        <path fill="none" stroke="#ffcc8c" stroke-width="1.5" d="M252 218H400L478 300M401 218V43"/>
+        <path stroke="#8f5439" opacity=".63" d="M219 239H420M174 262H440M98 302H477M332 219L306 330M375 220L436 330"/><path fill="url(#art-room-print)" d="M0 0H600V330H0Z"/></g></svg></div>
+        <button type="button" hidden class="sample" aria-describedby="art-room-hint" data-first="Open the door" data-second="Reset the door"><span>Open the door</span><span aria-hidden="true">Reset the door</span></button>
+        <span class="sr-only" hidden id="art-room-hint">The doorway opens and the shadow withdraws.</span>
+    </div>
+                <div class="synopsis">
+                    <h3><a href="/blog/rooms-not-furniture/">Rooms, not furniture</a></h3>
+                    <p>Every writer has met the template that fits any song and so fits none. Three real searches show shapes that describe a room and leave the furniture to you.</p>
+                </div>
+            </li><li>
+                <div class="vignette" data-scene="page">
+        <div class="cover-art"><svg class="woodcut" width="600" height="330" viewBox="0 0 600 330" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <linearGradient id="art-page-sky" x2="0" y2="1"><stop stop-color="#25545b"/><stop offset=".56" stop-color="#6eaf9e"/><stop offset="1" stop-color="#f9c284"/></linearGradient>
+      <linearGradient id="art-page-beam" x2=".24" y2="1"><stop stop-color="#ffd28a"/><stop offset="1" stop-color="#cf6945" stop-opacity=".13"/></linearGradient>
+      <linearGradient id="art-page-wall"><stop stop-color="#183033" stop-opacity="0"/><stop offset=".7" stop-color="#356664"/><stop offset="1" stop-color="#61948a"/></linearGradient>
+      <pattern id="art-page-print" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(27)"><circle cx="1" cy="1" r="1" fill="#051b21" opacity=".28"/></pattern>
+      <g id="art-page-sunset">
+        <path fill="url(#art-page-sky)" d="M0 0H600V221H0Z"/>
+        <circle cx="329" data-part="sun" cy="131" r="51" fill="#ffe3a0"/>
+        <path fill="#d97c52" d="M0 170L90 136 200 170 286 149 350 172 420 134 530 152 600 134V218H0Z"/>
+        <path fill="#214346" d="M0 181L170 132 235 147 297 171 356 165 436 142 600 174V218H0Z"/>
+        <path fill="#ffb16a" d="M0 179H600V221H0Z"/>
+        <path stroke="#714335" stroke-width="1.6" d="M200 184h95m82 0h91m-226 6h115m-42 6h98m-183 5h70m32 5h102m-166 4h76"/>
+      </g>
+    </defs><g>
+        <circle cx="395" cy="135" r="123" fill="#d8724b"/>
+        <path transform="rotate(12 300 166)" fill="#417c78" d="M175 40H428V300H175Z"/>
+        <g transform="rotate(-7 300 166)">
+          <path fill="#f6d199" d="M175 27H428V284H175Z"/>
+          <path fill="#df9255" d="M175 27L214 27 175 66Z"/>
+          <g fill="none" stroke="#30474a" stroke-width="4"><path d="M204 98h177"/><path d="M204 113h133"/><path d="M204 128h194"/><path d="M204 143h145"/><path d="M204 177h165"/><path d="M204 192h147"/></g>
+          <path stroke="#af4429" stroke-width="4" fill="none" d="M197 139l161 8M245 195Q315 200 362 195"/>
+          <text x="286" y="246" text-anchor="middle" fill="#152e35" font-family="Georgia,serif" font-size="27" font-style="italic" font-weight="bold">the ending</text>
+        </g>
+        <path data-part="underline" fill="none" stroke="#a7432a" stroke-linecap="round" stroke-width="3"/>
+        <g data-part="pencil"><g transform="rotate(35 418 165)"><path fill="#10262c" d="M406 42H431V270H406Z"/><path fill="#e89952" d="M406 42H416V270H406Z"/><path fill="#efae65" stroke="#754028" stroke-width="1.5" d="M406 270H431L419 303Z"/><path fill="#b76538" d="M417 270H431L419 303Z"/><path fill="#122226" d="M414 291H424L419 303Z"/></g></g><path fill="url(#art-page-print)" d="M0 0H600V330H0Z"/></g></svg></div>
+        <button type="button" hidden class="sample" aria-describedby="art-page-hint" data-first="Mark the ending" data-second="Undo the mark"><span>Mark the ending</span><span aria-hidden="true">Undo the mark</span></button>
+        <span class="sr-only" hidden id="art-page-hint">The pencil marks the part the writer wants to keep.</span>
+    </div>
+                <div class="synopsis">
+                    <h3><a href="/blog/one-sentence-in-the-margin/">One sentence in the margin</a></h3>
+                    <p>Hand over everything and you feel hollow. Hand over nothing and you miss real help. One sentence in the margin settles who does which job.</p>
+                </div>
+            </li><li>
+                <div class="vignette" data-scene="tower">
+        <div class="cover-art"><svg class="woodcut" width="600" height="330" viewBox="0 0 600 330" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <linearGradient id="art-tower-sky" x2="0" y2="1"><stop stop-color="#25545b"/><stop offset=".56" stop-color="#6eaf9e"/><stop offset="1" stop-color="#f9c284"/></linearGradient>
+      <linearGradient id="art-tower-beam" x2=".24" y2="1"><stop stop-color="#ffd28a"/><stop offset="1" stop-color="#cf6945" stop-opacity=".13"/></linearGradient>
+      <linearGradient id="art-tower-wall"><stop stop-color="#183033" stop-opacity="0"/><stop offset=".7" stop-color="#356664"/><stop offset="1" stop-color="#61948a"/></linearGradient>
+      <pattern id="art-tower-print" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(27)"><circle cx="1" cy="1" r="1" fill="#051b21" opacity=".28"/></pattern>
+
+<linearGradient id="art-tower-paper" x2=".35" y2="1"><stop stop-color="#ffedbb"/><stop offset="1" stop-color="#eaaa62"/></linearGradient>
+<linearGradient id="art-tower-copper" x2=".88" y2=".4"><stop stop-color="#ffb355"/><stop offset=".52" stop-color="#ec6943"/><stop offset="1" stop-color="#ac4240"/></linearGradient>
+<linearGradient id="art-tower-blue" x2=".23" y2="1"><stop stop-color="#7bc0ac"/><stop offset=".66" stop-color="#367e7b"/><stop offset="1" stop-color="#173f49"/></linearGradient>
+<radialGradient id="art-tower-ground"><stop stop-color="#08151b"/><stop offset="1" stop-color="#08151b" stop-opacity="0"/></radialGradient>
+</defs><g><defs><g id="art-tower-unit"><rect x="0" y="0" width="45" height="49" rx="0" fill="#152e35" stroke="none" stroke-width="1" /><rect x="4" y="4" width="37" height="41" rx="0" fill="url(#art-tower-blue)" stroke="none" stroke-width="1" /><path d="M23 3V46M3 24H42" fill="none" stroke="#101e24" stroke-width="3" /><g data-part="lit" transform="" opacity="0"><rect x="4" y="4" width="37" height="41" rx="0" fill="#f4b55d" stroke="none" stroke-width="1" /><path d="M23 3V46M3 24H42" fill="none" stroke="#863933" stroke-width="3" /></g><g data-part="sill" transform="" opacity="1"><path d="M-4 47H48L53 53H-9Z" fill="#ffe4a8" stroke="none" stroke-width="1" /><rect x="-9" y="53" width="62" height="4" rx="0" fill="#863933" stroke="none" stroke-width="1" /></g></g></defs><ellipse cx="161" cy="104" rx="79" ry="79" fill="url(#art-tower-copper)" stroke="none" stroke-width="1" /><path d="M72 297V215H160V297M414 297V139H531V297Z" fill="#286065" stroke="none" stroke-width="1" /><path d="M116 300V79L187 22V300Z" fill="#152e35" stroke="none" stroke-width="1" /><path d="M138 75V297M161 52V297" fill="none" stroke="#286065" stroke-width="7" /><rect x="187" y="22" width="275" height="278" rx="0" fill="#61aaa1" stroke="none" stroke-width="1" /><rect x="180" y="18" width="290" height="13" rx="0" fill="#ffe4a8" stroke="none" stroke-width="1" /><use href="#art-tower-unit" x="205" y="44"/><use href="#art-tower-unit" x="205" y="110"/><use href="#art-tower-unit" x="205" y="176"/><use href="#art-tower-unit" x="205" y="242"/><use href="#art-tower-unit" x="270" y="44"/><use href="#art-tower-unit" x="270" y="110"/><use href="#art-tower-unit" x="270" y="176"/><use href="#art-tower-unit" x="270" y="242"/><use href="#art-tower-unit" x="335" y="44"/><use href="#art-tower-unit" x="335" y="110"/><use href="#art-tower-unit" x="335" y="176"/><use href="#art-tower-unit" x="335" y="242"/><use href="#art-tower-unit" x="400" y="44"/><use href="#art-tower-unit" x="400" y="110"/><use href="#art-tower-unit" x="400" y="176"/><use href="#art-tower-unit" x="400" y="242"/><path d="M187 23H462V84L187 278Z" fill="#101e24" stroke="none" stroke-width="1" opacity=".18"/><path d="M74 300H528" fill="none" stroke="#f4b55d" stroke-width="3" /><path fill="url(#art-tower-print)" d="M0 0H600V330H0Z"/></g></svg></div>
+        <button type="button" hidden class="sample" aria-describedby="art-tower-hint" data-first="Change one sill" data-second="Reset the sills"><span>Change one sill</span><span aria-hidden="true">Reset the sills</span></button>
+        <span class="sr-only" hidden id="art-tower-hint">One change repeats across all the windows of the tower.</span>
+    </div>
+                <div class="synopsis">
+                    <h3><a href="/blog/draw-the-window-once/">Draw the window once.</a></h3>
+                    <p>One chain of fixed rules, drawn once and sent to each part of your song, with every word staying put. A real run on two rhyme plans and a switch.</p>
+                </div>
+            </li><li>
+                <div class="vignette" data-scene="branch">
+        <div class="cover-art"><svg class="woodcut" width="600" height="330" viewBox="0 0 600 330" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <linearGradient id="art-branch-sky" x2="0" y2="1"><stop stop-color="#25545b"/><stop offset=".56" stop-color="#6eaf9e"/><stop offset="1" stop-color="#f9c284"/></linearGradient>
+      <linearGradient id="art-branch-beam" x2=".24" y2="1"><stop stop-color="#ffd28a"/><stop offset="1" stop-color="#cf6945" stop-opacity=".13"/></linearGradient>
+      <linearGradient id="art-branch-wall"><stop stop-color="#183033" stop-opacity="0"/><stop offset=".7" stop-color="#356664"/><stop offset="1" stop-color="#61948a"/></linearGradient>
+      <pattern id="art-branch-print" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(27)"><circle cx="1" cy="1" r="1" fill="#051b21" opacity=".28"/></pattern>
+
+<linearGradient id="art-branch-paper" x2=".35" y2="1"><stop stop-color="#ffedbb"/><stop offset="1" stop-color="#eaaa62"/></linearGradient>
+<linearGradient id="art-branch-copper" x2=".88" y2=".4"><stop stop-color="#ffb355"/><stop offset=".52" stop-color="#ec6943"/><stop offset="1" stop-color="#ac4240"/></linearGradient>
+<linearGradient id="art-branch-blue" x2=".23" y2="1"><stop stop-color="#7bc0ac"/><stop offset=".66" stop-color="#367e7b"/><stop offset="1" stop-color="#173f49"/></linearGradient>
+<radialGradient id="art-branch-ground"><stop stop-color="#08151b"/><stop offset="1" stop-color="#08151b" stop-opacity="0"/></radialGradient>
+</defs><g><path d="M300 305V228C300 164 153 197 153 99 M300 228C300 164 447 197 447 99" fill="none" stroke="#61aaa1" stroke-width="33" /><path d="M300 305V228C300 164 153 197 153 99 M300 228C300 164 447 197 447 99" fill="none" stroke="#152e35" stroke-width="23" /><path d="M300 305V228C300 164 153 197 153 99 M300 228C300 164 447 197 447 99" fill="none" stroke="#286065" stroke-width="18" stroke-dasharray="5 12"/><rect x="69" y="34" width="168" height="64" rx="3" fill="#286065" stroke="#a5d9be" stroke-width="3" /><text x="153" y="78" fill="#ffe4a8" text-anchor="middle" font-family="Georgia,serif" font-size="39" font-weight="bold" >ABAB</text><rect x="363" y="34" width="168" height="64" rx="3" fill="#286065" stroke="#a5d9be" stroke-width="3" /><text x="447" y="78" fill="#ffe4a8" text-anchor="middle" font-family="Georgia,serif" font-size="39" font-weight="bold" >AABB</text><g data-part="route" transform="" opacity="1"><path d="M69 104H237" fill="none" stroke="#f4b55d" stroke-width="7" /></g><g  transform="rotate(9 393 267)" opacity="1"><rect x="352" y="227" width="82" height="80" rx="3" fill="url(#art-branch-paper)" stroke="none" stroke-width="1" /><path d="M363 244h59M363 259h47M363 274h54M363 289h38" fill="none" stroke="#286065" stroke-width="4" /></g><ellipse cx="300" cy="213" rx="42" ry="42" fill="#101e24" stroke="#f4b55d" stroke-width="5" /><ellipse cx="300" cy="213" rx="23" ry="23" fill="#61aaa1" stroke="none" stroke-width="1" /><g data-part="lever" transform="rotate(-46 300 213)" opacity="1"><path d="M300 213V108" fill="none" stroke="#ffe4a8" stroke-width="13" /><ellipse cx="300" cy="111" rx="22" ry="22" fill="url(#art-branch-copper)" stroke="#101e24" stroke-width="4" /><ellipse cx="294" cy="104" rx="6" ry="6" fill="#ffe4a8" stroke="none" stroke-width="1" /></g><path fill="url(#art-branch-print)" d="M0 0H600V330H0Z"/></g></svg></div>
+        <button type="button" hidden class="sample" aria-describedby="art-branch-hint" data-first="Try AABB" data-second="Back to ABAB"><span>Try AABB</span><span aria-hidden="true">Back to ABAB</span></button>
+        <span class="sr-only" hidden id="art-branch-hint">The switch selects another rhyme plan. The four lines stay still.</span>
+    </div>
+                <div class="synopsis">
+                    <h3><a href="/blog/your-assistant-can-try-it-only-you-can-keep-it/">Your assistant can try it. Only you can keep it.</a></h3>
+                    <p>One sentence to your assistant can try a whole chain of fixed rules on your verse. Three real tries show what a try is, and why only you keep a change.</p>
+                </div>
+            </li></ul>
+            </section>
+        </div>
     </main>
     <footer class="site-footer">
         <div class="shell footer-inner">

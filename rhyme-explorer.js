@@ -67,6 +67,9 @@
             }
             for (const group of groups) {
                 group.hidden = !visibleKinds.has(group.dataset.rhymeGroup);
+                const results = group.querySelector("details");
+                results.open = !group.hidden && Boolean(category.value || words.length);
+                group.querySelector("[data-total]").textContent = group.querySelectorAll("[data-rhyme-method]:not([hidden])").length;
             }
             empty.hidden = visible !== 0;
             clearTimeout(countTimer);
@@ -87,8 +90,9 @@
         function revealFragment(hash) {
             const target = document.getElementById(hash.slice(1));
             if (!target || !library.contains(target) || !target.closest("[data-rhyme-group]")) return null;
-            target.closest("details").open = true;
             if (target.closest("[hidden]")) resetFilters();
+            const group = target.closest("[data-rhyme-group]");
+            group.querySelector("details").open = true;
             return target;
         }
 

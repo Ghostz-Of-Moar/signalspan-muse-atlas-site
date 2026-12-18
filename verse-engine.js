@@ -371,5 +371,22 @@
     return { pairs: choosePairs(candidates), unknown };
   }
 
-  globalThis.VerseEngine = { tokenize, parseDictionary, compare };
+  // Both views use the same local pronunciation data. No input is sent.
+  let pending;
+  function dictionary() {
+    if (!pending) {
+      pending = fetch("/assets/identity/chant-pronunciations.txt", {credentials:"omit"})
+        .then(response => {
+          if (!response.ok) throw new Error("Dictionary unavailable");
+          return response.text();
+        })
+        .then(text => {
+          const data = parseDictionary(text);
+          if (!data.has("brass") || !data.has("glass")) throw new Error("Incomplete dictionary");
+          return data;
+        }).catch(error => { pending = null; throw error; });
+    }
+    return pending;
+  }
+  globalThis.VerseEngine = { tokenize, parseDictionary, compare, dictionary, stressedEnding };
 }());

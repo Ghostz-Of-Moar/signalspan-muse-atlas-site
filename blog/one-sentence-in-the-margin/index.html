@@ -2,11 +2,10 @@
 <html lang="en">
 <head>
     <meta charset="utf-8">
-    <meta name="color-scheme" content="dark light">
+    <meta name="color-scheme" content="dark">
+    <meta name="theme-color" content="#101719">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="text-scale" content="scale">
-    <meta name="theme-color" content="#1a1524" media="(prefers-color-scheme: dark)">
-    <meta name="theme-color" content="#f4f2f7" media="(prefers-color-scheme: light)">
     <link rel="expect" href="#page-title" blocking="render" media="(prefers-reduced-motion: no-preference)">
     <title>One sentence in the margin · Muse Atlas</title>
     <meta name="description" content="Hand over everything and you feel hollow. Hand over nothing and you miss real help. One sentence in the margin settles who does which job.">
@@ -23,8 +22,12 @@
     <link rel="stylesheet" href="/styles.css">
     <link rel="stylesheet" href="/identity.css">
     <link rel="stylesheet" href="/blog/writer-decides.css">
+    <link rel="stylesheet" href="/folio.css">
+    <link rel="stylesheet" href="/journal.css">
+    <script defer src="/print-motion.js"></script>
+    <script defer src="/journal.js"></script>
 </head>
-<body>
+<body class="journal">
     <a class="skip-link" href="#page-title">Skip to content</a>
     <header class="site-header">
         <div class="shell header-inner">
@@ -36,13 +39,45 @@
     <main class="site-folio">
 
 
-        <div class="shell article-shell">
-            <a class="back-link" href="/blog/"><span aria-hidden="true">←</span> Blog</a>
+        <div class="shell article-shell"><div class="reading-bar">
+            <a class="back-link" href="/blog/"><span aria-hidden="true">←</span> Blog</a><button class="type-size" aria-pressed="false" hidden><span aria-hidden="true">A+</span> Larger text</button></div>
             <article class="writer-essay connector-article" aria-labelledby="page-title">
-                <header class="article-head">
+                <header class="article-head"><div class="print-scene" data-scene="page">
+        <div class="print-art"><svg class="woodcut" width="600" height="330" viewBox="0 0 600 330" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#25545b"/><stop offset=".56" stop-color="#6eaf9e"/><stop offset="1" stop-color="#f9c284"/></linearGradient>
+      <linearGradient id="beam" x2=".24" y2="1"><stop stop-color="#ffd28a"/><stop offset="1" stop-color="#cf6945" stop-opacity=".13"/></linearGradient>
+      <linearGradient id="wall"><stop stop-color="#183033" stop-opacity="0"/><stop offset=".7" stop-color="#356664"/><stop offset="1" stop-color="#61948a"/></linearGradient>
+      <pattern id="print" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(27)"><circle cx="1" cy="1" r="1" fill="#051b21" opacity=".28"/></pattern>
+      <g id="sunset">
+        <path fill="url(#sky)" d="M0 0H600V221H0Z"/>
+        <circle cx="329" data-part="sun" cy="131" r="51" fill="#ffe3a0"/>
+        <path fill="#d97c52" d="M0 170L90 136 200 170 286 149 350 172 420 134 530 152 600 134V218H0Z"/>
+        <path fill="#214346" d="M0 181L170 132 235 147 297 171 356 165 436 142 600 174V218H0Z"/>
+        <path fill="#ffb16a" d="M0 179H600V221H0Z"/>
+        <path stroke="#714335" stroke-width="1.6" d="M200 184h95m82 0h91m-226 6h115m-42 6h98m-183 5h70m32 5h102m-166 4h76"/>
+      </g>
+    </defs><g>
+        <circle cx="395" cy="135" r="123" fill="#d8724b"/>
+        <path transform="rotate(12 300 166)" fill="#417c78" d="M175 40H428V300H175Z"/>
+        <g transform="rotate(-7 300 166)">
+          <path fill="#f6d199" d="M175 27H428V284H175Z"/>
+          <path fill="#df9255" d="M175 27L214 27 175 66Z"/>
+          <g fill="none" stroke="#30474a" stroke-width="4"><path d="M204 98h177"/><path d="M204 113h133"/><path d="M204 128h194"/><path d="M204 143h145"/><path d="M204 177h165"/><path d="M204 192h147"/></g>
+          <path stroke="#af4429" stroke-width="4" fill="none" d="M197 139l161 8M245 195Q315 200 362 195"/>
+          <text x="286" y="246" text-anchor="middle" fill="#152e35" font-family="Georgia,serif" font-size="27" font-style="italic" font-weight="bold">the ending</text>
+        </g>
+        <path data-part="underline" fill="none" stroke="#a7432a" stroke-linecap="round" stroke-width="3"/>
+        <g data-part="pencil"><g transform="rotate(35 418 165)"><path fill="#10262c" d="M406 42H431V270H406Z"/><path fill="#e89952" d="M406 42H416V270H406Z"/><path fill="#efae65" stroke="#754028" stroke-width="1.5" d="M406 270H431L419 303Z"/><path fill="#b76538" d="M417 270H431L419 303Z"/><path fill="#122226" d="M414 291H424L419 303Z"/></g></g><path fill="url(#print)" d="M0 0H600V330H0Z"/></g></svg><canvas aria-hidden="true" hidden></canvas></div>
+        <span class="sr-only" id="print-description">The pencil marks the part the writer wants to keep.</span>
+        <div class="print-tools" hidden>
+            <button type="button" class="print-act" aria-describedby="print-description" data-first="Mark the ending" data-second="Undo the mark">Mark the ending</button>
+            <button type="button" class="print-mode" aria-pressed="true" aria-label="Illustration motion">Motion on</button>
+        </div>
+    </div><div class="print-title">
 
-                    <h1 id="page-title" tabindex="-1">One sentence in the margin</h1>
-                </header>
+                    <p class="eyebrow">Notes from the table</p><h1 id="page-title" tabindex="-1">One sentence in the margin</h1>
+                </div></header>
                 <div class="prose writer-body"><p>You have a verse, a tool and an assistant. You do not have a rule for which of the three should do what. So either you hand over everything and feel hollow, or you hand over nothing and miss help you would have liked.</p>
 <p>Here is one sentence that settles most of it. Before you reach for a tool, write in the margin: &quot;The part I want to do myself is ___.&quot; The blog post &quot;Who gets to write the last line?&quot; suggests the same habit. If today it is the ending, then today the ending is yours, and everything else is open for help.</p>
 <p>The blank changes from song to song. Three sketches show how.</p>

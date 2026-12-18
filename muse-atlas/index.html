@@ -2,11 +2,10 @@
 <html lang="en">
 <head>
     <meta charset="utf-8">
-    <meta name="color-scheme" content="dark light">
+    <meta name="color-scheme" content="dark">
+    <meta name="theme-color" content="#101719">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="text-scale" content="scale">
-    <meta name="theme-color" content="#1a1524" media="(prefers-color-scheme: dark)">
-    <meta name="theme-color" content="#f4f2f7" media="(prefers-color-scheme: light)">
     <link rel="expect" href="#almanac-shape" blocking="render" media="(prefers-reduced-motion: no-preference)">
     <title>Muse Atlas · Songwriter’s Almanac</title>
     <meta name="description" content="It does not write your song. It hands you the tools.">
@@ -30,6 +29,8 @@
     <script src="/writing-examples.js" defer></script>
     <link rel="stylesheet" href="/rhyme-explorer.css">
     <script src="/rhyme-explorer.js" defer></script>
+    <link rel="stylesheet" href="/folio.css">
+    <script defer src="/score.js"></script>
 </head>
 <body class="identity-muse">
     <a class="skip-link" href="#page-title">Skip to content</a>
@@ -68,18 +69,21 @@
         <blockquote><p><em>she winds the clock her father left beside the door<br>the key still warm from hands that held it years before<br>she sets the hour he died and lets the pendulum go<br>and listens for the voice the tick will never know</em></p></blockquote>
         <p>As written: two couplets, door answering before, go answering know. Muse Atlas can show you that shape, try the lines in other orders, and tell you honestly when a shape you want can&#x27;t be built from these endings without changing your words. That refusal is part of the gift. A tool that tells you why it said no is a tool you can believe when it says yes.</p>
         <p>Underneath, it&#x27;s simple: most rewriting is copying. The verse written out again to hear it in another order. The chorus written four times to cross one word out of each. Muse Atlas does the copying and shows you exactly what changed. Programmers call that procedural. Songwriters can call it Tuesday, minus the retyping.</p>
-        <figure id="almanac-shape" class="almanac-sheet" data-shape-demo data-intro>
+        <section class="pair study" aria-labelledby="clock-title">
+      <div><h2 id="clock-title">Where should the verse end?</h2>
+      <p>Read the last line aloud. Compare “know” with “before”. What stays with you, the sound of the clock or the warmth of his hands?</p></div>
+      <figure id="almanac-shape" class="almanac-sheet score" data-shape-demo data-still>
         <figcaption>
             <span class="shape-fallback"><strong>Rhyme shape.</strong> The letters mark which line endings rhyme.</span>
-            <span class="shape-instruction" hidden><strong>Try a rhyme shape.</strong> Choose ABAB or ABBA to move the lines. Then try AAAA.</span>
+            <span class="shape-instruction" hidden><strong>Choose a rhyme pattern.</strong> Try ABBA to change the ending.</span>
         </figcaption>
-        <ol class="almanac-verse" role="list" aria-label="The verse in its current order"><li><span class="sr-only">Rhyme group A.</span><span class="mark" data-r="A" aria-hidden="true">A</span><span>she winds the clock her father left beside the <span class="end">door</span></span></li><li><span class="sr-only">Rhyme group A.</span><span class="mark" data-r="A" aria-hidden="true">A</span><span>the key still warm from hands that held it years <span class="end">before</span></span></li><li><span class="sr-only">Rhyme group B.</span><span class="mark" data-r="B" aria-hidden="true">B</span><span>she sets the hour he died and lets the pendulum <span class="end">go</span></span></li><li><span class="sr-only">Rhyme group B.</span><span class="mark" data-r="B" aria-hidden="true">B</span><span>and listens for the voice the tick will never <span class="end">know</span></span></li></ol>
+        <div class="notation"><canvas aria-hidden="true" hidden></canvas><ol class="almanac-verse" role="list" aria-label="The verse in its current order"><li><span class="sr-only">Rhyme group A.</span><span class="mark" data-r="A" aria-hidden="true">A</span><span>she winds the clock her father left beside the <span class="end">door</span></span></li><li><span class="sr-only">Rhyme group A.</span><span class="mark" data-r="A" aria-hidden="true">A</span><span>the key still warm from hands that held it years <span class="end">before</span></span></li><li><span class="sr-only">Rhyme group B.</span><span class="mark" data-r="B" aria-hidden="true">B</span><span>she sets the hour he died and lets the pendulum <span class="end">go</span></span></li><li><span class="sr-only">Rhyme group B.</span><span class="mark" data-r="B" aria-hidden="true">B</span><span>and listens for the voice the tick will never <span class="end">know</span></span></li></ol></div>
         <fieldset class="almanac-controls" hidden>
             <legend>Rhyme shape</legend><div class="almanac-control-row"><button type="button" data-shape="AABB" aria-pressed="true">AABB</button><button type="button" data-shape="ABAB" aria-pressed="false">ABAB</button><button type="button" data-shape="ABBA" aria-pressed="false">ABBA</button><button type="button" data-shape="AAAA" aria-pressed="false">AAAA</button></div>
         </fieldset>
-        <p class="almanac-verdict" role="status">As the writer wrote it: two couplets.</p>
-        <p class="almanac-provenance">The verse is a writer's own. The orders and the refusal are what the tool gives.</p>
-    </figure>
+        <p class="almanac-verdict" role="status">Two pairs. The verse ends on “know”.</p>
+        <p class="almanac-provenance"><a href="/muse-atlas/rhyme-library/">Explore the rhyme library</a></p>
+    </figure></section>
     </section>
     <aside class="shell feature directive-person" id="meet-adekoye" aria-labelledby="person-title">
         <h2 id="person-title">Meet Adekoye</h2><p>I&#x27;m Adekoye. I write songs, program drum machines, and rebuild abandoned studio machines out on fifty acres. I got tired of hearing the same handful of rhyme schemes, so I counted the others — there are about 108 — and spent four months building the desk I needed: a tool that rearranges your own words, shows you what changed, refuses honestly — tells you why not — and whose rules never write your line for you. </p>

@@ -2,11 +2,10 @@
 <html lang="en">
 <head>
     <meta charset="utf-8">
-    <meta name="color-scheme" content="dark light">
+    <meta name="color-scheme" content="dark">
+    <meta name="theme-color" content="#101719">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="text-scale" content="scale">
-    <meta name="theme-color" content="#1a1524" media="(prefers-color-scheme: dark)">
-    <meta name="theme-color" content="#f4f2f7" media="(prefers-color-scheme: light)">
     <link rel="expect" href="#page-title" blocking="render" media="(prefers-reduced-motion: no-preference)">
     <title>Who gets to see your lyrics? · Muse Atlas</title>
     <meta name="description" content="I want you to know who gets your words every time you use a tool in Muse Atlas.">
@@ -23,8 +22,12 @@
     <link rel="stylesheet" href="/styles.css">
     <link rel="stylesheet" href="/identity.css">
     <link rel="stylesheet" href="/blog/writer-decides.css">
+    <link rel="stylesheet" href="/folio.css">
+    <link rel="stylesheet" href="/journal.css">
+    <script defer src="/print-motion.js"></script>
+    <script defer src="/journal.js"></script>
 </head>
-<body>
+<body class="journal">
     <a class="skip-link" href="#page-title">Skip to content</a>
     <header class="site-header">
         <div class="shell header-inner">
@@ -35,14 +38,32 @@
     </header>
     <main class="site-folio">
 
-<div class="shell article-shell">
-            <a class="back-link" href="/blog/"><span aria-hidden="true">←</span> Blog</a>
+<div class="shell article-shell"><div class="reading-bar">
+            <a class="back-link" href="/blog/"><span aria-hidden="true">←</span> Blog</a><button class="type-size" aria-pressed="false" hidden><span aria-hidden="true">A+</span> Larger text</button></div>
             <article class="writer-essay" aria-labelledby="page-title">
-                <header class="article-head">
+                <header class="article-head"><div class="print-scene" data-scene="drawer">
+        <div class="print-art"><svg class="woodcut" width="600" height="330" viewBox="0 0 600 330" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#25545b"/><stop offset=".56" stop-color="#6eaf9e"/><stop offset="1" stop-color="#f9c284"/></linearGradient>
+      <linearGradient id="beam" x2=".24" y2="1"><stop stop-color="#ffd28a"/><stop offset="1" stop-color="#cf6945" stop-opacity=".13"/></linearGradient>
+      <linearGradient id="wall"><stop stop-color="#183033" stop-opacity="0"/><stop offset=".7" stop-color="#356664"/><stop offset="1" stop-color="#61948a"/></linearGradient>
+      <pattern id="print" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(27)"><circle cx="1" cy="1" r="1" fill="#051b21" opacity=".28"/></pattern>
+
+<linearGradient id="paper" x2=".35" y2="1"><stop stop-color="#ffedbb"/><stop offset="1" stop-color="#eaaa62"/></linearGradient>
+<linearGradient id="copper" x2=".88" y2=".4"><stop stop-color="#ffb355"/><stop offset=".52" stop-color="#ec6943"/><stop offset="1" stop-color="#ac4240"/></linearGradient>
+<linearGradient id="blue" x2=".23" y2="1"><stop stop-color="#7bc0ac"/><stop offset=".66" stop-color="#367e7b"/><stop offset="1" stop-color="#173f49"/></linearGradient>
+<radialGradient id="ground"><stop stop-color="#08151b"/><stop offset="1" stop-color="#08151b" stop-opacity="0"/></radialGradient>
+</defs><g><ellipse cx="300" cy="302" rx="237" ry="26" fill="url(#ground)" stroke="none" stroke-width="1" /><path d="M77 141H514V285H476V175H113V285H77Z" fill="#286065" stroke="none" stroke-width="1" /><rect x="72" y="134" width="450" height="66" rx="0" fill="#152e35" stroke="none" stroke-width="1" /><g data-part="drawer" transform="" opacity="1"><path d="M140 170H459L504 254H103Z" fill="#863933" stroke="#101e24" stroke-width="3" /><path d="M171 170H425L456 246H140Z" fill="#101e24" stroke="none" stroke-width="1" /><g  transform="rotate(-4 302 210)" opacity="1"><rect x="227" y="177" width="151" height="62" rx="0" fill="#f4b55d" stroke="none" stroke-width="1" /><path d="M243 219q17-55 13-11t24-5q5-14 6 5t24-5q6 16 17 6l29-8" fill="none" stroke="#863933" stroke-width="4" /></g><rect x="104" y="251" width="398" height="50" rx="4" fill="url(#copper)" stroke="none" stroke-width="1" /><rect x="257" y="268" width="88" height="13" rx="6" fill="#101e24" stroke="none" stroke-width="1" /><rect x="258" y="265" width="86" height="9" rx="4" fill="#ffe4a8" stroke="none" stroke-width="1" /></g><path d="M142 42H462L539 143H58Z" fill="url(#blue)" stroke="none" stroke-width="1" /><rect x="58" y="142" width="481" height="20" rx="3" fill="#61aaa1" stroke="none" stroke-width="1" /><path d="M61 144H536" fill="none" stroke="#a5d9be" stroke-width="3" /><path d="M188 55H345L323 130H131Z" fill="url(#paper)" stroke="none" stroke-width="1" /><path d="M190 71h126M190 84h98M190 97h120M190 110h81" fill="none" stroke="#286065" stroke-width="4" /><rect x="378" y="58" width="62" height="54" rx="11" fill="#d55f42" stroke="none" stroke-width="1" /><ellipse cx="409" cy="58" rx="31" ry="10" fill="#ffe4a8" stroke="none" stroke-width="1" /><ellipse cx="409" cy="58" rx="26" ry="7" fill="#101e24" stroke="none" stroke-width="1" /><path d="M439 65Q476 65 439 99" fill="none" stroke="#f4b55d" stroke-width="7" /><path fill="url(#print)" d="M0 0H600V330H0Z"/></g></svg><canvas aria-hidden="true" hidden></canvas></div>
+        <span class="sr-only" id="print-description">The private note slips into the desk. The lyrics stay out.</span>
+        <div class="print-tools" hidden>
+            <button type="button" class="print-act" aria-describedby="print-description" data-first="Hide the note" data-second="Open the drawer">Hide the note</button>
+            <button type="button" class="print-mode" aria-pressed="true" aria-label="Illustration motion">Motion on</button>
+        </div>
+    </div><div class="print-title">
                     <p class="eyebrow">The writer decides · 1 of 5</p>
                     <h1 id="page-title" tabindex="-1">Who gets to see your lyrics?</h1>
                     <p class="deck">I want you to know who gets your words every time you use a tool in Muse Atlas.</p>
-                </header>
+                </div></header>
                 <div class="prose writer-body"><p>I’m building Muse Atlas for the songwriter who wants to hand a singer the chorus and keep the story behind it to themselves. Maybe there’s a name scribbled beside the second line. That name got you back into the kitchen where the whole thing happened. The singer needs to know where to breathe. What would she need the name for?</p>
 <p>That’s what I mean when I talk about privacy. In Muse Atlas, the Songwriter’s Almanac from Signalspan, you can open Export, choose <strong>Writing only (no music service)</strong> and copy the lyrics into a fresh document. Read it as if you were about to sing it. Keep the chorus. Add the breath mark. Check the filename for that name in the margin. Now you have a page you can actually give somebody.</p>
 <p>I also want you to be able to try AI on a line you’re still figuring out. When the Mac preview lands, you can set up a writing model that runs on your own computer. It can use your instructions, the line you pick and nearby lines to suggest another wording. You can also write the whole song yourself. Either way, you have full use of the blank page.</p>

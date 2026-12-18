@@ -2,11 +2,10 @@
 <html lang="en">
 <head>
     <meta charset="utf-8">
-    <meta name="color-scheme" content="dark light">
+    <meta name="color-scheme" content="dark">
+    <meta name="theme-color" content="#101719">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="text-scale" content="scale">
-    <meta name="theme-color" content="#1a1524" media="(prefers-color-scheme: dark)">
-    <meta name="theme-color" content="#f4f2f7" media="(prefers-color-scheme: light)">
     <link rel="expect" href="#page-title" blocking="render" media="(prefers-reduced-motion: no-preference)">
     <title>Your assistant can try it. Only you can keep it. · Muse Atlas</title>
     <meta name="description" content="One sentence to your assistant can try a whole chain of fixed rules on your verse. Three real tries show what a try is, and why only you keep a change.">
@@ -23,8 +22,12 @@
     <link rel="stylesheet" href="/styles.css">
     <link rel="stylesheet" href="/identity.css">
     <link rel="stylesheet" href="/blog/writer-decides.css">
+    <link rel="stylesheet" href="/folio.css">
+    <link rel="stylesheet" href="/journal.css">
+    <script defer src="/print-motion.js"></script>
+    <script defer src="/journal.js"></script>
 </head>
-<body>
+<body class="journal">
     <a class="skip-link" href="#page-title">Skip to content</a>
     <header class="site-header">
         <div class="shell header-inner">
@@ -36,13 +39,31 @@
     <main class="site-folio">
 
 
-        <div class="shell article-shell">
-            <a class="back-link" href="/blog/"><span aria-hidden="true">←</span> Blog</a>
+        <div class="shell article-shell"><div class="reading-bar">
+            <a class="back-link" href="/blog/"><span aria-hidden="true">←</span> Blog</a><button class="type-size" aria-pressed="false" hidden><span aria-hidden="true">A+</span> Larger text</button></div>
             <article class="writer-essay connector-article" aria-labelledby="page-title">
-                <header class="article-head">
+                <header class="article-head"><div class="print-scene" data-scene="branch">
+        <div class="print-art"><svg class="woodcut" width="600" height="330" viewBox="0 0 600 330" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#25545b"/><stop offset=".56" stop-color="#6eaf9e"/><stop offset="1" stop-color="#f9c284"/></linearGradient>
+      <linearGradient id="beam" x2=".24" y2="1"><stop stop-color="#ffd28a"/><stop offset="1" stop-color="#cf6945" stop-opacity=".13"/></linearGradient>
+      <linearGradient id="wall"><stop stop-color="#183033" stop-opacity="0"/><stop offset=".7" stop-color="#356664"/><stop offset="1" stop-color="#61948a"/></linearGradient>
+      <pattern id="print" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(27)"><circle cx="1" cy="1" r="1" fill="#051b21" opacity=".28"/></pattern>
 
-                    <h1 id="page-title" tabindex="-1">Your assistant can try it. Only you can keep it.</h1>
-                </header>
+<linearGradient id="paper" x2=".35" y2="1"><stop stop-color="#ffedbb"/><stop offset="1" stop-color="#eaaa62"/></linearGradient>
+<linearGradient id="copper" x2=".88" y2=".4"><stop stop-color="#ffb355"/><stop offset=".52" stop-color="#ec6943"/><stop offset="1" stop-color="#ac4240"/></linearGradient>
+<linearGradient id="blue" x2=".23" y2="1"><stop stop-color="#7bc0ac"/><stop offset=".66" stop-color="#367e7b"/><stop offset="1" stop-color="#173f49"/></linearGradient>
+<radialGradient id="ground"><stop stop-color="#08151b"/><stop offset="1" stop-color="#08151b" stop-opacity="0"/></radialGradient>
+</defs><g><path d="M300 305V228C300 164 153 197 153 99 M300 228C300 164 447 197 447 99" fill="none" stroke="#61aaa1" stroke-width="33" /><path d="M300 305V228C300 164 153 197 153 99 M300 228C300 164 447 197 447 99" fill="none" stroke="#152e35" stroke-width="23" /><path d="M300 305V228C300 164 153 197 153 99 M300 228C300 164 447 197 447 99" fill="none" stroke="#286065" stroke-width="18" stroke-dasharray="5 12"/><rect x="69" y="34" width="168" height="64" rx="3" fill="#286065" stroke="#a5d9be" stroke-width="3" /><text x="153" y="78" fill="#ffe4a8" text-anchor="middle" font-family="Georgia,serif" font-size="39" font-weight="bold" >ABAB</text><rect x="363" y="34" width="168" height="64" rx="3" fill="#286065" stroke="#a5d9be" stroke-width="3" /><text x="447" y="78" fill="#ffe4a8" text-anchor="middle" font-family="Georgia,serif" font-size="39" font-weight="bold" >AABB</text><g data-part="route" transform="" opacity="1"><path d="M69 104H237" fill="none" stroke="#f4b55d" stroke-width="7" /></g><g  transform="rotate(9 393 267)" opacity="1"><rect x="352" y="227" width="82" height="80" rx="3" fill="url(#paper)" stroke="none" stroke-width="1" /><path d="M363 244h59M363 259h47M363 274h54M363 289h38" fill="none" stroke="#286065" stroke-width="4" /></g><ellipse cx="300" cy="213" rx="42" ry="42" fill="#101e24" stroke="#f4b55d" stroke-width="5" /><ellipse cx="300" cy="213" rx="23" ry="23" fill="#61aaa1" stroke="none" stroke-width="1" /><g data-part="lever" transform="rotate(-46 300 213)" opacity="1"><path d="M300 213V108" fill="none" stroke="#ffe4a8" stroke-width="13" /><ellipse cx="300" cy="111" rx="22" ry="22" fill="url(#copper)" stroke="#101e24" stroke-width="4" /><ellipse cx="294" cy="104" rx="6" ry="6" fill="#ffe4a8" stroke="none" stroke-width="1" /></g><path fill="url(#print)" d="M0 0H600V330H0Z"/></g></svg><canvas aria-hidden="true" hidden></canvas></div>
+        <span class="sr-only" id="print-description">The switch selects another rhyme plan. The four lines stay still.</span>
+        <div class="print-tools" hidden>
+            <button type="button" class="print-act" aria-describedby="print-description" data-first="Try AABB" data-second="Back to ABAB">Try AABB</button>
+            <button type="button" class="print-mode" aria-pressed="true" aria-label="Illustration motion">Motion on</button>
+        </div>
+    </div><div class="print-title">
+
+                    <p class="eyebrow">Notes from the table</p><h1 id="page-title" tabindex="-1">Your assistant can try it. Only you can keep it.</h1>
+                </div></header>
                 <div class="prose writer-body"><p>One sentence to your assistant can put a whole chain of fixed rules to work on your verse. That is a lot of reach. Reach is worth having when you can see exactly where it stops, and this page shows you where. The fear it answers is a fair one: changes that come faster than you can follow, until the song belongs to somebody else. The answer is short. A try is not a change.</p>
 <p>So the first thing to know is what a try is. A preview is a run that shows what your steps would do, and leaves the song alone. The tool says so itself, in a sentence you can quote: &quot;Read 4 source lines; authored text is unchanged.&quot; Every step in the chain reports on itself. A try is a read, and a read moves nothing.</p>
 <p>Here are three tries in a row, on the same four lines as the last article.</p>
