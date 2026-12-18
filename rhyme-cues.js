@@ -3,18 +3,17 @@
     'use strict';
     const Context=window.AudioContext||window.webkitAudioContext;
     const language=document.documentElement.lang.split('-')[0];
-    const [name,on,off,unavailable,hint]=({
-        en:['Sound effects','Sound on','Sound off','Sound unavailable','A tone for each rhyme group or lyric line.'],
-        es:['Efectos de sonido','Con sonido','Sin sonido','Sonido no disponible','Un tono por grupo de rimas o verso.'],
-        fr:['Effets sonores','Son activé','Son coupé','Son indisponible','Une note par groupe de rimes ou par vers.']
-    })[language]||['Sound effects','Sound on','Sound off','Sound unavailable','A tone for each rhyme group or lyric line.'];
+    const [on,off,unavailable,hint]=({
+        en:['Sound on','Sound off','Sound unavailable','A tone for each rhyme group or lyric line.'],
+        es:['Con sonido','Sin sonido','Sonido no disponible','Un tono por grupo de rimas o verso.'],
+        fr:['Son activé','Son coupé','Son indisponible','Une note par groupe de rimes ou par vers.']
+    })[language]||['Sound on','Sound off','Sound unavailable','A tone for each rhyme group or lyric line.'];
     const pitches=[293.66,440,349.23,523.25];
     let context,enabled=false,failed=!Context,idle;
     const tracks=new Map();
     function update(button){
         button.setAttribute('aria-pressed',String(enabled));
         button.textContent=failed?unavailable:enabled?on:off;
-        button.setAttribute('aria-label',failed?unavailable:name);
         button.title=failed?unavailable:hint;
         button.disabled=failed;
     }

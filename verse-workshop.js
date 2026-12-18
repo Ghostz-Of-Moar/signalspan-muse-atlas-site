@@ -435,7 +435,7 @@
     }
 
     compareButton.addEventListener("click", () => {
-        chooseReadings();
+        active = true;
         update();
         panes[0].select.focus();
     });
