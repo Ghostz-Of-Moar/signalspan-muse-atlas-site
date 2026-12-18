@@ -1,0 +1,22 @@
+.legal-article {
+    overflow-wrap: anywhere;
+}
+
+.legal-gap {
+    color: #241906;
+    background: #ffe29a;
+    outline: 1px dotted currentColor;
+}
+
+.legal-article .almanac-table table {
+    min-inline-size: 35rem;
+}
+
+.legal-article .almanac-table:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 2px;
+}
+
+.legal-licence {
+    white-space: pre-wrap;
+}
