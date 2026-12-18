@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="color-scheme" content="dark light">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="text-scale" content="scale">
+    <meta name="theme-color" content="#1a1524" media="(prefers-color-scheme: dark)">
+    <meta name="theme-color" content="#f4f2f7" media="(prefers-color-scheme: light)">
+    <link rel="expect" href="#page-title" blocking="render" media="(prefers-reduced-motion: no-preference)">
+    <title>The hosted beta · Muse Atlas</title>
+    <meta name="description" content="Learn the limits of the hosted beta, what each refusal means, and what to do about it.">
+    <link rel="canonical" href="https://signalspan.app/docs/connect/hosted/">
+    <meta property="og:site_name" content="Muse Atlas">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="The hosted beta · Muse Atlas">
+    <meta property="og:description" content="Learn the limits of the hosted beta, what each refusal means, and what to do about it.">
+    <meta property="og:url" content="https://signalspan.app/docs/connect/hosted/">
+    <meta property="og:image" content="https://signalspan.app/assets/recording-desk.webp">
+    <meta property="og:image:alt" content="A cassette and loose magnetic tape on a dark recording desk">
+
+    <link rel="icon" type="image/png" href="/assets/favicon.png">
+    <link rel="stylesheet" href="/styles.css">
+    <link rel="stylesheet" href="/identity.css">
+    <link rel="stylesheet" href="/handbook.css">
+</head>
+<body>
+    <a class="skip-link" href="#page-title">Skip to content</a>
+    <header class="site-header">
+        <div class="shell header-inner">
+            <a class="brand" href="/muse-atlas/"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>Muse Atlas</span></a>
+            <nav aria-label="Main navigation"><a class="nav-link" href="/muse-atlas/">Overview</a><a class="nav-link" href="/muse-atlas/exercises/">Exercises</a><a class="nav-link" href="/manual/">Manual</a><a class="nav-link" href="/blog/">Blog</a></nav>
+        </div>
+
+    </header>
+    <main class="site-folio">
+
+
+        <div class="shell article-shell manual-article">
+            <div class="manual-toolbar"><a class="back-link" href="/docs/">Docs</a></div>
+            <article aria-labelledby="page-title">
+                <header class="article-head">
+                    <h1 id="page-title" tabindex="-1">The hosted beta</h1>
+                </header>
+                <div class="article-layout">
+                    <nav class="toc" aria-label="Docs pages"><p><strong>Connect an assistant</strong></p><ul><li><a href="/docs/connect/">Connect an assistant</a></li><li><a href="/docs/connect/local/">The connector on your Mac</a></li><li><a href="/docs/connect/hosted/" aria-current="page"><strong>The hosted beta</strong></a></li><li><a href="/docs/connect/recipes/">Ready-made recipes for your assistant</a></li><li><a href="/docs/connect/faq/">Assistant questions and answers</a></li><li><a href="/docs/local-writer/">Set up the local writing program</a></li></ul><p><strong>Reference</strong></p><ul><li><a href="/docs/reference/keyboard/">Keyboard</a></li><li><a href="/docs/reference/glossary/">Glossary</a></li><li><a href="/docs/reference/charts/">Charts: which one to use, and the words they use</a></li><li><a href="/docs/reference/word-treatments/">Word treatment controls</a></li></ul></nav>
+                    <div class="prose">
+                        <div class="manual-v1-prose"><p>Learn the limits of the hosted beta, what each refusal means, and what to do about it.</p>
+<p>Last checked: 17 Dec 2026 against Muse Atlas combined 4c9ff363</p>
+<h2>What it is</h2>
+<p>The hosted beta is a Muse Atlas connector that runs on a server on the internet. It gives your assistant 20 word tools. Every tool is read only. The server stores no songs. It sees only the words that your assistant sends to it.</p>
+<p>The hosted beta cannot reach your Mac, your saved songs or the Muse Atlas app.</p>
+<p>You need a Muse Atlas grant for the Beta level, and you sign in with your account. For the steps to connect Claude or ChatGPT, read <a href="/manual/songwriters-manual/12-assistants-in-plain-words/">chapter 12 of the manual</a>. For the account, read <a href="/manual/songwriters-manual/14-accounts-paid-access-collaborynth/">chapter 14 of the manual</a>.</p>
+<h2>Limits of the Beta level</h2>
+<div class="almanac-table" role="region" aria-label="The hosted beta, table 1" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Limit</th>
+<th scope="col">Beta level</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Calls in one hour</td>
+<td>20</td>
+</tr>
+<tr>
+<td>Calls in one day</td>
+<td>50</td>
+</tr>
+<tr>
+<td>Requests that run at the same time</td>
+<td>2</td>
+</tr>
+<tr>
+<td>Size of what you send</td>
+<td>64 KiB</td>
+</tr>
+<tr>
+<td>Size of the answer</td>
+<td>512 KiB</td>
+</tr>
+</tbody></table></div>
+<ul>
+<li>A call is one use of one tool.</li>
+<li>The hour is a rolling hour. The day ends at midnight UTC.</li>
+<li>You do not type a tool name. Ask in your own words. The assistant picks the tool.</li>
+</ul>
+<h2>What each tool accepts</h2>
+<div class="almanac-table" role="region" aria-label="The hosted beta, table 2" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Tool</th>
+<th scope="col">What it accepts</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>get_my_access</td>
+<td>No input. It shows your access level and your call limits.</td>
+</tr>
+<tr>
+<td>analyze_lines</td>
+<td>Up to 200 lines. Each line holds up to 400 characters.</td>
+</tr>
+<tr>
+<td>find_rhymes</td>
+<td>English only. A page holds up to 40 results. A target word holds up to 160 characters.</td>
+</tr>
+<tr>
+<td>contour_search</td>
+<td>One word of up to 100 characters. A limit of up to 40. A distance of up to 3. Each group lists up to 60 words.</td>
+</tr>
+<tr>
+<td>field_classify</td>
+<td>One text of up to 2000 characters.</td>
+</tr>
+<tr>
+<td>catalog_facets</td>
+<td>No input.</td>
+</tr>
+<tr>
+<td>catalog_search</td>
+<td>A query of up to 120 characters. A page holds up to 40 entries. The catalog holds 699 techniques.</td>
+</tr>
+<tr>
+<td>catalog_get</td>
+<td>One entry ID of up to 100 characters.</td>
+</tr>
+<tr>
+<td>adage_search</td>
+<td>A query of up to 120 characters. A page holds up to 40 entries.</td>
+</tr>
+<tr>
+<td>adage_get</td>
+<td>One ID of up to 100 characters.</td>
+</tr>
+<tr>
+<td>progression_search</td>
+<td>A query of up to 120 characters. A page holds up to 40 entries.</td>
+</tr>
+<tr>
+<td>progression_get</td>
+<td>One ID of up to 100 characters.</td>
+</tr>
+<tr>
+<td>feeling_search</td>
+<td>A query of up to 120 characters. A page holds up to 40 entries.</td>
+</tr>
+<tr>
+<td>feeling_get</td>
+<td>One ID of up to 100 characters.</td>
+</tr>
+<tr>
+<td>flow_node_catalogue</td>
+<td>No input.</td>
+</tr>
+<tr>
+<td>flow_starter_text</td>
+<td>One song of up to 48 parts, with up to 120 lines in a part, and a part number.</td>
+</tr>
+<tr>
+<td>flow_preview_text</td>
+<td>One song as above, one flow of up to 131072 characters, and a part number.</td>
+</tr>
+<tr>
+<td>flow_step_result</td>
+<td>The answer is only the word needsDesktop. This job needs the Muse Atlas app.</td>
+</tr>
+<tr>
+<td>flow_propose_result</td>
+<td>A result code of up to 32 characters. The answer is only the word needsDesktop.</td>
+</tr>
+<tr>
+<td>build_song_file</td>
+<td>Up to 48 parts, 120 lines in a part, 600 lines in all, and 128 KiB of text.</td>
+</tr>
+</tbody></table></div>
+<p>Part numbers start at 0. Part 0 is the first part.</p>
+<h2>What a refusal means</h2>
+<p>When a limit stops a request, the answer is a refusal with a code. Read the code, wait if the code says to wait, then ask again.</p>
+<div class="almanac-table" role="region" aria-label="The hosted beta, table 3" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Code</th>
+<th scope="col">What it says</th>
+<th scope="col">What to do</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>concurrent_limit_reached</td>
+<td>Another request is still running.</td>
+<td>Wait for the running request to end. Then ask again. Ask your assistant to send one request at a time.</td>
+</tr>
+<tr>
+<td>request_in_progress</td>
+<td>This request is still running or its usage is being recorded. It may still count.</td>
+<td>Do not send it again at once. Retry only with the same request key, or check your access first.</td>
+</tr>
+<tr>
+<td>hourly_limit_reached</td>
+<td>This hour&#39;s allowance is used.</td>
+<td>Wait, then try again later.</td>
+</tr>
+<tr>
+<td>daily_limit_reached</td>
+<td>Today&#39;s allowance is used.</td>
+<td>Return after midnight UTC.</td>
+</tr>
+<tr>
+<td>hard_limit_reached</td>
+<td>Today&#39;s allowance is used.</td>
+<td>Return after midnight UTC.</td>
+</tr>
+<tr>
+<td>input_too_large</td>
+<td>This input is larger than your access allows.</td>
+<td>Send less text.</td>
+</tr>
+<tr>
+<td>output_too_large</td>
+<td>The result is too large.</td>
+<td>Send a smaller input.</td>
+</tr>
+<tr>
+<td>tool_not_in_access</td>
+<td>The tool needs a different access level.</td>
+<td>Check your access with get_my_access.</td>
+</tr>
+<tr>
+<td>unsupported_language</td>
+<td>Dictionary discovery is available for English only.</td>
+<td>Use English words.</td>
+</tr>
+<tr>
+<td>needs_app</td>
+<td>This kind of flow or step is tried in the Muse Atlas app.</td>
+<td>Do this job in the app.</td>
+</tr>
+<tr>
+<td>invalid_token</td>
+<td>Your access token could not be verified.</td>
+<td>Connect again and sign in.</td>
+</tr>
+<tr>
+<td>ip_rate_limit</td>
+<td>Too many requests arrived at once.</td>
+<td>Wait a short time, then ask again.</td>
+</tr>
+</tbody></table></div>
+<h2>If you need the app</h2>
+<p>The hosted beta has no tool that opens a page in the app or changes a song. If you ask for that job, the assistant cannot do it with the hosted beta. Use the connector on your Mac.</p>
+<h2>Terms and privacy</h2>
+<p>Using the hosted beta means you accept the <a href="/terms/">Terms of Use</a>. The <a href="/privacy/">Privacy notice</a> says what the service keeps, and the <a href="/notices/">Notices</a> page gives the word-data credits.</p>
+</div>
+                        <nav class="manual-v1-neighbours" aria-label="Adjacent docs pages"><a rel="prev" href="/docs/connect/local/">Previous: The connector on your Mac</a><a rel="next" href="/docs/connect/recipes/">Next: Ready-made recipes for your assistant</a></nav>
+                    </div>
+                </div>
+            </article>
+        </div>
+    </main>
+    <footer class="site-footer">
+        <div class="shell footer-inner">
+            <a class="brand" href="/muse-atlas/"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>Muse Atlas</span></a>
+            <nav aria-label="Footer navigation">
+                <a href="/">Signalspan</a>
+                <a href="/muse-atlas/">Overview</a>
+                <a href="/muse-atlas/exercises/">Exercises</a>
+                <a href="/manual/">Manual</a>
+                <a href="/blog/">Blog</a>
+                <a href="/docs/">Docs</a>
+                <a href="/terms/">Terms</a>
+                <a href="/privacy/">Privacy</a>
+                <a href="/notices/">Notices</a>
+            </nav>
+        </div>
+    </footer>
+</body>
+</html>
