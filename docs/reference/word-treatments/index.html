@@ -1,0 +1,317 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="color-scheme" content="dark light">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="text-scale" content="scale">
+    <meta name="theme-color" content="#1a1524" media="(prefers-color-scheme: dark)">
+    <meta name="theme-color" content="#f4f2f7" media="(prefers-color-scheme: light)">
+    <link rel="expect" href="#page-title" blocking="render" media="(prefers-reduced-motion: no-preference)">
+    <title>Word treatment controls · Muse Atlas</title>
+    <meta name="description" content="Find each word treatment control, its name on the screen and its range.">
+    <link rel="canonical" href="https://signalspan.app/docs/reference/word-treatments/">
+    <meta property="og:site_name" content="Muse Atlas">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Word treatment controls · Muse Atlas">
+    <meta property="og:description" content="Find each word treatment control, its name on the screen and its range.">
+    <meta property="og:url" content="https://signalspan.app/docs/reference/word-treatments/">
+    <meta property="og:image" content="https://signalspan.app/assets/recording-desk.webp">
+    <meta property="og:image:alt" content="A cassette and loose magnetic tape on a dark recording desk">
+
+    <link rel="icon" type="image/png" href="/assets/favicon.png">
+    <link rel="stylesheet" href="/styles.css">
+    <link rel="stylesheet" href="/identity.css">
+    <link rel="stylesheet" href="/handbook.css">
+</head>
+<body>
+    <a class="skip-link" href="#page-title">Skip to content</a>
+    <header class="site-header">
+        <div class="shell header-inner">
+            <a class="brand" href="/muse-atlas/"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>Muse Atlas</span></a>
+            <nav aria-label="Main navigation"><a class="nav-link" href="/muse-atlas/">Overview</a><a class="nav-link" href="/muse-atlas/exercises/">Exercises</a><a class="nav-link" href="/manual/">Manual</a><a class="nav-link" href="/blog/">Blog</a></nav>
+        </div>
+
+    </header>
+    <main class="site-folio">
+
+
+        <div class="shell article-shell manual-article">
+            <div class="manual-toolbar"><a class="back-link" href="/docs/">Docs</a></div>
+            <article aria-labelledby="page-title">
+                <header class="article-head">
+                    <h1 id="page-title" tabindex="-1">Word treatment controls</h1>
+                </header>
+                <div class="article-layout">
+                    <nav class="toc" aria-label="Docs pages"><p><strong>Connect an assistant</strong></p><ul><li><a href="/docs/connect/">Connect an assistant</a></li><li><a href="/docs/connect/local/">The connector on your Mac</a></li><li><a href="/docs/connect/recipes/">Ready-made recipes for your assistant</a></li><li><a href="/docs/connect/faq/">Assistant questions and answers</a></li><li><a href="/docs/local-writer/">Set up the local writing program</a></li></ul><p><strong>Reference</strong></p><ul><li><a href="/docs/reference/keyboard/">Keyboard</a></li><li><a href="/docs/reference/glossary/">Glossary</a></li><li><a href="/docs/reference/charts/">Charts: which one to use, and the words they use</a></li><li><a href="/docs/reference/word-treatments/" aria-current="page"><strong>Word treatment controls</strong></a></li></ul></nav>
+                    <div class="prose">
+                        <div class="manual-v1-prose"><p>Find each word treatment control, its name on the screen and its range.</p>
+<p>Last checked: 17 Dec 2026 against Muse Atlas combined 4c9ff363</p>
+<p>A word treatment changes how your words are written in the output. It does not change the words that you wrote. For the steps to use a treatment, read <a href="/manual/songwriters-manual/08-word-treatments/">chapter 8 of the manual</a>.</p>
+<p>Press &quot;Add a treatment&quot; to choose a treatment. Read &quot;Updated Lyrics&quot; to judge the real change. A treatment writes words and directions. It does not make sound.</p>
+<h2>Line treatments</h2>
+<p>A line treatment finds the lines that carry a phrase. You type the phrase in the field &quot;Phrase to match&quot;. The control &quot;Which lines&quot; chooses the lines to treat.</p>
+<p>Each line treatment has one depth control. The highest value is 8. The control can stop at a lower number when a higher number would change nothing.</p>
+<div class="almanac-table" role="region" aria-label="Word treatment controls, table 1" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Treatment</th>
+<th scope="col">Depth control</th>
+<th scope="col">What it does</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Repeat · Vamp</td>
+<td>Extra repetitions</td>
+<td>Repeats the whole matching line.</td>
+</tr>
+<tr>
+<td>Repeat the tail · Echo</td>
+<td>Tail returns</td>
+<td>Adds shorter and shorter tails of the line.</td>
+</tr>
+<tr>
+<td>Shorten ending · Fall</td>
+<td>Shortening returns</td>
+<td>Brings the line back, with one ending word fewer each time.</td>
+</tr>
+<tr>
+<td>Thin out words · Decay</td>
+<td>Thinning returns</td>
+<td>Brings the line back, with one more word removed each time.</td>
+</tr>
+<tr>
+<td>Swap a word · Mutate</td>
+<td>Mutation returns</td>
+<td>Brings the line back, with a word swapped for a word from elsewhere in the part.</td>
+</tr>
+<tr>
+<td>Arrive late · Delay</td>
+<td>Held head repeats</td>
+<td>Holds the line short of its last word, then lands the last word alone.</td>
+</tr>
+<tr>
+<td>Hold opening</td>
+<td>Lines to carry</td>
+<td>Holds the opening word under the lines that follow.</td>
+</tr>
+<tr>
+<td>Carry last word · Overlap</td>
+<td>Lines to link</td>
+<td>Carries the closing word of each line into the lines that follow.</td>
+</tr>
+<tr>
+<td>Bring it back later · Return</td>
+<td>Lines until return</td>
+<td>Brings the unchanged line back after this many lines.</td>
+</tr>
+</tbody></table></div>
+<ul>
+<li>No treatment makes more than 4 copies of the same line. A Vamp adds at most 4 extra lines. A Delay holds its head at most 4 times.</li>
+<li>One part can carry at most 12 line treatments.</li>
+<li>Decay and Mutate have a control &quot;Repeatable variation&quot;. It changes which words the treatment picks. The same number gives the same result each time.</li>
+</ul>
+<h2>Sound treatments</h2>
+<p>A sound treatment finds words or letters. You type them in the field &quot;Words or letters&quot;. The control &quot;Which ones&quot; chooses the matches to treat.</p>
+<p>Each sound treatment has one depth control. The highest value is 12.</p>
+<div class="almanac-table" role="region" aria-label="Word treatment controls, table 2" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Treatment</th>
+<th scope="col">Depth control</th>
+<th scope="col">What it does</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Voice with no words · Wordless</td>
+<td>Hold length</td>
+<td>Replaces the selected text with a held ah sound. It is a written cue, not sound.</td>
+</tr>
+<tr>
+<td>Hold the note · Sustain</td>
+<td>Vowel hold depth</td>
+<td>Holds one vowel of the word longer. A higher number is longer.</td>
+</tr>
+<tr>
+<td>Run words together · Slur</td>
+<td>Extra repetitions</td>
+<td>Adds this many copies of the target in a slurred run.</td>
+</tr>
+<tr>
+<td>Catch on a sound · Stutter</td>
+<td>Attack repeats</td>
+<td>Repeats the opening consonants of the target, or its first character, before the whole target.</td>
+</tr>
+<tr>
+<td>Take a breath · Breath</td>
+<td>Breath length</td>
+<td>Adds this many h letters after the target.</td>
+</tr>
+<tr>
+<td>Fade out · Fade</td>
+<td>Fade amount</td>
+<td>Drops one opening character with each increase.</td>
+</tr>
+</tbody></table></div>
+<p>Sustain also has the control &quot;Final e&quot;. Silent holds the vowel before a final e, as in while. Sung holds the e itself, as in tarde.</p>
+<h2>Which lines or which ones</h2>
+<p>Both kinds of treatment use the same five choices.</p>
+<div class="almanac-table" role="region" aria-label="Word treatment controls, table 3" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Choice</th>
+<th scope="col">What it treats</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Every one</td>
+<td>Every match.</td>
+</tr>
+<tr>
+<td>Some of them</td>
+<td>A percentage of the matches, spread through the part.</td>
+</tr>
+<tr>
+<td>Every nth</td>
+<td>Every nth match.</td>
+</tr>
+<tr>
+<td>The first</td>
+<td>Only the opening matches.</td>
+</tr>
+<tr>
+<td>The last</td>
+<td>Only the closing matches.</td>
+</tr>
+</tbody></table></div>
+<h2>Fine controls</h2>
+<p>The &quot;Fine controls&quot; fold holds the controls below. The app shows only the controls that the current treatment and choice can use.</p>
+<div class="almanac-table" role="region" aria-label="Word treatment controls, table 4" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Control</th>
+<th scope="col">Range</th>
+<th scope="col">What it does</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Selected (%)</td>
+<td>0 to 100</td>
+<td>The percentage for &quot;Some of them&quot;.</td>
+</tr>
+<tr>
+<td>Every nth, First N, Last N</td>
+<td>1 to 100</td>
+<td>The count for that choice.</td>
+</tr>
+<tr>
+<td>Opening / closing selection bias (%)</td>
+<td>-100 to 100</td>
+<td>Leans the choice toward the opening (-100) or the close (+100).</td>
+</tr>
+<tr>
+<td>Joiner</td>
+<td>Up to 12 characters</td>
+<td>The text between pieces, for example a hyphen.</td>
+</tr>
+<tr>
+<td>Joined seams (%)</td>
+<td>0 to 100</td>
+<td>The share of seams that get the joiner.</td>
+</tr>
+<tr>
+<td>Joiner bias</td>
+<td>-100 to 100</td>
+<td>Moves the joined seams toward the beginning or the end.</td>
+</tr>
+<tr>
+<td>Repeatable variation</td>
+<td>0 to 4294967295</td>
+<td>Changes which words or lines the treatment picks.</td>
+</tr>
+</tbody></table></div>
+<h2>Shape lyrics</h2>
+<p>Shape lyrics works on one word that you select directly. You add it as a new treatment. It sets the total length of vowel runs and consonant runs, and one movable hyphen. The controls are &quot;Max vowels&quot;, &quot;Max consonants&quot; and &quot;Hyphens&quot;. The hint for Max vowels says that 0 takes the vowels.</p>
+<h2>Sort, Attributes, Keep and Drop</h2>
+<p>The app also has these stages in a chain: &quot;Reorder the lines · Sort&quot;, &quot;Label the lines · Attributes&quot;, &quot;Keep only these lines · Keep&quot; and &quot;Remove these lines · Drop&quot;. The Sort and Attributes stages have the buttons &quot;Reset parameters&quot; and &quot;Reset one parameter&quot;.</p>
+<h2>Word treatments with two sources</h2>
+<p>These treatments keep your source and the exact result side by side. Choose a treatment, set its inputs, read the written result, then choose Apply. Discard treatment preview removes the preview. The fold &quot;How this was made&quot; explains the result.</p>
+<div class="almanac-table" role="region" aria-label="Word treatment controls, table 5" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Treatment</th>
+<th scope="col">What it does</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Join at a shared word</td>
+<td>Joins A and B at one exact shared word. Fragment mode joins exact slices of characters.</td>
+</tr>
+<tr>
+<td>Weave two lines</td>
+<td>Alternates stable chunks from A and B.</td>
+</tr>
+<tr>
+<td>Melt sounds</td>
+<td>Moves a bounded number of sounds from A toward B.</td>
+</tr>
+<tr>
+<td>Move a sound seam</td>
+<td>Moves exact sounds across one boundary.</td>
+</tr>
+<tr>
+<td>Grow by rules</td>
+<td>Applies exact word or sound rules that you write, for a bounded number of passes.</td>
+</tr>
+<tr>
+<td>Two speeds at once</td>
+<td>Repeats two written timing patterns at different lengths. You offset the second one.</td>
+</tr>
+<tr>
+<td>Pull the timing</td>
+<td>Shifts written word starts toward a final time that you choose. The order stays.</td>
+</tr>
+<tr>
+<td>Fill a marked frame</td>
+<td>Fills only the words that carry the same slot that you assigned.</td>
+</tr>
+<tr>
+<td>Read two places at once</td>
+<td>Takes equal groups of words from A and B at an offset, then alternates their words.</td>
+</tr>
+<tr>
+<td>Route through another line</td>
+<td>Keeps the opening and the ending of A around a chosen part of B.</td>
+</tr>
+<tr>
+<td>Swap phrase endings</td>
+<td>Joins each marked phrase start of A to a whole ending of B.</td>
+</tr>
+<tr>
+<td>Trade sounds</td>
+<td>Exchanges one sound part and keeps track of where each part came from.</td>
+</tr>
+</tbody></table></div>
+<p>More treatments are in the app. Press &quot;Add a treatment&quot; to see them all.</p>
+</div>
+                        <nav class="manual-v1-neighbours" aria-label="Adjacent docs pages"><a rel="prev" href="/docs/reference/charts/">Previous: Charts: which one to use, and the words they use</a></nav>
+                    </div>
+                </div>
+            </article>
+        </div>
+    </main>
+    <footer class="site-footer">
+        <div class="shell footer-inner">
+            <a class="brand" href="/muse-atlas/"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>Muse Atlas</span></a>
+            <nav aria-label="Footer navigation">
+                <a href="/">Signalspan</a>
+                <a href="/muse-atlas/">Overview</a>
+                <a href="/muse-atlas/exercises/">Exercises</a>
+                <a href="/manual/">Manual</a>
+                <a href="/blog/">Blog</a>
+                <a href="/docs/">Docs</a>
+            </nav>
+        </div>
+    </footer>
+</body>
+</html>

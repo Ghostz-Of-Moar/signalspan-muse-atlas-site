@@ -133,6 +133,12 @@ main .method-menu.method-cues a {
     text-align: start;
     vertical-align: top;
 }
+/* Let docs columns keep words intact while the table wrapper scrolls. */
+.article-layout:has(> .toc[aria-label="Docs pages"]) .almanac-table :is(th, td) {
+    min-inline-size: 8rem;
+    overflow-wrap: normal;
+    word-break: normal;
+}
 .manual-v1-prose .manual-shot img {
     display: block;
     max-inline-size: 100%;

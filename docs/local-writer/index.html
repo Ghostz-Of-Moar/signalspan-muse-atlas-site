@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="color-scheme" content="dark light">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="text-scale" content="scale">
+    <meta name="theme-color" content="#1a1524" media="(prefers-color-scheme: dark)">
+    <meta name="theme-color" content="#f4f2f7" media="(prefers-color-scheme: light)">
+    <link rel="expect" href="#page-title" blocking="render" media="(prefers-reduced-motion: no-preference)">
+    <title>Set up the local writing program · Muse Atlas</title>
+    <meta name="description" content="Set up the program that &quot;Ask in your own words&quot; needs on your Mac.">
+    <link rel="canonical" href="https://signalspan.app/docs/local-writer/">
+    <meta property="og:site_name" content="Muse Atlas">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Set up the local writing program · Muse Atlas">
+    <meta property="og:description" content="Set up the program that &quot;Ask in your own words&quot; needs on your Mac.">
+    <meta property="og:url" content="https://signalspan.app/docs/local-writer/">
+    <meta property="og:image" content="https://signalspan.app/assets/recording-desk.webp">
+    <meta property="og:image:alt" content="A cassette and loose magnetic tape on a dark recording desk">
+
+    <link rel="icon" type="image/png" href="/assets/favicon.png">
+    <link rel="stylesheet" href="/styles.css">
+    <link rel="stylesheet" href="/identity.css">
+    <link rel="stylesheet" href="/handbook.css">
+</head>
+<body>
+    <a class="skip-link" href="#page-title">Skip to content</a>
+    <header class="site-header">
+        <div class="shell header-inner">
+            <a class="brand" href="/muse-atlas/"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>Muse Atlas</span></a>
+            <nav aria-label="Main navigation"><a class="nav-link" href="/muse-atlas/">Overview</a><a class="nav-link" href="/muse-atlas/exercises/">Exercises</a><a class="nav-link" href="/manual/">Manual</a><a class="nav-link" href="/blog/">Blog</a></nav>
+        </div>
+
+    </header>
+    <main class="site-folio">
+
+
+        <div class="shell article-shell manual-article">
+            <div class="manual-toolbar"><a class="back-link" href="/docs/">Docs</a></div>
+            <article aria-labelledby="page-title">
+                <header class="article-head">
+                    <h1 id="page-title" tabindex="-1">Set up the local writing program</h1>
+                </header>
+                <div class="article-layout">
+                    <nav class="toc" aria-label="Docs pages"><p><strong>Connect an assistant</strong></p><ul><li><a href="/docs/connect/">Connect an assistant</a></li><li><a href="/docs/connect/local/">The connector on your Mac</a></li><li><a href="/docs/connect/recipes/">Ready-made recipes for your assistant</a></li><li><a href="/docs/connect/faq/">Assistant questions and answers</a></li><li><a href="/docs/local-writer/" aria-current="page"><strong>Set up the local writing program</strong></a></li></ul><p><strong>Reference</strong></p><ul><li><a href="/docs/reference/keyboard/">Keyboard</a></li><li><a href="/docs/reference/glossary/">Glossary</a></li><li><a href="/docs/reference/charts/">Charts: which one to use, and the words they use</a></li><li><a href="/docs/reference/word-treatments/">Word treatment controls</a></li></ul></nav>
+                    <div class="prose">
+                        <div class="manual-v1-prose"><p>Set up the program that &quot;Ask in your own words&quot; needs on your Mac.</p>
+<p>Last checked: 17 Dec 2026 against Muse Atlas combined 4c9ff363</p>
+<p>&quot;Ask in your own words&quot; can suggest a new way to say one line. To do this, it talks to a separate program on your own Mac. The program is called Ollama. It runs language models on your own computer.</p>
+<p>Nothing else in Muse Atlas needs it. Only &quot;Suggest new wording&quot; in &quot;Ask in your own words&quot; needs it.</p>
+<h2>What Muse Atlas does</h2>
+<ul>
+<li>Muse Atlas looks for Ollama on your Mac. If a copy is already running, Muse Atlas uses that copy.</li>
+<li>If no copy is running, Muse Atlas starts the copy that it finds. It stops that copy when you close Muse Atlas.</li>
+<li>Muse Atlas looks in these places: the folder of Muse Atlas, <code>/Applications/Ollama.app/Contents/Resources</code>, <code>/usr/local/bin</code> and <code>/opt/homebrew/bin</code>.</li>
+<li>Muse Atlas never downloads a model for you. You choose what goes on your computer.</li>
+</ul>
+<h2>What the program must be</h2>
+<ul>
+<li>Use version 0.35.1 or a later 0 version. Muse Atlas refuses an older version. It also refuses version 1 or later.</li>
+<li>Install at least one writing model. Muse Atlas was tested with <code>qwen3.5:4b</code> (the smaller model) and <code>qwen3.5:9b</code> (the larger model).</li>
+</ul>
+<h2>Set it up</h2>
+<ol>
+<li>Install Ollama from its own website.</li>
+<li>Use Ollama to get a model, for example <code>qwen3.5:4b</code>. Muse Atlas cannot do this step for you.</li>
+<li>Open &quot;Ask in your own words&quot; in Muse Atlas.</li>
+</ol>
+<p>You do not need to start the program yourself. You do not need to set an address.</p>
+<p>If you start Ollama yourself, start it before you open &quot;Ask in your own words&quot;. Muse Atlas first looks for a copy at <code>127.0.0.1:11434</code>, the usual address. A copy that Muse Atlas starts uses <code>127.0.0.1:11439</code>, so it does not collide with a copy that you start later.</p>
+<h2>The first request takes longer</h2>
+<p>The first time you ask for new wording, the model must load into memory. This takes several seconds. The smaller model uses about 3.4 GB of memory. The larger model uses about 6.6 GB.</p>
+<p>After your last request, the model stays in memory for 15 minutes. The next requests in that time are quick. After 15 minutes with no request, the memory is freed. The next request loads the model again.</p>
+<p>The panel tells you that it is loading the model while you wait.</p>
+<h2>Check that it works</h2>
+<p>Press &quot;Check availability&quot; in &quot;Ask in your own words&quot;. The panel reports the state of your setup. If the setup is not ready, it gives one of these reasons:</p>
+<ul>
+<li>Muse Atlas could not find the writing program on this computer.</li>
+<li>Muse Atlas found the program but could not start it.</li>
+<li>Muse Atlas started the program, but it did not answer in time.</li>
+<li>The program reports a version that is older than Muse Atlas needs.</li>
+<li>The approved writing model is not installed on this computer.</li>
+</ul>
+<p>When the setup is ready, the panel says that Muse Atlas started the program, or that the program was already running. It also says how long the model stays in memory.</p>
+<h2>When a song uses a private source</h2>
+<p>If a song draws on a source that you keep private, &quot;Ask in your own words&quot; is switched off for that song. Private words are never sent to a writing model. No setup step changes this. Other writing tools work as usual.</p>
+<p>Check any wording that the program suggests before you use it.</p>
+</div>
+                        <nav class="manual-v1-neighbours" aria-label="Adjacent docs pages"><a rel="prev" href="/docs/connect/faq/">Previous: Assistant questions and answers</a></nav>
+                    </div>
+                </div>
+            </article>
+        </div>
+    </main>
+    <footer class="site-footer">
+        <div class="shell footer-inner">
+            <a class="brand" href="/muse-atlas/"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>Muse Atlas</span></a>
+            <nav aria-label="Footer navigation">
+                <a href="/">Signalspan</a>
+                <a href="/muse-atlas/">Overview</a>
+                <a href="/muse-atlas/exercises/">Exercises</a>
+                <a href="/manual/">Manual</a>
+                <a href="/blog/">Blog</a>
+                <a href="/docs/">Docs</a>
+            </nav>
+        </div>
+    </footer>
+</body>
+</html>
