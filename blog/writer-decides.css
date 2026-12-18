@@ -12,6 +12,18 @@
 .writer-series h2 { font-size: 1.45rem; }
 .writer-series li, .writer-references li { margin-block: .5rem; }
 .writer-series [aria-current] { font-weight: 650; }
+.article-shell .connector-article > .prose em { font-style: italic; font-synthesis: style; }
+.connector-article blockquote { margin: 1.3rem 0; padding-inline-start: 1.3rem; border-inline-start: 2px solid var(--accent); }
+.connector-article .prose ul { padding-inline-start: 1.6rem; }
+.connector-article code { overflow-wrap: anywhere; }
+.connector-article .writer-table { max-inline-size: 100%; overflow-x: auto; margin-block-start: 0.95rem; }
+.connector-article table { min-inline-size: 25em; border-collapse: collapse; }
+.connector-article th, .connector-article td {
+    padding: 0.45em 0.6em;
+    border-block-end: 1px solid var(--line);
+    text-align: start;
+    vertical-align: top;
+}
 @container blog-essay (min-width: 64em) {
     .article-shell .writer-essay > .article-head { padding-inline-end: 0; }
 }

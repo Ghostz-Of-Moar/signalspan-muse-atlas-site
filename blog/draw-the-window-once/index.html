@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="color-scheme" content="dark light">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="text-scale" content="scale">
+    <meta name="theme-color" content="#1a1524" media="(prefers-color-scheme: dark)">
+    <meta name="theme-color" content="#f4f2f7" media="(prefers-color-scheme: light)">
+    <link rel="expect" href="#page-title" blocking="render" media="(prefers-reduced-motion: no-preference)">
+    <title>Draw the window once. · Muse Atlas</title>
+    <meta name="description" content="One chain of fixed rules, drawn once and sent to each part of your song, with every word staying put. A real run on two rhyme plans and a switch.">
+    <link rel="canonical" href="https://signalspan.app/blog/draw-the-window-once/">
+    <meta property="og:site_name" content="Muse Atlas">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="Draw the window once. · Muse Atlas">
+    <meta property="og:description" content="One chain of fixed rules, drawn once and sent to each part of your song, with every word staying put. A real run on two rhyme plans and a switch.">
+    <meta property="og:url" content="https://signalspan.app/blog/draw-the-window-once/">
+    <meta property="og:image" content="https://signalspan.app/assets/recording-desk.webp">
+    <meta property="og:image:alt" content="A cassette and loose magnetic tape on a dark recording desk">
+
+    <link rel="icon" type="image/png" href="/assets/favicon.png">
+    <link rel="stylesheet" href="/styles.css">
+    <link rel="stylesheet" href="/identity.css">
+    <link rel="stylesheet" href="/blog/writer-decides.css">
+</head>
+<body>
+    <a class="skip-link" href="#page-title">Skip to content</a>
+    <header class="site-header">
+        <div class="shell header-inner">
+            <a class="brand" href="/muse-atlas/"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>Muse Atlas</span></a>
+            <nav aria-label="Main navigation"><a class="nav-link" href="/muse-atlas/">Overview</a><a class="nav-link" href="/muse-atlas/exercises/">Exercises</a><a class="nav-link" href="/manual/">Manual</a><a class="nav-link is-active" href="/blog/">Blog</a></nav>
+        </div>
+
+    </header>
+    <main class="site-folio">
+
+
+        <div class="shell article-shell">
+            <a class="back-link" href="/blog/"><span aria-hidden="true">←</span> Blog</a>
+            <article class="writer-essay connector-article" aria-labelledby="page-title">
+                <header class="article-head">
+
+                    <h1 id="page-title" tabindex="-1">Draw the window once.</h1>
+                    <p class="deck">Then set it on every floor of the song.</p>
+                </header>
+                <div class="prose writer-body"><p>Nobody who models a tower draws four hundred windows. They draw one: the glass, the frame, the sill, the six bolts. Then they tell the model where it goes, and it goes on every floor. Change the sill, and four hundred sills change. The same is true of an engine block, a ship&#x27;s hull, a space station: hard, exact forms with thousands of parts, built from a few parts that were made once and placed many times.</p>
+<p>That is how one person builds detail at that scale. Nobody has that much patience. They have a habit: make the small thing well, once, and let the form repeat it. Houdini and TouchDesigner are built on this habit, and they are where the idea for Muse Atlas Writing steps came from.</p>
+<p>A song is that kind of form. It has floors. Verse one and verse two share a shape. The chorus is one part, set down three times. What songwriters have not had is a way to place a treatment: a rhyme plan, a way of singing a line, a choice between two plans, built once and carried across every verse.</p>
+<p>Muse Atlas calls that treatment a chain of <em>Writing steps</em>. A chain is a row of small named steps that works on one part of your song. Each step does one thing, and each step reports what it did. Five are enough for this page:</p>
+<ul><li><strong>Selected lyrics:</strong> the lines you pick.</li><li><strong>Shape rhyme:</strong> a rhyme plan, such as ABAB, written down as your intention.</li><li><strong>Add delivery:</strong> a note on how to sing a line.</li><li><strong>Choose branch:</strong> a switch that picks one of two plans.</li><li><strong>Prompt output:</strong> the end of the chain, the lines as they would go out.</li></ul>
+<p>There are nine kinds of step. The chain on this page has six. A picture of the chain, boxes joined by lines, is what people call a flowchart.</p>
+<p>Here is one window, drawn. The verse is four lines, and I wrote them only to test with:</p>
+<p><code>The ferry horn went out across the bay</code> / <code>I folded up the map you drew by hand</code> / <code>The gulls had nothing kind to say</code> / <code>Your pencil line still pointing to the land</code></p>
+<p>The chain had Selected lyrics, two Shape rhyme steps (ABAB and AABB), a Choose branch between them, one Add delivery step (&quot;Sing line three almost spoken&quot;) and Prompt output. The assistant sent it to the Muse Atlas connector&#x27;s <code>flow_preview_text</code> tool, with the switch set to the left plan. The tool answered, in its own words:</p>
+<ul><li>&quot;Rhyme plan ABAB (written intention; words unchanged).&quot;</li><li>&quot;Chose the left branch.&quot;</li><li>&quot;1 performance direction(s); words unchanged.&quot;</li></ul>
+<p>Then the lyrics as they would go out: the direction, and the same four lines, letter for letter.</p>
+<p>Then I flipped the switch to the right plan and sent the same chain again. The tool said &quot;Chose the right branch.&quot; The plan offered was AABB. The lyrics field held the same four lines. The verse stayed. The plan moved.</p>
+<p>Now the floors. With the connector, you describe the chain in one sentence. Your assistant writes it out once and sends it to Muse Atlas with verse one. Then it sends the same chain with verse two, and only the name of the part changes. Each answer shows the chain on one part, so you get two previews and not one joined song. In my test both previews called every step ready, and each verse came back letter for letter. I tested two verses, and no more.</p>
+<p>In the Muse Atlas Mac app, which is coming soon and needs you to sign in, you can also save a chain under a name and place it on another part of the song.</p>
+<p>What comes back is not a guess. These are rules, not a model. The same lines and the same chain, sent twice, gave the same text back both times. Every step says what it did, and a step you switched off says so too: &quot;Bypassed; current input passes through without applying this step.&quot;</p>
+<p>That is the offer. You spend one sentence. A set of fixed rules does exact work on the part you point it at, the same way each time, and tells you what it did. In every run on this page, the words came back as I wrote them.</p>
+<p>Two things a step will not do, said now so you do not find them on the screen.</p>
+<p>First, a plan is a note in the margin, not a verdict. I asked for AABB on a verse that rhymes ABAB, and the tool took it and said nothing. A rhyme plan is what you intend, not what you wrote, so the tool does not argue with it. If you want a reading of what the verse really does, that is a different tool, and it will show you its reason.</p>
+<p>Second, one kind of step can change a line. It is called Local single-line rewrite, and it is separate from the rules. When I put it in a chain, the preview would not run it. The tool said, &quot;preview never invokes a model,&quot; and that nothing could be applied. The rules still invent nothing.</p>
+<p>The edges, said once. A chain works on one part at a time, so a song of six parts is six requests, and the beta limits how many requests fit in an hour. Through the hosted connector your assistant tries plans and directions. It does not preview steps that move, keep or drop lines. Nothing here is saved by the connector, and nothing is applied.</p>
+<p>A ten-minute exercise:</p>
+<ol><li>Take two verses of your own.</li><li>Ask your assistant: &quot;Use Muse Atlas to build one chain with two rhyme plans and a switch between them. Run it on verse one, then on verse two. Do not change a word.&quot;</li><li>Read both verses aloud under each plan. Which plan holds for both?</li><li>Ask for one change to the chain, and for both verses again. Then check your page. The words should match what you started with.</li></ol>
+<p><strong>With the connector, and without it.</strong></p>
+<p><em>With the connector:</em> you describe a chain in plain words, and your assistant writes it out once and asks Muse Atlas to preview it on each part you paste, one request for each part. You get a short report for each step, and the lyrics as they would go out. The hosted connector tries plans and directions. It does not try a step that moves, keeps or drops lines, and it cannot save or apply anything. Your assistant company sees the lines you paste, as it sees anything you type to your assistant. <em>Without it:</em> in the Muse Atlas Mac app, which is coming soon and needs you to sign in, you build the chain yourself, one step at a time, and you can save it under a name and place it on another part. <em>Without Muse Atlas at all:</em> write the plan at the top of a page, copy each verse under it, and mark every line by hand. It works for one plan. A second plan is a second page.</p></div>
+            </article>
+        </div>
+    </main>
+    <footer class="site-footer">
+        <div class="shell footer-inner">
+            <a class="brand" href="/muse-atlas/"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>Muse Atlas</span></a>
+            <nav aria-label="Footer navigation">
+                <a href="/">Signalspan</a>
+                <a href="/muse-atlas/">Overview</a>
+                <a href="/muse-atlas/exercises/">Exercises</a>
+                <a href="/manual/">Manual</a>
+                <a href="/blog/">Blog</a>
+            </nav>
+        </div>
+    </footer>
+</body>
+</html>
